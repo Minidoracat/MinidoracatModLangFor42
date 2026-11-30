@@ -4,7 +4,7 @@
 
 格式基於 [Keep a Changelog](https://keepachangelog.com/zh-TW/1.1.0/)，版本號遵循 `{PZ版本}-{Mod主版本}.{次版本}.{修訂}` 格式。
 
-## [Unreleased]
+## [42.22.2-1.84.0] - 2026-11-30
 
 ### Added
 
@@ -16,12 +16,19 @@
 
 ### Changed
 
-- **MOD 改了英文的已出貨文字跟著改（63 項）。** Wess Admin Tools: Server 27 項，Wess Admin Tools、Wess Animal Companions、Willowbrook Bastion! 各 7 項（Willowbrook 含消音器名稱與沙盒生成機率說明），Under the Hood: Summer Car 的煞車油作業 6 項，Wess Quartermaster 5 項，Area Tasks 3 項，Hardship: Brawling 1 項。
+- **MOD 改了英文的已出貨文字跟著改（63 項）。**
+  - Wess Admin Tools: Server 27 項，Wess Admin Tools、Wess Animal Companions 各 7 項，Wess Quartermaster 5 項。
+  - Willowbrook Bastion! 的消音器名稱與沙盒生成機率說明（7 項）、Under the Hood: Summer Car 的煞車油作業（6 項）、Area Tasks（3 項）、Hardship: Brawling（1 項）。
   > 技術要點：As1 衍生層改 `sources/ch`＋`cn_overrides`，own 層經 `apply_translations` 更新，own 目錄（Willowbrook、Hardship）改 `sources/mods/<wid>/CN` 與 `sources/ch`。另 2 項英文只差 `%%` 跳脫，譯文不動。
 
 ### Fixed
 
-- **Wess 系列、Area Tasks 與 Willowbrook Bastion! 的 29 項舊譯修正。** 例：Wess Admin Tools 的「為發電機供電」改成「啟動發電機」、長距離「跳躍」改成「傳送」；Wess Admin Tools: Server 加經驗值的簡中提示改成英文技能名（指令只收英文）；Wess Animal Companions 的「解除以生效」改成「放開滑鼠以套用」、「不長毛」改成「不產羊毛」；Wess Quartermaster 的「此配方不需要任何材料」改成「材料與工具都備齊了」；Area Tasks 的拆解上限提示；Willowbrook 傳奇武器總開關說明的彩蛋選項編號改成 1.4。
+- **Wess 系列、Area Tasks 與 Willowbrook Bastion! 的 29 項舊譯修正。**
+  - Wess Admin Tools：「為發電機供電」改成「啟動發電機」，長距離「跳躍」改成「傳送」。
+  - Wess Admin Tools: Server：加經驗值的簡中提示改成英文技能名（指令只收英文）。
+  - Wess Animal Companions：「解除以生效」改成「放開滑鼠以套用」，「不長毛」改成「不產羊毛」。
+  - Wess Quartermaster：「此配方不需要任何材料」改成「材料與工具都備齊了」。
+  - Area Tasks 的拆解上限提示；Willowbrook 傳奇武器總開關說明裡的彩蛋選項編號改成 1.4。
   > 技術要點：GPT 對抗複核附 Lua 出處指出、主代理逐條核對後修正（As1 層 27 項走 `cn_overrides`／`sources/ch`，own 層 1 項，own 目錄 1 項只改繁中，簡中照抄作者原文）。
 
 ### Removed
