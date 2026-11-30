@@ -4,6 +4,30 @@
 
 格式基於 [Keep a Changelog](https://keepachangelog.com/zh-TW/1.1.0/)，版本號遵循 `{PZ版本}-{Mod主版本}.{次版本}.{修訂}` 格式。
 
+## [Unreleased]
+
+### Added
+
+- **6 個 MOD 更新後新增的文字補上繁簡中文（1,917 項）。**
+  - Wess Admin Tools 新版管理面板（725 項）與 Wess Admin Tools: Server 的伺服器管理介面（590 項）。
+  - Wess Quartermaster 的基地倉儲與補給（309 項）、Wess Animal Companions 的夥伴與畜群（240 項）。
+  - Willowbrook Bastion! 的音效音量設定與戰術棒球帽縫製配方（51 項）、Area Tasks 的拆解數量選項（2 項）。
+  > 技術要點：追蹤器 2026-11-29 #1564–#1571「可能過時」（8 個 MOD），steamcmd 重抓全部對上 tracker state。10 路翻譯（agy）＋GPT 對抗複核 5 組，提了 153 條、採納 150 條（不採的 3 條只改參數順序）。同一個 MOD 拆成幾路平行翻譯時，複核前先定好共用譯名（例：Wess Admin Tools 的 Travel 頁＝傳送、Vitals＝生理狀態），複核逐條對齊。Willowbrook 沙盒檔新增的 20 個帶點號音量鍵（`Sandbox_WillowbrookEffects.FXVol*`）沒有程式讀取，登記 `untranslatable_keys.json`；Willowbrook 的簡中照抄作者附的簡中。
+
+### Changed
+
+- **MOD 改了英文的已出貨文字跟著改（63 項）。** Wess Admin Tools: Server 27 項，Wess Admin Tools、Wess Animal Companions、Willowbrook Bastion! 各 7 項（Willowbrook 含消音器名稱與沙盒生成機率說明），Under the Hood: Summer Car 的煞車油作業 6 項，Wess Quartermaster 5 項，Area Tasks 3 項，Hardship: Brawling 1 項。
+  > 技術要點：As1 衍生層改 `sources/ch`＋`cn_overrides`，own 層經 `apply_translations` 更新，own 目錄（Willowbrook、Hardship）改 `sources/mods/<wid>/CN` 與 `sources/ch`。另 2 項英文只差 `%%` 跳脫，譯文不動。
+
+### Fixed
+
+- **Wess 系列、Area Tasks 與 Willowbrook Bastion! 的 29 項舊譯修正。** 例：Wess Admin Tools 的「為發電機供電」改成「啟動發電機」、長距離「跳躍」改成「傳送」；Wess Admin Tools: Server 加經驗值的簡中提示改成英文技能名（指令只收英文）；Wess Animal Companions 的「解除以生效」改成「放開滑鼠以套用」、「不長毛」改成「不產羊毛」；Wess Quartermaster 的「此配方不需要任何材料」改成「材料與工具都備齊了」；Area Tasks 的拆解上限提示；Willowbrook 傳奇武器總開關說明的彩蛋選項編號改成 1.4。
+  > 技術要點：GPT 對抗複核附 Lua 出處指出、主代理逐條核對後修正（As1 層 27 項走 `cn_overrides`／`sources/ch`，own 層 1 項，own 目錄 1 項只改繁中，簡中照抄作者原文）。
+
+### Removed
+
+- **上游拿掉的 4 項文字不再出貨。** Wess Admin Tools 1 項、Wess Quartermaster 3 項。
+
 ## [42.22.2-1.83.0] - 2026-11-29
 
 ### Added
