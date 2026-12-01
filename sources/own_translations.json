@@ -170923,14 +170923,14 @@
     "cn": "金额"
    },
    "IGUI_TM42_Admin_Ambush_Hint": {
-    "en": "Ambush: when the player arrives a countdown shows on screen and then zombies appear around the point. The mission is only completed when they are all dead. Use a small arrival radius (inside the building) and a spawn radius of 2 to 6. If the player leaves the radius during the countdown, it is cancelled. If they go far away during the fight, the mission is abandoned and the zombies stay on the map. Maximum 60 zombies.",
-    "ch": "伏擊: 玩家抵達時, 螢幕上會顯示倒數計時, 接著殭屍會在該地點周圍出現. 必須把殭屍全部擊殺, 任務才算完成. 請使用較小的抵達半徑 (在建築物內) 與 2 到 6 的生成半徑. 如果玩家在倒數期間離開半徑範圍, 伏擊就會取消. 如果玩家在戰鬥中走得太遠, 任務會被放棄, 殭屍會留在地圖上. 最多 60 個殭屍.",
-    "cn": "伏击: 玩家到达时, 屏幕上会显示倒计时, 随后僵尸会在该地点周围出现. 必须把僵尸全部击杀, 任务才算完成. 请使用较小的到达半径 (在建筑物内) 和 2 到 6 的生成半径. 如果玩家在倒计时期间离开半径范围, 伏击就会取消. 如果玩家在战斗中走得太远, 任务会被放弃, 僵尸会留在地图上. 最多 60 个僵尸."
+    "en": "Ambush: when the player arrives a countdown shows on screen and then zombies appear around the point. The mission is only completed when they are all dead. Use a small arrival radius (inside the building) and a spawn radius of 2 to 6. If the player leaves the radius during the countdown, it is cancelled. If they go far away during the fight, the mission is abandoned and the zombies stay on the map. Maximum set in Sandbox (up to 500 zombies).",
+    "ch": "伏擊: 玩家抵達時, 螢幕上會顯示倒數計時, 接著殭屍會在該地點周圍出現. 必須把殭屍全部擊殺, 任務才算完成. 請使用較小的抵達半徑 (在建築物內) 與 2 到 6 的生成半徑. 如果玩家在倒數期間離開半徑範圍, 伏擊就會取消. 如果玩家在戰鬥中走得太遠, 任務會被放棄, 殭屍會留在地圖上. 上限由沙盒設定決定 (最多 500 個殭屍).",
+    "cn": "伏击: 玩家到达时, 屏幕上会显示倒计时, 随后僵尸会在该地点周围出现. 必须把僵尸全部击杀, 任务才算完成. 请使用较小的到达半径 (在建筑物内) 和 2 到 6 的生成半径. 如果玩家在倒计时期间离开半径范围, 伏击就会取消. 如果玩家在战斗中走得太远, 任务会被放弃, 僵尸会留在地图上. 上限由沙盒设置决定 (最多 500 个僵尸)."
    },
    "IGUI_TM42_Admin_Field_AmbushCount": {
-    "en": "Ambush zombies (0 = off, max 60)",
-    "ch": "伏擊殭屍數 (0 = 關閉, 最多 60)",
-    "cn": "伏击僵尸数 (0 = 关闭, 最多 60)"
+    "en": "Ambush zombies (0 = off, max set in Sandbox)",
+    "ch": "伏擊殭屍數 (0 = 關閉, 上限由沙盒設定)",
+    "cn": "伏击僵尸数 (0 = 关闭, 上限由沙盒设置)"
    },
    "IGUI_TM42_Admin_Field_AmbushDelay": {
     "en": "Countdown before spawn (s)",
@@ -187603,9 +187603,9 @@
     "cn": "已经存在一个全服任务. 重新开始会重置进度和参与者. 要继续吗?"
    },
    "IGUI_TM42_Admin_Global_ConfirmStop": {
-    "en": "End the global mission? Progress is lost and it disappears for everyone.",
-    "ch": "要結束全服任務嗎? 進度會遺失, 而且所有人都會看不到它.",
-    "cn": "要结束全服任务吗? 进度会丢失, 并且所有人都将看不到它."
+    "en": "End the selected global mission? Progress is lost and it disappears for everyone.",
+    "ch": "要結束選取的全服任務嗎? 進度會遺失, 而且所有人都會看不到它.",
+    "cn": "要结束选中的全服任务吗? 进度会丢失, 并且所有人都将看不到它."
    },
    "IGUI_TM42_Admin_Global_Done_start": {
     "en": "Global mission started.",
@@ -187738,9 +187738,9 @@
     "cn": "全服任务物品"
    },
    "IGUI_TM42_Admin_Global_Restart": {
-    "en": "Restart with these values",
-    "ch": "以這些數值重新開始",
-    "cn": "以这些数值重新开始"
+    "en": "Start global mission",
+    "ch": "開始全服任務",
+    "cn": "开始全服任务"
    },
    "IGUI_TM42_Admin_Global_Sending": {
     "en": "Sending...",
@@ -187773,9 +187773,9 @@
     "cn": "当前没有进行中的全服任务."
    },
    "IGUI_TM42_Admin_Global_Stop": {
-    "en": "End mission",
-    "ch": "結束任務",
-    "cn": "结束任务"
+    "en": "End selected",
+    "ch": "結束選取的任務",
+    "cn": "结束选中的任务"
    },
    "IGUI_TM42_Admin_Global_TimeLeftLine": {
     "en": "Time left: %1",
@@ -201556,6 +201556,281 @@
     "en": "Quartermaster Settings",
     "ch": "軍需官設定",
     "cn": "军需官设置"
+   },
+   "IGUI_TM42_Admin_Global_ConfirmStopAll": {
+    "en": "End ALL global missions? Progress is lost and they disappear for everyone.",
+    "ch": "要結束所有全服任務嗎? 進度會遺失, 而且所有人都會看不到它們.",
+    "cn": "要结束全部全服任务吗? 进度会丢失, 并且所有人都将看不到它们."
+   },
+   "IGUI_TM42_Admin_Global_Err_too_many": {
+    "en": "Active global mission limit reached. End one or raise the limit in Sandbox.",
+    "ch": "進行中的全服任務已達上限. 請結束其中一個, 或在沙盒設定中提高上限.",
+    "cn": "进行中的全服任务已达上限. 请结束其中一个, 或在沙盒设置中提高上限."
+   },
+   "IGUI_TM42_Admin_Global_List_Active": {
+    "en": "%1 - %2/%3 zombies | %4 pl.",
+    "ch": "%1 - %2/%3 殭屍 | %4 玩家",
+    "cn": "%1 - %2/%3 僵尸 | %4 玩家"
+   },
+   "IGUI_TM42_Admin_Global_List_ActiveItems": {
+    "en": "%1 - %2 pct | %3 pl.",
+    "ch": "%1 - 百分之 %2 | %3 玩家",
+    "cn": "%1 - 百分之 %2 | %3 玩家"
+   },
+   "IGUI_TM42_Admin_Global_List_Completed": {
+    "en": "%1 - completed",
+    "ch": "%1 - 已完成",
+    "cn": "%1 - 已完成"
+   },
+   "IGUI_TM42_Admin_Global_List_Expired": {
+    "en": "%1 - deadline over",
+    "ch": "%1 - 期限已到",
+    "cn": "%1 - 期限已到"
+   },
+   "IGUI_TM42_Admin_Global_List_Header": {
+    "en": "Global missions: %1 (active: %2 of %3). Click to select.",
+    "ch": "全服任務: %1 (進行中: %2/%3). 點選即可選取.",
+    "cn": "全服任务: %1 (进行中: %2/%3). 点击即可选择."
+   },
+   "IGUI_TM42_Admin_Global_StopAll": {
+    "en": "End all",
+    "ch": "結束全部",
+    "cn": "结束全部"
+   },
+   "IGUI_TM42_UI_Global_Many": {
+    "en": "Global missions (%1)",
+    "ch": "全服任務 (%1)",
+    "cn": "全服任务 (%1)"
+   },
+   "IGUI_TM42_UI_Global_ManyDetail": {
+    "en": "%1 in progress",
+    "ch": "%1 個進行中",
+    "cn": "%1 个进行中"
+   },
+   "IGUI_TM42_UI_Market_Balance": {
+    "en": "Your balance",
+    "ch": "你的餘額",
+    "cn": "你的余额"
+   },
+   "IGUI_TM42_UI_Market_Button": {
+    "en": "Market",
+    "ch": "市集",
+    "cn": "市场"
+   },
+   "IGUI_TM42_UI_Market_Cancel": {
+    "en": "Cancel",
+    "ch": "取消",
+    "cn": "取消"
+   },
+   "IGUI_TM42_UI_Market_EmptyBuy": {
+    "en": "No listings from other players right now.",
+    "ch": "目前沒有其他玩家的上架商品.",
+    "cn": "当前没有其他玩家的上架商品."
+   },
+   "IGUI_TM42_UI_Market_EmptyMine": {
+    "en": "You have no active listings. Use the Sell tab to sell an item.",
+    "ch": "你目前沒有上架中的商品. 請使用「出售」分頁販售物品.",
+    "cn": "你当前没有上架中的商品. 请使用“出售”标签页出售物品."
+   },
+   "IGUI_TM42_UI_Market_EmptySell": {
+    "en": "None of your items can be listed right now. Only new, unused items (not worn, intact, not used up) can be sold.",
+    "ch": "你目前沒有可上架的物品. 只有全新未使用的物品 (未穿戴, 完好無損, 未消耗) 才能販售.",
+    "cn": "你当前没有可上架的物品. 只有全新未使用的物品 (未穿戴, 完好无损, 未消耗) 才能出售."
+   },
+   "IGUI_TM42_UI_Market_Err_delivery_failed": {
+    "en": "The item could not be delivered. You were not charged.",
+    "ch": "無法交付該物品. 並未向你扣款.",
+    "cn": "无法交付该物品. 并未向你扣费."
+   },
+   "IGUI_TM42_UI_Market_Err_disabled": {
+    "en": "The market is disabled on this server.",
+    "ch": "此伺服器已停用市集.",
+    "cn": "此服务器已禁用市场."
+   },
+   "IGUI_TM42_UI_Market_Err_insufficient": {
+    "en": "Not enough coins.",
+    "ch": "金幣不足.",
+    "cn": "金币不足."
+   },
+   "IGUI_TM42_UI_Market_Err_invalid_count": {
+    "en": "Invalid quantity.",
+    "ch": "數量無效.",
+    "cn": "数量无效."
+   },
+   "IGUI_TM42_UI_Market_Err_invalid_item": {
+    "en": "Invalid item.",
+    "ch": "物品無效.",
+    "cn": "物品无效."
+   },
+   "IGUI_TM42_UI_Market_Err_invalid_price": {
+    "en": "Invalid price.",
+    "ch": "價格無效.",
+    "cn": "价格无效."
+   },
+   "IGUI_TM42_UI_Market_Err_market_full": {
+    "en": "The market is full.",
+    "ch": "市集已滿.",
+    "cn": "市场已满."
+   },
+   "IGUI_TM42_UI_Market_Err_not_enough": {
+    "en": "You do not have that many new, unused items.",
+    "ch": "你沒有這麼多全新未使用的物品.",
+    "cn": "你没有这么多全新未使用的物品."
+   },
+   "IGUI_TM42_UI_Market_Err_not_found": {
+    "en": "That listing no longer exists.",
+    "ch": "該上架商品已不存在.",
+    "cn": "该上架商品已不存在."
+   },
+   "IGUI_TM42_UI_Market_Err_not_yours": {
+    "en": "That listing is not yours.",
+    "ch": "該上架商品不屬於你.",
+    "cn": "该上架商品不属于你."
+   },
+   "IGUI_TM42_UI_Market_Err_own_listing": {
+    "en": "You cannot buy your own listing.",
+    "ch": "你不能購買自己上架的商品.",
+    "cn": "你不能购买自己上架的商品."
+   },
+   "IGUI_TM42_UI_Market_Err_remove_failed": {
+    "en": "Could not take the item from your inventory.",
+    "ch": "無法從你的物品欄中取出該物品.",
+    "cn": "无法从你的物品栏中取出该物品."
+   },
+   "IGUI_TM42_UI_Market_Err_seller_full": {
+    "en": "The seller's wallet is full.",
+    "ch": "賣家的錢包已滿.",
+    "cn": "卖家的钱包已满."
+   },
+   "IGUI_TM42_UI_Market_Err_too_fast": {
+    "en": "Slow down, wait a moment.",
+    "ch": "操作太快, 請稍等一下.",
+    "cn": "操作太快, 请稍等片刻."
+   },
+   "IGUI_TM42_UI_Market_Err_too_many": {
+    "en": "You reached the limit of active listings.",
+    "ch": "你同時上架的商品筆數已達上限.",
+    "cn": "你同时上架的商品条目数已达上限."
+   },
+   "IGUI_TM42_UI_Market_Err_unknown": {
+    "en": "Could not complete the action. Try again.",
+    "ch": "無法完成此操作. 請重試.",
+    "cn": "无法完成此操作. 请重试."
+   },
+   "IGUI_TM42_UI_Market_FeeNote": {
+    "en": "A %1 percent fee is taken from every sale, paid by the seller. When you list an item it leaves your inventory and is held by the listing; if you cancel it comes back to you.",
+    "ch": "每筆交易都會收取百分之 %1 的手續費, 由賣家負擔. 上架物品後, 物品會從你的物品欄移出並由上架單代管; 若取消上架, 物品會退還給你.",
+    "cn": "每笔交易都会收取百分之 %1 的手续费, 由卖家承担. 上架物品后, 物品会从你的物品栏移出并由上架单暂存; 如果取消上架, 物品会退还给你."
+   },
+   "IGUI_TM42_UI_Market_Have": {
+    "en": "You have %1",
+    "ch": "你有 %1 件可上架",
+    "cn": "你有 %1 件可上架"
+   },
+   "IGUI_TM42_UI_Market_Loading": {
+    "en": "Loading listings...",
+    "ch": "正在載入上架商品…",
+    "cn": "正在加载上架商品…"
+   },
+   "IGUI_TM42_UI_Market_Ok_buy": {
+    "en": "Purchase complete!",
+    "ch": "購買完成!",
+    "cn": "购买完成!"
+   },
+   "IGUI_TM42_UI_Market_Ok_cancel": {
+    "en": "Listing cancelled, item returned.",
+    "ch": "已取消上架, 物品已退還.",
+    "cn": "已取消上架, 物品已退还."
+   },
+   "IGUI_TM42_UI_Market_Ok_post": {
+    "en": "Item listed!",
+    "ch": "物品已上架!",
+    "cn": "物品已上架!"
+   },
+   "IGUI_TM42_UI_Market_PickItem": {
+    "en": "Pick an item from the list above to sell.",
+    "ch": "請從上方清單中選擇一件物品來販售.",
+    "cn": "请从上方列表中选择一件物品出售."
+   },
+   "IGUI_TM42_UI_Market_Post": {
+    "en": "List item",
+    "ch": "上架",
+    "cn": "上架"
+   },
+   "IGUI_TM42_UI_Market_Price": {
+    "en": "Total price (coins)",
+    "ch": "總價 (金幣)",
+    "cn": "总价 (金币)"
+   },
+   "IGUI_TM42_UI_Market_Qty": {
+    "en": "Quantity",
+    "ch": "數量",
+    "cn": "数量"
+   },
+   "IGUI_TM42_UI_Market_Seller": {
+    "en": "Seller: %1",
+    "ch": "賣家: %1",
+    "cn": "卖家: %1"
+   },
+   "IGUI_TM42_UI_Market_Sold": {
+    "en": "Sold: %1 x%2 for %3 coins (fee %4) - you received %5",
+    "ch": "已售出: %1 x%2, 售得 %3 金幣 (手續費 %4) - 你收到 %5",
+    "cn": "已售出: %1 x%2, 售价 %3 金币 (手续费 %4) - 你收到 %5"
+   },
+   "IGUI_TM42_UI_Market_SoloOnly": {
+    "en": "The player market only works on multiplayer servers.",
+    "ch": "玩家市集僅在多人伺服器上可用.",
+    "cn": "玩家市场仅在多人服务器上可用."
+   },
+   "IGUI_TM42_UI_Market_TabBuy": {
+    "en": "Buy",
+    "ch": "購買",
+    "cn": "购买"
+   },
+   "IGUI_TM42_UI_Market_TabMine": {
+    "en": "My listings",
+    "ch": "我的上架",
+    "cn": "我的上架"
+   },
+   "IGUI_TM42_UI_Market_TabSell": {
+    "en": "Sell",
+    "ch": "出售",
+    "cn": "出售"
+   },
+   "IGUI_TM42_UI_Market_Title": {
+    "en": "Player market",
+    "ch": "玩家市集",
+    "cn": "玩家市场"
+   },
+   "IGUI_TM42_UI_Market_YouGet": {
+    "en": "You receive %1 coins (fee: %2).",
+    "ch": "你將收到 %1 金幣 (手續費: %2).",
+    "cn": "你将收到 %1 金币 (手续费: %2)."
+   },
+   "IGUI_TM42_UI_Trail_ResetIn": {
+    "en": "resets in %1",
+    "ch": "%1 後重置",
+    "cn": "%1 后重置"
+   },
+   "IGUI_TM42_UI_Weekly_ResetIn": {
+    "en": "resets in %1",
+    "ch": "%1 後重置",
+    "cn": "%1 后重置"
+   },
+   "IGUI_LWX_BoardEmpty": {
+    "en": "This board has no breaker: nothing in the building gets power until you install breakers and wire the appliances to them.",
+    "ch": "這個配電箱沒有斷路器: 在你安裝斷路器並把電器接到斷路器上之前, 建築裡都不會有電.",
+    "cn": "这个断路器箱没有断路器: 在你安装断路器并把电器接到断路器上之前, 建筑里都不会有电."
+   },
+   "IGUI_LWX_BoardOrphaned": {
+    "en": "The breaker board lost its inverter: %1 breakers and %2 wires fell on the floor under it.",
+    "ch": "配電箱失去了連接的逆變器: %1 個斷路器與 %2 條電線掉在它下方的地板上.",
+    "cn": "断路器箱失去了连接的逆变器: %1 个断路器和 %2 根电线掉在它下方的地板上."
+   },
+   "IGUI_LWX_BreakerRemovedPoints": {
+    "en": "Breaker removed. Appliances now without power: %1. Wire them to another breaker.",
+    "ch": "斷路器已拆除. 原本接在這個斷路器上的 %1 處電器已斷電. 請將它們改接到另一個斷路器.",
+    "cn": "断路器已拆除. 原先接在这个断路器上的 %1 处电器已断电. 请将它们改接到另一个断路器."
    }
   },
   "ItemName.json": {
@@ -369984,6 +370259,256 @@
     "en": "Stack of 24 Tree Branches",
     "ch": "樹枝堆 (24 根)",
     "cn": "24根树枝堆"
+   },
+   "Base.M4Commando": {
+    "en": "Prototype Colt 933 M4 Commando",
+    "ch": "柯爾特933 M4 Commando原型卡賓槍",
+    "cn": "柯尔特 933 M4 Commando原型卡宾枪"
+   },
+   "FarmingExpansion.CacaoBeansDried": {
+    "en": "Dried Cacao Beans",
+    "ch": "乾燥的可可豆",
+    "cn": "干燥的可可豆"
+   },
+   "FarmingExpansion.CacaoBeansFermented": {
+    "en": "Fermented Cacao Beans",
+    "ch": "發酵過的可可豆",
+    "cn": "发酵过的可可豆"
+   },
+   "FarmingExpansion.CacaoBeansFermenting": {
+    "en": "Fermenting Cacao Beans",
+    "ch": "發酵中的可可豆",
+    "cn": "发酵中的可可豆"
+   },
+   "FarmingExpansion.CacaoBeansPulp": {
+    "en": "Cacao Beans in Pulp",
+    "ch": "帶果肉的可可豆",
+    "cn": "带果肉的可可豆"
+   },
+   "FarmingExpansion.CacaoBeansRoasted": {
+    "en": "Roasted Cacao Beans",
+    "ch": "烘焙過的可可豆",
+    "cn": "烘焙过的可可豆"
+   },
+   "FarmingExpansion.CacaoMass": {
+    "en": "Cocoa Mass",
+    "ch": "可可膏",
+    "cn": "可可液块"
+   },
+   "FarmingExpansion.CacaoPod": {
+    "en": "Cacao Pod",
+    "ch": "可可果莢",
+    "cn": "可可果荚"
+   },
+   "FarmingExpansion.CacaoSapling": {
+    "en": "Cacao Sapling",
+    "ch": "可可樹苗",
+    "cn": "可可树苗"
+   },
+   "FarmingExpansion.ChocolateMelted": {
+    "en": "Melted Chocolate",
+    "ch": "融化的巧克力",
+    "cn": "融化的巧克力"
+   },
+   "FarmingExpansion.ChocolateMixture": {
+    "en": "Chocolate Mixture",
+    "ch": "巧克力混合料",
+    "cn": "巧克力混合料"
+   },
+   "FarmingExpansion.ChocolateSetting": {
+    "en": "Setting Chocolate",
+    "ch": "凝固中的巧克力",
+    "cn": "凝固中的巧克力"
+   },
+   "FarmingExpansion.CoffeeBeansGreen": {
+    "en": "Green Coffee Beans",
+    "ch": "乾燥咖啡生豆",
+    "cn": "干燥咖啡生豆"
+   },
+   "FarmingExpansion.CoffeeBeansRaw": {
+    "en": "Raw Coffee Beans",
+    "ch": "未晾乾的咖啡豆",
+    "cn": "未晾干的咖啡豆"
+   },
+   "FarmingExpansion.CoffeeBeansRoasted": {
+    "en": "Roasted Coffee Beans",
+    "ch": "烘焙咖啡豆",
+    "cn": "烘焙咖啡豆"
+   },
+   "FarmingExpansion.CoffeeCherries": {
+    "en": "Coffee Cherries",
+    "ch": "咖啡果",
+    "cn": "咖啡果"
+   },
+   "FarmingExpansion.CoffeeSapling": {
+    "en": "Coffee Sapling",
+    "ch": "咖啡樹苗",
+    "cn": "咖啡树苗"
+   },
+   "SenatorMartialArts.ExecutionWound": {
+    "en": "Execution Wound",
+    "ch": "處決傷口",
+    "cn": "处决伤口"
+   },
+   "SenatorMartialArts.SeveredFemaleLeftArmWeapon": {
+    "en": "Severed Left Arm",
+    "ch": "斷下的左臂",
+    "cn": "断下的左臂"
+   },
+   "SenatorMartialArts.SeveredMaleLeftArmWeapon": {
+    "en": "Severed Left Arm",
+    "ch": "斷下的左臂",
+    "cn": "断下的左臂"
+   },
+   "SenatorMartialArts.SeveredMaleLeftArm": {
+    "en": "Severed Left Arm",
+    "ch": "斷下的左臂",
+    "cn": "断下的左臂"
+   },
+   "SenatorMartialArts.SeveredFemaleLeftArm": {
+    "en": "Severed Left Arm",
+    "ch": "斷下的左臂",
+    "cn": "断下的左臂"
+   },
+   "SenatorMartialArts.SeveredFemaleLeftForearmWeapon": {
+    "en": "Severed Left Forearm",
+    "ch": "斷下的左前臂",
+    "cn": "断下的左前臂"
+   },
+   "SenatorMartialArts.SeveredMaleLeftForearmWeapon": {
+    "en": "Severed Left Forearm",
+    "ch": "斷下的左前臂",
+    "cn": "断下的左前臂"
+   },
+   "SenatorMartialArts.SeveredFemaleLowerBody": {
+    "en": "Severed Lower Body",
+    "ch": "斷下的下半身",
+    "cn": "断下的下半身"
+   },
+   "SenatorMartialArts.SeveredMaleLowerBody": {
+    "en": "Severed Lower Body",
+    "ch": "斷下的下半身",
+    "cn": "断下的下半身"
+   },
+   "SenatorMartialArts.SeveredFemaleRightHalf": {
+    "en": "Severed Right Half",
+    "ch": "斷下的右半身",
+    "cn": "断下的右半身"
+   },
+   "SenatorMartialArts.SeveredMaleRightHalf": {
+    "en": "Severed Right Half",
+    "ch": "斷下的右半身",
+    "cn": "断下的右半身"
+   },
+   "SenatorMartialArts.SeveredFemaleRightLowerLegWeapon": {
+    "en": "Severed Right Lower Leg",
+    "ch": "斷下的右小腿",
+    "cn": "断下的右小腿"
+   },
+   "SenatorMartialArts.SeveredMaleRightLowerLegWeapon": {
+    "en": "Severed Right Lower Leg",
+    "ch": "斷下的右小腿",
+    "cn": "断下的右小腿"
+   },
+   "SenatorMartialArts.SeveredMaleHeadWeapon": {
+    "en": "Severed Zombie Head",
+    "ch": "斷下的殭屍頭顱",
+    "cn": "断下的僵尸头颅"
+   },
+   "SenatorMartialArts.SeveredMaleHead": {
+    "en": "Severed Zombie Head",
+    "ch": "斷下的殭屍頭顱",
+    "cn": "断下的僵尸头颅"
+   },
+   "SenatorMartialArts.SeveredFemaleHeadWeapon": {
+    "en": "Severed Zombie Head",
+    "ch": "斷下的殭屍頭顱",
+    "cn": "断下的僵尸头颅"
+   },
+   "SenatorMartialArts.SeveredFemaleHead": {
+    "en": "Severed Zombie Head",
+    "ch": "斷下的殭屍頭顱",
+    "cn": "断下的僵尸头颅"
+   },
+   "SenatorMartialArts.SeveredMaleLeftLeg": {
+    "en": "Severed Left Leg",
+    "ch": "斷下的左腿",
+    "cn": "断下的左腿"
+   },
+   "SenatorMartialArts.SeveredFemaleLeftLeg": {
+    "en": "Severed Left Leg",
+    "ch": "斷下的左腿",
+    "cn": "断下的左腿"
+   },
+   "SenatorMartialArts.SeveredMaleLeftLegWeapon": {
+    "en": "Severed Left Leg",
+    "ch": "斷下的左腿",
+    "cn": "断下的左腿"
+   },
+   "SenatorMartialArts.SeveredFemaleLeftLegWeapon": {
+    "en": "Severed Left Leg",
+    "ch": "斷下的左腿",
+    "cn": "断下的左腿"
+   },
+   "SenatorMartialArts.SeveredMaleLeftLowerLegWeapon": {
+    "en": "Severed Left Lower Leg",
+    "ch": "斷下的左小腿",
+    "cn": "断下的左小腿"
+   },
+   "SenatorMartialArts.SeveredFemaleLeftLowerLegWeapon": {
+    "en": "Severed Left Lower Leg",
+    "ch": "斷下的左小腿",
+    "cn": "断下的左小腿"
+   },
+   "SenatorMartialArts.SeveredMaleRightArmWeapon": {
+    "en": "Severed Right Arm",
+    "ch": "斷下的右臂",
+    "cn": "断下的右臂"
+   },
+   "SenatorMartialArts.SeveredFemaleRightArmWeapon": {
+    "en": "Severed Right Arm",
+    "ch": "斷下的右臂",
+    "cn": "断下的右臂"
+   },
+   "SenatorMartialArts.SeveredMaleRightArm": {
+    "en": "Severed Right Arm",
+    "ch": "斷下的右臂",
+    "cn": "断下的右臂"
+   },
+   "SenatorMartialArts.SeveredFemaleRightArm": {
+    "en": "Severed Right Arm",
+    "ch": "斷下的右臂",
+    "cn": "断下的右臂"
+   },
+   "SenatorMartialArts.SeveredMaleRightForearmWeapon": {
+    "en": "Severed Right Forearm",
+    "ch": "斷下的右前臂",
+    "cn": "断下的右前臂"
+   },
+   "SenatorMartialArts.SeveredFemaleRightForearmWeapon": {
+    "en": "Severed Right Forearm",
+    "ch": "斷下的右前臂",
+    "cn": "断下的右前臂"
+   },
+   "SenatorMartialArts.SeveredMaleRightLeg": {
+    "en": "Severed Right Leg",
+    "ch": "斷下的右腿",
+    "cn": "断下的右腿"
+   },
+   "SenatorMartialArts.SeveredFemaleRightLeg": {
+    "en": "Severed Right Leg",
+    "ch": "斷下的右腿",
+    "cn": "断下的右腿"
+   },
+   "SenatorMartialArts.SeveredMaleRightLegWeapon": {
+    "en": "Severed Right Leg",
+    "ch": "斷下的右腿",
+    "cn": "断下的右腿"
+   },
+   "SenatorMartialArts.SeveredFemaleRightLegWeapon": {
+    "en": "Severed Right Leg",
+    "ch": "斷下的右腿",
+    "cn": "断下的右腿"
    }
   },
   "Print_Media.json": {
@@ -394614,6 +395139,76 @@
     "en": "Untie stack of Tree Branch",
     "ch": "解開樹枝堆",
     "cn": "解开树枝堆"
+   },
+   "Dry Cacao Beans": {
+    "en": "Dry Cacao Beans",
+    "ch": "晾乾可可豆",
+    "cn": "晾干可可豆"
+   },
+   "Dry Coffee Beans": {
+    "en": "Dry Coffee Beans",
+    "ch": "晾乾咖啡豆",
+    "cn": "晾干咖啡豆"
+   },
+   "Ferment Cacao Beans": {
+    "en": "Ferment Cacao Beans",
+    "ch": "發酵可可豆",
+    "cn": "发酵可可豆"
+   },
+   "Grind Cacao Beans": {
+    "en": "Grind Cacao Beans",
+    "ch": "研磨可可豆",
+    "cn": "研磨可可豆"
+   },
+   "Grind Coffee Beans": {
+    "en": "Grind Coffee Beans",
+    "ch": "研磨咖啡豆",
+    "cn": "研磨咖啡豆"
+   },
+   "Grind Coffee Beans on Quern": {
+    "en": "Grind Coffee Beans",
+    "ch": "研磨咖啡豆",
+    "cn": "研磨咖啡豆"
+   },
+   "Make Cacao Sapling": {
+    "en": "Make Cacao Sapling",
+    "ch": "製作可可樹苗",
+    "cn": "制作可可树苗"
+   },
+   "Make Chocolate Covered Coffee Beans": {
+    "en": "Make Chocolate-Covered Coffee Beans",
+    "ch": "製作巧克力咖啡豆",
+    "cn": "制作巧克力咖啡豆"
+   },
+   "Make Chocolate Mixture": {
+    "en": "Make Chocolate Mixture",
+    "ch": "製作巧克力混合料",
+    "cn": "制作巧克力混合料"
+   },
+   "Make Cocoa Powder": {
+    "en": "Make Cocoa Powder",
+    "ch": "製作可可粉",
+    "cn": "制作可可粉"
+   },
+   "Make Coffee Sapling": {
+    "en": "Make Coffee Sapling",
+    "ch": "製作咖啡樹苗",
+    "cn": "制作咖啡树苗"
+   },
+   "Open Cacao Pod": {
+    "en": "Open Cacao Pod",
+    "ch": "剖開可可果莢",
+    "cn": "剖开可可果荚"
+   },
+   "Pour Chocolate into Tray": {
+    "en": "Pour Chocolate into Tray",
+    "ch": "將巧克力倒入烘烤板",
+    "cn": "将巧克力倒入烘烤板"
+   },
+   "Pulp Coffee Cherries": {
+    "en": "Pulp Coffee Cherries",
+    "ch": "去除咖啡果果肉",
+    "cn": "去除咖啡果果肉"
    }
   },
   "Sandbox.json": {
@@ -425876,9 +426471,9 @@
     "cn": "关系弧线: 无线电联络对象关系"
    },
    "MarriageCompanion_RadioRelationshipMode_option1": {
-    "en": "No radio contact",
-    "ch": "沒有無線電聯絡",
-    "cn": "没有无线电联络"
+    "en": "No preferred relationship",
+    "ch": "沒有偏好的關係階段",
+    "cn": "没有偏好的关系阶段"
    },
    "MarriageCompanion_RadioRelationshipMode_option2": {
     "en": "Stranger",
@@ -425916,9 +426511,9 @@
     "cn": "配偶"
    },
    "MarriageCompanion_RadioRelationshipMode_tooltip": {
-    "en": "When starting alone, choose the relationship stage of a later radio contact.",
-    "ch": "獨自開局時, 選擇之後無線電聯絡對象的關係階段.",
-    "cn": "独自开局时, 选择之后无线电联络对象的关系阶段."
+    "en": "Default radio contact relationship. Other relationship choices are available in the radio menu.",
+    "ch": "無線電聯絡對象的預設關係階段. 其他關係選項可在無線電選單選擇.",
+    "cn": "无线电联络对象的默认关系阶段. 其他关系选项可在无线电菜单选择."
    },
    "MarriageCompanion_RelationshipRadioEnabled": {
     "en": "Relationship Arc: Allow radio contact",
@@ -425926,9 +426521,9 @@
     "cn": "关系弧线: 允许无线电联络"
    },
    "MarriageCompanion_RelationshipRadioEnabled_tooltip": {
-    "en": "Allow a later radio contact when the game began without a companion.",
-    "ch": "若開局時沒有同伴, 允許之後透過無線電聯絡.",
-    "cn": "若开局时没有同伴, 允许之后通过无线电联络."
+    "en": "Allow radio recruitment at any save age when no companion is present.",
+    "ch": "無論開局多久, 目前沒有同伴時都可以透過無線電招募同伴.",
+    "cn": "无论开局多久, 当前没有同伴时都可以通过无线电招募同伴."
    },
    "MarriageCompanion_RelationshipRequireRadioItem": {
     "en": "Relationship Arc: Require a radio for contact",
@@ -426156,9 +426751,9 @@
     "cn": "关系弧线: 无线电联络对象关系"
    },
    "RadioRelationshipMode_option1": {
-    "en": "No radio contact",
-    "ch": "沒有無線電聯絡",
-    "cn": "没有无线电联络"
+    "en": "No preferred relationship",
+    "ch": "沒有偏好的關係階段",
+    "cn": "没有偏好的关系阶段"
    },
    "RadioRelationshipMode_option2": {
     "en": "Stranger",
@@ -426196,9 +426791,9 @@
     "cn": "配偶"
    },
    "RadioRelationshipMode_tooltip": {
-    "en": "When starting alone, choose the relationship stage of a later radio contact.",
-    "ch": "獨自開局時, 選擇之後無線電聯絡對象的關係階段.",
-    "cn": "独自开局时, 选择之后无线电联络对象的关系阶段."
+    "en": "Default radio contact relationship. Other relationship choices are available in the radio menu.",
+    "ch": "無線電聯絡對象的預設關係階段. 其他關係選項可在無線電選單選擇.",
+    "cn": "无线电联络对象的默认关系阶段. 其他关系选项可在无线电菜单选择."
    },
    "RelationshipArc": {
     "en": "Relationship Arc",
@@ -426231,9 +426826,9 @@
     "cn": "无线电联络对象关系"
    },
    "RelationshipArc_RadioRelationshipMode_option1": {
-    "en": "No radio contact",
-    "ch": "沒有無線電聯絡",
-    "cn": "没有无线电联络"
+    "en": "No preferred relationship",
+    "ch": "沒有偏好的關係階段",
+    "cn": "没有偏好的关系阶段"
    },
    "RelationshipArc_RadioRelationshipMode_option2": {
     "en": "Stranger",
@@ -426271,9 +426866,9 @@
     "cn": "配偶"
    },
    "RelationshipArc_RadioRelationshipMode_tooltip": {
-    "en": "If you start alone, choose the relationship stage of the person who can later be reached by radio.",
-    "ch": "若獨自開局, 選擇之後可透過無線電聯絡到的那個人與你的關係階段.",
-    "cn": "若独自开局, 选择之后可通过无线电联络到的那个人与你的关系阶段."
+    "en": "Default radio contact relationship. Other relationship choices are available in the radio menu.",
+    "ch": "無線電聯絡對象的預設關係階段. 其他關係選項可在無線電選單選擇.",
+    "cn": "无线电联络对象的默认关系阶段. 其他关系选项可在无线电菜单选择."
    },
    "RelationshipArc_RelationshipRadioEnabled": {
     "en": "Allow radio relationship contact",
@@ -426281,9 +426876,9 @@
     "cn": "允许无线电关系联络"
    },
    "RelationshipArc_RelationshipRadioEnabled_tooltip": {
-    "en": "When starting alone, allow a later relationship contact through the radio path.",
-    "ch": "獨自開局時, 允許之後透過無線電路線進行關係聯絡.",
-    "cn": "独自开局时, 允许之后通过无线电路线进行关系联络."
+    "en": "Allow radio recruitment at any save age when no companion is present.",
+    "ch": "無論開局多久, 目前沒有同伴時都可以透過無線電招募同伴.",
+    "cn": "无论开局多久, 当前没有同伴时都可以通过无线电招募同伴."
    },
    "RelationshipArc_RelationshipRequireRadioItem": {
     "en": "Require a radio for contact",
@@ -426376,9 +426971,9 @@
     "cn": "关系弧线: 允许无线电联络"
    },
    "RelationshipRadioEnabled_tooltip": {
-    "en": "Allow a later radio contact when the game began without a companion.",
-    "ch": "若開局時沒有同伴, 允許之後透過無線電聯絡.",
-    "cn": "若开局时没有同伴, 允许之后通过无线电联络."
+    "en": "Allow radio recruitment at any save age when no companion is present.",
+    "ch": "無論開局多久, 目前沒有同伴時都可以透過無線電招募同伴.",
+    "cn": "无论开局多久, 当前没有同伴时都可以通过无线电招募同伴."
    },
    "RelationshipRequireRadioItem": {
     "en": "Relationship Arc: Require a radio",
@@ -427036,9 +427631,9 @@
     "cn": "关系弧线: 无线电联络对象关系"
    },
    "Sandbox_MarriageCompanion.RadioRelationshipMode_option1": {
-    "en": "No radio contact",
-    "ch": "沒有無線電聯絡",
-    "cn": "没有无线电联络"
+    "en": "No preferred relationship",
+    "ch": "沒有偏好的關係階段",
+    "cn": "没有偏好的关系阶段"
    },
    "Sandbox_MarriageCompanion.RadioRelationshipMode_option2": {
     "en": "Stranger",
@@ -427076,9 +427671,9 @@
     "cn": "配偶"
    },
    "Sandbox_MarriageCompanion.RadioRelationshipMode_tooltip": {
-    "en": "When starting alone, choose the relationship stage of a later radio contact.",
-    "ch": "獨自開局時, 選擇之後無線電聯絡對象的關係階段.",
-    "cn": "独自开局时, 选择之后无线电联络对象的关系阶段."
+    "en": "Default radio contact relationship. Other relationship choices are available in the radio menu.",
+    "ch": "無線電聯絡對象的預設關係階段. 其他關係選項可在無線電選單選擇.",
+    "cn": "无线电联络对象的默认关系阶段. 其他关系选项可在无线电菜单选择."
    },
    "Sandbox_MarriageCompanion.RelationshipRadioEnabled": {
     "en": "Relationship Arc: Allow radio contact",
@@ -427086,9 +427681,9 @@
     "cn": "关系弧线: 允许无线电联络"
    },
    "Sandbox_MarriageCompanion.RelationshipRadioEnabled_tooltip": {
-    "en": "Allow a later radio contact when the game began without a companion.",
-    "ch": "若開局時沒有同伴, 允許之後透過無線電聯絡.",
-    "cn": "若开局时没有同伴, 允许之后通过无线电联络."
+    "en": "Allow radio recruitment at any save age when no companion is present.",
+    "ch": "無論開局多久, 目前沒有同伴時都可以透過無線電招募同伴.",
+    "cn": "无论开局多久, 当前没有同伴时都可以通过无线电招募同伴."
    },
    "Sandbox_MarriageCompanion.RelationshipRequireRadioItem": {
     "en": "Relationship Arc: Require a radio",
@@ -427306,9 +427901,9 @@
     "cn": "关系弧线: 无线电联络对象关系"
    },
    "Sandbox_MarriageCompanion.TDDUPMoodArc.RadioRelationshipMode_option1": {
-    "en": "No radio contact",
-    "ch": "沒有無線電聯絡",
-    "cn": "没有无线电联络"
+    "en": "No preferred relationship",
+    "ch": "沒有偏好的關係階段",
+    "cn": "没有偏好的关系阶段"
    },
    "Sandbox_MarriageCompanion.TDDUPMoodArc.RadioRelationshipMode_option2": {
     "en": "Stranger",
@@ -427346,9 +427941,9 @@
     "cn": "配偶"
    },
    "Sandbox_MarriageCompanion.TDDUPMoodArc.RadioRelationshipMode_tooltip": {
-    "en": "When starting alone, choose the relationship stage of a later radio contact.",
-    "ch": "獨自開局時, 選擇之後無線電聯絡對象的關係階段.",
-    "cn": "独自开局时, 选择之后无线电联络对象的关系阶段."
+    "en": "Default radio contact relationship. Other relationship choices are available in the radio menu.",
+    "ch": "無線電聯絡對象的預設關係階段. 其他關係選項可在無線電選單選擇.",
+    "cn": "无线电联络对象的默认关系阶段. 其他关系选项可在无线电菜单选择."
    },
    "Sandbox_MarriageCompanion.TDDUPMoodArc.RelationshipRadioEnabled": {
     "en": "Relationship Arc: Allow radio contact",
@@ -427356,9 +427951,9 @@
     "cn": "关系弧线: 允许无线电联络"
    },
    "Sandbox_MarriageCompanion.TDDUPMoodArc.RelationshipRadioEnabled_tooltip": {
-    "en": "Allow a later radio contact when the game began without a companion.",
-    "ch": "若開局時沒有同伴, 允許之後透過無線電聯絡.",
-    "cn": "若开局时没有同伴, 允许之后通过无线电联络."
+    "en": "Allow radio recruitment at any save age when no companion is present.",
+    "ch": "無論開局多久, 目前沒有同伴時都可以透過無線電招募同伴.",
+    "cn": "无论开局多久, 当前没有同伴时都可以通过无线电招募同伴."
    },
    "Sandbox_MarriageCompanion.TDDUPMoodArc.RelationshipRequireRadioItem": {
     "en": "Relationship Arc: Require a radio",
@@ -427531,9 +428126,9 @@
     "cn": "关系弧线: 无线电联络对象关系"
    },
    "Sandbox_MarriageCompanion_RadioRelationshipMode_option1": {
-    "en": "No radio contact",
-    "ch": "沒有無線電聯絡",
-    "cn": "没有无线电联络"
+    "en": "No preferred relationship",
+    "ch": "沒有偏好的關係階段",
+    "cn": "没有偏好的关系阶段"
    },
    "Sandbox_MarriageCompanion_RadioRelationshipMode_option2": {
     "en": "Stranger",
@@ -427786,9 +428381,9 @@
     "cn": "关系弧线: 无线电联络对象关系"
    },
    "Sandbox_RadioRelationshipMode_option1": {
-    "en": "No radio contact",
-    "ch": "沒有無線電聯絡",
-    "cn": "没有无线电联络"
+    "en": "No preferred relationship",
+    "ch": "沒有偏好的關係階段",
+    "cn": "没有偏好的关系阶段"
    },
    "Sandbox_RadioRelationshipMode_option2": {
     "en": "Stranger",
@@ -427826,9 +428421,9 @@
     "cn": "配偶"
    },
    "Sandbox_RadioRelationshipMode_tooltip": {
-    "en": "When starting alone, choose the relationship stage of a later radio contact.",
-    "ch": "獨自開局時, 選擇之後無線電聯絡對象的關係階段.",
-    "cn": "独自开局时, 选择之后无线电联络对象的关系阶段."
+    "en": "Default radio contact relationship. Other relationship choices are available in the radio menu.",
+    "ch": "無線電聯絡對象的預設關係階段. 其他關係選項可在無線電選單選擇.",
+    "cn": "无线电联络对象的默认关系阶段. 其他关系选项可在无线电菜单选择."
    },
    "Sandbox_RelationshipArc": {
     "en": "Relationship Arc",
@@ -427861,9 +428456,9 @@
     "cn": "无线电联络对象关系"
    },
    "Sandbox_RelationshipArc_RadioRelationshipMode_option1": {
-    "en": "No radio contact",
-    "ch": "沒有無線電聯絡",
-    "cn": "没有无线电联络"
+    "en": "No preferred relationship",
+    "ch": "沒有偏好的關係階段",
+    "cn": "没有偏好的关系阶段"
    },
    "Sandbox_RelationshipArc_RadioRelationshipMode_option2": {
     "en": "Stranger",
@@ -427901,9 +428496,9 @@
     "cn": "配偶"
    },
    "Sandbox_RelationshipArc_RadioRelationshipMode_tooltip": {
-    "en": "If you start alone, choose the relationship stage of the person who can later be reached by radio.",
-    "ch": "若獨自開局, 選擇之後可透過無線電聯絡到的那個人與你的關係階段.",
-    "cn": "若独自开局, 选择之后可通过无线电联络到的那个人与你的关系阶段."
+    "en": "Default radio contact relationship. Other relationship choices are available in the radio menu.",
+    "ch": "無線電聯絡對象的預設關係階段. 其他關係選項可在無線電選單選擇.",
+    "cn": "无线电联络对象的默认关系阶段. 其他关系选项可在无线电菜单选择."
    },
    "Sandbox_RelationshipArc_RelationshipRadioEnabled": {
     "en": "Allow radio relationship contact",
@@ -427911,9 +428506,9 @@
     "cn": "允许无线电关系联络"
    },
    "Sandbox_RelationshipArc_RelationshipRadioEnabled_tooltip": {
-    "en": "When starting alone, allow a later relationship contact through the radio path.",
-    "ch": "獨自開局時, 允許之後透過無線電路線進行關係聯絡.",
-    "cn": "独自开局时, 允许之后通过无线电路线进行关系联络."
+    "en": "Allow radio recruitment at any save age when no companion is present.",
+    "ch": "無論開局多久, 目前沒有同伴時都可以透過無線電招募同伴.",
+    "cn": "无论开局多久, 当前没有同伴时都可以通过无线电招募同伴."
    },
    "Sandbox_RelationshipArc_RelationshipRequireRadioItem": {
     "en": "Require a radio for contact",
@@ -428006,9 +428601,9 @@
     "cn": "关系弧线: 允许无线电联络"
    },
    "Sandbox_RelationshipRadioEnabled_tooltip": {
-    "en": "Allow a later radio contact when the game began without a companion.",
-    "ch": "若開局時沒有同伴, 允許之後透過無線電聯絡.",
-    "cn": "若开局时没有同伴, 允许之后通过无线电联络."
+    "en": "Allow radio recruitment at any save age when no companion is present.",
+    "ch": "無論開局多久, 目前沒有同伴時都可以透過無線電招募同伴.",
+    "cn": "无论开局多久, 当前没有同伴时都可以通过无线电招募同伴."
    },
    "Sandbox_RelationshipRequireRadioItem": {
     "en": "Relationship Arc: Require a radio for contact",
@@ -428286,9 +428881,9 @@
     "cn": "关系弧线: 无线电联络对象关系"
    },
    "Sandbox_TDDUPMoodArc.RadioRelationshipMode_option1": {
-    "en": "No radio contact",
-    "ch": "沒有無線電聯絡",
-    "cn": "没有无线电联络"
+    "en": "No preferred relationship",
+    "ch": "沒有偏好的關係階段",
+    "cn": "没有偏好的关系阶段"
    },
    "Sandbox_TDDUPMoodArc.RadioRelationshipMode_option2": {
     "en": "Stranger",
@@ -428326,9 +428921,9 @@
     "cn": "配偶"
    },
    "Sandbox_TDDUPMoodArc.RadioRelationshipMode_tooltip": {
-    "en": "When starting alone, choose the relationship stage of a later radio contact.",
-    "ch": "獨自開局時, 選擇之後無線電聯絡對象的關係階段.",
-    "cn": "独自开局时, 选择之后无线电联络对象的关系阶段."
+    "en": "Default radio contact relationship. Other relationship choices are available in the radio menu.",
+    "ch": "無線電聯絡對象的預設關係階段. 其他關係選項可在無線電選單選擇.",
+    "cn": "无线电联络对象的默认关系阶段. 其他关系选项可在无线电菜单选择."
    },
    "Sandbox_TDDUPMoodArc.RelationshipRadioEnabled": {
     "en": "Relationship Arc: Allow radio contact",
@@ -428336,9 +428931,9 @@
     "cn": "关系弧线: 允许无线电联络"
    },
    "Sandbox_TDDUPMoodArc.RelationshipRadioEnabled_tooltip": {
-    "en": "Allow a later radio contact when the game began without a companion.",
-    "ch": "若開局時沒有同伴, 允許之後透過無線電聯絡.",
-    "cn": "若开局时没有同伴, 允许之后通过无线电联络."
+    "en": "Allow radio recruitment at any save age when no companion is present.",
+    "ch": "無論開局多久, 目前沒有同伴時都可以透過無線電招募同伴.",
+    "cn": "无论开局多久, 当前没有同伴时都可以通过无线电招募同伴."
    },
    "Sandbox_TDDUPMoodArc.RelationshipRequireRadioItem": {
     "en": "Relationship Arc: Require a radio",
@@ -428711,9 +429306,9 @@
     "cn": "关系弧线: 无线电联络对象关系"
    },
    "TDDUPMoodArc_RadioRelationshipMode_option1": {
-    "en": "No radio contact",
-    "ch": "沒有無線電聯絡",
-    "cn": "没有无线电联络"
+    "en": "No preferred relationship",
+    "ch": "沒有偏好的關係階段",
+    "cn": "没有偏好的关系阶段"
    },
    "TDDUPMoodArc_RadioRelationshipMode_option2": {
     "en": "Stranger",
@@ -428751,9 +429346,9 @@
     "cn": "配偶"
    },
    "TDDUPMoodArc_RadioRelationshipMode_tooltip": {
-    "en": "When starting alone, choose the relationship stage of a later radio contact.",
-    "ch": "獨自開局時, 選擇之後無線電聯絡對象的關係階段.",
-    "cn": "独自开局时, 选择之后无线电联络对象的关系阶段."
+    "en": "Default radio contact relationship. Other relationship choices are available in the radio menu.",
+    "ch": "無線電聯絡對象的預設關係階段. 其他關係選項可在無線電選單選擇.",
+    "cn": "无线电联络对象的默认关系阶段. 其他关系选项可在无线电菜单选择."
    },
    "TDDUPMoodArc_RelationshipRadioEnabled": {
     "en": "Relationship Arc: Allow radio contact",
@@ -428761,9 +429356,9 @@
     "cn": "关系弧线: 允许无线电联络"
    },
    "TDDUPMoodArc_RelationshipRadioEnabled_tooltip": {
-    "en": "Allow a later radio contact when the game began without a companion.",
-    "ch": "若開局時沒有同伴, 允許之後透過無線電聯絡.",
-    "cn": "若开局时没有同伴, 允许之后通过无线电联络."
+    "en": "Allow radio recruitment at any save age when no companion is present.",
+    "ch": "無論開局多久, 目前沒有同伴時都可以透過無線電招募同伴.",
+    "cn": "无论开局多久, 当前没有同伴时都可以通过无线电招募同伴."
    },
    "TDDUPMoodArc_RelationshipRequireRadioItem": {
     "en": "Relationship Arc: Require a radio",
@@ -457833,6 +458428,101 @@
     "en": "Includes eligible non-movable objects such as doors, windows and floor tiles. Uses vanilla Disassemble rules. All affected parts must fit inside the selected area. Disabled by default.",
     "ch": "包含符合條件的不可搬動物件, 例如門、窗戶與地板. 遵循原版「拆解」規則. 所有受影響的部分都必須完整位於選定區域內. 預設停用.",
     "cn": "包含符合条件的不可移动物件, 例如门、窗户和地板. 遵循原版“拆解”规则. 所有受影响的部分都必须完全位于选定区域内. 默认禁用."
+   },
+   "Sandbox_TM42_MarketEnabled": {
+    "en": "Player market",
+    "ch": "玩家市集",
+    "cn": "玩家市场"
+   },
+   "Sandbox_TM42_AmbushMaxZombies": {
+    "en": "Maximum zombies per ambush",
+    "ch": "每次伏擊的最大殭屍數",
+    "cn": "每次伏击的最大僵尸数"
+   },
+   "Sandbox_TM42_AmbushMaxZombies_tooltip": {
+    "en": "Upper limit of zombies an ambush can have (1 to 500). A mission's own value never goes above it.",
+    "ch": "單次伏擊可生成的殭屍數量上限 (1 到 500). 任務本身設定的數值絕不會超過此上限.",
+    "cn": "单次伏击可生成的僵尸数量上限 (1 到 500). 任务自身设置的数值绝不会超过此上限."
+   },
+   "Sandbox_TM42_GlobalMaxActive": {
+    "en": "Global missions active at once",
+    "ch": "同時進行的全服任務數",
+    "cn": "同时进行的全服任务数"
+   },
+   "Sandbox_TM42_GlobalMaxActive_tooltip": {
+    "en": "How many global missions can run at the same time (1 to 20). Completed or expired ones do not count.",
+    "ch": "同時可進行多少個全服任務 (1 到 20). 已完成或已過期的任務不計入.",
+    "cn": "同时可进行多少个全服任务 (1 到 20). 已完成或已过期的任务不计入."
+   },
+   "Sandbox_TM42_MarketEnabled_tooltip": {
+    "en": "Turns on or off the market where players sell items to each other (multiplayer only).",
+    "ch": "開啟或關閉供玩家互相販售物品的市集 (僅限多人遊戲).",
+    "cn": "开启或关闭供玩家互相出售物品的市场 (仅限多人游戏)."
+   },
+   "Sandbox_TM42_MarketFeePercent": {
+    "en": "Market fee (percent)",
+    "ch": "市集手續費 (百分比)",
+    "cn": "市场手续费 (百分比)"
+   },
+   "Sandbox_TM42_MarketFeePercent_tooltip": {
+    "en": "Percentage taken from the seller on every sale (0 to 50). The fee is removed from the game.",
+    "ch": "每筆交易向賣家收取的手續費百分比 (0 到 50). 手續費會從遊戲中移除.",
+    "cn": "每笔交易向卖家收取的手续费百分比 (0 到 50). 手续费会从游戏中移除."
+   },
+   "Sandbox_TM42_MarketMaxListings": {
+    "en": "Listings per player",
+    "ch": "每位玩家的上架上限",
+    "cn": "每名玩家的上架上限"
+   },
+   "Sandbox_TM42_MarketMaxListings_tooltip": {
+    "en": "How many active listings each player can have on the market (1 to 50).",
+    "ch": "每位玩家在市集中可同時上架的商品筆數上限 (1 到 50).",
+    "cn": "每名玩家在市场中可同时上架的商品条目数上限 (1 到 50)."
+   },
+   "Sandbox_RadioTraders_CollectorBackend_option6": {
+    "en": "Project Remnants",
+    "ch": "Project Remnants",
+    "cn": "Project Remnants"
+   },
+   "Sandbox_TNFP_MoreCommonAutomaticsGunStore": {
+    "en": "Turn on Common Military Grade Weapons in Gun Stores",
+    "ch": "提高軍規武器在槍械店的生成率",
+    "cn": "提高军规武器在枪店的刷新率"
+   },
+   "Sandbox_TNFP_MoreCommonAutomaticsGunStore_tooltip": {
+    "en": "Spawns More Common Military Grade Weapons in Gun Stores, rather than Civilian Variants - Only refers to already spawning but rare Military Rifles",
+    "ch": "讓槍械店更容易出現軍規型而非民用型. 僅影響原本就可能生成但較少見的軍用步槍.",
+    "cn": "让枪店更容易刷出军规型而不是民用型. 仅影响原本就有机会刷新但较为罕见的军用步枪."
+   },
+   "Sandbox_TNFP_NATOInGunStores": {
+    "en": "Turn on Spawning Modern NATO Equipment in Gun Stores",
+    "ch": "啟用在槍械店生成現代北約裝備",
+    "cn": "启用在枪店刷新现代北约装备"
+   },
+   "Sandbox_TNFP_NATOInGunStores_tooltip": {
+    "en": "Allows for Modern NATO Equipment in Gun Stores that shouldnt really be there (L85A1s, FAMASs)",
+    "ch": "允許槍械店生成照理不該出現在店裡的現代北約裝備 (如 L85A1 和 FAMAS)",
+    "cn": "允许枪店刷新按理不该出现在店里的现代北约装备 (如 L85A1 和 FAMAS)"
+   },
+   "Sandbox_MartialArts_BloodMarksPerSecond": {
+    "en": "Maximum new blood marks per second",
+    "ch": "每秒新增血跡上限",
+    "cn": "每秒新增血迹上限"
+   },
+   "Sandbox_MartialArts_BloodMarksPerSecond_tooltip": {
+    "en": "Shared limit per client for ground marks from spray and trails. Set to 0 to disable these marks. Airborne spray and injuries are independent.",
+    "ch": "每個客戶端各有自己的上限, 噴濺與血跡拖痕產生的地面血跡合併計算. 設為 0 可停用這些地面血跡. 空中噴濺與傷勢不受此上限影響.",
+    "cn": "每个客户端单独计算上限, 喷溅和血迹拖痕产生的地面血迹合并计数. 设为 0 可禁用这些地面血迹. 空中喷溅和伤势不受此上限影响."
+   },
+   "Sandbox_MartialArts_DropSeveredParts": {
+    "en": "Drop collectible severed parts",
+    "ch": "掉落可拾取的斷肢",
+    "cn": "掉落可拾取的断肢"
+   },
+   "Sandbox_MartialArts_DropSeveredParts_tooltip": {
+    "en": "Create a pickup when a body part is severed. Turning this off keeps the wound and its effects and preserves existing items.",
+    "ch": "身體部位斷落時, 生成可拾取物品. 關閉此選項仍會保留傷口及其效果, 並保留現有物品.",
+    "cn": "身体部位断落时, 生成可拾取物品. 关闭此选项仍会保留伤口及其效果, 并保留现有物品."
    }
   },
   "Tooltip.json": {
@@ -474701,6 +475391,86 @@
     "en": "Read the Snake Legion Memorial",
     "ch": "閱讀 Snake 軍團紀念碑",
     "cn": "阅读 Snake 军团纪念碑"
+   },
+   "Tooltip_BII_KeyCollected": {
+    "en": "Collected",
+    "ch": "已收集",
+    "cn": "已收集"
+   },
+   "Tooltip_BII_KeyOnKeyring": {
+    "en": "On Keyring",
+    "ch": "鑰匙環上",
+    "cn": "钥匙环上"
+   },
+   "Tooltip_fe_cacaobeansdried": {
+    "en": "Roast in an oven or over a fire",
+    "ch": "放入烤箱或在火上烘焙",
+    "cn": "放入烤箱或在火上烘焙"
+   },
+   "Tooltip_fe_coffeebeansgreen": {
+    "en": "Roast in an oven or over a fire",
+    "ch": "放入烤箱或在火上烘焙",
+    "cn": "放入烤箱或在火上烘焙"
+   },
+   "Tooltip_fe_cacaobeansfermented": {
+    "en": "Dry on a herb drying rack (about a day)",
+    "ch": "放在小型植物晾曬架上晾乾 (約 1 天)",
+    "cn": "放在小型植物晾晒架上晾干 (约1天)"
+   },
+   "Tooltip_fe_cacaobeansfermenting": {
+    "en": "Fermenting. Leave it for 2 days",
+    "ch": "發酵中. 放置 2 天",
+    "cn": "发酵中. 放置2天"
+   },
+   "Tooltip_fe_cacaobeanspulp": {
+    "en": "Put 3 portions in a pot or bucket to ferment. Spoils quickly!",
+    "ch": "將 3 份放入蒸煮鍋或水桶中發酵. 很快就會腐壞!",
+    "cn": "将3份放入蒸煮锅或水桶中发酵. 很快就会腐烂!"
+   },
+   "Tooltip_fe_cacaobeansroasted": {
+    "en": "Shell and crush in a mortar and pestle to get cocoa mass",
+    "ch": "去殼後用研缽和研杵搗碎, 可得到可可膏",
+    "cn": "去壳后用研钵和研杵捣碎, 可得到可可液块"
+   },
+   "Tooltip_fe_cacaomass": {
+    "en": "Grind in a mortar and pestle to make cocoa powder, or mix with sugar to make chocolate",
+    "ch": "用研缽和研杵研磨可製成可可粉, 或與白糖混合製成巧克力",
+    "cn": "用研钵和研杵研磨可制成可可粉, 或与糖混合制成巧克力"
+   },
+   "Tooltip_fe_cacaopod": {
+    "en": "Cut open with a knife to get the cacao beans",
+    "ch": "用刀剖開可取出可可豆",
+    "cn": "用刀剖开可取出可可豆"
+   },
+   "Tooltip_fe_chocolatemelted": {
+    "en": "Pour into a baking tray and let it set. Or dip roasted coffee beans in it",
+    "ch": "倒入烘烤板靜置凝固. 或用來包裹烘焙咖啡豆",
+    "cn": "倒入烘烤板静置凝固. 或用来包裹烘焙咖啡豆"
+   },
+   "Tooltip_fe_chocolatemixture": {
+    "en": "Melt in an oven or over a fire",
+    "ch": "放入烤箱或在火上融化",
+    "cn": "放入烤箱或在火上融化"
+   },
+   "Tooltip_fe_chocolatesetting": {
+    "en": "The chocolate is setting. Leave it for 6 hours",
+    "ch": "巧克力正在凝固中. 放置 6 小時",
+    "cn": "巧克力正在凝固中. 放置6小时"
+   },
+   "Tooltip_fe_coffeebeansraw": {
+    "en": "Dry on a herb drying rack (about a day). Spoils quickly!",
+    "ch": "放在小型植物晾曬架上晾乾 (約 1 天). 很快就會腐壞!",
+    "cn": "放在小型植物晾晒架上晾干 (约1天). 很快就会腐烂!"
+   },
+   "Tooltip_fe_coffeebeansroasted": {
+    "en": "Grind in a mortar and pestle (4 beans) or on a stone quern to get ground coffee. Can also be dipped in melted chocolate",
+    "ch": "用研缽和研杵研磨 4 顆烘焙咖啡豆可製成咖啡, 也可用石磨盤研磨. 烘焙咖啡豆也可沾裹融化的巧克力",
+    "cn": "用研钵和研杵研磨4颗烘焙咖啡豆可制成咖啡, 也可以用石碾研磨. 烘焙咖啡豆还可以裹上融化的巧克力"
+   },
+   "Tooltip_fe_coffeecherries": {
+    "en": "Remove the pulp with a knife (5 cherries) to get coffee beans",
+    "ch": "用刀去除 5 顆咖啡果的果肉, 即可取得未晾乾的咖啡豆",
+    "cn": "用刀去掉5颗咖啡果的果肉, 可得到未晾干的咖啡豆"
    }
   },
   "UI.json": {
@@ -484884,9 +485654,9 @@
     "_note": "2026-10-01 As1 v3.10.1 同步：As1 譯文放在 PZTrainer_UI.json|UI_PZT_CreativeMode，PZ 不會讀到，原句歸位到 UI.json。"
    },
    "UI_PZT_CreativeMode_tooltip": {
-    "en": "Free building, instant actions, vehicle mechanics. Enables unlimited carry.",
-    "ch": "自由建造, 即時行動, 車輛機件. 啟用無限負重.",
-    "cn": "自由建造, 即时行动, 车辆机械. 启用无限负重.",
+    "en": "Free building, instant actions, vehicle mechanics. Enables unlimited carry. Requires the game to start with -debug.",
+    "ch": "自由建造, 即時行動, 車輛維修作弊. 啟用無限負重. 需要以 -debug 參數啟動遊戲.",
+    "cn": "自由建造, 即时行动, 车辆维修作弊. 启用无限负重. 需要使用 -debug 参数启动游戏.",
     "_note": "2026-10-01 As1 v3.10.1 同步：As1 譯文放在 PZTrainer_UI.json|UI_PZT_CreativeMode_tooltip，PZ 不會讀到，原句歸位到 UI.json。"
    },
    "UI_PZT_CureInfection": {
@@ -485016,9 +485786,9 @@
     "_note": "2026-10-01 As1 v3.10.1 同步：As1 譯文放在 PZTrainer_UI.json|UI_PZT_GhostMode，PZ 不會讀到，原句歸位到 UI.json。"
    },
    "UI_PZT_GhostMode_tooltip": {
-    "en": "Zombies cannot see, hear, or attack you. Clears active pursuits.",
-    "ch": "殭屍無法看見, 聽見或攻擊你. 清除進行中的追逐.",
-    "cn": "僵尸无法看见, 听见或攻击你. 清除进行中的追逐.",
+    "en": "Zombies cannot see, hear, or attack you. Clears active pursuits. Requires the game to start with -debug.",
+    "ch": "殭屍無法看見, 聽見或攻擊你. 清除進行中的追逐. 需要以 -debug 參數啟動遊戲.",
+    "cn": "僵尸无法看见, 听见或攻击你. 清除进行中的追逐. 需要使用 -debug 参数启动游戏.",
     "_note": "2026-10-01 As1 v3.10.1 同步：As1 譯文放在 PZTrainer_UI.json|UI_PZT_GhostMode_tooltip，PZ 不會讀到，原句歸位到 UI.json。"
    },
    "UI_PZT_GodMode": {
@@ -485028,9 +485798,9 @@
     "_note": "2026-10-01 As1 v3.10.1 同步：As1 譯文放在 PZTrainer_UI.json|UI_PZT_GodMode，PZ 不會讀到，原句歸位到 UI.json。"
    },
    "UI_PZT_GodMode_tooltip": {
-    "en": "Makes the survivor immortal; emergency healing remains separate.",
-    "ch": "使倖存者永生; 緊急治療保持獨立.",
-    "cn": "使幸存者永生; 紧急治疗保持独立.",
+    "en": "Makes the survivor immortal; emergency healing remains separate. Requires the game to start with -debug.",
+    "ch": "使倖存者永生; 緊急治療保持獨立. 需要以 -debug 參數啟動遊戲.",
+    "cn": "使幸存者永生; 紧急治疗保持独立. 需要使用 -debug 参数启动游戏.",
     "_note": "2026-10-01 As1 v3.10.1 同步：As1 譯文放在 PZTrainer_UI.json|UI_PZT_GodMode_tooltip，PZ 不會讀到，原句歸位到 UI.json。"
    },
    "UI_PZT_HUDOverlay": {
@@ -485184,9 +485954,9 @@
     "_note": "2026-10-01 As1 v3.10.1 同步：As1 譯文放在 PZTrainer_UI.json|UI_PZT_InfiniteAmmo，PZ 不會讀到，原句歸位到 UI.json。"
    },
    "UI_PZT_InfiniteAmmo_tooltip": {
-    "en": "Loaded firearms do not consume ammo. Use Refill Ammo for an empty firearm. Requires the B42.21 compatibility patch in single-player; firearm-overhaul mods are unsupported.",
-    "ch": "已上膛槍械不會消耗彈藥. 空槍請使用補充彈藥. 單人遊戲需安裝 B42.21 相容補丁; 不支援槍械改造類模組.",
-    "cn": "已上膛枪械不会消耗弹药. 空枪请使用补充弹药. 单人游戏需安装 B42.21 兼容补丁; 不支持枪械改造类模组.",
+    "en": "Loaded vanilla firearms do not consume ammo. Use Refill Ammo for empty weapons. Requires the game to start with -debug.",
+    "ch": "已上膛的原版槍械不會消耗彈藥. 無彈藥的武器請使用補充彈藥. 需要以 -debug 參數啟動遊戲.",
+    "cn": "已上膛的原版枪械不会消耗弹药. 无弹药的武器请使用补充弹药. 需要使用 -debug 参数启动游戏.",
     "_note": "2026-10-01 As1 v3.10.1 同步：As1 譯文放在 PZTrainer_UI.json|UI_PZT_InfiniteAmmo_tooltip，PZ 不會讀到，原句歸位到 UI.json。"
    },
    "UI_PZT_InfiniteDurability": {
@@ -485220,9 +485990,9 @@
     "_note": "2026-10-01 As1 v3.10.1 同步：As1 譯文放在 PZTrainer_UI.json|UI_PZT_InfiniteStamina，PZ 不會讀到，原句歸位到 UI.json。"
    },
    "UI_PZT_InfiniteStamina_tooltip": {
-    "en": "Stamina never decreases. You can run forever.",
-    "ch": "耐力永不再減少. 你可以永遠奔跑.",
-    "cn": "耐力永不再减少. 你可以永远奔跑.",
+    "en": "Stamina never decreases. You can run forever. Requires the game to start with -debug.",
+    "ch": "耐力永不再減少. 你可以永遠奔跑. 需要以 -debug 參數啟動遊戲.",
+    "cn": "耐力永不再减少. 你可以永远奔跑. 需要使用 -debug 参数启动游戏.",
     "_note": "2026-10-01 As1 v3.10.1 同步：As1 譯文放在 PZTrainer_UI.json|UI_PZT_InfiniteStamina_tooltip，PZ 不會讀到，原句歸位到 UI.json。"
    },
    "UI_PZT_InfiniteWeaponDurability": {
@@ -485604,9 +486374,9 @@
     "_note": "2026-10-01 As1 v3.10.1 同步：As1 譯文放在 PZTrainer_UI.json|UI_PZT_PreventDeath，PZ 不會讀到，原句歸位到 UI.json。"
    },
    "UI_PZT_PreventDeath_tooltip": {
-    "en": "Auto-heals when health drops critically low.",
-    "ch": "當生命值降至極低時自動治療.",
-    "cn": "当生命值降至极低时自动治疗.",
+    "en": "Treats critically low health. Instant deaths, including lethal falls, can still occur.",
+    "ch": "在生命值極低時進行治療. 仍可能發生瞬間死亡, 包括致命墜落.",
+    "cn": "在生命值极低时进行治疗. 仍可能发生瞬间死亡, 包括致命坠落.",
     "_note": "2026-10-01 As1 v3.10.1 同步：As1 譯文放在 PZTrainer_UI.json|UI_PZT_PreventDeath_tooltip，PZ 不會讀到，原句歸位到 UI.json。"
    },
    "UI_PZT_Quantity": {
@@ -486066,9 +486836,9 @@
     "_note": "2026-10-01 As1 v3.10.1 同步：As1 譯文放在 PZTrainer_UI.json|UI_PZT_Result_Reason_fence_target，PZ 不會讀到，原句歸位到 UI.json。"
    },
    "UI_PZT_Result_Reason_infinite_ammo_unavailable": {
-    "en": "Infinite Ammo could not be enabled. Install the B42.21 compatibility patch and use single-player.",
-    "ch": "無法啟用無限彈藥. 請安裝 B42.21 相容補丁並使用單人模式.",
-    "cn": "无法启用无限弹药. 请安装 B42.21 兼容补丁并使用单人模式.",
+    "en": "Infinite Ammo could not be enabled. Add -debug to the Steam launch options and restart in single-player.",
+    "ch": "無法啟用無限彈藥. 請在 Steam 啟動選項中加入 -debug, 並以單人模式重新啟動.",
+    "cn": "无法启用无限弹药. 请在 Steam 启动选项中添加 -debug, 并以单人模式重新启动.",
     "_note": "2026-10-01 As1 v3.10.1 同步：As1 譯文放在 PZTrainer_UI.json|UI_PZT_Result_Reason_infinite_ammo_unavailable，PZ 不會讀到，原句歸位到 UI.json。"
    },
    "UI_PZT_Result_Reason_interior_target": {
@@ -486888,9 +487658,9 @@
     "_note": "2026-10-01 As1 v3.10.1 同步：As1 譯文放在 PZTrainer_UI.json|UI_PZT_UnlimitedCarry，PZ 不會讀到，原句歸位到 UI.json。"
    },
    "UI_PZT_UnlimitedCarry_tooltip": {
-    "en": "Removes carry weight limit entirely.",
-    "ch": "完全移除負重上限.",
-    "cn": "完全移除负重上限.",
+    "en": "Uses the native unlimited carry flag. Vanilla container limits still apply. Requires the game to start with -debug.",
+    "ch": "使用原生的無限負重旗標. 原版容器限制仍然適用. 需要以 -debug 參數啟動遊戲.",
+    "cn": "使用原生的无限负重标志. 原版容器限制仍然适用. 需要使用 -debug 参数启动游戏.",
     "_note": "2026-10-01 As1 v3.10.1 同步：As1 譯文放在 PZTrainer_UI.json|UI_PZT_UnlimitedCarry_tooltip，PZ 不會讀到，原句歸位到 UI.json。"
    },
    "UI_PZT_UnlockDoors": {
@@ -490557,9 +491327,9 @@
     "cn": "搜索物品"
    },
    "UI_BetterContainers_CategoryManager_Selected": {
-    "en": "Selected Item",
-    "ch": "已選物品",
-    "cn": "已选物品"
+    "en": "Selection",
+    "ch": "已選項目",
+    "cn": "已选项目"
    },
    "UI_BetterContainers_CategoryManager_Title": {
     "en": "Category Manager",
@@ -500142,9 +500912,9 @@
     "cn": "打开原版地块选择器, 火焰控制与画笔工具帮助窗口."
    },
    "UI_PZT_BrushTool_tooltip": {
-    "en": "Enables the vanilla Brush Tool manager, tile copy/destroy menu, and fire controls. These world edits are destructive and cannot be undone.",
-    "ch": "啟用原版畫筆工具管理器, 地塊複製/摧毀選單與火焰控制. 這些世界編輯具破壞性, 且無法復原.",
-    "cn": "启用原版画笔工具管理器, 地块复制/摧毁菜单与火焰控制. 这些世界编辑具有破坏性, 且无法撤销."
+    "en": "Enables the vanilla Brush Tool manager, tile copy/destroy menu, and fire controls. These world edits are destructive and cannot be undone. Requires the game to start with -debug.",
+    "ch": "啟用原版畫筆工具管理器, 地塊複製/摧毀選單與火焰控制. 這些世界編輯具破壞性, 且無法復原. 需要以 -debug 參數啟動遊戲.",
+    "cn": "启用原版画笔工具管理器, 地块复制/摧毁菜单与火焰控制. 这些世界编辑具有破坏性, 且无法撤销. 需要使用 -debug 参数启动游戏."
    },
    "UI_PZT_Cleanup_Close": {
     "en": "Close",
@@ -541019,9 +541789,9 @@
     "cn": "地面攻击"
    },
    "UI_SMA_MenuGroundHint": {
-    "en": "Aim at a downed target and attack.",
-    "ch": "瞄準倒地目標並攻擊.",
-    "cn": "瞄准倒地目标并攻击."
+    "en": "Untick to use the default Project Zomboid stomp for this style.",
+    "ch": "取消勾選即可對此流派改用《殭屍毀滅工程》原版踩踏.",
+    "cn": "取消勾选即可对此流派改用《僵尸毁灭工程》原版踩踏."
    },
    "UI_SMA_Move_boxing_floorAttack": {
     "en": "Jumping stomp",
@@ -614728,6 +615498,76 @@
     "en": "Dying Light zombies",
     "ch": "Dying Light 殭屍",
     "cn": "Dying Light 僵尸"
+   },
+   "UI_BII_TrackKeyHistory": {
+    "en": "Track Key Collection History",
+    "ch": "追蹤鑰匙收集紀錄",
+    "cn": "追踪钥匙收集记录"
+   },
+   "UI_BII_TrackKeyHistory_tooltip": {
+    "en": "Remember acquired key IDs per character and show Collected or On Keyring beside Key IDs. Disabling pauses tracking and hides status without erasing history.",
+    "ch": "為每個角色記錄已取得的鑰匙 ID, 並在鑰匙 ID 旁顯示「已收集」或「鑰匙環上」. 停用後會暫停追蹤並隱藏狀態, 不會清除紀錄.",
+    "cn": "为每个角色记录已获取的钥匙 ID, 并在钥匙 ID 旁显示“已收集”或“钥匙环上”. 禁用后会暂停追踪并隐藏状态, 不会清除记录."
+   },
+   "UI_BetterContainers_CategoryManager_ItemsSelected": {
+    "en": "items selected",
+    "ch": "項物品已選取",
+    "cn": "项物品已选中"
+   },
+   "UI_BetterContainers_CategoryManager_SelectionHint": {
+    "en": "Ctrl-click to toggle items. Shift-click to select a range.",
+    "ch": "按住 Ctrl 點選物品, 可選取或取消選取該物品. 按住 Shift 點選, 可一次選取一段連續的物品.",
+    "cn": "按住 Ctrl 点击物品, 可选中或取消选中该物品. 按住 Shift 点击, 可一次选中一段连续的物品."
+   },
+   "UI_PZT_Result_Reason_infinite_ammo_release_failed": {
+    "en": "Infinite Ammo could not be restored to its previous state. The trainer will retry while this player remains active; check the game log if the problem persists.",
+    "ch": "無法將無限彈藥恢復為先前的狀態. 只要此玩家仍處於活動狀態, 修改器將會重試; 若問題持續存在, 請檢視遊戲日誌.",
+    "cn": "无法将无限弹药恢复到先前的状态. 只要该玩家仍处于活动状态, 修改器将会重试; 如果问题持续存在, 请查看游戏日志."
+   },
+   "UI_RadioTraders_DevMoveNearestPost": {
+    "en": "Move the nearest runner post to where I'm standing",
+    "ch": "將最近的跑腿據點移到我站的位置",
+    "cn": "将最近的跑腿据点移到我站的位置"
+   },
+   "UI_RadioTraders_DevMovePostHere": {
+    "en": "Move to me: %1",
+    "ch": "移到我這裡: %1",
+    "cn": "移到我这里: %1"
+   },
+   "UI_RadioTraders_DevResetPosts": {
+    "en": "Put every moved runner post back",
+    "ch": "將所有移過的跑腿據點恢復原位",
+    "cn": "将所有移过的跑腿据点恢复原位"
+   },
+   "UI_RadioTraders_MenuAdminPosts": {
+    "en": "Runner posts (move to me)",
+    "ch": "跑腿據點 (移到我這裡)",
+    "cn": "跑腿据点 (移到我这里)"
+   },
+   "UI_RadioTraders_PostMoveFail": {
+    "en": "Can't put the runner here: %1.",
+    "ch": "無法把跑腿放在這裡: %1.",
+    "cn": "无法把跑腿放在这里: %1."
+   },
+   "UI_RadioTraders_PostMoved": {
+    "en": "Runner %1 now stands here.",
+    "ch": "跑腿 %1 現在站在這裡.",
+    "cn": "跑腿 %1 现在站在这里."
+   },
+   "UI_RadioTraders_PostsReset": {
+    "en": "Moved runner posts restored (%1).",
+    "ch": "已恢復移過的跑腿據點 (%1).",
+    "cn": "已恢复移过的跑腿据点 (%1)."
+   },
+   "UI_SMA_DefaultStomp": {
+    "en": "Default stomp",
+    "ch": "原版踩踏",
+    "cn": "原版踩踏"
+   },
+   "UI_SMA_Move_shaolin_floorAttack": {
+    "en": "Downward stomp",
+    "ch": "向下踩踏",
+    "cn": "向下踩踏"
    }
   },
   "MakeUp.json": {
@@ -618611,6 +619451,16 @@
     "en": "Sugarcane",
     "ch": "甘蔗",
     "cn": "甘蔗"
+   },
+   "Farming_CacaoTree": {
+    "en": "Cacao Tree",
+    "ch": "可可樹",
+    "cn": "可可树"
+   },
+   "Farming_CoffeeTree": {
+    "en": "Coffee Bush",
+    "ch": "咖啡灌木",
+    "cn": "咖啡灌木"
    }
   },
   "Moodles.json": {

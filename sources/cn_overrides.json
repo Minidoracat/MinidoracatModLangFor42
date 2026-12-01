@@ -77412,8 +77412,8 @@
   },
   "Sandbox.json|Sandbox_RadioTraders_CollectorBackend_tooltip": {
     "as1_value": "由哪个 NPC 模组生成被派去追讨违约玩家的人. 一个都没装时, 就没有收债人, 债务直接注销.",
-    "value": "由哪个 NPC 模组在本模组的事件中安置人物: 收债人、赏金目标、伏击者, 以及飞碟旁的活体外星人. “自动”会使用已安装的模组 (依次为流浪幸存者、Last Ones Standing 1993、Bandits、Project A-Life). Last Ones Standing 是单人模式模组: 由它的掠夺者来安置收债人、伏击者和赏金目标. 一个都没装时, 就没有收债人, 债务直接注销.",
-    "reason": "2026-11-15 #1412–#1425 批次：上游改英文：Which NPC mod places the people at our events: loan collecto"
+    "value": "由哪个 NPC 模组在本模组的事件中安置人物: 收债人、赏金目标、伏击者, 以及飞碟旁的活体外星人. “自动”会使用已安装的模组 (依次为流浪幸存者、Last Ones Standing 1993、Bandits、Project A-Life). Last Ones Standing 是单人模式模组: 由它的掠夺者来安置收债人、伏击者和赏金目标. 一个都没装时, 就没有收债人, 债务直接注销. Project Remnants 需要它的 Java 模组. 在此选择它会使用它, 或在未安装其他 NPC 模组时由“自动”选用.",
+    "reason": "2026-12-01 #1572–#1582 批次：上游改英文：Which NPC mod places the people at our events: loan collecto"
   },
   "UI.json|UI_MarkXI_POWER_INSERT_NEED_SUIT": {
     "as1_value": "请先战甲马克XI胸甲",
@@ -86697,23 +86697,18 @@
   },
   "Sandbox.json|Sandbox_TM42_MissionResetDays_tooltip": {
     "as1_value": "必须经过多少真实世界的天数, 已完成的任务记录才会被自动清除",
-    "value": "必须经过多少真实世界的天数, 已完成的每周任务才会被自动清除. 默认: 7.",
-    "reason": "2026-11-16 #1426–#1444 批次：上游改英文：How many real-world days must pass before the completed week"
+    "value": "经过多少个现实日后, 已完成的每周任务会自动重置, 职业任务线也会回到第一步. 默认: 7.",
+    "reason": "2026-12-01 #1572–#1582 批次：上游改英文：How many real-world days must pass before the completed week"
   },
   "Sandbox.json|Sandbox_TM42_EnableMissionReset_tooltip": {
     "as1_value": "在 X 个现实世界天数后重置已完成的任务记录, 以便一次性任务再次可用",
-    "value": "在 X 个现实世界天数后, 只重置已完成的每周任务, 使其可以再次接取. 普通任务, 剧情章节和职业任务线永远不会重置.",
-    "reason": "2026-11-16 #1426–#1444 批次：上游改英文：Resets only the completed weekly missions after X real-world"
-  },
-  "Sandbox.json|Sandbox_TM42_MissionResetDays": {
-    "as1_value": "距离重置的真实天数",
-    "value": "距离每周重置的真实天数",
-    "reason": "2026-11-16 #1426–#1444 批次：上游改英文：Real Days Until Weekly Reset"
+    "value": "经过现实中的 X 天后, 已完成的每周任务可以再次接取, 职业任务线也会回到第一步. 重新完成任务线中的任务可以再次领取奖励. 普通任务和剧情章节永远不会重置.",
+    "reason": "2026-12-01 #1572–#1582 批次：上游改英文：Resets the completed weekly missions and profession trails a"
   },
   "Sandbox.json|Sandbox_TM42_EnableMissionReset": {
     "as1_value": "启用任务重置",
-    "value": "启用每周重置",
-    "reason": "2026-11-16 #1426–#1444 批次：上游改英文：Enable Weekly Reset"
+    "value": "启用定期重置",
+    "reason": "2026-12-01 #1572–#1582 批次：上游改英文：Enable Periodic Reset"
   },
   "Sandbox.json|Sandbox_ProjectALife.ReputationHysteresis_tooltip": {
     "as1_value": "需要超出等级边界这么多点, 你的声望称号才会改变. 数值越大越不容易频繁改名.\n默认15.",

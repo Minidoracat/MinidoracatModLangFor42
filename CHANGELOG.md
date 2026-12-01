@@ -4,6 +4,24 @@
 
 格式基於 [Keep a Changelog](https://keepachangelog.com/zh-TW/1.1.0/)，版本號遵循 `{PZ版本}-{Mod主版本}.{次版本}.{修訂}` 格式。
 
+## [Unreleased]
+
+### Added
+
+- **9 個 MOD 更新後新增的文字補上繁簡中文（170 項）。**
+  - The Mission 的玩家市集與同時進行多個全服任務（62 項）、Senators Martial Arts Core 的斷肢物品與血跡設定（39 項）。
+  - Farming Expansion 的可可樹、咖啡樹與巧克力、咖啡加工配方（46 項）。
+  - Radio Trader 的跑腿據點搬移指令與 Project Remnants 選項（8 項）、TNFP 的槍械店生成選項與原型槍（5 項）、Better Item Info 的鑰匙收集紀錄（4 項）、Live Wire（3 項）、Better Containers 的多選物品（2 項）、PZTrainer（1 項）。
+  > 技術要點：追蹤器 2026-11-30 #1572–#1582「可能過時」（11 個 MOD），steamcmd 重抓 10 個對上 tracker state；Radio Trader 排程後又更新，`backfill-en --force` 重抽（多 1 項）。4 路翻譯（agy）＋GPT 對抗複核 3 組，提了 24 條、全部採納，另採 1 條範圍外的 PZTrainer 舊譯修正。Simple Belt Flashlight 新版本資料夾的 3 項英文與已出貨相同，不用改。
+
+### Changed
+
+- **MOD 改了英文的已出貨文字跟著改（49 項）。**
+  - Till Death Do Us Part - Marriage Companion 的無線電招募設定（28 項）。
+  - The Mission 的伏擊上限、全服任務結束與定期重置（9 項）；PZTrainer 的功能說明改成需要以 -debug 啟動（9 項），創意模式的「車輛機件」一併改成「車輛維修作弊」。
+  - Better Containers、Radio Trader、Senators Martial Arts Core 各 1 項。
+  > 技術要點：PZTrainer 把 MOD 資料夾從 `PZTrainer B42.20` 改名成 `PZTrainer`，tracker 只列成對的刪除＋新增（修改 0 項），逐鍵比新舊英文才找出 9 項改動。As1 衍生層 5 項改 `sources/ch`＋`cn_overrides`，own 層 44 項經 `apply_translations` 更新。TNFP 上游拿掉的 2 項沙盒文字在 As1 衍生層，照 split 不變式保留。
+
 ## [42.22.2-1.84.0] - 2026-11-30
 
 ### Added
