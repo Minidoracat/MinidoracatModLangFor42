@@ -1,46 +1,29 @@
-[h1][B42]繁體簡體模組翻譯 By Minidoracat 如一漢化組 42.22.2-1.84.0[/h1]
-[i]2026-11-30[/i]
+[h1][B42]繁體簡體模組翻譯 By Minidoracat 如一漢化組 42.22.2-1.85.0[/h1]
+[i]2026-12-01[/i]
 
 [b]English summary[/b]
 [list]
-[*] New text from 6 recently updated mods is now translated (1,917 entries), mostly the new Wess Admin Tools panels and the Wess Admin Tools: Server management screens.
-[*] Wess Quartermaster base storage, Wess Animal Companions herds, Willowbrook Bastion! sound volume settings and Area Tasks dismantle options are also in Chinese now.
-[*] Text that mods changed in English is updated to match (63 entries), and 29 older translations are corrected, such as the Wess Admin Tools generator and teleport labels.
-[*] Text that mods removed is no longer shipped (4 entries).
+[*] New text from 9 recently updated mods is now translated (170 entries), mostly The Mission player market, Farming Expansion cacao and coffee, and Senators Martial Arts Core severed parts.
+[*] Text that mods changed in English is updated to match (49 entries), including the Marriage Companion radio recruitment settings and the PZTrainer -debug notes.
 [/list]
 
 [h3]✨ Added[/h3]
 [list]
-[*] [b]6 個 MOD 更新後新增的文字補上繁簡中文（1,917 項）。[/b]
+[*] [b]9 個 MOD 更新後新增的文字補上繁簡中文（170 項）。[/b]
 [list]
-[*] Wess Admin Tools 新版管理面板（725 項）與 Wess Admin Tools: Server 的伺服器管理介面（590 項）。
-[*] Wess Quartermaster 的基地倉儲與補給（309 項）、Wess Animal Companions 的夥伴與畜群（240 項）。
-[*] Willowbrook Bastion! 的音效音量設定與戰術棒球帽縫製配方（51 項）、Area Tasks 的拆解數量選項（2 項）。
+[*] The Mission 的玩家市集與同時進行多個全服任務（62 項）、Senators Martial Arts Core 的斷肢物品與血跡設定（39 項）。
+[*] Farming Expansion 的可可樹、咖啡樹與巧克力、咖啡加工配方（46 項）。
+[*] Radio Trader 的跑腿據點搬移指令與 Project Remnants 選項（8 項）、TNFP 的槍械店生成選項與原型槍（5 項）。
+[*] Better Item Info 的鑰匙收集紀錄（4 項）、Live Wire（3 項）、Better Containers 的多選物品（2 項）、PZTrainer（1 項）。
 [/list]
 [/list]
 
 [h3]🔄 Changed[/h3]
 [list]
-[*] [b]MOD 改了英文的已出貨文字跟著改（63 項）。[/b]
+[*] [b]MOD 改了英文的已出貨文字跟著改（49 項）。[/b]
 [list]
-[*] Wess Admin Tools: Server 27 項，Wess Admin Tools、Wess Animal Companions 各 7 項，Wess Quartermaster 5 項。
-[*] Willowbrook Bastion! 的消音器名稱與沙盒生成機率說明（7 項）、Under the Hood: Summer Car 的煞車油作業（6 項）、Area Tasks（3 項）、Hardship: Brawling（1 項）。
+[*] Till Death Do Us Part - Marriage Companion 的無線電招募設定（28 項）。
+[*] The Mission 的伏擊上限、全服任務結束與定期重置（9 項）；PZTrainer 的功能說明改成需要以 -debug 啟動（9 項），創意模式的「車輛機件」一併改成「車輛維修作弊」。
+[*] Better Containers、Radio Trader、Senators Martial Arts Core 各 1 項。
 [/list]
-[/list]
-
-[h3]🔧 Fixed[/h3]
-[list]
-[*] [b]Wess 系列、Area Tasks 與 Willowbrook Bastion! 的 29 項舊譯修正。[/b]
-[list]
-[*] Wess Admin Tools：「為發電機供電」改成「啟動發電機」，長距離「跳躍」改成「傳送」。
-[*] Wess Admin Tools: Server：加經驗值的簡中提示改成英文技能名（指令只收英文）。
-[*] Wess Animal Companions：「解除以生效」改成「放開滑鼠以套用」，「不長毛」改成「不產羊毛」。
-[*] Wess Quartermaster：「此配方不需要任何材料」改成「材料與工具都備齊了」。
-[*] Area Tasks 的拆解上限提示；Willowbrook 傳奇武器總開關說明裡的彩蛋選項編號改成 1.4。
-[/list]
-[/list]
-
-[h3]🗑️ Removed[/h3]
-[list]
-[*] [b]上游拿掉的 4 項文字不再出貨。[/b] Wess Admin Tools 1 項、Wess Quartermaster 3 項。
 [/list]
