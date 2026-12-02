@@ -4,7 +4,7 @@
 
 格式基於 [Keep a Changelog](https://keepachangelog.com/zh-TW/1.1.0/)，版本號遵循 `{PZ版本}-{Mod主版本}.{次版本}.{修訂}` 格式。
 
-## [Unreleased]
+## [42.22.2-1.86.0] - 2026-12-03
 
 ### Added
 
@@ -12,7 +12,8 @@
   - Long Term Preservation Extended 的乾燥與烘烤蔬果、霍馬斯零食、茶包、烤盤料理、鹽漬肉、熬油與罐裝食品（553 項）。
   - The MRE Chronicles 的 S.T.A.L.K.E.R.、三角洲行動、逃離塔科夫、異塵餘生聯動口糧、不融冰塊與生成設定（435 項）；另補 3 道加熱料理的熱食名稱（6 項）。
   - Guns of Marz Extension: Guns of Tien 的槍口安裝裝置、消音器、喉縮與存檔遷移選項（51 項）、Project Zomboid Optimiser 的新最佳化設定（38 項）。
-  - Water Pipes（12 項）、PH's Self Care 的伸展與深呼吸設定（10 項）、Snake's ModPack 的光頭殭屍紀錄與彩蛋（4 項）、Smart Animal Waste（3 項）、Blackout Predators Extended 的奇美拉（2 項）、that DAMN Library 與 More Car Features + Spawn Zones Expansion（各 1 項）。
+  - Water Pipes（12 項）、PH's Self Care 的伸展與深呼吸設定（10 項）、Snake's ModPack 的光頭殭屍紀錄與彩蛋（4 項）。
+  - Smart Animal Waste（3 項）、Blackout Predators Extended 的奇美拉（2 項）、that DAMN Library 與 More Car Features + Spawn Zones Expansion（各 1 項）。
   > 技術要點：追蹤器 2026-12-03 #1583–#1614「可能過時」（32 個 MOD），steamcmd 重抓 31 個對上 tracker state；Snake's ModPack 排程後又更新，重抽英文（多 1 項）。7 路翻譯（agy）＋GPT 對抗複核 5 組，提了 108 條、採納 100 條；不採納的是點名原版物品要照官方簡中（「孢子甘蓝」）、本體 Bacon Strip＝培根片、同英文已出貨的配方名。MRE 的 6 個加熱名稱鍵上游 Translate 沒有、Lua 用英文 fallback，走 own 層。17 個 MOD 只是先加了 42.23 Pre-Release 版本夾，有效分支沒變，不用改譯文。
 
 ### Changed
