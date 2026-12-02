@@ -6519,13 +6519,6 @@
       "reason": "同一實體（冰箱已斷電關閉）的兩種寫法：2853974107 Fridges Off! 為 'Fridge Off'、3725311427 Plysken Solar Revolution 為 'Fridge (OFF)'。現值「冰箱 (關閉)」對兩者皆真。",
       "signature": "1c1bbe234f09575b"
     },
-    "Sandbox|Sandbox_MarzGuns_Enable_TacticalReload_tooltip": {
-      "action": "translate",
-      "ch": "啟用戰術換彈功能.",
-      "cn": "启用战术换弹功能.",
-      "reason": "同一 wid 3722134990 的兩個變體 mod（GunsOfMarz 與 GunsOfMarzPreviousVersion）共用鍵：新版補述「丟下彈匣快速更換」、舊版補述「勿在多人啟用」。現值只留兩邊共同的首句「啟用戰術換彈功能.」，單側補述一律不出貨。",
-      "signature": "511026df70f744b2"
-    },
     "Tooltip|Tooltip_CmpSyringeWithPlainVaccine": {
       "action": "translate",
       "ch": "簡易疫苗. 可減緩感染.",
@@ -7036,11 +7029,6 @@
       "reason": "2026-09-21 #541 重新裁決 translate、維持現值（owner 由 2 增為 3，簽名重簽；舊簽名 ad982adf2e8a551c 已過時）：新 owner 2625625421/isoContainers 是這個配方的本主。逐字比對 42.20 上游 script——isoContainers/isoContainer_recipes.txt 與 82oshkoshM911/82oshkoshM911_recipes.txt 的 craftRecipe ISOMakeContainerDoor 區塊在收斂空白後完全相同（timedAction=Welding、time=150、同一份 inputs、outputs 皆為 item 1 Base.IsoContainerTrunkDoor2），三方指同一個「ISO 貨櫃門」配方，英文差異只是 oshkosh 多標 ISO 前綴；3171167894/damnlib 該段是 isoContainers 的舊快照拷貝（段首 HEADER_Recipes_EN_isoContainers=2625625421），全樹無 isoContainer 配方 script。產物 Base.IsoContainerTrunkDoor2 在 42.20 的 DisplayName 也已改為 \"ISO Container Door\"，現行出貨值對三個 owner 皆為真陳述，不改值、不需 unship。 ／2026-10-28 #1139：that DAMN Library 移除自帶的各車 Translate 段，owner 由 3 減為 2（82oshkoshM911、isoContainers），兩方仍指同一配方，維持現值、簽名重簽（舊簽名 6e2beaee3350c26e）。",
       "ch": "製作ISO貨櫃門",
       "cn": "制作ISO集装箱门"
-    },
-    "ItemName|MarzGuns.FakeItem": {
-      "action": "unship",
-      "signature": "b8ae8e76719471ea",
-      "reason": "2026-09-17 #530 裁決不出貨：同一 Workshop 項目（3722134990）底下兩個**互斥**的 mod 把同一鍵當成語意無關的兩種標籤，沒有對雙方都成立的中文值。mod.info 實據：GunsOfMarz（id=GunsOfMarz、incompatible=…,MarzGuns）與 GunsOfMarzPreviousVersion（id=MarzGuns、name=\"Guns of Marz (Old Version)\"、incompatible=…,GunsOfMarz），兩者互斥但都是有效可訂閱啟用的 mod root（有效分支皆 42.16+common）。玩家可見性已查證：MarzGuns.FakeItem 的 script 沒有 DisplayName（scripts/MarzWeapons/items/generic.txt 的 item FakeItem { DisplayCategory = Junk, ItemType = base:normal }），顯示名完全由 ItemName.json 提供，而它是所有武器零件的 MountOn 錨點，其顯示名會經 zombie/inventory/types/WeaponPart.java:65（42.20.4 反編譯）以 Translator.getText(\"Tooltip_weapon_CanBeMountOn\")（本體 CH=「可以裝在」）＋mountOnDisplayName 印在零件 tooltip，故**確證玩家可見**、不屬 untranslatable_keys 的內部佔位物類別。衝突本體：現行版把 FakeItem 的顯示名改成分類標籤 \"Rifles and Shotguns\"；舊版的同鍵仍是內部佔位名 \"Fake Item\"，而 \"Rifles and Shotguns\" 在舊版是**另一個鍵** MarzGuns.FakeItemRifles（另有 FakeItemPistols=\"Pistols and Revolvers\"、FakeItemRails=\"Picatinny Rails, AK Mounts, and Integrated Rails\"）。因此任一單值都會出錯：填「步槍和霰彈槍」會在舊版把 FakeItem 與仍在出貨的 FakeItemRifles 壓成同一字串，且舊版該錨點同時掛 Slide（手槍滑套）、Cylinder／Hammer（左輪零件）與刺刀等非長槍零件；沿用現行的「虛擬物品」則與現行版上游刻意改成的分類標籤相違，等於把上游已淘汰的內部名字固定給玩家看。JSON 全域字串表無法依 mod 啟用狀態條件化。抑制成本已查證為最低：兩個 owner 的 en_source 皆為可載入的 ItemName.json（has_json_en 皆 true），抑制後各版玩家看到自己 mod 的英文而非字面鍵名。B41 前綴孿生鍵 ItemName_MarzGuns.FakeItem 不存在於 census、dist、sources/ch 或 As1 CN 樹，故 unshipped_keys 只需登記裸鍵一條，verify [15] 不受影響。as1_value 取抑制前有效 CN 值「虚拟物品」（sources/mods/3722134990/CN/ItemName.json）；真相層（As1 CN 與 sources/ch 的「虛擬物品」）依分層原則原樣保留。"
     },
     "ItemName|Autotsar.ATADodgeTuningMag": {
       "action": "translate",
@@ -9260,8 +9248,8 @@
     },
     "Recipes|DryFish": {
       "action": "translate",
-      "signature": "93228fad306cd475",
-      "reason": "2026-10-05 #711 裁決：The Butcher's Table 寫 Dry Fish Fillet、Food Drying 寫 Dry Fish，都是把魚肉風乾的配方；現行出貨「風乾魚肉」不宣稱整條魚或魚片，對兩方都成立，維持現值。",
+      "signature": "38b5d48d2a174b83",
+      "reason": "2026-10-05 #711 裁決：The Butcher's Table 寫 Dry Fish Fillet、Food Drying 寫 Dry Fish，都是把魚肉風乾的配方；現行出貨「風乾魚肉」不宣稱整條魚或魚片，對兩方都成立，維持現值。 2026-12-03 #1595／#1610：Long Term Preservation Extended 兩版新增 Dry Fish 配方，與 Food Drying 同英文，現值「風乾魚肉」仍成立，重簽。",
       "ch": "風乾魚肉",
       "cn": "风干鱼肉"
     },
@@ -10196,8 +10184,8 @@
     },
     "ItemName|MarzGuns.GLOCK17": {
       "action": "translate",
-      "signature": "60eb73968775d421",
-      "reason": "2026-11-26 #1510–#1539：Guns of Marz 新版寫 Glock-17、舊版寫 Glock 17、Guns of Tien 寫 Glock-17 Pistol，三者是同一把格洛克 17 手槍，只差連字號與 Pistol；2026-10-16 #875 的「格洛克17手槍」對新 owner 仍成立，維持原譯。",
+      "signature": "33f08f3d74f86814",
+      "reason": "2026-11-26 #1510–#1539：Guns of Marz 新版寫 Glock-17、舊版寫 Glock 17、Guns of Tien 寫 Glock-17 Pistol，三者是同一把格洛克 17 手槍，只差連字號與 Pistol；2026-10-16 #875 的「格洛克17手槍」對新 owner 仍成立，維持原譯。 2026-12-03 #1615：Guns of Marz（3722134990）拿掉 GunsOfMarzPreviousVersion 子 MOD，其餘 owner 英文沒變，現值仍成立，重簽。",
       "ch": "格洛克17手槍",
       "cn": "格洛克17手枪"
     },
@@ -10392,22 +10380,22 @@
     },
     "ItemName|MarzGuns.50Magazine8_DEAGLE": {
       "action": "translate",
-      "signature": "3b3018127a38a101",
-      "reason": "2026-10-19 As1 v3.11.0 新 owner 裁決：Guns of Marz 與 Brita Legacy 寫 .50 AE 8 發彈匣; 新 Brita Local 把同一物品改為沙漠之鷹 .50 AE 7 發彈匣 (其 DEagle_Hawk 容量為 7). 現值「8發」對 Local 不成立, 拿掉發數改為三方都成立的「.50 AE 彈匣」; 容量仍顯示在物品資訊.",
+      "signature": "dd143e6e5d495a55",
+      "reason": "2026-10-19 As1 v3.11.0 新 owner 裁決：Guns of Marz 與 Brita Legacy 寫 .50 AE 8 發彈匣; 新 Brita Local 把同一物品改為沙漠之鷹 .50 AE 7 發彈匣 (其 DEagle_Hawk 容量為 7). 現值「8發」對 Local 不成立, 拿掉發數改為三方都成立的「.50 AE 彈匣」; 容量仍顯示在物品資訊. 2026-12-03 #1615：Guns of Marz（3722134990）拿掉 GunsOfMarzPreviousVersion 子 MOD，其餘 owner 英文沒變，現值仍成立，重簽。",
       "ch": ".50 AE 彈匣",
       "cn": ".50 AE 弹匣"
     },
     "ItemName|MarzGuns.556x45Magazine60_STANAG": {
       "action": "translate",
-      "signature": "d694c4b32c071eea",
-      "reason": "2026-10-19 As1 v3.11.0 新 owner 裁決：Guns of Marz／Legacy 是 60 發叢林式 (兩個 30 發並聯) STANAG 彈匣; 新 Brita Local 稱 STANAG 並聯彈匣 (一次只用 30 發那一側). 「60發」對 Local 會誤導, 改用兩方都成立的「雙聯30發」, 與同類鍵 MarzGuns.9x19Magazine60_MP5 的現行「雙聯30發彈匣」一致. ／2026-11-12 #1339–#1370 複核：Guns of Marz（3722134990/GunsOfMarz）新版改寫 'STANAG 2x30Rds Jungle-Style 5.56x45mm Magazine'（MaxAmmo 60 不變，同為兩個 30 發並聯），PreviousVersion 與 Brita Legacy 仍是 60Rds；「雙聯30發」對各 owner 仍成立，重新簽名。",
+      "signature": "4fe424d635fcd004",
+      "reason": "2026-10-19 As1 v3.11.0 新 owner 裁決：Guns of Marz／Legacy 是 60 發叢林式 (兩個 30 發並聯) STANAG 彈匣; 新 Brita Local 稱 STANAG 並聯彈匣 (一次只用 30 發那一側). 「60發」對 Local 會誤導, 改用兩方都成立的「雙聯30發」, 與同類鍵 MarzGuns.9x19Magazine60_MP5 的現行「雙聯30發彈匣」一致. ／2026-11-12 #1339–#1370 複核：Guns of Marz（3722134990/GunsOfMarz）新版改寫 'STANAG 2x30Rds Jungle-Style 5.56x45mm Magazine'（MaxAmmo 60 不變，同為兩個 30 發並聯），PreviousVersion 與 Brita Legacy 仍是 60Rds；「雙聯30發」對各 owner 仍成立，重新簽名。 2026-12-03 #1615：Guns of Marz（3722134990）拿掉 GunsOfMarzPreviousVersion 子 MOD，其餘 owner 英文沒變，現值仍成立，重簽。",
       "ch": "5.56x45mm 雙聯30發STANAG彈匣",
       "cn": "5.56x45mm 双联30发STANAG弹匣"
     },
     "ItemName|MarzGuns.9x19Magazine60_MP5": {
       "action": "translate",
-      "signature": "c9d859aa0824b5f6",
-      "reason": "2026-10-19 As1 v3.11.0 新 owner 裁決（維持現值）：Guns of Marz／Legacy 的 MP5 Dual 30Rds 與 Brita Local 的 MP5 coupled magazine (30-round active stack) 是同一個 MP5 雙聯彈匣. 現值「雙聯30發彈匣」對兩種說法都成立.",
+      "signature": "4a81fdb312be8aef",
+      "reason": "2026-10-19 As1 v3.11.0 新 owner 裁決（維持現值）：Guns of Marz／Legacy 的 MP5 Dual 30Rds 與 Brita Local 的 MP5 coupled magazine (30-round active stack) 是同一個 MP5 雙聯彈匣. 現值「雙聯30發彈匣」對兩種說法都成立. 2026-12-03 #1615：Guns of Marz（3722134990）拿掉 GunsOfMarzPreviousVersion 子 MOD，其餘 owner 英文沒變，現值仍成立，重簽。",
       "ch": "黑克勒-科赫MP5 9x19mm 雙聯30發彈匣",
       "cn": "黑克勒-科赫MP5 9x19mm 双联30发弹匣"
     },
@@ -11962,57 +11950,57 @@
     },
     "ItemName|MarzGuns.545x39_Box": {
       "action": "translate",
-      "signature": "87d69d30f6026a72",
-      "reason": "2026-11-02 As1 v3.13.0 同步新 owner 裁決（維持現值）：Guns of Tien 把同一個 5.45x39mm 彈藥盒標成 7N6 彈種；現值對兩邊都成立。現值「5.45x39mm子彈 (整盒)」成立；條件譯文各組照自己的英文。",
+      "signature": "88543dd482137b86",
+      "reason": "2026-11-02 As1 v3.13.0 同步新 owner 裁決（維持現值）：Guns of Tien 把同一個 5.45x39mm 彈藥盒標成 7N6 彈種；現值對兩邊都成立。現值「5.45x39mm子彈 (整盒)」成立；條件譯文各組照自己的英文。 2026-12-03 #1615：Guns of Marz（3722134990）拿掉 GunsOfMarzPreviousVersion 子 MOD，其餘 owner 英文沒變，現值仍成立，重簽。",
       "ch": "5.45x39mm子彈 (整盒)",
       "cn": "5.45x39mm子弹 (整盒)"
     },
     "ItemName|MarzGuns.545x39_Carton": {
       "action": "translate",
-      "signature": "681a80af65f90577",
-      "reason": "2026-11-02 As1 v3.13.0 同步新 owner 裁決（維持現值）：Guns of Tien 把同一個 5.45x39mm 彈藥箱標成 7N6 彈種；現值對兩邊都成立。現值「5.45x39mm子彈 (整箱)」成立；條件譯文各組照自己的英文。",
+      "signature": "7b642cb09f0ed46a",
+      "reason": "2026-11-02 As1 v3.13.0 同步新 owner 裁決（維持現值）：Guns of Tien 把同一個 5.45x39mm 彈藥箱標成 7N6 彈種；現值對兩邊都成立。現值「5.45x39mm子彈 (整箱)」成立；條件譯文各組照自己的英文。 2026-12-03 #1615：Guns of Marz（3722134990）拿掉 GunsOfMarzPreviousVersion 子 MOD，其餘 owner 英文沒變，現值仍成立，重簽。",
       "ch": "5.45x39mm子彈 (整箱)",
       "cn": "5.45x39mm子弹 (整箱)"
     },
     "ItemName|MarzGuns.545x39_Crate": {
       "action": "translate",
-      "signature": "f880880dd111a10b",
-      "reason": "2026-11-02 As1 v3.13.0 同步新 owner 裁決（維持現值）：Guns of Tien 把同一個 5.45x39mm 彈藥箱標成 7N6 彈種；現值對兩邊都成立。現值「5.45x39mm子彈 (整件)」成立；條件譯文各組照自己的英文。",
+      "signature": "c161f18ed5d3e676",
+      "reason": "2026-11-02 As1 v3.13.0 同步新 owner 裁決（維持現值）：Guns of Tien 把同一個 5.45x39mm 彈藥箱標成 7N6 彈種；現值對兩邊都成立。現值「5.45x39mm子彈 (整件)」成立；條件譯文各組照自己的英文。 2026-12-03 #1615：Guns of Marz（3722134990）拿掉 GunsOfMarzPreviousVersion 子 MOD，其餘 owner 英文沒變，現值仍成立，重簽。",
       "ch": "5.45x39mm子彈 (整件)",
       "cn": "5.45x39mm子弹 (整件)"
     },
     "ItemName|MarzGuns.9x39_Box": {
       "action": "translate",
-      "signature": "22293e77da72401f",
-      "reason": "2026-11-02 As1 v3.13.0 同步新 owner 裁決（維持現值）：Guns of Tien 把同一個 9x39mm 彈藥盒標成 SP-5 彈種；現值對兩邊都成立。現值「9x39mm子彈 (整盒)」成立；條件譯文各組照自己的英文。",
+      "signature": "635c85c689e61ceb",
+      "reason": "2026-11-02 As1 v3.13.0 同步新 owner 裁決（維持現值）：Guns of Tien 把同一個 9x39mm 彈藥盒標成 SP-5 彈種；現值對兩邊都成立。現值「9x39mm子彈 (整盒)」成立；條件譯文各組照自己的英文。 2026-12-03 #1615：Guns of Marz（3722134990）拿掉 GunsOfMarzPreviousVersion 子 MOD，其餘 owner 英文沒變，現值仍成立，重簽。",
       "ch": "9x39mm子彈 (整盒)",
       "cn": "9x39mm子弹 (整盒)"
     },
     "ItemName|MarzGuns.9x39_Carton": {
       "action": "translate",
-      "signature": "3eda5771550cfea7",
-      "reason": "2026-11-02 As1 v3.13.0 同步新 owner 裁決（維持現值）：Guns of Tien 把同一個 9x39mm 彈藥箱標成 SP-5 彈種；現值對兩邊都成立。現值「9x39mm子彈 (整箱)」成立；條件譯文各組照自己的英文。",
+      "signature": "a42bc2a3600208cb",
+      "reason": "2026-11-02 As1 v3.13.0 同步新 owner 裁決（維持現值）：Guns of Tien 把同一個 9x39mm 彈藥箱標成 SP-5 彈種；現值對兩邊都成立。現值「9x39mm子彈 (整箱)」成立；條件譯文各組照自己的英文。 2026-12-03 #1615：Guns of Marz（3722134990）拿掉 GunsOfMarzPreviousVersion 子 MOD，其餘 owner 英文沒變，現值仍成立，重簽。",
       "ch": "9x39mm子彈 (整箱)",
       "cn": "9x39mm子弹 (整箱)"
     },
     "ItemName|MarzGuns.9x39_Crate": {
       "action": "translate",
-      "signature": "168617de1059c2da",
-      "reason": "2026-11-02 As1 v3.13.0 同步新 owner 裁決（維持現值）：Guns of Tien 把同一個 9x39mm 彈藥箱標成 SP-5 彈種；現值對兩邊都成立。現值「9x39mm子彈 (整件)」成立；條件譯文各組照自己的英文。",
+      "signature": "1ed5e99adb681b7a",
+      "reason": "2026-11-02 As1 v3.13.0 同步新 owner 裁決（維持現值）：Guns of Tien 把同一個 9x39mm 彈藥箱標成 SP-5 彈種；現值對兩邊都成立。現值「9x39mm子彈 (整件)」成立；條件譯文各組照自己的英文。 2026-12-03 #1615：Guns of Marz（3722134990）拿掉 GunsOfMarzPreviousVersion 子 MOD，其餘 owner 英文沒變，現值仍成立，重簽。",
       "ch": "9x39mm子彈 (整件)",
       "cn": "9x39mm子弹 (整件)"
     },
     "ItemName|MarzGuns.FIVESEVEN": {
       "action": "translate",
-      "signature": "b8075a330be8c3de",
-      "reason": "2026-11-26 #1510–#1539：Guns of Marz 兩版寫 5.7x28mm Five-SeveN、Guns of Tien - Post-93 現在寫 Five-SeveN Pistol，是同一把 FN 手槍；2026-11-02 裁決的「赫斯塔爾57手槍」對新英文仍成立（As1 慣例在槍名前加廠牌），維持現值；條件譯文 Tien 組照英文不帶廠牌。",
+      "signature": "e9f79559eafbb278",
+      "reason": "2026-11-26 #1510–#1539：Guns of Marz 兩版寫 5.7x28mm Five-SeveN、Guns of Tien - Post-93 現在寫 Five-SeveN Pistol，是同一把 FN 手槍；2026-11-02 裁決的「赫斯塔爾57手槍」對新英文仍成立（As1 慣例在槍名前加廠牌），維持現值；條件譯文 Tien 組照英文不帶廠牌。 2026-12-03 #1615：Guns of Marz（3722134990）拿掉 GunsOfMarzPreviousVersion 子 MOD，其餘 owner 英文沒變，現值仍成立，重簽。",
       "ch": "赫斯塔爾57手槍",
       "cn": "赫斯塔尔57手枪"
     },
     "ItemName|MarzGuns.MP5": {
       "action": "translate",
-      "signature": "b7c330f4c63ea64f",
-      "reason": "2026-11-02 As1 v3.13.0 同步新 owner 裁決（維持現值）：Guns of Tien 把同一把 MP5 標成 MP5A3 型；「黑克勒-科赫MP5衝鋒槍」對兩邊都成立。現值「黑克勒-科赫MP5衝鋒槍」成立；條件譯文各組照自己的英文。",
+      "signature": "b763ffbca6da2b4c",
+      "reason": "2026-11-02 As1 v3.13.0 同步新 owner 裁決（維持現值）：Guns of Tien 把同一把 MP5 標成 MP5A3 型；「黑克勒-科赫MP5衝鋒槍」對兩邊都成立。現值「黑克勒-科赫MP5衝鋒槍」成立；條件譯文各組照自己的英文。 2026-12-03 #1615：Guns of Marz（3722134990）拿掉 GunsOfMarzPreviousVersion 子 MOD，其餘 owner 英文沒變，現值仍成立，重簽。",
       "ch": "黑克勒-科赫MP5衝鋒槍",
       "cn": "黑克勒-科赫MP5冲锋枪"
     },
@@ -12327,25 +12315,25 @@
     },
     "ItemName|MarzGuns.556x45Magazine100_STANAG": {
       "action": "translate",
-      "signature": "0590264ef4a10a46",
-      "reason": "2026-11-26 #1510–#1539：Guns of Marz 新版改回 100 發（script MaxAmmo=100），英文為 STANAG 100Rds 5.56x45mm Extended Magazine，只比舊版 GunsOfMarzPreviousVersion 與 Brita Legacy Magazines 的 STANAG 100Rds 5.56x45mm Magazine 多 Extended；三方容量相同，「5.56x45mm 100發STANAG彈匣」對各方都成立，取消 2026-11-12 的 unship。",
+      "signature": "0826e911991a1382",
+      "reason": "2026-11-26 #1510–#1539：Guns of Marz 新版改回 100 發（script MaxAmmo=100），英文為 STANAG 100Rds 5.56x45mm Extended Magazine，只比舊版 GunsOfMarzPreviousVersion 與 Brita Legacy Magazines 的 STANAG 100Rds 5.56x45mm Magazine 多 Extended；三方容量相同，「5.56x45mm 100發STANAG彈匣」對各方都成立，取消 2026-11-12 的 unship。 2026-12-03 #1615：Guns of Marz（3722134990）拿掉 GunsOfMarzPreviousVersion 子 MOD，其餘 owner 英文沒變，現值仍成立，重簽。",
       "ch": "5.56x45mm 100發STANAG彈匣",
       "cn": "5.56x45mm 100发STANAG弹匣"
     },
     "ItemName|MarzGuns.556x45Magazine150_STANAG": {
       "action": "unship",
-      "signature": "c3b7c11483fa3ded",
-      "reason": "2026-11-26 #1510–#1539：Guns of Marz 新版把這個物品改成 BETA CMAG 100 發（script MaxAmmo=100，英文 BETA CMAG 100Rds 5.56x45mm Magazine），GunsOfMarzPreviousVersion 與 Brita Legacy Magazines 仍是 STANAG 150 發；容量是承重資訊，型式也不同，沒有誠實中性譯名，維持不出貨，各 owner 由條件譯文寫入各自容量。"
+      "signature": "1538aa1a97b821db",
+      "reason": "2026-11-26 #1510–#1539：Guns of Marz 新版把這個物品改成 BETA CMAG 100 發（script MaxAmmo=100，英文 BETA CMAG 100Rds 5.56x45mm Magazine），GunsOfMarzPreviousVersion 與 Brita Legacy Magazines 仍是 STANAG 150 發；容量是承重資訊，型式也不同，沒有誠實中性譯名，維持不出貨，各 owner 由條件譯文寫入各自容量。 2026-12-03 #1615：Guns of Marz（3722134990）拿掉 GunsOfMarzPreviousVersion 子 MOD，其餘 owner 英文沒變，現值仍成立，重簽。"
     },
     "ItemName|MarzGuns.556x45Magazine50_STANAG": {
       "action": "unship",
-      "signature": "50a5accae116e7be",
-      "reason": "2026-11-12 #1339–#1370 新裁決不出貨：Guns of Marz（3722134990/GunsOfMarz）新版把這個物品改成 60 發加長彈匣（script MaxAmmo=60），同 Workshop 項目的 GunsOfMarzPreviousVersion 與 Brita Legacy Magazines（3801670664）仍是 50 發。容量是承重資訊，拿掉數字後 Guns of Marz 的 50／75／100／150 四個 STANAG 擴容彈匣會同名，沒有誠實中性譯名。抑制後各方都有可載入 ItemName.json，玩家看到各自英文（Guns of Marz 只附 EN／IT）；條件譯文依啟用的 MOD 寫入各自容量。B41 前綴孿生鍵在真相層與 dist 都不存在。"
+      "signature": "21c7a1712a0336f5",
+      "reason": "2026-11-12 #1339–#1370 新裁決不出貨：Guns of Marz（3722134990/GunsOfMarz）新版把這個物品改成 60 發加長彈匣（script MaxAmmo=60），同 Workshop 項目的 GunsOfMarzPreviousVersion 與 Brita Legacy Magazines（3801670664）仍是 50 發。容量是承重資訊，拿掉數字後 Guns of Marz 的 50／75／100／150 四個 STANAG 擴容彈匣會同名，沒有誠實中性譯名。抑制後各方都有可載入 ItemName.json，玩家看到各自英文（Guns of Marz 只附 EN／IT）；條件譯文依啟用的 MOD 寫入各自容量。B41 前綴孿生鍵在真相層與 dist 都不存在。 2026-12-03 #1615：Guns of Marz（3722134990）拿掉 GunsOfMarzPreviousVersion 子 MOD，其餘 owner 英文沒變，現值仍成立，重簽。"
     },
     "ItemName|MarzGuns.556x45Magazine75_STANAG": {
       "action": "unship",
-      "signature": "fac60108cde3143c",
-      "reason": "2026-11-26 #1510–#1539：Guns of Marz 新版英文改成 PMAG 60Rds 5.56x45mm Drum Magazine（script MaxAmmo=60 的 PMAG 彈鼓），GunsOfMarzPreviousVersion 與 Brita Legacy Magazines 仍是 STANAG 75 發彈匣；容量是承重資訊，沒有誠實中性譯名，維持不出貨，各 owner 由條件譯文寫入各自容量。"
+      "signature": "39a1acdf0809f5d0",
+      "reason": "2026-11-26 #1510–#1539：Guns of Marz 新版英文改成 PMAG 60Rds 5.56x45mm Drum Magazine（script MaxAmmo=60 的 PMAG 彈鼓），GunsOfMarzPreviousVersion 與 Brita Legacy Magazines 仍是 STANAG 75 發彈匣；容量是承重資訊，沒有誠實中性譯名，維持不出貨，各 owner 由條件譯文寫入各自容量。 2026-12-03 #1615：Guns of Marz（3722134990）拿掉 GunsOfMarzPreviousVersion 子 MOD，其餘 owner 英文沒變，現值仍成立，重簽。"
     },
     "Recorded_Media|RM_6f98888f-2e1c-4895-b465-8e97d94adee5": {
       "action": "translate",
@@ -14091,62 +14079,6 @@
       "ch": "誓約勝利之劍",
       "cn": "誓约胜利之剑"
     },
-    "ItemName|LTPE.BerryBarMix": {
-      "action": "translate",
-      "signature": "6d8fa3e7e1e61711",
-      "reason": "2026-11-14 #1391：Long Term Preservation Extended（3597673472）把英文從「Tray of … Bars」改成「Baking Tray with … Bars」（原版餅乾烤板的句型），SE 版（3789287166）仍是舊句。同一個物品，現值對兩方都成立，維持。",
-      "ch": "烤板 (莓果棒)",
-      "cn": "浆果棒 (整托)"
-    },
-    "ItemName|LTPE.CerealBarMix": {
-      "action": "translate",
-      "signature": "045c512d4534cc98",
-      "reason": "2026-11-14 #1391：Long Term Preservation Extended（3597673472）把英文從「Tray of … Bars」改成「Baking Tray with … Bars」（原版餅乾烤板的句型），SE 版（3789287166）仍是舊句。同一個物品，現值對兩方都成立，維持。",
-      "ch": "烤板 (穀物棒)",
-      "cn": "谷物棒 (整托)"
-    },
-    "ItemName|LTPE.FruitBarMix": {
-      "action": "translate",
-      "signature": "2f155963c13ec947",
-      "reason": "2026-11-14 #1391：Long Term Preservation Extended（3597673472）把英文從「Tray of … Bars」改成「Baking Tray with … Bars」（原版餅乾烤板的句型），SE 版（3789287166）仍是舊句。同一個物品，現值對兩方都成立，維持。",
-      "ch": "烤板 (水果棒)",
-      "cn": "水果棒 (整托)"
-    },
-    "ItemName|LTPE.MuesliBarMix": {
-      "action": "translate",
-      "signature": "97e4569ac580e79f",
-      "reason": "2026-11-14 #1391：Long Term Preservation Extended（3597673472）把英文從「Tray of … Bars」改成「Baking Tray with … Bars」（原版餅乾烤板的句型），SE 版（3789287166）仍是舊句。同一個物品，現值對兩方都成立，維持。",
-      "ch": "烤板 (什錦果麥棒)",
-      "cn": "什锦燕麦棒 (整托)"
-    },
-    "ItemName|LTPE.OatBarMix": {
-      "action": "translate",
-      "signature": "9630e44d6c052eb0",
-      "reason": "2026-11-14 #1391：Long Term Preservation Extended（3597673472）把英文從「Tray of … Bars」改成「Baking Tray with … Bars」（原版餅乾烤板的句型），SE 版（3789287166）仍是舊句。同一個物品，現值對兩方都成立，維持。",
-      "ch": "烤板 (燕麥棒)",
-      "cn": "燕麦棒 (整托)"
-    },
-    "ItemName|LTPE.PeanutButterBarMix": {
-      "action": "translate",
-      "signature": "245c33cc4a209e5e",
-      "reason": "2026-11-14 #1391：Long Term Preservation Extended（3597673472）把英文從「Tray of … Bars」改成「Baking Tray with … Bars」（原版餅乾烤板的句型），SE 版（3789287166）仍是舊句。同一個物品，現值對兩方都成立，維持。",
-      "ch": "烤板 (花生醬棒)",
-      "cn": "花生酱棒 (整托)"
-    },
-    "ItemName|LTPE.PemmicanBarMix": {
-      "action": "translate",
-      "signature": "f3ff72e059ce22cb",
-      "reason": "2026-11-14 #1391：Long Term Preservation Extended（3597673472）把英文從「Tray of … Bars」改成「Baking Tray with … Bars」（原版餅乾烤板的句型），SE 版（3789287166）仍是舊句。同一個物品，現值對兩方都成立，維持。",
-      "ch": "烤板 (乾肉餅棒)",
-      "cn": "干肉饼棒 (整托)"
-    },
-    "ItemName|LTPE.VeggieBarMix": {
-      "action": "translate",
-      "signature": "36885ae8326b3e37",
-      "reason": "2026-11-14 #1391：Long Term Preservation Extended（3597673472）把英文從「Tray of … Bars」改成「Baking Tray with … Bars」（原版餅乾烤板的句型），SE 版（3789287166）仍是舊句。同一個物品，現值對兩方都成立，維持。",
-      "ch": "烤板 (蔬菜棒)",
-      "cn": "蔬菜棒 (整托)"
-    },
     "ItemName|Base.SW629_cat": {
       "action": "translate",
       "signature": "ca264dcb5efd0ea6",
@@ -14196,8 +14128,8 @@
     },
     "ItemName|MarzGuns.BENELLI_M4": {
       "action": "translate",
-      "signature": "59de244dea0f284d",
-      "reason": "2026-11-26 #1510–#1539：Guns of Marz 寫 Benelli M4 Semi-Shotgun，Guns of Tien 寫 M4 Super 90 Semi-Shotgun（貝內利 M4 的原廠型號名，去掉廠牌），指同一把槍；現值「貝內利M4半自動霰彈槍」事實上仍正確（As1 慣例在槍名前加廠牌），維持現值；條件譯文 Tien 組照英文不帶廠牌。",
+      "signature": "b02af05157d6e5eb",
+      "reason": "2026-11-26 #1510–#1539：Guns of Marz 寫 Benelli M4 Semi-Shotgun，Guns of Tien 寫 M4 Super 90 Semi-Shotgun（貝內利 M4 的原廠型號名，去掉廠牌），指同一把槍；現值「貝內利M4半自動霰彈槍」事實上仍正確（As1 慣例在槍名前加廠牌），維持現值；條件譯文 Tien 組照英文不帶廠牌。 2026-12-03 #1615：Guns of Marz（3722134990）拿掉 GunsOfMarzPreviousVersion 子 MOD，其餘 owner 英文沒變，現值仍成立，重簽。",
       "ch": "貝內利M4半自動霰彈槍",
       "cn": "贝内利M4半自动霰弹枪"
     },
@@ -14210,15 +14142,15 @@
     },
     "ItemName|MarzGuns.COLT_SINGLE": {
       "action": "translate",
-      "signature": "c05460c6327b3357",
-      "reason": "2026-11-26 #1510–#1539：Guns of Marz 寫 Colt Single Action Revolver，Guns of Tien 寫 Single Action Revolver（去掉廠牌 Colt），指同一把槍或同一個零件；現值「柯爾特單動左輪手槍」事實上仍正確（As1 慣例在槍名前加廠牌），維持現值；條件譯文 Tien 組照英文不帶廠牌。",
+      "signature": "b68b82d960fb0a43",
+      "reason": "2026-11-26 #1510–#1539：Guns of Marz 寫 Colt Single Action Revolver，Guns of Tien 寫 Single Action Revolver（去掉廠牌 Colt），指同一把槍或同一個零件；現值「柯爾特單動左輪手槍」事實上仍正確（As1 慣例在槍名前加廠牌），維持現值；條件譯文 Tien 組照英文不帶廠牌。 2026-12-03 #1615：Guns of Marz（3722134990）拿掉 GunsOfMarzPreviousVersion 子 MOD，其餘 owner 英文沒變，現值仍成立，重簽。",
       "ch": "柯爾特單動左輪手槍",
       "cn": "柯尔特单动左轮手枪"
     },
     "ItemName|MarzGuns.DEAGLE": {
       "action": "translate",
-      "signature": "d1c5102ce664a0dc",
-      "reason": "2026-11-26 #1510–#1539：Guns of Marz 兩版寫 .50 Desert Eagle、Guns of Tien 寫 .50 Desert Eagle Pistol，只多了 Pistol、是同一把槍；現值「.50沙漠之鷹手槍」本來就帶「手槍」，對兩方都成立，維持現值。",
+      "signature": "6eedcbad96239fb1",
+      "reason": "2026-11-26 #1510–#1539：Guns of Marz 兩版寫 .50 Desert Eagle、Guns of Tien 寫 .50 Desert Eagle Pistol，只多了 Pistol、是同一把槍；現值「.50沙漠之鷹手槍」本來就帶「手槍」，對兩方都成立，維持現值。 2026-12-03 #1615：Guns of Marz（3722134990）拿掉 GunsOfMarzPreviousVersion 子 MOD，其餘 owner 英文沒變，現值仍成立，重簽。",
       "ch": ".50沙漠之鷹手槍",
       "cn": ".50沙漠之鹰手枪"
     },
@@ -14231,113 +14163,113 @@
     },
     "ItemName|MarzGuns.FAL": {
       "action": "translate",
-      "signature": "ad576c6991ccd70d",
-      "reason": "2026-11-26 #1510–#1539：Guns of Marz 寫 FN FAL Battle Rifle，Guns of Tien 寫 FAL Battle Rifle（去掉廠牌 FN），指同一把槍或同一個零件；現值「赫斯塔爾FAL自動步槍」事實上仍正確（As1 慣例在槍名前加廠牌），維持現值；條件譯文 Tien 組照英文不帶廠牌。",
+      "signature": "ae831379190ea4a4",
+      "reason": "2026-11-26 #1510–#1539：Guns of Marz 寫 FN FAL Battle Rifle，Guns of Tien 寫 FAL Battle Rifle（去掉廠牌 FN），指同一把槍或同一個零件；現值「赫斯塔爾FAL自動步槍」事實上仍正確（As1 慣例在槍名前加廠牌），維持現值；條件譯文 Tien 組照英文不帶廠牌。 2026-12-03 #1615：Guns of Marz（3722134990）拿掉 GunsOfMarzPreviousVersion 子 MOD，其餘 owner 英文沒變，現值仍成立，重簽。",
       "ch": "赫斯塔爾FAL自動步槍",
       "cn": "赫斯塔尔FAL自动步枪"
     },
     "ItemName|MarzGuns.FNC": {
       "action": "translate",
-      "signature": "858854b4b5ec7fbd",
-      "reason": "2026-11-26 #1510–#1539：Guns of Marz 寫 FN FNC Assault Rifle，Guns of Tien 寫 FNC Assault Rifle（去掉廠牌 FN），指同一把槍或同一個零件；現值「赫斯塔爾FNC自動步槍」事實上仍正確（As1 慣例在槍名前加廠牌），維持現值；條件譯文 Tien 組照英文不帶廠牌。",
+      "signature": "f60082361beb6042",
+      "reason": "2026-11-26 #1510–#1539：Guns of Marz 寫 FN FNC Assault Rifle，Guns of Tien 寫 FNC Assault Rifle（去掉廠牌 FN），指同一把槍或同一個零件；現值「赫斯塔爾FNC自動步槍」事實上仍正確（As1 慣例在槍名前加廠牌），維持現值；條件譯文 Tien 組照英文不帶廠牌。 2026-12-03 #1615：Guns of Marz（3722134990）拿掉 GunsOfMarzPreviousVersion 子 MOD，其餘 owner 英文沒變，現值仍成立，重簽。",
       "ch": "赫斯塔爾FNC自動步槍",
       "cn": "赫斯塔尔FNC自动步枪"
     },
     "ItemName|MarzGuns.FNC_Integrated_Stock_Deployed": {
       "action": "translate",
-      "signature": "93256005a6d0d6a6",
-      "reason": "2026-11-26 #1510–#1539：Guns of Marz 寫 FN FNC Integrated Stock (Deployed)，Guns of Tien 寫 FNC Integrated Stock (Deployed)（去掉廠牌 FN），指同一把槍或同一個零件；現值「赫斯塔爾FNC整合槍托 (展開)」事實上仍正確（As1 慣例在槍名前加廠牌），維持現值；條件譯文 Tien 組照英文不帶廠牌。",
+      "signature": "8bdbaae169f38c18",
+      "reason": "2026-11-26 #1510–#1539：Guns of Marz 寫 FN FNC Integrated Stock (Deployed)，Guns of Tien 寫 FNC Integrated Stock (Deployed)（去掉廠牌 FN），指同一把槍或同一個零件；現值「赫斯塔爾FNC整合槍托 (展開)」事實上仍正確（As1 慣例在槍名前加廠牌），維持現值；條件譯文 Tien 組照英文不帶廠牌。 2026-12-03 #1615：Guns of Marz（3722134990）拿掉 GunsOfMarzPreviousVersion 子 MOD，其餘 owner 英文沒變，現值仍成立，重簽。",
       "ch": "赫斯塔爾FNC整合槍托 (展開)",
       "cn": "赫斯塔尔FNC集成枪托 (展开)"
     },
     "ItemName|MarzGuns.FNC_Integrated_Stock_Folded": {
       "action": "translate",
-      "signature": "bd91899d15f73aae",
-      "reason": "2026-11-26 #1510–#1539：Guns of Marz 寫 FN FNC Integrated Stock (Folded)，Guns of Tien 寫 FNC Integrated Stock (Folded)（去掉廠牌 FN），指同一把槍或同一個零件；現值「赫斯塔爾FNC整合槍托 (摺疊)」事實上仍正確（As1 慣例在槍名前加廠牌），維持現值；條件譯文 Tien 組照英文不帶廠牌。",
+      "signature": "fb3a70ddfd19fc6e",
+      "reason": "2026-11-26 #1510–#1539：Guns of Marz 寫 FN FNC Integrated Stock (Folded)，Guns of Tien 寫 FNC Integrated Stock (Folded)（去掉廠牌 FN），指同一把槍或同一個零件；現值「赫斯塔爾FNC整合槍托 (摺疊)」事實上仍正確（As1 慣例在槍名前加廠牌），維持現值；條件譯文 Tien 組照英文不帶廠牌。 2026-12-03 #1615：Guns of Marz（3722134990）拿掉 GunsOfMarzPreviousVersion 子 MOD，其餘 owner 英文沒變，現值仍成立，重簽。",
       "ch": "赫斯塔爾FNC整合槍托 (摺疊)",
       "cn": "赫斯塔尔FNC集成枪托 (折叠)"
     },
     "ItemName|MarzGuns.HIPOWER": {
       "action": "translate",
-      "signature": "4dafb0956fe19be0",
-      "reason": "2026-11-26 #1510–#1539：Guns of Marz 寫 Browning Hi-Power，Guns of Tien 寫 Hi-Power Pistol（去掉廠牌 Browning），指同一把槍或同一個零件；現值「勃朗寧Hi-Power手槍」事實上仍正確（As1 慣例在槍名前加廠牌），維持現值；條件譯文 Tien 組照英文不帶廠牌。",
+      "signature": "4a9b346ec7dc98fb",
+      "reason": "2026-11-26 #1510–#1539：Guns of Marz 寫 Browning Hi-Power，Guns of Tien 寫 Hi-Power Pistol（去掉廠牌 Browning），指同一把槍或同一個零件；現值「勃朗寧Hi-Power手槍」事實上仍正確（As1 慣例在槍名前加廠牌），維持現值；條件譯文 Tien 組照英文不帶廠牌。 2026-12-03 #1615：Guns of Marz（3722134990）拿掉 GunsOfMarzPreviousVersion 子 MOD，其餘 owner 英文沒變，現值仍成立，重簽。",
       "ch": "勃朗寧Hi-Power手槍",
       "cn": "勃朗宁Hi-Power手枪"
     },
     "ItemName|MarzGuns.M&P_Suppressor": {
       "action": "translate",
-      "signature": "825890e82cd7cbfa",
-      "reason": "2026-11-26 #1510–#1539：Guns of Marz 兩版寫 M&P Suppressor (9mm Pistols)，Guns of Tien 寫 (9mm Weapons)（Tien 讓它也能裝在 9mm 衝鋒槍上，Suppressors.lua）；兩邊共通的是 9mm，括號拿掉「手槍」寫「(9mm)」對兩方都成立。",
+      "signature": "0a7a275d408d0042",
+      "reason": "2026-11-26 #1510–#1539：Guns of Marz 兩版寫 M&P Suppressor (9mm Pistols)，Guns of Tien 寫 (9mm Weapons)（Tien 讓它也能裝在 9mm 衝鋒槍上，Suppressors.lua）；兩邊共通的是 9mm，括號拿掉「手槍」寫「(9mm)」對兩方都成立。 2026-12-03 #1615：Guns of Marz（3722134990）拿掉 GunsOfMarzPreviousVersion 子 MOD，其餘 owner 英文沒變，現值仍成立，重簽。",
       "ch": "M&P消音器 (9mm)",
       "cn": "M&P消音器 (9mm)"
     },
     "ItemName|MarzGuns.M1895": {
       "action": "translate",
-      "signature": "a0be441824b0f12a",
-      "reason": "2026-11-26 #1510–#1539：Guns of Marz 寫 Marlin 1895 Rifle，Guns of Tien 寫 Model 1895 Rifle（把廠牌 Marlin 換成 Model），指同一把槍或同一個零件；現值「馬林1895步槍」事實上仍正確（As1 慣例在槍名前加廠牌），維持現值；條件譯文 Tien 組照英文不帶廠牌。",
+      "signature": "24f52a0a3dbea94a",
+      "reason": "2026-11-26 #1510–#1539：Guns of Marz 寫 Marlin 1895 Rifle，Guns of Tien 寫 Model 1895 Rifle（把廠牌 Marlin 換成 Model），指同一把槍或同一個零件；現值「馬林1895步槍」事實上仍正確（As1 慣例在槍名前加廠牌），維持現值；條件譯文 Tien 組照英文不帶廠牌。 2026-12-03 #1615：Guns of Marz（3722134990）拿掉 GunsOfMarzPreviousVersion 子 MOD，其餘 owner 英文沒變，現值仍成立，重簽。",
       "ch": "馬林1895步槍",
       "cn": "马林1895步枪"
     },
     "ItemName|MarzGuns.M1903": {
       "action": "translate",
-      "signature": "c3e4b67ff73a0b7d",
-      "reason": "2026-11-26 #1510–#1539：Guns of Marz 寫 M1903 Springfield Bolt Rifle，Guns of Tien 寫 M1903 Bolt Rifle（去掉廠牌 Springfield），指同一把槍或同一個零件；現值「春田M1903栓動步槍」事實上仍正確（As1 慣例在槍名前加廠牌），維持現值；條件譯文 Tien 組照英文不帶廠牌。",
+      "signature": "969aea83efe22bac",
+      "reason": "2026-11-26 #1510–#1539：Guns of Marz 寫 M1903 Springfield Bolt Rifle，Guns of Tien 寫 M1903 Bolt Rifle（去掉廠牌 Springfield），指同一把槍或同一個零件；現值「春田M1903栓動步槍」事實上仍正確（As1 慣例在槍名前加廠牌），維持現值；條件譯文 Tien 組照英文不帶廠牌。 2026-12-03 #1615：Guns of Marz（3722134990）拿掉 GunsOfMarzPreviousVersion 子 MOD，其餘 owner 英文沒變，現值仍成立，重簽。",
       "ch": "春田M1903栓動步槍",
       "cn": "春田M1903栓动步枪"
     },
     "ItemName|MarzGuns.M1911": {
       "action": "translate",
-      "signature": "83fd7b6045ec169f",
-      "reason": "2026-11-26 #1510–#1539：Guns of Marz 寫 Colt M1911，Guns of Tien 寫 M1911 Pistol（去掉廠牌 Colt），指同一把槍或同一個零件；現值「柯爾特M1911手槍」事實上仍正確（As1 慣例在槍名前加廠牌），維持現值；條件譯文 Tien 組照英文不帶廠牌。",
+      "signature": "ba5270f9ab7c16cf",
+      "reason": "2026-11-26 #1510–#1539：Guns of Marz 寫 Colt M1911，Guns of Tien 寫 M1911 Pistol（去掉廠牌 Colt），指同一把槍或同一個零件；現值「柯爾特M1911手槍」事實上仍正確（As1 慣例在槍名前加廠牌），維持現值；條件譯文 Tien 組照英文不帶廠牌。 2026-12-03 #1615：Guns of Marz（3722134990）拿掉 GunsOfMarzPreviousVersion 子 MOD，其餘 owner 英文沒變，現值仍成立，重簽。",
       "ch": "柯爾特M1911手槍",
       "cn": "柯尔特M1911手枪"
     },
     "ItemName|MarzGuns.M92FS": {
       "action": "translate",
-      "signature": "2ad0d5a6fefc00fb",
-      "reason": "2026-11-26 #1510–#1539：Guns of Marz 寫 Beretta M92FS，Guns of Tien 寫 M92FS Pistol（去掉廠牌 Beretta），指同一把槍或同一個零件；現值「貝瑞塔M92FS手槍」事實上仍正確（As1 慣例在槍名前加廠牌），維持現值；條件譯文 Tien 組照英文不帶廠牌。",
+      "signature": "80390163128e84ee",
+      "reason": "2026-11-26 #1510–#1539：Guns of Marz 寫 Beretta M92FS，Guns of Tien 寫 M92FS Pistol（去掉廠牌 Beretta），指同一把槍或同一個零件；現值「貝瑞塔M92FS手槍」事實上仍正確（As1 慣例在槍名前加廠牌），維持現值；條件譯文 Tien 組照英文不帶廠牌。 2026-12-03 #1615：Guns of Marz（3722134990）拿掉 GunsOfMarzPreviousVersion 子 MOD，其餘 owner 英文沒變，現值仍成立，重簽。",
       "ch": "貝瑞塔M92FS手槍",
       "cn": "伯莱塔M92FS手枪"
     },
     "ItemName|MarzGuns.M93R": {
       "action": "translate",
-      "signature": "ce72ce880e7a42c8",
-      "reason": "2026-11-26 #1510–#1539：Guns of Marz 寫 Beretta Burst M93R，Guns of Tien 寫 M93R Pistol（去掉廠牌 Beretta 與 Burst），指同一把槍或同一個零件；現值「貝瑞塔M93R連發手槍」事實上仍正確（As1 慣例在槍名前加廠牌），維持現值；條件譯文 Tien 組照英文不帶廠牌。",
+      "signature": "eccdf1763f8bc2d0",
+      "reason": "2026-11-26 #1510–#1539：Guns of Marz 寫 Beretta Burst M93R，Guns of Tien 寫 M93R Pistol（去掉廠牌 Beretta 與 Burst），指同一把槍或同一個零件；現值「貝瑞塔M93R連發手槍」事實上仍正確（As1 慣例在槍名前加廠牌），維持現值；條件譯文 Tien 組照英文不帶廠牌。 2026-12-03 #1615：Guns of Marz（3722134990）拿掉 GunsOfMarzPreviousVersion 子 MOD，其餘 owner 英文沒變，現值仍成立，重簽。",
       "ch": "貝瑞塔M93R連發手槍",
       "cn": "伯莱塔M93R连发手枪"
     },
     "ItemName|MarzGuns.MAC10": {
       "action": "translate",
-      "signature": "25d27fa2fa82dab2",
-      "reason": "2026-11-26 #1510–#1539：Guns of Marz 寫 Ingram MAC-10 Machine Pistol，Guns of Tien 寫 MAC-10 Machine Pistol（去掉廠牌 Ingram），指同一把槍或同一個零件；現值「英格拉姆MAC-10衝鋒槍」事實上仍正確（As1 慣例在槍名前加廠牌），維持現值；條件譯文 Tien 組照英文不帶廠牌。",
+      "signature": "f247b98cecc670b6",
+      "reason": "2026-11-26 #1510–#1539：Guns of Marz 寫 Ingram MAC-10 Machine Pistol，Guns of Tien 寫 MAC-10 Machine Pistol（去掉廠牌 Ingram），指同一把槍或同一個零件；現值「英格拉姆MAC-10衝鋒槍」事實上仍正確（As1 慣例在槍名前加廠牌），維持現值；條件譯文 Tien 組照英文不帶廠牌。 2026-12-03 #1615：Guns of Marz（3722134990）拿掉 GunsOfMarzPreviousVersion 子 MOD，其餘 owner 英文沒變，現值仍成立，重簽。",
       "ch": "英格拉姆MAC-10衝鋒槍",
       "cn": "英格拉姆MAC-10冲锋枪"
     },
     "ItemName|MarzGuns.MOSSBERG_590": {
       "action": "translate",
-      "signature": "97eadc6b9add768d",
-      "reason": "2026-11-26 #1510–#1539：Guns of Marz 寫 Mossberg 590 Shotgun，Guns of Tien 寫 Model 590 Shotgun（把廠牌 Mossberg 換成 Model），指同一把槍或同一個零件；現值「莫斯伯格590霰彈槍」事實上仍正確（As1 慣例在槍名前加廠牌），維持現值；條件譯文 Tien 組照英文不帶廠牌。",
+      "signature": "3fb4c2f4b316b337",
+      "reason": "2026-11-26 #1510–#1539：Guns of Marz 寫 Mossberg 590 Shotgun，Guns of Tien 寫 Model 590 Shotgun（把廠牌 Mossberg 換成 Model），指同一把槍或同一個零件；現值「莫斯伯格590霰彈槍」事實上仍正確（As1 慣例在槍名前加廠牌），維持現值；條件譯文 Tien 組照英文不帶廠牌。 2026-12-03 #1615：Guns of Marz（3722134990）拿掉 GunsOfMarzPreviousVersion 子 MOD，其餘 owner 英文沒變，現值仍成立，重簽。",
       "ch": "莫斯伯格590霰彈槍",
       "cn": "莫斯伯格590霰弹枪"
     },
     "ItemName|MarzGuns.P226": {
       "action": "translate",
-      "signature": "458a6e4fa6cc2500",
-      "reason": "2026-11-26 #1510–#1539：Guns of Marz 寫 Sig Sauer P226，Guns of Tien 寫 P226 Pistol（去掉廠牌 Sig Sauer），指同一把槍或同一個零件；現值「西格紹爾P226手槍」事實上仍正確（As1 慣例在槍名前加廠牌），維持現值；條件譯文 Tien 組照英文不帶廠牌。",
+      "signature": "8f870e698aa6d737",
+      "reason": "2026-11-26 #1510–#1539：Guns of Marz 寫 Sig Sauer P226，Guns of Tien 寫 P226 Pistol（去掉廠牌 Sig Sauer），指同一把槍或同一個零件；現值「西格紹爾P226手槍」事實上仍正確（As1 慣例在槍名前加廠牌），維持現值；條件譯文 Tien 組照英文不帶廠牌。 2026-12-03 #1615：Guns of Marz（3722134990）拿掉 GunsOfMarzPreviousVersion 子 MOD，其餘 owner 英文沒變，現值仍成立，重簽。",
       "ch": "西格紹爾P226手槍",
       "cn": "西格绍尔P226手枪"
     },
     "ItemName|MarzGuns.PYTHON": {
       "action": "translate",
-      "signature": "da91cab87c83b0c0",
-      "reason": "2026-11-26 #1510–#1539：Guns of Marz 寫 Colt Python Revolver，Guns of Tien 寫 Python Revolver（去掉廠牌 Colt），指同一把槍或同一個零件；現值「柯爾特蟒蛇左輪手槍」事實上仍正確（As1 慣例在槍名前加廠牌），維持現值；條件譯文 Tien 組照英文不帶廠牌。",
+      "signature": "bf942d443254e221",
+      "reason": "2026-11-26 #1510–#1539：Guns of Marz 寫 Colt Python Revolver，Guns of Tien 寫 Python Revolver（去掉廠牌 Colt），指同一把槍或同一個零件；現值「柯爾特蟒蛇左輪手槍」事實上仍正確（As1 慣例在槍名前加廠牌），維持現值；條件譯文 Tien 組照英文不帶廠牌。 2026-12-03 #1615：Guns of Marz（3722134990）拿掉 GunsOfMarzPreviousVersion 子 MOD，其餘 owner 英文沒變，現值仍成立，重簽。",
       "ch": "柯爾特蟒蛇左輪手槍",
       "cn": "柯尔特巨蟒左轮手枪"
     },
     "ItemName|MarzGuns.Pistol_Muzzle_Mount_Device": {
       "action": "translate",
-      "signature": "eeaa6a991c8e7fb0",
-      "reason": "2026-11-26 #1510–#1539：Guns of Marz 兩版寫 Pistol Family Muzzle Mounting Device（script MountOn 只有 M92FS、M93R、Hi-Power、P226、Glock 17、VP70M 六把 9x19mm 手槍，.45 手槍另有 .45 ACP 系列裝置），Guns of Tien 寫 9x19mm Family（Tien 讓它也用在 9mm 衝鋒槍上）；兩方共通的是 9mm 口徑，「9mm系列槍口安裝裝置」對兩方都成立，也和同 MOD 的「.45 ACP系列」「AR系列」並列。",
+      "signature": "b61c7c4933cb2c4e",
+      "reason": "2026-11-26 #1510–#1539：Guns of Marz 兩版寫 Pistol Family Muzzle Mounting Device（script MountOn 只有 M92FS、M93R、Hi-Power、P226、Glock 17、VP70M 六把 9x19mm 手槍，.45 手槍另有 .45 ACP 系列裝置），Guns of Tien 寫 9x19mm Family（Tien 讓它也用在 9mm 衝鋒槍上）；兩方共通的是 9mm 口徑，「9mm系列槍口安裝裝置」對兩方都成立，也和同 MOD 的「.45 ACP系列」「AR系列」並列。 2026-12-03 #1615：Guns of Marz（3722134990）拿掉 GunsOfMarzPreviousVersion 子 MOD，其餘 owner 英文沒變，現值仍成立，重簽。",
       "ch": "9mm系列槍口安裝裝置",
       "cn": "9mm系列枪口安装装置"
     },
@@ -14350,8 +14282,8 @@
     },
     "ItemName|MarzGuns.REMINGTON_870": {
       "action": "translate",
-      "signature": "7505ce7c39a9b66b",
-      "reason": "2026-11-26 #1510–#1539：Guns of Marz 寫 Remington 870 Shotgun，Guns of Tien 寫 Model 870 Shotgun（把廠牌 Remington 換成 Model），指同一把槍或同一個零件；現值「雷明頓870霰彈槍」事實上仍正確（As1 慣例在槍名前加廠牌），維持現值；條件譯文 Tien 組照英文不帶廠牌。",
+      "signature": "06a8ce2346a501fa",
+      "reason": "2026-11-26 #1510–#1539：Guns of Marz 寫 Remington 870 Shotgun，Guns of Tien 寫 Model 870 Shotgun（把廠牌 Remington 換成 Model），指同一把槍或同一個零件；現值「雷明頓870霰彈槍」事實上仍正確（As1 慣例在槍名前加廠牌），維持現值；條件譯文 Tien 組照英文不帶廠牌。 2026-12-03 #1615：Guns of Marz（3722134990）拿掉 GunsOfMarzPreviousVersion 子 MOD，其餘 owner 英文沒變，現值仍成立，重簽。",
       "ch": "雷明頓870霰彈槍",
       "cn": "雷明顿870霰弹枪"
     },
@@ -14364,8 +14296,8 @@
     },
     "ItemName|MarzGuns.STEVENS_555": {
       "action": "translate",
-      "signature": "1151d2e9b60bd985",
-      "reason": "2026-11-26 #1510–#1539：Guns of Marz 寫 Stevens 555 Double Barrel Shotgun，Guns of Tien 寫 Model 555 Double Barrel Shotgun（把廠牌 Stevens 換成 Model），指同一把槍或同一個零件；現值「史蒂文斯555雙管霰彈槍」事實上仍正確（As1 慣例在槍名前加廠牌），維持現值；條件譯文 Tien 組照英文不帶廠牌。",
+      "signature": "5fe0952050bdb4ca",
+      "reason": "2026-11-26 #1510–#1539：Guns of Marz 寫 Stevens 555 Double Barrel Shotgun，Guns of Tien 寫 Model 555 Double Barrel Shotgun（把廠牌 Stevens 換成 Model），指同一把槍或同一個零件；現值「史蒂文斯555雙管霰彈槍」事實上仍正確（As1 慣例在槍名前加廠牌），維持現值；條件譯文 Tien 組照英文不帶廠牌。 2026-12-03 #1615：Guns of Marz（3722134990）拿掉 GunsOfMarzPreviousVersion 子 MOD，其餘 owner 英文沒變，現值仍成立，重簽。",
       "ch": "史蒂文斯555雙管霰彈槍",
       "cn": "史蒂文斯555双管霰弹枪"
     },
@@ -14399,57 +14331,57 @@
     },
     "ItemName|MarzGuns.SW629": {
       "action": "translate",
-      "signature": "66d037f5974d9659",
-      "reason": "2026-11-26 #1510–#1539：Guns of Marz 寫 Smith & Wesson Model 629，Guns of Tien 寫 Model 629 Revolver（把廠牌 Smith & Wesson 換成 Model，多了 Revolver），指同一把槍或同一個零件；現值「史密斯-韋森M629左輪手槍」事實上仍正確（As1 慣例在槍名前加廠牌），維持現值；條件譯文 Tien 組照英文不帶廠牌。",
+      "signature": "686926d0267001fb",
+      "reason": "2026-11-26 #1510–#1539：Guns of Marz 寫 Smith & Wesson Model 629，Guns of Tien 寫 Model 629 Revolver（把廠牌 Smith & Wesson 換成 Model，多了 Revolver），指同一把槍或同一個零件；現值「史密斯-韋森M629左輪手槍」事實上仍正確（As1 慣例在槍名前加廠牌），維持現值；條件譯文 Tien 組照英文不帶廠牌。 2026-12-03 #1615：Guns of Marz（3722134990）拿掉 GunsOfMarzPreviousVersion 子 MOD，其餘 owner 英文沒變，現值仍成立，重簽。",
       "ch": "史密斯-韋森M629左輪手槍",
       "cn": "史密斯-韦森M629左轮手枪"
     },
     "ItemName|MarzGuns.Shh9_Suppressor": {
       "action": "translate",
-      "signature": "3ceb169eb3899a21",
-      "reason": "2026-11-26 #1510–#1539：Guns of Marz 兩版寫 Shh9 Suppressor (9mm Pistols)，Guns of Tien 寫 (9mm Weapons)（Tien 讓它也能裝在 9mm 衝鋒槍上，Suppressors.lua）；兩邊共通的是 9mm，括號拿掉「手槍」寫「(9mm)」對兩方都成立。",
+      "signature": "b55fca590eca7127",
+      "reason": "2026-11-26 #1510–#1539：Guns of Marz 兩版寫 Shh9 Suppressor (9mm Pistols)，Guns of Tien 寫 (9mm Weapons)（Tien 讓它也能裝在 9mm 衝鋒槍上，Suppressors.lua）；兩邊共通的是 9mm，括號拿掉「手槍」寫「(9mm)」對兩方都成立。 2026-12-03 #1615：Guns of Marz（3722134990）拿掉 GunsOfMarzPreviousVersion 子 MOD，其餘 owner 英文沒變，現值仍成立，重簽。",
       "ch": "Shh9消音器 (9mm)",
       "cn": "Shh9消音器 (9mm)"
     },
     "ItemName|MarzGuns.USP": {
       "action": "translate",
-      "signature": "595b2dcd3dca504e",
-      "reason": "2026-11-26 #1510–#1539：Guns of Marz 寫 Heckler & Koch USP，Guns of Tien 寫 USP Pistol（去掉廠牌 Heckler & Koch），指同一把槍或同一個零件；現值「黑克勒-科赫USP手槍」事實上仍正確（As1 慣例在槍名前加廠牌），維持現值；條件譯文 Tien 組照英文不帶廠牌。",
+      "signature": "6fc279cf5469973c",
+      "reason": "2026-11-26 #1510–#1539：Guns of Marz 寫 Heckler & Koch USP，Guns of Tien 寫 USP Pistol（去掉廠牌 Heckler & Koch），指同一把槍或同一個零件；現值「黑克勒-科赫USP手槍」事實上仍正確（As1 慣例在槍名前加廠牌），維持現值；條件譯文 Tien 組照英文不帶廠牌。 2026-12-03 #1615：Guns of Marz（3722134990）拿掉 GunsOfMarzPreviousVersion 子 MOD，其餘 owner 英文沒變，現值仍成立，重簽。",
       "ch": "黑克勒-科赫USP手槍",
       "cn": "黑克勒-科赫USP手枪"
     },
     "ItemName|MarzGuns.VP70M": {
       "action": "translate",
-      "signature": "c01132f55348b977",
-      "reason": "2026-11-26 #1510–#1539：Guns of Marz 寫 Heckler & Koch VP70M，Guns of Tien 寫 VP70M Pistol（去掉廠牌 Heckler & Koch），指同一把槍或同一個零件；現值「黑克勒-科赫VP70M手槍」事實上仍正確（As1 慣例在槍名前加廠牌），維持現值；條件譯文 Tien 組照英文不帶廠牌。",
+      "signature": "639d1c9afa326df3",
+      "reason": "2026-11-26 #1510–#1539：Guns of Marz 寫 Heckler & Koch VP70M，Guns of Tien 寫 VP70M Pistol（去掉廠牌 Heckler & Koch），指同一把槍或同一個零件；現值「黑克勒-科赫VP70M手槍」事實上仍正確（As1 慣例在槍名前加廠牌），維持現值；條件譯文 Tien 組照英文不帶廠牌。 2026-12-03 #1615：Guns of Marz（3722134990）拿掉 GunsOfMarzPreviousVersion 子 MOD，其餘 owner 英文沒變，現值仍成立，重簽。",
       "ch": "黑克勒-科赫VP70M手槍",
       "cn": "黑克勒-科赫VP70M手枪"
     },
     "ItemName|MarzGuns.W1873": {
       "action": "translate",
-      "signature": "ef82e329e088eb34",
-      "reason": "2026-11-26 #1510–#1539：Guns of Marz 寫 Winchester 1873 Rifle，Guns of Tien 寫 Model 1873 Rifle（把廠牌 Winchester 換成 Model），指同一把槍或同一個零件；現值「溫徹斯特1873步槍」事實上仍正確（As1 慣例在槍名前加廠牌），維持現值；條件譯文 Tien 組照英文不帶廠牌。",
+      "signature": "9d38fbfeb411723c",
+      "reason": "2026-11-26 #1510–#1539：Guns of Marz 寫 Winchester 1873 Rifle，Guns of Tien 寫 Model 1873 Rifle（把廠牌 Winchester 換成 Model），指同一把槍或同一個零件；現值「溫徹斯特1873步槍」事實上仍正確（As1 慣例在槍名前加廠牌），維持現值；條件譯文 Tien 組照英文不帶廠牌。 2026-12-03 #1615：Guns of Marz（3722134990）拿掉 GunsOfMarzPreviousVersion 子 MOD，其餘 owner 英文沒變，現值仍成立，重簽。",
       "ch": "溫徹斯特1873步槍",
       "cn": "温彻斯特1873步枪"
     },
     "ItemName|MarzGuns.W1873_CARBINE": {
       "action": "translate",
-      "signature": "b5c9c4e06d081942",
-      "reason": "2026-11-26 #1510–#1539：Guns of Marz 寫 Winchester 1873 Short Carbine，Guns of Tien 寫 Model 1873 Short Carbine（把廠牌 Winchester 換成 Model），指同一把槍或同一個零件；現值「溫徹斯特1873短步槍」事實上仍正確（As1 慣例在槍名前加廠牌），維持現值；條件譯文 Tien 組照英文不帶廠牌。",
+      "signature": "2bcdde52277e0667",
+      "reason": "2026-11-26 #1510–#1539：Guns of Marz 寫 Winchester 1873 Short Carbine，Guns of Tien 寫 Model 1873 Short Carbine（把廠牌 Winchester 換成 Model），指同一把槍或同一個零件；現值「溫徹斯特1873短步槍」事實上仍正確（As1 慣例在槍名前加廠牌），維持現值；條件譯文 Tien 組照英文不帶廠牌。 2026-12-03 #1615：Guns of Marz（3722134990）拿掉 GunsOfMarzPreviousVersion 子 MOD，其餘 owner 英文沒變，現值仍成立，重簽。",
       "ch": "溫徹斯特1873短步槍",
       "cn": "温彻斯特1873短步枪"
     },
     "ItemName|MarzGuns.W1887": {
       "action": "translate",
-      "signature": "849376ecef2ce9f7",
-      "reason": "2026-11-26 #1510–#1539：Guns of Marz 寫 Winchester 1887 Shotgun，Guns of Tien 寫 Model 1887 Shotgun（把廠牌 Winchester 換成 Model），指同一把槍或同一個零件；現值「溫徹斯特1887霰彈槍」事實上仍正確（As1 慣例在槍名前加廠牌），維持現值；條件譯文 Tien 組照英文不帶廠牌。",
+      "signature": "00fd4ead1eb45668",
+      "reason": "2026-11-26 #1510–#1539：Guns of Marz 寫 Winchester 1887 Shotgun，Guns of Tien 寫 Model 1887 Shotgun（把廠牌 Winchester 換成 Model），指同一把槍或同一個零件；現值「溫徹斯特1887霰彈槍」事實上仍正確（As1 慣例在槍名前加廠牌），維持現值；條件譯文 Tien 組照英文不帶廠牌。 2026-12-03 #1615：Guns of Marz（3722134990）拿掉 GunsOfMarzPreviousVersion 子 MOD，其餘 owner 英文沒變，現值仍成立，重簽。",
       "ch": "溫徹斯特1887霰彈槍",
       "cn": "温彻斯特1887霰弹枪"
     },
     "ItemName|MarzGuns.W1894": {
       "action": "translate",
-      "signature": "7b3b9594309d54a4",
-      "reason": "2026-11-26 #1510–#1539：Guns of Marz 寫 Winchester 1894 Rifle，Guns of Tien 寫 Model 1894 Rifle（把廠牌 Winchester 換成 Model），指同一把槍或同一個零件；現值「溫徹斯特1894步槍」事實上仍正確（As1 慣例在槍名前加廠牌），維持現值；條件譯文 Tien 組照英文不帶廠牌。",
+      "signature": "9a402826f4ef07ef",
+      "reason": "2026-11-26 #1510–#1539：Guns of Marz 寫 Winchester 1894 Rifle，Guns of Tien 寫 Model 1894 Rifle（把廠牌 Winchester 換成 Model），指同一把槍或同一個零件；現值「溫徹斯特1894步槍」事實上仍正確（As1 慣例在槍名前加廠牌），維持現值；條件譯文 Tien 組照英文不帶廠牌。 2026-12-03 #1615：Guns of Marz（3722134990）拿掉 GunsOfMarzPreviousVersion 子 MOD，其餘 owner 英文沒變，現值仍成立，重簽。",
       "ch": "溫徹斯特1894步槍",
       "cn": "温彻斯特1894步枪"
     }

@@ -1436,11 +1436,6 @@
    "owner_signature": "4696b269fb4e22fb",
    "reason": "2026-09-10 #473：沿用 #244/#367 車名裁決。上游作品頁明示 lore-friendly names 與 optional real names 是玩家可選的命名方式；有效分支 42.15 中，主 MOD 的同一 fhqLegacyBD 車系名為 Pleiades Leredita，Real Names Addon 改為 Subaru Legacy (BD)。兩個 owner 的 IG_UI.json 均可載入，script_vehicle 同時新增 fhqLegacyBD，不是無引用的孤立字串。全域 JSON 若固定採任何一方品牌就會改掉另一方選擇；泛稱轎車又抹去車系身分，無忠實共用譯名，因此不新增中文，讓各自保留上游英文車名。As1 尚未收錄、我方真相層也無此鍵，as1_value 空字串沿用未收錄新鍵的既有契約，不假造翻譯。來源：https://steamcommunity.com/sharedfiles/filedetails/?id=2791656602；sources/en/2791656602.json；tracker-state/en_corpus_hashes/2791656602.json。"
   },
-  "ItemName.json|MarzGuns.FakeItem": {
-   "as1_value": "虚拟物品",
-   "owner_signature": "b8ae8e76719471ea",
-   "reason": "2026-09-17 #530 裁決不出貨：同一 Workshop 項目（3722134990）底下兩個**互斥**的 mod 把同一鍵當成語意無關的兩種標籤，沒有對雙方都成立的中文值。mod.info 實據：GunsOfMarz（id=GunsOfMarz、incompatible=…,MarzGuns）與 GunsOfMarzPreviousVersion（id=MarzGuns、name=\"Guns of Marz (Old Version)\"、incompatible=…,GunsOfMarz），兩者互斥但都是有效可訂閱啟用的 mod root（有效分支皆 42.16+common）。玩家可見性已查證：MarzGuns.FakeItem 的 script 沒有 DisplayName（scripts/MarzWeapons/items/generic.txt 的 item FakeItem { DisplayCategory = Junk, ItemType = base:normal }），顯示名完全由 ItemName.json 提供，而它是所有武器零件的 MountOn 錨點，其顯示名會經 zombie/inventory/types/WeaponPart.java:65（42.20.4 反編譯）以 Translator.getText(\"Tooltip_weapon_CanBeMountOn\")（本體 CH=「可以裝在」）＋mountOnDisplayName 印在零件 tooltip，故**確證玩家可見**、不屬 untranslatable_keys 的內部佔位物類別。衝突本體：現行版把 FakeItem 的顯示名改成分類標籤 \"Rifles and Shotguns\"；舊版的同鍵仍是內部佔位名 \"Fake Item\"，而 \"Rifles and Shotguns\" 在舊版是**另一個鍵** MarzGuns.FakeItemRifles（另有 FakeItemPistols=\"Pistols and Revolvers\"、FakeItemRails=\"Picatinny Rails, AK Mounts, and Integrated Rails\"）。因此任一單值都會出錯：填「步槍和霰彈槍」會在舊版把 FakeItem 與仍在出貨的 FakeItemRifles 壓成同一字串，且舊版該錨點同時掛 Slide（手槍滑套）、Cylinder／Hammer（左輪零件）與刺刀等非長槍零件；沿用現行的「虛擬物品」則與現行版上游刻意改成的分類標籤相違，等於把上游已淘汰的內部名字固定給玩家看。JSON 全域字串表無法依 mod 啟用狀態條件化。抑制成本已查證為最低：兩個 owner 的 en_source 皆為可載入的 ItemName.json（has_json_en 皆 true），抑制後各版玩家看到自己 mod 的英文而非字面鍵名。B41 前綴孿生鍵 ItemName_MarzGuns.FakeItem 不存在於 census、dist、sources/ch 或 As1 CN 樹，故 unshipped_keys 只需登記裸鍵一條，verify [15] 不受影響。as1_value 取抑制前有效 CN 值「虚拟物品」（sources/mods/3722134990/CN/ItemName.json）；真相層（As1 CN 與 sources/ch 的「虛擬物品」）依分層原則原樣保留。"
-  },
   "IG_UI.json|IGUI_MapOption_Buildings": {
    "as1_value": "建筑",
    "reason": "2026-09-24 使用者裁決不出貨（第三類：原版選項鍵歸本體翻譯包）：`IGUI_MapOption_<選項>` 由原版 ISMiniMap.lua:50／ISWorldMap.lua:70 以 getTextOrNull 查、原版本身未定義；來源 Minimap Style Options（3526517370）只是替原版選項補譯，並非該 MOD 自有文字。譯名統一由 CatLangFor42（本體翻譯包）負責，MiniMap 自身備援與之同字；本包不再出貨，避免三包互蓋與「等距縮放」誤譯。"
@@ -3950,18 +3945,18 @@
   },
   "ItemName.json|MarzGuns.556x45Magazine150_STANAG": {
    "as1_value": "5.56x45mm 150发STANAG弹匣",
-   "owner_signature": "c3b7c11483fa3ded",
-   "reason": "2026-11-26 #1510–#1539：Guns of Marz 新版把這個物品改成 BETA CMAG 100 發（script MaxAmmo=100，英文 BETA CMAG 100Rds 5.56x45mm Magazine），GunsOfMarzPreviousVersion 與 Brita Legacy Magazines 仍是 STANAG 150 發；容量是承重資訊，型式也不同，沒有誠實中性譯名，維持不出貨，各 owner 由條件譯文寫入各自容量。"
+   "owner_signature": "1538aa1a97b821db",
+   "reason": "2026-11-26 #1510–#1539：Guns of Marz 新版把這個物品改成 BETA CMAG 100 發（script MaxAmmo=100，英文 BETA CMAG 100Rds 5.56x45mm Magazine），GunsOfMarzPreviousVersion 與 Brita Legacy Magazines 仍是 STANAG 150 發；容量是承重資訊，型式也不同，沒有誠實中性譯名，維持不出貨，各 owner 由條件譯文寫入各自容量。 2026-12-03 #1615：Guns of Marz（3722134990）拿掉 GunsOfMarzPreviousVersion 子 MOD，其餘 owner 英文沒變，現值仍成立，重簽。"
   },
   "ItemName.json|MarzGuns.556x45Magazine50_STANAG": {
    "as1_value": "5.56x45mm 50发STANAG弹匣",
-   "owner_signature": "50a5accae116e7be",
-   "reason": "2026-11-12 #1339–#1370 新裁決不出貨：Guns of Marz（3722134990/GunsOfMarz）新版把這個物品改成 60 發加長彈匣（script MaxAmmo=60），同 Workshop 項目的 GunsOfMarzPreviousVersion 與 Brita Legacy Magazines（3801670664）仍是 50 發。容量是承重資訊，拿掉數字後 Guns of Marz 的 50／75／100／150 四個 STANAG 擴容彈匣會同名，沒有誠實中性譯名。抑制後各方都有可載入 ItemName.json，玩家看到各自英文（Guns of Marz 只附 EN／IT）；條件譯文依啟用的 MOD 寫入各自容量。B41 前綴孿生鍵在真相層與 dist 都不存在。"
+   "owner_signature": "21c7a1712a0336f5",
+   "reason": "2026-11-12 #1339–#1370 新裁決不出貨：Guns of Marz（3722134990/GunsOfMarz）新版把這個物品改成 60 發加長彈匣（script MaxAmmo=60），同 Workshop 項目的 GunsOfMarzPreviousVersion 與 Brita Legacy Magazines（3801670664）仍是 50 發。容量是承重資訊，拿掉數字後 Guns of Marz 的 50／75／100／150 四個 STANAG 擴容彈匣會同名，沒有誠實中性譯名。抑制後各方都有可載入 ItemName.json，玩家看到各自英文（Guns of Marz 只附 EN／IT）；條件譯文依啟用的 MOD 寫入各自容量。B41 前綴孿生鍵在真相層與 dist 都不存在。 2026-12-03 #1615：Guns of Marz（3722134990）拿掉 GunsOfMarzPreviousVersion 子 MOD，其餘 owner 英文沒變，現值仍成立，重簽。"
   },
   "ItemName.json|MarzGuns.556x45Magazine75_STANAG": {
    "as1_value": "5.56x45mm 75发STANAG弹匣",
-   "owner_signature": "fac60108cde3143c",
-   "reason": "2026-11-26 #1510–#1539：Guns of Marz 新版英文改成 PMAG 60Rds 5.56x45mm Drum Magazine（script MaxAmmo=60 的 PMAG 彈鼓），GunsOfMarzPreviousVersion 與 Brita Legacy Magazines 仍是 STANAG 75 發彈匣；容量是承重資訊，沒有誠實中性譯名，維持不出貨，各 owner 由條件譯文寫入各自容量。"
+   "owner_signature": "39a1acdf0809f5d0",
+   "reason": "2026-11-26 #1510–#1539：Guns of Marz 新版英文改成 PMAG 60Rds 5.56x45mm Drum Magazine（script MaxAmmo=60 的 PMAG 彈鼓），GunsOfMarzPreviousVersion 與 Brita Legacy Magazines 仍是 STANAG 75 發彈匣；容量是承重資訊，沒有誠實中性譯名，維持不出貨，各 owner 由條件譯文寫入各自容量。 2026-12-03 #1615：Guns of Marz（3722134990）拿掉 GunsOfMarzPreviousVersion 子 MOD，其餘 owner 英文沒變，現值仍成立，重簽。"
   },
   "IG_UI.json|IGUI_VehiclePartCatarmor": {
    "as1_value": "装甲",

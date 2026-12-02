@@ -1431,7 +1431,7 @@
 | [Project JoJo (MP/SP)](https://steamcommunity.com/sharedfiles/filedetails/?id=3807750510) | Project JoJo | 新增《JoJo》風格的替身系統，以箭覺醒替身並使用時停等能力對抗殭屍。 | `JoJoStandSystem0183Standalone` | 23 | — | — |
 | [HydeCo. Squirrels! 42.21.0](https://steamcommunity.com/sharedfiles/filedetails/?id=3808150913) | HydeCo. 松鼠！ | 新增棲息在樹上巢穴的活體松鼠，會覓食與逃竄，砍倒巢樹可捕捉並取得儲藏的橡實。 | `HydeCoSquirrels` | 29 | — | — |
 | [[B42] Dynamic Gear Rattling](https://steamcommunity.com/sharedfiles/filedetails/?id=3808152720) | 動態裝備碰撞聲 | 衣物、背包與身上掛載的物品會依移動方式發出聲響，可選擇讓殭屍也聽得到。 | `DynamicGearRattling` | 5 | — | — |
-| [Smart Animal Waste [B42+]〔原創翻譯〕](https://steamcommunity.com/sharedfiles/filedetails/?id=3808507911) | 智慧動物糞便處理 | 把木箱改造成回收箱，自動收集畜牧區的糞便、餵給附近堆肥箱、用空麻袋裝好堆肥並送到指定的儲物容器；羽毛也能轉成堆肥。 | `SmartAnimalWaste` | 846 | — | — |
+| [Smart Animal Waste [B42+]〔原創翻譯〕](https://steamcommunity.com/sharedfiles/filedetails/?id=3808507911) | 智慧動物糞便處理 | 把木箱改造成回收箱，自動收集畜牧區的糞便、餵給附近堆肥箱、用空麻袋裝好堆肥並送到指定的儲物容器；羽毛也能轉成堆肥。 | `SmartAnimalWaste` | 849 | — | — |
 | [Over the Shoulder](https://steamcommunity.com/sharedfiles/filedetails/?id=3808805481) | 回頭望 | 可用滑鼠中鍵或手把右搖桿控制角色轉頭，回頭察看身後追兵。 | `OverTheShoulder`, `OverTheShoulderAZFix`, `OverTheShoulderFHFix`, `OverTheShoulderLimpFix`, `OverTheShoulderSauce`, `OverTheShoulderSauceWalkRun` | 17 | — | — |
 | [Survivor Briefing](https://steamcommunity.com/sharedfiles/filedetails/?id=3808944882) | 倖存者簡報 | 每段生存章節開始時顯示日期、時間、角色、地點、天氣與擊殺數簡報，提供 16 種樣式。 | `SurvivorBriefing` | 136 | — | — |
 | [Bunnies](https://steamcommunity.com/sharedfiles/filedetails/?id=3809817126) | 兔子品種 | 新增 28 種兔子品種，會在農場與野外生成，可用誘捕技能捕捉。 | `Bunnies` | 38 | — | — |

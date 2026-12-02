@@ -7738,6 +7738,21 @@
     "en": "Read Memorial",
     "ch": "閱讀紀念碑",
     "cn": "阅读纪念碑"
+   },
+   "ContextMenu_MGsMRE_Trade": {
+    "en": "Trade for MRE",
+    "ch": "兌換 MRE",
+    "cn": "兑换 MRE"
+   },
+   "ContextMenu_MGsMRE_TradeTitle": {
+    "en": "THE QUARTERMASTER",
+    "ch": "軍需官",
+    "cn": "军需官"
+   },
+   "ContextMenu_VehicleBatteryDeadMissing": {
+    "en": "Vehicle Battery is Dead or Missing",
+    "ch": "車輛電池沒電或未安裝",
+    "cn": "车辆电池没电或未安装"
    }
   },
   "Fluids.json": {
@@ -129442,6 +129457,42 @@
     "cn": "冷冻牛排 (热) + 辣酱",
     "_note": "上游 Translate 沒有這個鍵；MGsMRE_FRH_Core.lua 的 mgsText(key, fallback) 以 getText 查它、查不到用 Lua 的英文 fallback（en 欄即此 fallback）。譯文取加熱後物品 MGsMRE.FreezerSteakHot 的 ItemName＋辣醬後綴。2026-11-07 #1302"
    },
+   "IGUI_MGsMRE_BrahminConfitHot": {
+    "en": "Hot Brahmin-Tongue and Cactus-Heart Confit",
+    "ch": "婆羅門牛舌與仙人掌心油封肉 (熱)",
+    "cn": "婆罗门牛舌与仙人掌心油封肉 (热)",
+    "_note": "上游 Translate 沒有這個鍵；MGsMRE_FRH_Core.lua 的 mgsText(key, fallback) 以 getText 查它、查不到用 Lua 的英文 fallback（en 欄即此 fallback）。譯文取加熱後物品 MGsMRE.BrahminConfitHot 的 ItemName。2026-12-03 #1608"
+   },
+   "IGUI_MGsMRE_BrahminConfitHotSauce": {
+    "en": "Hot Brahmin-Tongue and Cactus-Heart Confit + Hot Sauce",
+    "ch": "婆羅門牛舌與仙人掌心油封肉 (熱) + 辣醬",
+    "cn": "婆罗门牛舌与仙人掌心油封肉 (热) + 辣酱",
+    "_note": "上游 Translate 沒有這個鍵；MGsMRE_FRH_Core.lua 的 mgsText(key, fallback) 以 getText 查它、查不到用 Lua 的英文 fallback（en 欄即此 fallback）。譯文取加熱後物品 MGsMRE.BrahminConfitHot 的 ItemName＋辣醬後綴。2026-12-03 #1608"
+   },
+   "IGUI_MGsMRE_WagyuTruffleHot": {
+    "en": "Hot Braised Wagyu and Black Truffle Demi-Glace",
+    "ch": "慢燉和牛黑松露褐醬 (熱)",
+    "cn": "慢炖和牛黑松露多蜜酱 (热)",
+    "_note": "上游 Translate 沒有這個鍵；MGsMRE_FRH_Core.lua 的 mgsText(key, fallback) 以 getText 查它、查不到用 Lua 的英文 fallback（en 欄即此 fallback）。譯文取加熱後物品 MGsMRE.WagyuTruffleHot 的 ItemName。2026-12-03 #1608"
+   },
+   "IGUI_MGsMRE_WagyuTruffleHotSauce": {
+    "en": "Hot Braised Wagyu and Black Truffle Demi-Glace + Hot Sauce",
+    "ch": "慢燉和牛黑松露褐醬 (熱) + 辣醬",
+    "cn": "慢炖和牛黑松露多蜜酱 (热) + 辣酱",
+    "_note": "上游 Translate 沒有這個鍵；MGsMRE_FRH_Core.lua 的 mgsText(key, fallback) 以 getText 查它、查不到用 Lua 的英文 fallback（en 欄即此 fallback）。譯文取加熱後物品 MGsMRE.WagyuTruffleHot 的 ItemName＋辣醬後綴。2026-12-03 #1608"
+   },
+   "IGUI_MGsMRE_MealwormBologneseHot": {
+    "en": "Hot Mealworm Bolognese",
+    "ch": "麵包蟲波隆那肉醬 (熱)",
+    "cn": "面包虫波隆那肉酱 (热)",
+    "_note": "上游 Translate 沒有這個鍵；MGsMRE_FRH_Core.lua 的 mgsText(key, fallback) 以 getText 查它、查不到用 Lua 的英文 fallback（en 欄即此 fallback）。譯文取加熱後物品 MGsMRE.MealwormBologneseHot 的 ItemName。2026-12-03 #1608"
+   },
+   "IGUI_MGsMRE_MealwormBologneseHotSauce": {
+    "en": "Hot Mealworm Bolognese + Hot Sauce",
+    "ch": "麵包蟲波隆那肉醬 (熱) + 辣醬",
+    "cn": "面包虫波隆那肉酱 (热) + 辣酱",
+    "_note": "上游 Translate 沒有這個鍵；MGsMRE_FRH_Core.lua 的 mgsText(key, fallback) 以 getText 查它、查不到用 Lua 的英文 fallback（en 欄即此 fallback）。譯文取加熱後物品 MGsMRE.MealwormBologneseHot 的 ItemName＋辣醬後綴。2026-12-03 #1608"
+   },
    "IGUI_MGsMRE_GenericMRE": {
     "en": "MRE",
     "ch": "MRE",
@@ -192233,9 +192284,9 @@
     "cn": "<H1> 获得秘密 <BR> <BR> <IMAGECENTRE:Reward_BookOfTheLiving> <LINE> <H1><IMAGECENTRE:CMBEasterEggText_EN> <LINE> <H1>你获得了生者之书!!! <LINE> <H1>"
    },
    "IGUI_MemorialLegionSnake": {
-    "en": "<H1> <CENTRE> SNAKE LEGION MEMORIAL <LINE> <QUOTE> <CENTRE> \"In eternal gratitude to those who drive, sustain, and grow this world alongside Snake, and who willingly agreed to have their names engraved on this memorial.\" <SECTION> HIGH COMMAND (Students) <LINE> %s <SECTION> CENTURIONS (Donors) <LINE> %s <SECTION> LEGIONNAIRES (Twitch Subscribers) <LINE> <QUOTE> \"To all the soldiers who stood in the trenches day after day:\" <LINE> <TEXT> %s",
-    "ch": "<H1> <CENTRE> Snake 軍團紀念碑 <LINE> <QUOTE> <CENTRE> 「永遠感謝那些與 Snake 一同推動、支撐並壯大這個世界, 並且願意將名字刻在這座紀念碑上的人.」 <SECTION> 最高指揮部 (學生) <LINE> %s <SECTION> 百夫長 (贊助者) <LINE> %s <SECTION> 軍團士兵 (Twitch 訂閱者) <LINE> <QUOTE> 「獻給日復一日堅守戰壕的每一位士兵:」 <LINE> <TEXT> %s",
-    "cn": "<H1> <CENTRE> Snake 军团纪念碑 <LINE> <QUOTE> <CENTRE> “永远感谢那些与 Snake 一同推动、支撑并壮大这个世界, 并且愿意将名字刻在这座纪念碑上的人.” <SECTION> 最高指挥部 (学生) <LINE> %s <SECTION> 百夫长 (赞助者) <LINE> %s <SECTION> 军团士兵 (Twitch 订阅者) <LINE> <QUOTE> “献给日复一日坚守战壕的每一位士兵:” <LINE> <TEXT> %s"
+    "en": "<H1> <CENTRE> SNAKE LEGION MEMORIAL <LINE> <QUOTE> <CENTRE> \"In eternal gratitude to those who drive, sustain, and grow this world alongside Snake, and who willingly agreed to have their names engraved on this memorial.\" <SECTION> <IMAGE:media/ui/icons/AltoMando.png,22,22> HIGH COMMAND <LINE> %1 <SECTION> <IMAGE:media/ui/icons/Centuriones.png,22,22> CENTURIONS <LINE> %2 <SECTION> <IMAGE:media/ui/icons/Legionarios.png,22,22> LEGIONNAIRES <LINE> <QUOTE> \"To all the soldiers who stood in the trenches day after day:\" <LINE> <TEXT> %3 <SECTION> <IMAGE:media/ui/icons/TopBits.png,22,22> TOP BITS OF THE MONTH <LINE> %4",
+    "ch": "<H1> <CENTRE> Snake 軍團紀念碑 <LINE> <QUOTE> <CENTRE> 「永遠感謝那些與 Snake 一同推動、支撐並壯大這個世界, 並且願意將名字刻在這座紀念碑上的人.」 <SECTION> <IMAGE:media/ui/icons/AltoMando.png,22,22> 最高指揮部 <LINE> %1 <SECTION> <IMAGE:media/ui/icons/Centuriones.png,22,22> 百夫長 <LINE> %2 <SECTION> <IMAGE:media/ui/icons/Legionarios.png,22,22> 軍團士兵 <LINE> <QUOTE> 「獻給日復一日堅守戰壕的每一位士兵:」 <LINE> <TEXT> %3 <SECTION> <IMAGE:media/ui/icons/TopBits.png,22,22> 本月小奇點榜 <LINE> %4",
+    "cn": "<H1> <CENTRE> Snake 军团纪念碑 <LINE> <QUOTE> <CENTRE> “永远感谢那些与 Snake 一同推动、支撑并壮大这个世界, 并且愿意将名字刻在这座纪念碑上的人.” <SECTION> <IMAGE:media/ui/icons/AltoMando.png,22,22> 最高指挥部 <LINE> %1 <SECTION> <IMAGE:media/ui/icons/Centuriones.png,22,22> 百夫长 <LINE> %2 <SECTION> <IMAGE:media/ui/icons/Legionarios.png,22,22> 军团士兵 <LINE> <QUOTE> “献给日复一日坚守战壕的每一位士兵:” <LINE> <TEXT> %3 <SECTION> <IMAGE:media/ui/icons/TopBits.png,22,22> 本月小奇点榜 <LINE> %4"
    },
    "IGUI_WAT_AllOff": {
     "en": "All off",
@@ -201831,6 +201882,21 @@
     "en": "Breaker removed. Appliances now without power: %1. Wire them to another breaker.",
     "ch": "斷路器已拆除. 原本接在這個斷路器上的 %1 處電器已斷電. 請將它們改接到另一個斷路器.",
     "cn": "断路器已拆除. 原先接在这个断路器上的 %1 处电器已断电. 请将它们改接到另一个断路器."
+   },
+   "IGUI_MGsMRE_GoldenPilafHotSauce": {
+    "en": "Hot Golden Spike Smoked Mirelurk Sausage and Fallout Fungus Pilaf + Hot Sauce",
+    "ch": "黃金道釘煙燻泥沼蟹香腸輻射真菌抓飯 (熱) + 辣醬",
+    "cn": "黄金道钉烟熏泥沼蟹香肠辐射真菌抓饭 (热) + 辣酱"
+   },
+   "IGUI_MGsMRE_GoldenPilafHot": {
+    "en": "Hot Golden Spike Smoked Mirelurk Sausage and Fallout Fungus Pilaf",
+    "ch": "黃金道釘煙燻泥沼蟹香腸輻射真菌抓飯 (熱)",
+    "cn": "黄金道钉烟熏泥沼蟹香肠辐射真菌抓饭 (热)"
+   },
+   "IGUI_Reward_Pela": {
+    "en": "<H1> SECRET OBTAINED <BR> <BR> <IMAGECENTRE:Reward_Pela> <LINE> <H1><IMAGECENTRE:CMBEasterEggText_EN> <LINE> <H1>You have obtained the CortaPelas!!! <LINE> <H1>",
+    "ch": "<H1> 獲得秘密 <BR> <BR> <IMAGECENTRE:Reward_Pela> <LINE> <H1><IMAGECENTRE:CMBEasterEggText_EN> <LINE> <H1>你獲得了 CortaPelas 電動理髮器!!! <LINE> <H1>",
+    "cn": "<H1> 获得秘密 <BR> <BR> <IMAGECENTRE:Reward_Pela> <LINE> <H1><IMAGECENTRE:CMBEasterEggText_EN> <LINE> <H1>你获得了 CortaPelas 电动理发器!!! <LINE> <H1>"
    }
   },
   "ItemName.json": {
@@ -369556,9 +369622,9 @@
     "cn": "9x18mm马卡洛夫子弹 (整板条箱)"
    },
    "GunsOfTien.AK74_Muzzle_Brake": {
-    "en": "AK-74 Muzzle Brake (5.45x39mm AKs)",
-    "ch": "AK-74槍口制退器 (5.45x39mm AK系列)",
-    "cn": "AK-74枪口制退器 (5.45x39mm AK系列)"
+    "en": "AK-74 Muzzle Brake (AKs)",
+    "ch": "AK-74槍口制退器 (AK系列)",
+    "cn": "AK-74枪口制退器 (AK系列)"
    },
    "GunsOfTien.AKM_Slant_Compensator": {
     "en": "AKM Slant Compensator (7.62x39mm AKs)",
@@ -369586,14 +369652,14 @@
     "cn": "箭形弹丸 (整板条箱)"
    },
    "GunsOfTien.Clark_Compensator_45": {
-    "en": "Clark Compensator (.45 Pistols)",
-    "ch": "Clark補償器 (.45手槍)",
-    "cn": "Clark补偿器 (.45手枪)"
+    "en": "Clark Compensator (9mm and .45 Pistols)",
+    "ch": "Clark補償器 (9mm與.45手槍)",
+    "cn": "Clark补偿器 (9mm和.45手枪)"
    },
    "GunsOfTien.Clark_Compensator_9mm": {
-    "en": "Clark Compensator (9mm Pistols)",
-    "ch": "Clark補償器 (9mm手槍)",
-    "cn": "Clark补偿器 (9mm手枪)"
+    "en": "Clark Compensator (9mm and .45 Pistols)",
+    "ch": "Clark補償器 (9mm與.45手槍)",
+    "cn": "Clark补偿器 (9mm和.45手枪)"
    },
    "GunsOfTien.Cutts_Compensator": {
     "en": "Cutts Compensator (Thompson)",
@@ -369986,9 +370052,9 @@
     "cn": "Kedr一体式枪托 (折叠)"
    },
    "GunsOfTienPost93.SF3P_Flash_Hider": {
-    "en": "SF3P Flash Hider (7.62x51mm Weapons)",
-    "ch": "SF3P消焰器 (7.62x51mm槍械)",
-    "cn": "SF3P消焰器 (7.62x51mm枪械)"
+    "en": "SF3P Flash Hider (7.62x51mm Weapons and MP7s)",
+    "ch": "SF3P消焰器 (7.62x51mm槍械與MP7系列)",
+    "cn": "SF3P消焰器 (7.62x51mm枪械和MP7系列)"
    },
    "GunsOfTienPost93.SFMB_Muzzle_Brake": {
     "en": "SFMB Muzzle Brake (7.62x51mm Weapons)",
@@ -370509,6 +370575,3491 @@
     "en": "Severed Right Leg",
     "ch": "斷下的右腿",
     "cn": "断下的右腿"
+   },
+   "Base.CannedBearMeat": {
+    "en": "Canned Bear Meat",
+    "ch": "罐裝熊肉",
+    "cn": "罐装熊肉"
+   },
+   "Base.CannedBearMeat_Box": {
+    "en": "Box Of Bear Meat Jars",
+    "ch": "盒裝熊肉玻璃罐",
+    "cn": "罐装熊肉 (整箱)"
+   },
+   "Base.CannedBearMeat_Open": {
+    "en": "Jar of Bear Meat (Open)",
+    "ch": "罐裝熊肉 (已開啟)",
+    "cn": "罐装熊肉 (已打开)"
+   },
+   "Base.CannedCarnivoreMeat": {
+    "en": "Canned Carnivore Meat",
+    "ch": "罐裝肉食動物肉",
+    "cn": "罐装食肉动物肉"
+   },
+   "Base.CannedCarnivoreMeat_Box": {
+    "en": "Box Of Carnivore Meat Jars",
+    "ch": "盒裝肉食動物肉玻璃罐",
+    "cn": "罐装食肉动物肉 (整箱)"
+   },
+   "Base.CannedCarnivoreMeat_Open": {
+    "en": "Jar of Carnivore Meat (Open)",
+    "ch": "罐裝肉食動物肉 (已開啟)",
+    "cn": "罐装食肉动物肉 (已打开)"
+   },
+   "Base.CannedGatorMeat": {
+    "en": "Canned Gator Meat",
+    "ch": "罐裝鱷魚肉",
+    "cn": "罐装鳄鱼肉"
+   },
+   "Base.CannedGatorMeat_Box": {
+    "en": "Box Of Gator Meat Jars",
+    "ch": "盒裝鱷魚肉玻璃罐",
+    "cn": "罐装鳄鱼肉 (整箱)"
+   },
+   "Base.CannedGatorMeat_Open": {
+    "en": "Jar of Gator Meat (Open)",
+    "ch": "罐裝鱷魚肉 (已開啟)",
+    "cn": "罐装鳄鱼肉 (已打开)"
+   },
+   "Base.CannedWaterfowlMeat": {
+    "en": "Canned Waterfowl Meat",
+    "ch": "罐裝水禽肉",
+    "cn": "罐装水禽肉"
+   },
+   "Base.CannedWaterfowlMeat_Box": {
+    "en": "Box Of Waterfowl Meat Jars",
+    "ch": "盒裝水禽肉玻璃罐",
+    "cn": "罐装水禽肉 (整箱)"
+   },
+   "Base.CannedWaterfowlMeat_Open": {
+    "en": "Jar of Waterfowl Meat (Open)",
+    "ch": "罐裝水禽肉 (已開啟)",
+    "cn": "罐装水禽肉 (已打开)"
+   },
+   "Base.CornedBearMeat": {
+    "en": "Corned Bear Meat",
+    "ch": "罐裝鹹熊肉",
+    "cn": "罐装咸熊肉"
+   },
+   "Base.CornedBearMeat_Box": {
+    "en": "Box Of Corned Bear Meat Jars",
+    "ch": "盒裝鹹熊肉玻璃罐",
+    "cn": "罐装咸熊肉 (整箱)"
+   },
+   "Base.CornedBearMeat_Open": {
+    "en": "Jar of Corned Bear Meat (Open)",
+    "ch": "罐裝鹹熊肉 (已開啟)",
+    "cn": "罐装咸熊肉 (已打开)"
+   },
+   "Base.CornedCarnivoreMeat": {
+    "en": "Corned Carnivore Meat",
+    "ch": "罐裝鹹肉食動物肉",
+    "cn": "罐装咸食肉动物肉"
+   },
+   "Base.CornedCarnivoreMeat_Box": {
+    "en": "Box Of Corned Carnivore Meat Jars",
+    "ch": "盒裝鹹肉食動物肉玻璃罐",
+    "cn": "罐装咸食肉动物肉 (整箱)"
+   },
+   "Base.CornedCarnivoreMeat_Open": {
+    "en": "Jar of Corned Carnivore Meat (Open)",
+    "ch": "罐裝鹹肉食動物肉 (已開啟)",
+    "cn": "罐装咸食肉动物肉 (已打开)"
+   },
+   "Base.CornedGatorMeat": {
+    "en": "Corned Gator Meat",
+    "ch": "罐裝鹹鱷魚肉",
+    "cn": "罐装咸鳄鱼肉"
+   },
+   "Base.CornedGatorMeat_Box": {
+    "en": "Box Of Corned Gator Meat Jars",
+    "ch": "盒裝鹹鱷魚肉玻璃罐",
+    "cn": "罐装咸鳄鱼肉 (整箱)"
+   },
+   "Base.CornedGatorMeat_Open": {
+    "en": "Jar of Corned Gator Meat (Open)",
+    "ch": "罐裝鹹鱷魚肉 (已開啟)",
+    "cn": "罐装咸鳄鱼肉 (已打开)"
+   },
+   "Base.CornedWaterfowlMeat": {
+    "en": "Corned Waterfowl Meat",
+    "ch": "罐裝鹹水禽肉",
+    "cn": "罐装咸水禽肉"
+   },
+   "Base.CornedWaterfowlMeat_Box": {
+    "en": "Box Of Corned Waterfowl Meat Jars",
+    "ch": "盒裝鹹水禽肉玻璃罐",
+    "cn": "罐装咸水禽肉 (整箱)"
+   },
+   "Base.CornedWaterfowlMeat_Open": {
+    "en": "Jar of Corned Waterfowl Meat (Open)",
+    "ch": "罐裝鹹水禽肉 (已開啟)",
+    "cn": "罐装咸水禽肉 (已打开)"
+   },
+   "Base.CuredBearMeatHS": {
+    "en": "Cured Bear Meat",
+    "ch": "臘熊肉",
+    "cn": "腌制熊肉"
+   },
+   "Base.CuredCarnivoreMeat": {
+    "en": "Cured Carnivore Meat",
+    "ch": "臘肉食動物肉",
+    "cn": "腌制食肉动物肉"
+   },
+   "Base.CuredGatorMeat": {
+    "en": "Cured Gator Meat",
+    "ch": "臘鱷魚肉",
+    "cn": "腌制鳄鱼肉"
+   },
+   "Base.CuredMeatScraps": {
+    "en": "Cured Meat",
+    "ch": "臘肉",
+    "cn": "腊肉"
+   },
+   "Base.CuredWaterfowlMeat": {
+    "en": "Cured Waterfowl Meat",
+    "ch": "臘水禽肉",
+    "cn": "腌制水禽肉"
+   },
+   "LTPE.AnimalFatPan": {
+    "en": "Animal Fat in Pan",
+    "ch": "平底煎鍋 (動物脂肪)",
+    "cn": "平底煎锅 (动物脂肪)"
+   },
+   "LTPE.AnimalFatPanForged": {
+    "en": "Animal Fat in Forged Pan",
+    "ch": "粗製煎鍋 (動物脂肪)",
+    "cn": "粗制煎锅 (动物脂肪)"
+   },
+   "LTPE.AnimalFatPot": {
+    "en": "Animal Fat in Pot",
+    "ch": "蒸煮鍋 (動物脂肪)",
+    "cn": "蒸煮锅 (动物脂肪)"
+   },
+   "LTPE.AnimalFatPotForged": {
+    "en": "Animal Fat in Forged Pot",
+    "ch": "粗製蒸煮鍋 (動物脂肪)",
+    "cn": "粗制蒸煮锅 (动物脂肪)"
+   },
+   "LTPE.AnimalFatSaucepan": {
+    "en": "Animal Fat in Saucepan",
+    "ch": "平底煮鍋 (動物脂肪)",
+    "cn": "平底煮锅 (动物脂肪)"
+   },
+   "LTPE.AnimalFatSaucepanCopper": {
+    "en": "Animal Fat in Copper Saucepan",
+    "ch": "銅平底煮鍋 (動物脂肪)",
+    "cn": "铜平底煮锅 (动物脂肪)"
+   },
+   "LTPE.BakedApple": {
+    "en": "Apple (Baked)",
+    "ch": "蘋果 (烘烤)",
+    "cn": "苹果 (烘烤)"
+   },
+   "LTPE.BakedAvocado": {
+    "en": "Avocado (Baked)",
+    "ch": "酪梨 (烘烤)",
+    "cn": "牛油果 (烘烤)"
+   },
+   "LTPE.BakedBanana": {
+    "en": "Banana (Baked)",
+    "ch": "香蕉 (烘烤)",
+    "cn": "香蕉 (烘烤)"
+   },
+   "LTPE.BakedBellPepper": {
+    "en": "Bell Pepper (Baked)",
+    "ch": "甜椒 (烘烤)",
+    "cn": "甜椒 (烘烤)"
+   },
+   "LTPE.BakedBerry": {
+    "en": "Berry (Baked)",
+    "ch": "莓果 (烘烤)",
+    "cn": "浆果 (烘烤)"
+   },
+   "LTPE.BakedBroccoli": {
+    "en": "Broccoli (Baked)",
+    "ch": "青花菜 (烘烤)",
+    "cn": "西兰花 (烘烤)"
+   },
+   "LTPE.BakedBrusselSprouts": {
+    "en": "Brussel Sprouts (Baked)",
+    "ch": "抱子甘藍 (烘烤)",
+    "cn": "孢子甘蓝 (烘烤)"
+   },
+   "LTPE.BakedCabbage": {
+    "en": "Cabbage (Baked)",
+    "ch": "高麗菜 (烘烤)",
+    "cn": "卷心菜 (烘烤)"
+   },
+   "LTPE.BakedCarrots": {
+    "en": "Carrots (Baked)",
+    "ch": "胡蘿蔔 (烘烤)",
+    "cn": "胡萝卜 (烘烤)"
+   },
+   "LTPE.BakedCauliflower": {
+    "en": "Cauliflower (Baked)",
+    "ch": "花椰菜 (烘烤)",
+    "cn": "花椰菜 (烘烤)"
+   },
+   "LTPE.BakedCherry": {
+    "en": "Cherry (Baked)",
+    "ch": "櫻桃 (烘烤)",
+    "cn": "樱桃 (烘烤)"
+   },
+   "LTPE.BakedCorn": {
+    "en": "Corn (Baked)",
+    "ch": "玉米 (烘烤)",
+    "cn": "玉米 (烘烤)"
+   },
+   "LTPE.BakedCucumber": {
+    "en": "Cucumber (Baked)",
+    "ch": "黃瓜 (烘烤)",
+    "cn": "黄瓜 (烘烤)"
+   },
+   "LTPE.BakedDaikon": {
+    "en": "Daikon (Baked)",
+    "ch": "白蘿蔔 (烘烤)",
+    "cn": "白萝卜 (烘烤)"
+   },
+   "LTPE.BakedEdamame": {
+    "en": "Edamame (Baked)",
+    "ch": "毛豆 (烘烤)",
+    "cn": "毛豆 (烘烤)"
+   },
+   "LTPE.BakedEggplant": {
+    "en": "Eggplant (Baked)",
+    "ch": "茄子 (烘烤)",
+    "cn": "茄子 (烘烤)"
+   },
+   "LTPE.BakedGrapefruit": {
+    "en": "Grapefruit (Baked)",
+    "ch": "葡萄柚 (烘烤)",
+    "cn": "西柚 (烘烤)"
+   },
+   "LTPE.BakedGrapes": {
+    "en": "Grapes (Baked)",
+    "ch": "葡萄 (烘烤)",
+    "cn": "葡萄 (烘烤)"
+   },
+   "LTPE.BakedGreenpeas": {
+    "en": "Greenpea (Baked)",
+    "ch": "青豌豆 (烘烤)",
+    "cn": "青豌豆 (烘烤)"
+   },
+   "LTPE.BakedHabanero": {
+    "en": "Habanero (Baked)",
+    "ch": "哈瓦那辣椒 (烘烤)",
+    "cn": "哈瓦那辣椒 (烘烤)"
+   },
+   "LTPE.BakedJalapeno": {
+    "en": "Jalapeno (Baked)",
+    "ch": "墨西哥辣椒 (烘烤)",
+    "cn": "墨西哥辣椒 (烘烤)"
+   },
+   "LTPE.BakedKale": {
+    "en": "Kale (Baked)",
+    "ch": "羽衣甘藍 (烘烤)",
+    "cn": "羽衣甘蓝 (烘烤)"
+   },
+   "LTPE.BakedLeek": {
+    "en": "Leek (Baked)",
+    "ch": "韭蔥 (烘烤)",
+    "cn": "韭葱 (烘烤)"
+   },
+   "LTPE.BakedLemon": {
+    "en": "Lemon (Baked)",
+    "ch": "檸檬 (烘烤)",
+    "cn": "柠檬 (烘烤)"
+   },
+   "LTPE.BakedLettuce": {
+    "en": "Lettuce (Baked)",
+    "ch": "生菜 (烘烤)",
+    "cn": "生菜 (烘烤)"
+   },
+   "LTPE.BakedLime": {
+    "en": "Lime (Baked)",
+    "ch": "萊姆 (烘烤)",
+    "cn": "酸橙 (烘烤)"
+   },
+   "LTPE.BakedMango": {
+    "en": "Mango (Baked)",
+    "ch": "芒果 (烘烤)",
+    "cn": "芒果 (烘烤)"
+   },
+   "LTPE.BakedMushrooms": {
+    "en": "Mushroom (Baked)",
+    "ch": "蘑菇 (烘烤)",
+    "cn": "蘑菇 (烘烤)"
+   },
+   "LTPE.BakedOlives": {
+    "en": "Olives (Baked)",
+    "ch": "橄欖 (烘烤)",
+    "cn": "橄榄 (烘烤)"
+   },
+   "LTPE.BakedOnion": {
+    "en": "Onion (Baked)",
+    "ch": "洋蔥 (烘烤)",
+    "cn": "洋葱 (烘烤)"
+   },
+   "LTPE.BakedOrange": {
+    "en": "Orange (Baked)",
+    "ch": "柳橙 (烘烤)",
+    "cn": "橙子 (烘烤)"
+   },
+   "LTPE.BakedPeach": {
+    "en": "Peach (Baked)",
+    "ch": "桃子 (烘烤)",
+    "cn": "桃子 (烘烤)"
+   },
+   "LTPE.BakedPeanuts": {
+    "en": "Peanuts (Baked)",
+    "ch": "花生 (烘烤)",
+    "cn": "花生 (烘烤)"
+   },
+   "LTPE.BakedPear": {
+    "en": "Pear (Baked)",
+    "ch": "梨 (烘烤)",
+    "cn": "梨 (烘烤)"
+   },
+   "LTPE.BakedPineapple": {
+    "en": "Pineapple (Baked)",
+    "ch": "鳳梨 (烘烤)",
+    "cn": "菠萝 (烘烤)"
+   },
+   "LTPE.BakedPotato": {
+    "en": "Potato (Baked)",
+    "ch": "馬鈴薯 (烘烤)",
+    "cn": "土豆 (烘烤)"
+   },
+   "LTPE.BakedPumpkin": {
+    "en": "Pumpkin (Baked)",
+    "ch": "南瓜 (烘烤)",
+    "cn": "南瓜 (烘烤)"
+   },
+   "LTPE.BakedRadish": {
+    "en": "Radish (Baked)",
+    "ch": "櫻桃蘿蔔 (烘烤)",
+    "cn": "红萝卜 (烘烤)"
+   },
+   "LTPE.BakedRosehips": {
+    "en": "Rosehips (Baked)",
+    "ch": "玫瑰果 (烘烤)",
+    "cn": "玫瑰果 (烘烤)"
+   },
+   "LTPE.BakedSoybeans": {
+    "en": "Soybeans (Baked)",
+    "ch": "大豆 (烘烤)",
+    "cn": "大豆 (烘烤)"
+   },
+   "LTPE.BakedSpinach": {
+    "en": "Spinach (Baked)",
+    "ch": "菠菜 (烘烤)",
+    "cn": "菠菜 (烘烤)"
+   },
+   "LTPE.BakedSquash": {
+    "en": "Squash (Baked)",
+    "ch": "奶油南瓜 (烘烤)",
+    "cn": "笋瓜 (烘烤)"
+   },
+   "LTPE.BakedStrewberrie": {
+    "en": "Strawberries (Baked)",
+    "ch": "草莓 (烘烤)",
+    "cn": "草莓 (烘烤)"
+   },
+   "LTPE.BakedSugarBeet": {
+    "en": "Sugar Beet (Baked)",
+    "ch": "甜菜 (烘烤)",
+    "cn": "甜菜 (烘烤)"
+   },
+   "LTPE.BakedSweetPotato": {
+    "en": "Sweet Potato (Baked)",
+    "ch": "紅薯 (烘烤)",
+    "cn": "红薯 (烘烤)"
+   },
+   "LTPE.BakedTomato": {
+    "en": "Tomato (Baked)",
+    "ch": "番茄 (烘烤)",
+    "cn": "番茄 (烘烤)"
+   },
+   "LTPE.BakedTurnip": {
+    "en": "Turnip (Baked)",
+    "ch": "蕪菁 (烘烤)",
+    "cn": "芜菁 (烘烤)"
+   },
+   "LTPE.BakedWatermelonSliced": {
+    "en": "Watermelon Slice (Baked)",
+    "ch": "西瓜片 (烘烤)",
+    "cn": "西瓜片 (烘烤)"
+   },
+   "LTPE.BakedWatermelonSmashed": {
+    "en": "Watermelon Chunk (Baked)",
+    "ch": "西瓜塊 (烘烤)",
+    "cn": "西瓜块 (烘烤)"
+   },
+   "LTPE.BakedZucchini": {
+    "en": "Zucchini (Baked)",
+    "ch": "櫛瓜 (烘烤)",
+    "cn": "西葫芦 (烘烤)"
+   },
+   "LTPE.Beef_Salted": {
+    "en": "Salted Beef",
+    "ch": "鹽漬牛肉",
+    "cn": "盐渍牛肉"
+   },
+   "LTPE.BowlSugarBeet": {
+    "en": "Bowl of SugarBeet",
+    "ch": "碗 (甜菜)",
+    "cn": "碗 (甜菜)"
+   },
+   "LTPE.ChickenFillet_Salted": {
+    "en": "Salted Chicken Fillet",
+    "ch": "鹽漬雞胸肉",
+    "cn": "盐渍鸡胸肉"
+   },
+   "LTPE.ChickenWings_Salted": {
+    "en": "Salted Chicken Wings",
+    "ch": "鹽漬雞翅",
+    "cn": "盐渍鸡翅"
+   },
+   "LTPE.Chicken_Salted": {
+    "en": "Salted Chicken",
+    "ch": "鹽漬雞腿",
+    "cn": "盐渍鸡肉"
+   },
+   "LTPE.DriedApple": {
+    "en": "Apple (Dried)",
+    "ch": "蘋果 (乾燥)",
+    "cn": "苹果 (干燥)"
+   },
+   "LTPE.DriedAvocado": {
+    "en": "Avocado (Dried)",
+    "ch": "酪梨 (乾燥)",
+    "cn": "牛油果 (干燥)"
+   },
+   "LTPE.DriedBanana": {
+    "en": "Banana (Dried)",
+    "ch": "香蕉 (乾燥)",
+    "cn": "香蕉 (干燥)"
+   },
+   "LTPE.DriedBellPepper": {
+    "en": "BellPepper (Dried)",
+    "ch": "甜椒 (乾燥)",
+    "cn": "甜椒 (干燥)"
+   },
+   "LTPE.DriedBerry": {
+    "en": "Berry (Dried)",
+    "ch": "莓果 (乾燥)",
+    "cn": "浆果 (干燥)"
+   },
+   "LTPE.DriedBroccoli": {
+    "en": "Broccoli (Dried)",
+    "ch": "青花菜 (乾燥)",
+    "cn": "西兰花 (干燥)"
+   },
+   "LTPE.DriedBrusselSprouts": {
+    "en": "BrusselSprouts (Dried)",
+    "ch": "抱子甘藍 (乾燥)",
+    "cn": "孢子甘蓝 (干燥)"
+   },
+   "LTPE.DriedCabbage": {
+    "en": "Cabbage (Dried)",
+    "ch": "高麗菜 (乾燥)",
+    "cn": "卷心菜 (干燥)"
+   },
+   "LTPE.DriedCarrots": {
+    "en": "Carrots (Dried)",
+    "ch": "胡蘿蔔 (乾燥)",
+    "cn": "胡萝卜 (干燥)"
+   },
+   "LTPE.DriedCauliflower": {
+    "en": "Cauliflower (Dried)",
+    "ch": "花椰菜 (乾燥)",
+    "cn": "花椰菜 (干燥)"
+   },
+   "LTPE.DriedCherry": {
+    "en": "Cherry (Dried)",
+    "ch": "櫻桃 (乾燥)",
+    "cn": "樱桃 (干燥)"
+   },
+   "LTPE.DriedCucumber": {
+    "en": "Cucumber (Dried)",
+    "ch": "黃瓜 (乾燥)",
+    "cn": "黄瓜 (干燥)"
+   },
+   "LTPE.DriedDaikon": {
+    "en": "Daikon (Dried)",
+    "ch": "白蘿蔔 (乾燥)",
+    "cn": "白萝卜 (干燥)"
+   },
+   "LTPE.DriedEdamame": {
+    "en": "Edamame (Dried)",
+    "ch": "毛豆 (乾燥)",
+    "cn": "毛豆 (干燥)"
+   },
+   "LTPE.DriedEggplant": {
+    "en": "Eggplant (Dried)",
+    "ch": "茄子 (乾燥)",
+    "cn": "茄子 (干燥)"
+   },
+   "LTPE.DriedGinseng": {
+    "en": "Ginseng (Dried)",
+    "ch": "人參 (乾燥)",
+    "cn": "人参 (干燥)"
+   },
+   "LTPE.DriedGrapefruit": {
+    "en": "Grapefruit (Dried)",
+    "ch": "葡萄柚 (乾燥)",
+    "cn": "西柚 (干燥)"
+   },
+   "LTPE.DriedGrapes": {
+    "en": "Grapes (Dried)",
+    "ch": "葡萄 (乾燥)",
+    "cn": "葡萄 (干燥)"
+   },
+   "LTPE.DriedGreenpeas": {
+    "en": "Greenpea (Dried)",
+    "ch": "青豌豆 (乾燥)",
+    "cn": "青豌豆 (干燥)"
+   },
+   "LTPE.DriedJerky_Beef": {
+    "en": "Jerky (Beef)",
+    "ch": "肉乾 (牛肉)",
+    "cn": "肉干 (牛肉)"
+   },
+   "LTPE.DriedJerky_Fish": {
+    "en": "Jerky (Fish)",
+    "ch": "肉乾 (魚肉)",
+    "cn": "肉干 (鱼肉)"
+   },
+   "LTPE.DriedJerky_Game": {
+    "en": "Jerky (Game)",
+    "ch": "肉乾 (野味)",
+    "cn": "肉干 (野味)"
+   },
+   "LTPE.DriedJerky_Human": {
+    "en": "Jerky (Human)",
+    "ch": "肉乾 (人肉)",
+    "cn": "肉干 (人肉)"
+   },
+   "LTPE.DriedJerky_Meat": {
+    "en": "Jerky (Meat)",
+    "ch": "肉乾 (肉類)",
+    "cn": "肉干 (肉类)"
+   },
+   "LTPE.DriedJerky_Poultry": {
+    "en": "Jerky (Poultry)",
+    "ch": "肉乾 (禽肉)",
+    "cn": "肉干 (禽肉)"
+   },
+   "LTPE.DriedJerky_Venison": {
+    "en": "Jerky (Venison)",
+    "ch": "肉乾 (鹿肉)",
+    "cn": "肉干 (鹿肉)"
+   },
+   "LTPE.DriedJerky_Zombie": {
+    "en": "Jerky (Zombie)",
+    "ch": "肉乾 (殭屍肉)",
+    "cn": "肉干 (僵尸肉)"
+   },
+   "LTPE.DriedKale": {
+    "en": "Kale (Dried)",
+    "ch": "羽衣甘藍 (乾燥)",
+    "cn": "羽衣甘蓝 (干燥)"
+   },
+   "LTPE.DriedLeek": {
+    "en": "Leek (Dried)",
+    "ch": "韭蔥 (乾燥)",
+    "cn": "韭葱 (干燥)"
+   },
+   "LTPE.DriedLemon": {
+    "en": "Lemon (Dried)",
+    "ch": "檸檬 (乾燥)",
+    "cn": "柠檬 (干燥)"
+   },
+   "LTPE.DriedLemonGrass": {
+    "en": "Lemongrass (Dried)",
+    "ch": "檸檬草 (乾燥)",
+    "cn": "柠檬草 (干燥)"
+   },
+   "LTPE.DriedLettuce": {
+    "en": "Lettuce (Dried)",
+    "ch": "生菜 (乾燥)",
+    "cn": "生菜 (干燥)"
+   },
+   "LTPE.DriedLime": {
+    "en": "Lime (Dried)",
+    "ch": "萊姆 (乾燥)",
+    "cn": "酸橙 (干燥)"
+   },
+   "LTPE.DriedMango": {
+    "en": "Mango (Dried)",
+    "ch": "芒果 (乾燥)",
+    "cn": "芒果 (干燥)"
+   },
+   "LTPE.DriedMushrooms": {
+    "en": "Mushroom (Dried)",
+    "ch": "蘑菇 (乾燥)",
+    "cn": "蘑菇 (干燥)"
+   },
+   "LTPE.DriedNettles": {
+    "en": "Nettles (Dried)",
+    "ch": "蕁麻 (乾燥)",
+    "cn": "荨麻 (干燥)"
+   },
+   "LTPE.DriedOlive": {
+    "en": "Olives (Dried)",
+    "ch": "橄欖 (乾燥)",
+    "cn": "橄榄 (干燥)"
+   },
+   "LTPE.DriedOnion": {
+    "en": "Onion (Dried)",
+    "ch": "洋蔥 (乾燥)",
+    "cn": "洋葱 (干燥)"
+   },
+   "LTPE.DriedOrange": {
+    "en": "Orange (Dried)",
+    "ch": "柳橙 (乾燥)",
+    "cn": "橙子 (干燥)"
+   },
+   "LTPE.DriedPeach": {
+    "en": "Peach (Dried)",
+    "ch": "桃子 (乾燥)",
+    "cn": "桃子 (干燥)"
+   },
+   "LTPE.DriedPeanuts": {
+    "en": "Peanuts (Dried)",
+    "ch": "花生 (乾燥)",
+    "cn": "花生 (干燥)"
+   },
+   "LTPE.DriedPear": {
+    "en": "Pear (Dried)",
+    "ch": "梨 (乾燥)",
+    "cn": "梨 (干燥)"
+   },
+   "LTPE.DriedPineapple": {
+    "en": "Pineapple (Dried)",
+    "ch": "鳳梨 (乾燥)",
+    "cn": "菠萝 (干燥)"
+   },
+   "LTPE.DriedPotato": {
+    "en": "Potato (Dried)",
+    "ch": "馬鈴薯 (乾燥)",
+    "cn": "土豆 (干燥)"
+   },
+   "LTPE.DriedPumpkin": {
+    "en": "Pumpkin (Dried)",
+    "ch": "南瓜 (乾燥)",
+    "cn": "南瓜 (干燥)"
+   },
+   "LTPE.DriedRadish": {
+    "en": "Radish (Dried)",
+    "ch": "櫻桃蘿蔔 (乾燥)",
+    "cn": "红萝卜 (干燥)"
+   },
+   "LTPE.DriedRosehips": {
+    "en": "Rosehips (Dried)",
+    "ch": "玫瑰果 (乾燥)",
+    "cn": "玫瑰果 (干燥)"
+   },
+   "LTPE.DriedSoybeans": {
+    "en": "Soybeans (Dried)",
+    "ch": "大豆 (乾燥)",
+    "cn": "大豆 (干燥)"
+   },
+   "LTPE.DriedSpinach": {
+    "en": "Spinach (Dried)",
+    "ch": "菠菜 (乾燥)",
+    "cn": "菠菜 (干燥)"
+   },
+   "LTPE.DriedSquash": {
+    "en": "Squash (Dried)",
+    "ch": "奶油南瓜 (乾燥)",
+    "cn": "笋瓜 (干燥)"
+   },
+   "LTPE.DriedStrewberrie": {
+    "en": "Strawberries (Dried)",
+    "ch": "草莓 (乾燥)",
+    "cn": "草莓 (干燥)"
+   },
+   "LTPE.DriedSugarBeet": {
+    "en": "Sugar Beet (Dried)",
+    "ch": "甜菜 (乾燥)",
+    "cn": "甜菜 (干燥)"
+   },
+   "LTPE.DriedSweetPotato": {
+    "en": "Sweet Potato (Dried)",
+    "ch": "紅薯 (乾燥)",
+    "cn": "红薯 (干燥)"
+   },
+   "LTPE.DriedThistle": {
+    "en": "Thistle (Dried)",
+    "ch": "薊草 (乾燥)",
+    "cn": "洋蓟 (干燥)"
+   },
+   "LTPE.DriedTomato": {
+    "en": "Tomato (Dried)",
+    "ch": "番茄 (乾燥)",
+    "cn": "番茄 (干燥)"
+   },
+   "LTPE.DriedTurnip": {
+    "en": "Turnip (Dried)",
+    "ch": "蕪菁 (乾燥)",
+    "cn": "芜菁 (干燥)"
+   },
+   "LTPE.DriedWatermelonSliced": {
+    "en": "Watermelon Slice (Dried)",
+    "ch": "西瓜片 (乾燥)",
+    "cn": "西瓜片 (干燥)"
+   },
+   "LTPE.DriedWatermelonSmashed": {
+    "en": "Watermelon Chunk (Dried)",
+    "ch": "西瓜塊 (乾燥)",
+    "cn": "西瓜块 (干燥)"
+   },
+   "LTPE.DriedZucchini": {
+    "en": "Zucchini (Dried)",
+    "ch": "櫛瓜 (乾燥)",
+    "cn": "西葫芦 (干燥)"
+   },
+   "LTPE.FishFatPan": {
+    "en": "Fish Fat in Pan",
+    "ch": "平底煎鍋 (魚油)",
+    "cn": "平底煎锅 (鱼油)"
+   },
+   "LTPE.FishFatPanForged": {
+    "en": "Fish Fat in Forged Pan",
+    "ch": "粗製煎鍋 (魚油)",
+    "cn": "粗制煎锅 (鱼油)"
+   },
+   "LTPE.FishFatPot": {
+    "en": "Fish Fat in Pot",
+    "ch": "蒸煮鍋 (魚油)",
+    "cn": "蒸煮锅 (鱼油)"
+   },
+   "LTPE.FishFatPotForged": {
+    "en": "Fish Fat in Forged Pot",
+    "ch": "粗製蒸煮鍋 (魚油)",
+    "cn": "粗制蒸煮锅 (鱼油)"
+   },
+   "LTPE.FishFatSaucepan": {
+    "en": "Fish Fat in Saucepan",
+    "ch": "平底煮鍋 (魚油)",
+    "cn": "平底煮锅 (鱼油)"
+   },
+   "LTPE.FishFatSaucepanCopper": {
+    "en": "Fish Fat in Copper Saucepan",
+    "ch": "銅平底煮鍋 (魚油)",
+    "cn": "铜平底煮锅 (鱼油)"
+   },
+   "LTPE.FishFillet_Salted": {
+    "en": "Salted Fish Fillet",
+    "ch": "鹽漬魚片",
+    "cn": "盐渍鱼片"
+   },
+   "LTPE.FishScraps": {
+    "en": "Fish Scraps",
+    "ch": "碎魚肉",
+    "cn": "碎鱼肉"
+   },
+   "LTPE.FrogMeat_Salted": {
+    "en": "Salted Frog Meat",
+    "ch": "鹽漬青蛙肉",
+    "cn": "盐渍青蛙肉"
+   },
+   "LTPE.GrassBale": {
+    "en": "Grass Bale",
+    "ch": "青草捆",
+    "cn": "青草捆"
+   },
+   "LTPE.HayBale": {
+    "en": "Hay Bale",
+    "ch": "乾草捆",
+    "cn": "干草捆"
+   },
+   "LTPE.HomasAppleSnackBag": {
+    "en": "Homas Apple Snack",
+    "ch": "霍馬斯蘋果零食",
+    "cn": "霍马斯苹果零食"
+   },
+   "LTPE.HomasAvocadoSnackBag": {
+    "en": "Homas Avocado Snack",
+    "ch": "霍馬斯酪梨零食",
+    "cn": "霍马斯牛油果零食"
+   },
+   "LTPE.HomasBaconBitsSnack": {
+    "en": "Homas Bacon Bits Snack",
+    "ch": "霍馬斯培根碎零食",
+    "cn": "霍马斯培根碎零食"
+   },
+   "LTPE.HomasBaconStripsSnack": {
+    "en": "Homas Bacon Strips Snack",
+    "ch": "霍馬斯培根片零食",
+    "cn": "霍马斯培根片零食"
+   },
+   "LTPE.HomasBananaSnackBag": {
+    "en": "Homas Banana Snack",
+    "ch": "霍馬斯香蕉零食",
+    "cn": "霍马斯香蕉零食"
+   },
+   "LTPE.HomasBellPepperSnackBag": {
+    "en": "Homas Bell Pepper Snack",
+    "ch": "霍馬斯甜椒零食",
+    "cn": "霍马斯甜椒零食"
+   },
+   "LTPE.HomasBerrySnackBag": {
+    "en": "Homas Berry Snack",
+    "ch": "霍馬斯莓果零食",
+    "cn": "霍马斯浆果零食"
+   },
+   "LTPE.HomasBroccoliSnackBag": {
+    "en": "Homas Broccoli Snack",
+    "ch": "霍馬斯青花菜零食",
+    "cn": "霍马斯西兰花零食"
+   },
+   "LTPE.HomasBrusselSproutSnackBag": {
+    "en": "Homas Brussel Sprout Snack",
+    "ch": "霍馬斯抱子甘藍零食",
+    "cn": "霍马斯孢子甘蓝零食"
+   },
+   "LTPE.HomasCabbageSnackBag": {
+    "en": "Homas Cabbage Snack",
+    "ch": "霍馬斯高麗菜零食",
+    "cn": "霍马斯卷心菜零食"
+   },
+   "LTPE.HomasCarrotSnackBag": {
+    "en": "Homas Carrots Snack",
+    "ch": "霍馬斯胡蘿蔔零食",
+    "cn": "霍马斯胡萝卜零食"
+   },
+   "LTPE.HomasCauliflowerSnackBag": {
+    "en": "Homas Cauliflower Snack",
+    "ch": "霍馬斯花椰菜零食",
+    "cn": "霍马斯花椰菜零食"
+   },
+   "LTPE.HomasCherrySnackBag": {
+    "en": "Homas Cherry Snack",
+    "ch": "霍馬斯櫻桃零食",
+    "cn": "霍马斯樱桃零食"
+   },
+   "LTPE.HomasCornSnackBag": {
+    "en": "Homas Corn Snack",
+    "ch": "霍馬斯玉米零食",
+    "cn": "霍马斯玉米零食"
+   },
+   "LTPE.HomasCucumberSnackBag": {
+    "en": "Homas Cucumber Snack",
+    "ch": "霍馬斯黃瓜零食",
+    "cn": "霍马斯黄瓜零食"
+   },
+   "LTPE.HomasDaikonSnackBag": {
+    "en": "Homas Daikon Snack",
+    "ch": "霍馬斯白蘿蔔零食",
+    "cn": "霍马斯白萝卜零食"
+   },
+   "LTPE.HomasEdamameSnackBag": {
+    "en": "Homas Edamame Snack",
+    "ch": "霍馬斯毛豆零食",
+    "cn": "霍马斯毛豆零食"
+   },
+   "LTPE.HomasEggplantSnackBag": {
+    "en": "Homas Eggplant Snack",
+    "ch": "霍馬斯茄子零食",
+    "cn": "霍马斯茄子零食"
+   },
+   "LTPE.HomasEmptySnackBag": {
+    "en": "Homas Snack Bag (Empty)",
+    "ch": "霍馬斯零食袋 (空)",
+    "cn": "霍马斯零食袋 (空)"
+   },
+   "LTPE.HomasEmptySnackBagUsed": {
+    "en": "Homas Chips Bag Used (Empty)",
+    "ch": "霍馬斯洋芋片袋 (用過, 空)",
+    "cn": "霍马斯薯片袋 (用过, 空)"
+   },
+   "LTPE.HomasGrapefruitSnackBag": {
+    "en": "Homas Grapefruit Snack",
+    "ch": "霍馬斯葡萄柚零食",
+    "cn": "霍马斯西柚零食"
+   },
+   "LTPE.HomasGrapesSnackBag": {
+    "en": "Homas Grapes Snack",
+    "ch": "霍馬斯葡萄零食",
+    "cn": "霍马斯葡萄零食"
+   },
+   "LTPE.HomasGreenpeaSnackBag": {
+    "en": "Homas Greenpea Snack",
+    "ch": "霍馬斯青豌豆零食",
+    "cn": "霍马斯青豌豆零食"
+   },
+   "LTPE.HomasHabaneroSnackBag": {
+    "en": "Homas Habanero Snack",
+    "ch": "霍馬斯哈瓦那辣椒零食",
+    "cn": "霍马斯哈瓦那辣椒零食"
+   },
+   "LTPE.HomasJalapenoSnackBag": {
+    "en": "Homas Jalapeno Snack",
+    "ch": "霍馬斯墨西哥辣椒零食",
+    "cn": "霍马斯墨西哥辣椒零食"
+   },
+   "LTPE.HomasKaleSnackBag": {
+    "en": "Homas Kale Snack",
+    "ch": "霍馬斯羽衣甘藍零食",
+    "cn": "霍马斯羽衣甘蓝零食"
+   },
+   "LTPE.HomasLeekSnackBag": {
+    "en": "Homas Leek Snack",
+    "ch": "霍馬斯韭蔥零食",
+    "cn": "霍马斯韭葱零食"
+   },
+   "LTPE.HomasLemonSnackBag": {
+    "en": "Homas Lemon Snack",
+    "ch": "霍馬斯檸檬零食",
+    "cn": "霍马斯柠檬零食"
+   },
+   "LTPE.HomasLettuceSnackBag": {
+    "en": "Homas Lettuce Snack",
+    "ch": "霍馬斯生菜零食",
+    "cn": "霍马斯生菜零食"
+   },
+   "LTPE.HomasLimeSnackBag": {
+    "en": "Homas Lime Snack",
+    "ch": "霍馬斯萊姆零食",
+    "cn": "霍马斯酸橙零食"
+   },
+   "LTPE.HomasMangoSnackBag": {
+    "en": "Homas Mango Snack",
+    "ch": "霍馬斯芒果零食",
+    "cn": "霍马斯芒果零食"
+   },
+   "LTPE.HomasMushroomSnackBag": {
+    "en": "Homas Mushroom Snack",
+    "ch": "霍馬斯蘑菇零食",
+    "cn": "霍马斯蘑菇零食"
+   },
+   "LTPE.HomasOliveSnackBag": {
+    "en": "Homas Olive Snack",
+    "ch": "霍馬斯橄欖零食",
+    "cn": "霍马斯橄榄零食"
+   },
+   "LTPE.HomasOnionSnackBag": {
+    "en": "Homas Onion Snack",
+    "ch": "霍馬斯洋蔥零食",
+    "cn": "霍马斯洋葱零食"
+   },
+   "LTPE.HomasOrangeSnackBag": {
+    "en": "Homas Orange Snack",
+    "ch": "霍馬斯柳橙零食",
+    "cn": "霍马斯橙子零食"
+   },
+   "LTPE.HomasPeachSnackBag": {
+    "en": "Homas Peach Snack",
+    "ch": "霍馬斯桃子零食",
+    "cn": "霍马斯桃子零食"
+   },
+   "LTPE.HomasPeanutsSnackBag": {
+    "en": "Homas Peanut Snack",
+    "ch": "霍馬斯花生零食",
+    "cn": "霍马斯花生零食"
+   },
+   "LTPE.HomasPearSnackBag": {
+    "en": "Homas Pear Snack",
+    "ch": "霍馬斯梨零食",
+    "cn": "霍马斯梨零食"
+   },
+   "LTPE.HomasPineappleSnackBag": {
+    "en": "Homas Pineapple Snack",
+    "ch": "霍馬斯鳳梨零食",
+    "cn": "霍马斯菠萝零食"
+   },
+   "LTPE.HomasPotatoSnackBag": {
+    "en": "Homas Potato Snack",
+    "ch": "霍馬斯馬鈴薯零食",
+    "cn": "霍马斯土豆零食"
+   },
+   "LTPE.HomasPumpkinSnackBag": {
+    "en": "Homas Pumpkin Snack",
+    "ch": "霍馬斯南瓜零食",
+    "cn": "霍马斯南瓜零食"
+   },
+   "LTPE.HomasRadishSnackBag": {
+    "en": "Homas Radish Snack",
+    "ch": "霍馬斯櫻桃蘿蔔零食",
+    "cn": "霍马斯红萝卜零食"
+   },
+   "LTPE.HomasRosehipSnackBag": {
+    "en": "Homas Rosehip Snack",
+    "ch": "霍馬斯玫瑰果零食",
+    "cn": "霍马斯玫瑰果零食"
+   },
+   "LTPE.HomasSoybeanSnackBag": {
+    "en": "Homas Soybean Snack",
+    "ch": "霍馬斯大豆零食",
+    "cn": "霍马斯大豆零食"
+   },
+   "LTPE.HomasSpinachSnackBag": {
+    "en": "Homas Spinach Snack",
+    "ch": "霍馬斯菠菜零食",
+    "cn": "霍马斯菠菜零食"
+   },
+   "LTPE.HomasSquashSnackBag": {
+    "en": "Homas Squash Snack",
+    "ch": "霍馬斯奶油南瓜零食",
+    "cn": "霍马斯笋瓜零食"
+   },
+   "LTPE.HomasStrewberrieSnackBag": {
+    "en": "Homas Strawberry Snack",
+    "ch": "霍馬斯草莓零食",
+    "cn": "霍马斯草莓零食"
+   },
+   "LTPE.HomasSugarBeetSnackBag": {
+    "en": "Homas Sugar Beet Snack",
+    "ch": "霍馬斯甜菜零食",
+    "cn": "霍马斯甜菜零食"
+   },
+   "LTPE.HomasSweetPotatoSnackBag": {
+    "en": "Homas Sweet Potato Snack",
+    "ch": "霍馬斯紅薯零食",
+    "cn": "霍马斯红薯零食"
+   },
+   "LTPE.HomasTomatoSnackBag": {
+    "en": "Homas Tomato Snack",
+    "ch": "霍馬斯番茄零食",
+    "cn": "霍马斯番茄零食"
+   },
+   "LTPE.HomasTurnipSnackBag": {
+    "en": "Homas Turnip Snack",
+    "ch": "霍馬斯蕪菁零食",
+    "cn": "霍马斯芜菁零食"
+   },
+   "LTPE.HomasWatermelonSlicedSnackBag": {
+    "en": "Homas Watermelon Slices Snack",
+    "ch": "霍馬斯西瓜片零食",
+    "cn": "霍马斯西瓜片零食"
+   },
+   "LTPE.HomasWatermelonSmashedSnackBag": {
+    "en": "Homas Watermelon Chunk Snack",
+    "ch": "霍馬斯西瓜塊零食",
+    "cn": "霍马斯西瓜块零食"
+   },
+   "LTPE.HomasZucchiniSnackBag": {
+    "en": "Homas Zucchini Snack",
+    "ch": "霍馬斯櫛瓜零食",
+    "cn": "霍马斯西葫芦零食"
+   },
+   "LTPE.JarredApple": {
+    "en": "Jar of Apple in syrup",
+    "ch": "罐裝糖漿蘋果",
+    "cn": "罐装糖浆苹果"
+   },
+   "LTPE.JarredApple_Open": {
+    "en": "Jar of Apple in syrup (Opened)",
+    "ch": "罐裝糖漿蘋果 (已開啟)",
+    "cn": "罐装糖浆苹果 (已打开)"
+   },
+   "LTPE.JarredBanana": {
+    "en": "Jar of Banana in syrup",
+    "ch": "罐裝糖漿香蕉",
+    "cn": "罐装糖浆香蕉"
+   },
+   "LTPE.JarredBanana_Open": {
+    "en": "Jar of Banana in syrup (Opened)",
+    "ch": "罐裝糖漿香蕉 (已開啟)",
+    "cn": "罐装糖浆香蕉 (已打开)"
+   },
+   "LTPE.JarredBerry": {
+    "en": "Jar of Berry in syrup",
+    "ch": "罐裝糖漿莓果",
+    "cn": "罐装糖浆浆果"
+   },
+   "LTPE.JarredBerry_Open": {
+    "en": "Jar of Berry in syrup (Opened)",
+    "ch": "罐裝糖漿莓果 (已開啟)",
+    "cn": "罐装糖浆浆果 (已打开)"
+   },
+   "LTPE.JarredCherry": {
+    "en": "Jar of Cherry in syrup",
+    "ch": "罐裝糖漿櫻桃",
+    "cn": "罐装糖浆樱桃"
+   },
+   "LTPE.JarredCherry_Open": {
+    "en": "Jar of Cherry in syrup (Opened)",
+    "ch": "罐裝糖漿櫻桃 (已開啟)",
+    "cn": "罐装糖浆樱桃 (已打开)"
+   },
+   "LTPE.JarredEgg": {
+    "en": "Jar of Eggs",
+    "ch": "罐裝蛋",
+    "cn": "罐装蛋"
+   },
+   "LTPE.JarredEgg2": {
+    "en": "Jar of Marinated Egg",
+    "ch": "罐裝醃漬蛋",
+    "cn": "罐装腌制蛋"
+   },
+   "LTPE.JarredEgg2_Open": {
+    "en": "Jar of Marinated Egg (Opened)",
+    "ch": "罐裝醃漬蛋 (已開啟)",
+    "cn": "罐装腌制蛋 (已打开)"
+   },
+   "LTPE.JarredEggWaterPot": {
+    "en": "Cooking Pot with Egg preparation",
+    "ch": "蒸煮鍋 (蛋類備料)",
+    "cn": "蒸煮锅 (蛋类备料)"
+   },
+   "LTPE.JarredEggWaterPotForged": {
+    "en": "Cooking Pot with Egg preparation",
+    "ch": "蒸煮鍋 (蛋類備料)",
+    "cn": "蒸煮锅 (蛋类备料)"
+   },
+   "LTPE.JarredEgg_Open": {
+    "en": "Jar of Eggs (Opened)",
+    "ch": "罐裝蛋 (已開啟)",
+    "cn": "罐装蛋 (已打开)"
+   },
+   "LTPE.JarredLemon": {
+    "en": "Jar of Lemon in syrup",
+    "ch": "罐裝糖漿檸檬",
+    "cn": "罐装糖浆柠檬"
+   },
+   "LTPE.JarredLemon_Open": {
+    "en": "Jar of Lemon in syrup (Opened)",
+    "ch": "罐裝糖漿檸檬 (已開啟)",
+    "cn": "罐装糖浆柠檬 (已打开)"
+   },
+   "LTPE.JarredLime": {
+    "en": "Jar of Lime in syrup",
+    "ch": "罐裝糖漿萊姆",
+    "cn": "罐装糖浆酸橙"
+   },
+   "LTPE.JarredLime_Open": {
+    "en": "Jar of Lime in syrup (Opened)",
+    "ch": "罐裝糖漿萊姆 (已開啟)",
+    "cn": "罐装糖浆酸橙 (已打开)"
+   },
+   "LTPE.JarredMango": {
+    "en": "Jar of Mango in syrup",
+    "ch": "罐裝糖漿芒果",
+    "cn": "罐装糖浆芒果"
+   },
+   "LTPE.JarredMango_Open": {
+    "en": "Jar of Mango in syrup (Opened)",
+    "ch": "罐裝糖漿芒果 (已開啟)",
+    "cn": "罐装糖浆芒果 (已打开)"
+   },
+   "LTPE.JarredMeat": {
+    "en": "Jar of Stewed Meat",
+    "ch": "罐裝燉肉",
+    "cn": "罐装炖肉"
+   },
+   "LTPE.JarredMeatWaterPot": {
+    "en": "Cooking Pot with Stewed Meat preparation",
+    "ch": "蒸煮鍋 (燉肉備料)",
+    "cn": "蒸煮锅 (炖肉备料)"
+   },
+   "LTPE.JarredMeatWaterPotForged": {
+    "en": "Cooking Pot with Stewed Meat preparation",
+    "ch": "蒸煮鍋 (燉肉備料)",
+    "cn": "蒸煮锅 (炖肉备料)"
+   },
+   "LTPE.JarredMeat_Open": {
+    "en": "Jar of Stewed Meat (Opened)",
+    "ch": "罐裝燉肉 (已開啟)",
+    "cn": "罐装炖肉 (已打开)"
+   },
+   "LTPE.JarredMushroomGeneric": {
+    "en": "Jar of Mushrooms",
+    "ch": "罐裝蘑菇",
+    "cn": "罐装蘑菇"
+   },
+   "LTPE.JarredMushroomGeneric2": {
+    "en": "Jar of Mushrooms",
+    "ch": "罐裝蘑菇",
+    "cn": "罐装蘑菇"
+   },
+   "LTPE.JarredMushroomGeneric2_Open": {
+    "en": "Jar of Mushroom Jar (Opened)",
+    "ch": "罐裝蘑菇 (已開啟)",
+    "cn": "罐装蘑菇 (已打开)"
+   },
+   "LTPE.JarredMushroomGeneric_Open": {
+    "en": "Jar of Mushroom Jar (Opened)",
+    "ch": "罐裝蘑菇 (已開啟)",
+    "cn": "罐装蘑菇 (已打开)"
+   },
+   "LTPE.JarredMushroomWaterPot": {
+    "en": "Cooking Pot with mushroom preparation",
+    "ch": "蒸煮鍋 (蘑菇備料)",
+    "cn": "蒸煮锅 (蘑菇备料)"
+   },
+   "LTPE.JarredMushroomWaterPotForged": {
+    "en": "Cooking Pot with mushroom preparation",
+    "ch": "蒸煮鍋 (蘑菇備料)",
+    "cn": "蒸煮锅 (蘑菇备料)"
+   },
+   "LTPE.JarredOrange": {
+    "en": "Jar of Orange in syrup",
+    "ch": "罐裝糖漿柳橙",
+    "cn": "罐装糖浆橙子"
+   },
+   "LTPE.JarredOrange_Open": {
+    "en": "Jar of Orange in syrup (Opened)",
+    "ch": "罐裝糖漿柳橙 (已開啟)",
+    "cn": "罐装糖浆橙子 (已打开)"
+   },
+   "LTPE.JarredPeach": {
+    "en": "Jar of Peach in syrup",
+    "ch": "罐裝糖漿桃子",
+    "cn": "罐装糖浆桃子"
+   },
+   "LTPE.JarredPeach_Open": {
+    "en": "Jar of Peach in syrup (Opened)",
+    "ch": "罐裝糖漿桃子 (已開啟)",
+    "cn": "罐装糖浆桃子 (已打开)"
+   },
+   "LTPE.JarredPear": {
+    "en": "Jar of Pear in syrup",
+    "ch": "罐裝糖漿梨",
+    "cn": "罐装糖浆梨"
+   },
+   "LTPE.JarredPear_Open": {
+    "en": "Jar of Pear in syrup (Opened)",
+    "ch": "罐裝糖漿梨 (已開啟)",
+    "cn": "罐装糖浆梨 (已打开)"
+   },
+   "LTPE.JarredPineapple": {
+    "en": "Jar of Pineapple in syrup",
+    "ch": "罐裝糖漿鳳梨",
+    "cn": "罐装糖浆菠萝"
+   },
+   "LTPE.JarredPineapple_Open": {
+    "en": "Jar of Pineapple in syrup (Opened)",
+    "ch": "罐裝糖漿鳳梨 (已開啟)",
+    "cn": "罐装糖浆菠萝 (已打开)"
+   },
+   "LTPE.JarredWatermelon": {
+    "en": "Jar of Watermelon in syrup",
+    "ch": "罐裝糖漿西瓜",
+    "cn": "罐装糖浆西瓜"
+   },
+   "LTPE.JarredWatermelon_Open": {
+    "en": "Jar of Watermelon in syrup (Opened)",
+    "ch": "罐裝糖漿西瓜 (已開啟)",
+    "cn": "罐装糖浆西瓜 (已打开)"
+   },
+   "LTPE.LardPan": {
+    "en": "Lard in Pan",
+    "ch": "平底煎鍋 (豬油)",
+    "cn": "平底煎锅 (猪油)"
+   },
+   "LTPE.LardPanForged": {
+    "en": "Lard in Forged Pan",
+    "ch": "粗製煎鍋 (豬油)",
+    "cn": "粗制煎锅 (猪油)"
+   },
+   "LTPE.LardPot": {
+    "en": "Lard in Pot",
+    "ch": "蒸煮鍋 (豬油)",
+    "cn": "蒸煮锅 (猪油)"
+   },
+   "LTPE.LardPotForged": {
+    "en": "Lard in Forged Pot",
+    "ch": "粗製蒸煮鍋 (豬油)",
+    "cn": "粗制蒸煮锅 (猪油)"
+   },
+   "LTPE.LardSaucepan": {
+    "en": "Lard in Saucepan",
+    "ch": "平底煮鍋 (豬油)",
+    "cn": "平底煮锅 (猪油)"
+   },
+   "LTPE.LardSaucepanCopper": {
+    "en": "Lard in Copper Saucepan",
+    "ch": "銅平底煮鍋 (豬油)",
+    "cn": "铜平底煮锅 (猪油)"
+   },
+   "LTPE.LiquidSugarPot": {
+    "en": "Pot of liquid sugar",
+    "ch": "蒸煮鍋 (液態糖)",
+    "cn": "蒸煮锅 (液态糖)"
+   },
+   "LTPE.LiquidSugarPotForged": {
+    "en": "Pot of liquid sugar",
+    "ch": "蒸煮鍋 (液態糖)",
+    "cn": "蒸煮锅 (液态糖)"
+   },
+   "LTPE.Marinade": {
+    "en": "Bowl of Marinade",
+    "ch": "碗 (醃料)",
+    "cn": "碗 (腌料)"
+   },
+   "LTPE.MeatPatty_Salted": {
+    "en": "Salted Meat Patty",
+    "ch": "鹽漬牛肉餅",
+    "cn": "盐渍肉饼"
+   },
+   "LTPE.MeatScraps": {
+    "en": "Meat Scraps",
+    "ch": "碎肉",
+    "cn": "碎肉"
+   },
+   "LTPE.MincedMeat_Salted": {
+    "en": "Salted Ground Beef",
+    "ch": "鹽漬碎牛肉",
+    "cn": "盐渍碎牛肉"
+   },
+   "LTPE.MuttonChop_Salted": {
+    "en": "Salted Mutton Chop",
+    "ch": "鹽漬羊排",
+    "cn": "盐渍羊排"
+   },
+   "LTPE.PastaPlate": {
+    "en": "Plate of Pasta",
+    "ch": "餐盤 (義大利麵)",
+    "cn": "餐盘 (意大利面)"
+   },
+   "LTPE.PorkChop_Salted": {
+    "en": "Salted Pork Chop",
+    "ch": "鹽漬豬排",
+    "cn": "盐渍猪排"
+   },
+   "LTPE.Pork_Salted": {
+    "en": "Salted Pork",
+    "ch": "鹽漬豬肉",
+    "cn": "盐渍猪肉"
+   },
+   "LTPE.Rabbitmeat_Salted": {
+    "en": "Salted Rabbit Meat",
+    "ch": "鹽漬兔肉",
+    "cn": "盐渍兔肉"
+   },
+   "LTPE.RawAnimalFat": {
+    "en": "Raw Animal Fat",
+    "ch": "生動物脂肪",
+    "cn": "生动物脂肪"
+   },
+   "LTPE.RawFishFat": {
+    "en": "Raw Fish Fat",
+    "ch": "生魚油",
+    "cn": "生鱼油"
+   },
+   "LTPE.RawLard": {
+    "en": "Raw Lard",
+    "ch": "生豬油",
+    "cn": "生猪油"
+   },
+   "LTPE.RawSchmaltz": {
+    "en": "Raw Schmaltz",
+    "ch": "生禽脂",
+    "cn": "生禽脂"
+   },
+   "LTPE.RawTallow": {
+    "en": "Raw Tallow",
+    "ch": "生牛脂",
+    "cn": "生牛羊油"
+   },
+   "LTPE.RenderedFatPan": {
+    "en": "Pan of Rendering Fat",
+    "ch": "平底煎鍋 (熬製中的脂肪)",
+    "cn": "平底煎锅 (熬制中的脂肪)"
+   },
+   "LTPE.RenderedFatPanForged": {
+    "en": "Forged Pan of Rendering Fat",
+    "ch": "粗製煎鍋 (熬製中的脂肪)",
+    "cn": "粗制煎锅 (熬制中的脂肪)"
+   },
+   "LTPE.RenderedFatPot": {
+    "en": "Pot of Rendering Fat",
+    "ch": "蒸煮鍋 (熬製中的脂肪)",
+    "cn": "蒸煮锅 (熬制中的脂肪)"
+   },
+   "LTPE.RenderedFatPotForged": {
+    "en": "Forged Pot of Rendering Fat",
+    "ch": "粗製蒸煮鍋 (熬製中的脂肪)",
+    "cn": "粗制蒸煮锅 (熬制中的脂肪)"
+   },
+   "LTPE.RenderedFatSaucepan": {
+    "en": "Saucepan of Rendering Fat",
+    "ch": "平底煮鍋 (熬製中的脂肪)",
+    "cn": "平底煮锅 (熬制中的脂肪)"
+   },
+   "LTPE.RenderedFatSaucepanCopper": {
+    "en": "Copper Saucepan of Rendering Fat",
+    "ch": "銅平底煮鍋 (熬製中的脂肪)",
+    "cn": "铜平底煮锅 (熬制中的脂肪)"
+   },
+   "LTPE.RicePlate": {
+    "en": "Plate of Rice",
+    "ch": "餐盤 (米飯)",
+    "cn": "餐盘 (米饭)"
+   },
+   "LTPE.RoastingPanApple": {
+    "en": "Roasting Pan with Apple",
+    "ch": "烤盤 (蘋果)",
+    "cn": "烤盘 (苹果)"
+   },
+   "LTPE.RoastingPanAvocado": {
+    "en": "Roasting Pan with Avocado",
+    "ch": "烤盤 (酪梨)",
+    "cn": "烤盘 (牛油果)"
+   },
+   "LTPE.RoastingPanBanana": {
+    "en": "Roasting Pan with Banana",
+    "ch": "烤盤 (香蕉)",
+    "cn": "烤盘 (香蕉)"
+   },
+   "LTPE.RoastingPanBellPepper": {
+    "en": "Roasting Pan with Bell Pepper",
+    "ch": "烤盤 (甜椒)",
+    "cn": "烤盘 (甜椒)"
+   },
+   "LTPE.RoastingPanBerry": {
+    "en": "Roasting Pan with Berry",
+    "ch": "烤盤 (莓果)",
+    "cn": "烤盘 (浆果)"
+   },
+   "LTPE.RoastingPanBroccoli": {
+    "en": "Roasting Pan with Broccoli",
+    "ch": "烤盤 (青花菜)",
+    "cn": "烤盘 (西兰花)"
+   },
+   "LTPE.RoastingPanBrusselSprouts": {
+    "en": "Brussel Sprouts",
+    "ch": "抱子甘藍",
+    "cn": "孢子甘蓝"
+   },
+   "LTPE.RoastingPanCabbage": {
+    "en": "Roasting Pan with Cabbage",
+    "ch": "烤盤 (高麗菜)",
+    "cn": "烤盘 (卷心菜)"
+   },
+   "LTPE.RoastingPanCarrots": {
+    "en": "Roasting Pan with Carrots",
+    "ch": "烤盤 (胡蘿蔔)",
+    "cn": "烤盘 (胡萝卜)"
+   },
+   "LTPE.RoastingPanCauliflower": {
+    "en": "Roasting Pan with Cauliflower",
+    "ch": "烤盤 (花椰菜)",
+    "cn": "烤盘 (花椰菜)"
+   },
+   "LTPE.RoastingPanCherry": {
+    "en": "Roasting Pan with Cherry",
+    "ch": "烤盤 (櫻桃)",
+    "cn": "烤盘 (樱桃)"
+   },
+   "LTPE.RoastingPanCorn": {
+    "en": "Roasting Pan with Cucumber",
+    "ch": "烤盤 (黃瓜)",
+    "cn": "烤盘 (黄瓜)"
+   },
+   "LTPE.RoastingPanCucumber": {
+    "en": "Roasting Pan with Cucumber",
+    "ch": "烤盤 (黃瓜)",
+    "cn": "烤盘 (黄瓜)"
+   },
+   "LTPE.RoastingPanDaikon": {
+    "en": "Roasting Pan with Daikon",
+    "ch": "烤盤 (白蘿蔔)",
+    "cn": "烤盘 (白萝卜)"
+   },
+   "LTPE.RoastingPanEdamame": {
+    "en": "Roasting Pan with Edamame",
+    "ch": "烤盤 (毛豆)",
+    "cn": "烤盘 (毛豆)"
+   },
+   "LTPE.RoastingPanEggplant": {
+    "en": "Roasting Pan with Eggplant",
+    "ch": "烤盤 (茄子)",
+    "cn": "烤盘 (茄子)"
+   },
+   "LTPE.RoastingPanGrapefruit": {
+    "en": "Roasting Pan with Grapefruit",
+    "ch": "烤盤 (葡萄柚)",
+    "cn": "烤盘 (西柚)"
+   },
+   "LTPE.RoastingPanGrapes": {
+    "en": "Roasting Pan with Grapes",
+    "ch": "烤盤 (葡萄)",
+    "cn": "烤盘 (葡萄)"
+   },
+   "LTPE.RoastingPanGreenpeas": {
+    "en": "Roasting Pan with Greepeas",
+    "ch": "烤盤 (青豌豆)",
+    "cn": "烤盘 (青豌豆)"
+   },
+   "LTPE.RoastingPanHabanero": {
+    "en": "Roasting Pan with Habanero",
+    "ch": "烤盤 (哈瓦那辣椒)",
+    "cn": "烤盘 (哈瓦那辣椒)"
+   },
+   "LTPE.RoastingPanJalapeno": {
+    "en": "Roasting Pan with Jalapeno",
+    "ch": "烤盤 (墨西哥辣椒)",
+    "cn": "烤盘 (墨西哥辣椒)"
+   },
+   "LTPE.RoastingPanKale": {
+    "en": "Roasting Pan with Kale",
+    "ch": "烤盤 (羽衣甘藍)",
+    "cn": "烤盘 (羽衣甘蓝)"
+   },
+   "LTPE.RoastingPanLeek": {
+    "en": "Roasting Pan with Leek",
+    "ch": "烤盤 (韭蔥)",
+    "cn": "烤盘 (韭葱)"
+   },
+   "LTPE.RoastingPanLemon": {
+    "en": "Roasting Pan with Lemon",
+    "ch": "烤盤 (檸檬)",
+    "cn": "烤盘 (柠檬)"
+   },
+   "LTPE.RoastingPanLettuce": {
+    "en": "Roasting Pan with Lettuce",
+    "ch": "烤盤 (生菜)",
+    "cn": "烤盘 (生菜)"
+   },
+   "LTPE.RoastingPanLime": {
+    "en": "Roasting Pan with Lime",
+    "ch": "烤盤 (萊姆)",
+    "cn": "烤盘 (酸橙)"
+   },
+   "LTPE.RoastingPanMango": {
+    "en": "Roasting Pan with Mango",
+    "ch": "烤盤 (芒果)",
+    "cn": "烤盘 (芒果)"
+   },
+   "LTPE.RoastingPanMushrooms": {
+    "en": "Roasting Pan with Mushroom",
+    "ch": "烤盤 (蘑菇)",
+    "cn": "烤盘 (蘑菇)"
+   },
+   "LTPE.RoastingPanOlive": {
+    "en": "Roasting Pan with Olives",
+    "ch": "烤盤 (橄欖)",
+    "cn": "烤盘 (橄榄)"
+   },
+   "LTPE.RoastingPanOnion": {
+    "en": "Roasting Pan with Onion",
+    "ch": "烤盤 (洋蔥)",
+    "cn": "烤盘 (洋葱)"
+   },
+   "LTPE.RoastingPanOrange": {
+    "en": "Roasting Pan with Orange",
+    "ch": "烤盤 (柳橙)",
+    "cn": "烤盘 (橙子)"
+   },
+   "LTPE.RoastingPanPeach": {
+    "en": "Roasting Pan with Peach",
+    "ch": "烤盤 (桃子)",
+    "cn": "烤盘 (桃子)"
+   },
+   "LTPE.RoastingPanPeanuts": {
+    "en": "Roasting Pan with Peanuts",
+    "ch": "烤盤 (花生)",
+    "cn": "烤盘 (花生)"
+   },
+   "LTPE.RoastingPanPear": {
+    "en": "Roasting Pan with Pear",
+    "ch": "烤盤 (梨)",
+    "cn": "烤盘 (梨)"
+   },
+   "LTPE.RoastingPanPineapple": {
+    "en": "Roasting Pan with Pineapple",
+    "ch": "烤盤 (鳳梨)",
+    "cn": "烤盘 (菠萝)"
+   },
+   "LTPE.RoastingPanPotato": {
+    "en": "Roasting Pan with Potato",
+    "ch": "烤盤 (馬鈴薯)",
+    "cn": "烤盘 (土豆)"
+   },
+   "LTPE.RoastingPanPumpkin": {
+    "en": "Roasting Pan with Pumpkin",
+    "ch": "烤盤 (南瓜)",
+    "cn": "烤盘 (南瓜)"
+   },
+   "LTPE.RoastingPanRadish": {
+    "en": "Roasting Pan with Radish",
+    "ch": "烤盤 (櫻桃蘿蔔)",
+    "cn": "烤盘 (红萝卜)"
+   },
+   "LTPE.RoastingPanRosehip": {
+    "en": "Roasting Pan with Rosehips",
+    "ch": "烤盤 (玫瑰果)",
+    "cn": "烤盘 (玫瑰果)"
+   },
+   "LTPE.RoastingPanSoybeans": {
+    "en": "Roasting Pan with Soybeans",
+    "ch": "烤盤 (大豆)",
+    "cn": "烤盘 (大豆)"
+   },
+   "LTPE.RoastingPanSpinach": {
+    "en": "Roasting Pan with Spinach",
+    "ch": "烤盤 (菠菜)",
+    "cn": "烤盘 (菠菜)"
+   },
+   "LTPE.RoastingPanSquash": {
+    "en": "Roasting Pan with Squash",
+    "ch": "烤盤 (奶油南瓜)",
+    "cn": "烤盘 (笋瓜)"
+   },
+   "LTPE.RoastingPanStrewberrie": {
+    "en": "Roasting Pan with Strawberries",
+    "ch": "烤盤 (草莓)",
+    "cn": "烤盘 (草莓)"
+   },
+   "LTPE.RoastingPanSugarBeet": {
+    "en": "Roasting Pan with Sugar Beet",
+    "ch": "烤盤 (甜菜)",
+    "cn": "烤盘 (甜菜)"
+   },
+   "LTPE.RoastingPanSweetPotato": {
+    "en": "Roasting Pan with Sweet Potato",
+    "ch": "烤盤 (紅薯)",
+    "cn": "烤盘 (红薯)"
+   },
+   "LTPE.RoastingPanTomato": {
+    "en": "Roasting Pan with Tomato",
+    "ch": "烤盤 (番茄)",
+    "cn": "烤盘 (番茄)"
+   },
+   "LTPE.RoastingPanTurnip": {
+    "en": "Roasting Pan with Turnip",
+    "ch": "烤盤 (蕪菁)",
+    "cn": "烤盘 (芜菁)"
+   },
+   "LTPE.RoastingPanWatermelon": {
+    "en": "Roasting Pan with Watermelon",
+    "ch": "烤盤 (西瓜)",
+    "cn": "烤盘 (西瓜)"
+   },
+   "LTPE.RoastingPanWatermelonSliced": {
+    "en": "Roasting Pan with Sliced Watermelon",
+    "ch": "烤盤 (西瓜片)",
+    "cn": "烤盘 (西瓜片)"
+   },
+   "LTPE.RoastingPanWatermelonSmashed": {
+    "en": "Roasting Pan with Smashed Watermelon",
+    "ch": "烤盤 (西瓜塊)",
+    "cn": "烤盘 (西瓜块)"
+   },
+   "LTPE.RoastingPanZucchini": {
+    "en": "Roasting Pan with Zucchini",
+    "ch": "烤盤 (櫛瓜)",
+    "cn": "烤盘 (西葫芦)"
+   },
+   "LTPE.Salmon_Salted": {
+    "en": "Salted Salmon",
+    "ch": "鹽漬鮭魚肉",
+    "cn": "盐渍鲑鱼肉"
+   },
+   "LTPE.SchmaltzPan": {
+    "en": "Schmaltz in Pan",
+    "ch": "平底煎鍋 (禽脂)",
+    "cn": "平底煎锅 (禽脂)"
+   },
+   "LTPE.SchmaltzPanForged": {
+    "en": "Schmaltz in Forged Pan",
+    "ch": "粗製煎鍋 (禽脂)",
+    "cn": "粗制煎锅 (禽脂)"
+   },
+   "LTPE.SchmaltzPot": {
+    "en": "Schmaltz in Pot",
+    "ch": "蒸煮鍋 (禽脂)",
+    "cn": "蒸煮锅 (禽脂)"
+   },
+   "LTPE.SchmaltzPotForged": {
+    "en": "Schmaltz in Forged Pot",
+    "ch": "粗製蒸煮鍋 (禽脂)",
+    "cn": "粗制蒸煮锅 (禽脂)"
+   },
+   "LTPE.SchmaltzSaucepan": {
+    "en": "Schmaltz in Saucepan",
+    "ch": "平底煮鍋 (禽脂)",
+    "cn": "平底煮锅 (禽脂)"
+   },
+   "LTPE.SchmaltzSaucepanCopper": {
+    "en": "Schmaltz in Copper Saucepan",
+    "ch": "銅平底煮鍋 (禽脂)",
+    "cn": "铜平底煮锅 (禽脂)"
+   },
+   "LTPE.Smallanimalmeat_Salted": {
+    "en": "Salted Rodent Meat",
+    "ch": "鹽漬齧齒動物肉",
+    "cn": "盐渍鼠肉"
+   },
+   "LTPE.Smallbirdmeat_Salted": {
+    "en": "Salted Small Bird Meat",
+    "ch": "鹽漬小鳥肉",
+    "cn": "盐渍小鸟肉"
+   },
+   "LTPE.Steak_Salted": {
+    "en": "Salted Steak",
+    "ch": "鹽漬牛排",
+    "cn": "盐渍牛排"
+   },
+   "LTPE.SugarBeetWaterPot": {
+    "en": "Cooking Pot with SugarBeet",
+    "ch": "蒸煮鍋 (甜菜)",
+    "cn": "蒸煮锅 (甜菜)"
+   },
+   "LTPE.SugarBeetWaterPotForged": {
+    "en": "Cooking Pot with SugarBeet",
+    "ch": "蒸煮鍋 (甜菜)",
+    "cn": "蒸煮锅 (甜菜)"
+   },
+   "LTPE.SugarCube": {
+    "en": "Big Sugar Cube",
+    "ch": "大塊方糖",
+    "cn": "大块方糖"
+   },
+   "LTPE.TallowPan": {
+    "en": "Tallow in Pan",
+    "ch": "平底煎鍋 (牛脂)",
+    "cn": "平底煎锅 (牛羊油)"
+   },
+   "LTPE.TallowPanForged": {
+    "en": "Tallow in Forged Pan",
+    "ch": "粗製煎鍋 (牛脂)",
+    "cn": "粗制煎锅 (牛羊油)"
+   },
+   "LTPE.TallowPot": {
+    "en": "Tallow in Pot",
+    "ch": "蒸煮鍋 (牛脂)",
+    "cn": "蒸煮锅 (牛羊油)"
+   },
+   "LTPE.TallowPotForged": {
+    "en": "Tallow in Forged Pot",
+    "ch": "粗製蒸煮鍋 (牛脂)",
+    "cn": "粗制蒸煮锅 (牛羊油)"
+   },
+   "LTPE.TallowSaucepan": {
+    "en": "Tallow in Saucepan",
+    "ch": "平底煮鍋 (牛脂)",
+    "cn": "平底煮锅 (牛羊油)"
+   },
+   "LTPE.TallowSaucepanCopper": {
+    "en": "Tallow in Copper Saucepan",
+    "ch": "銅平底煮鍋 (牛脂)",
+    "cn": "铜平底煮锅 (牛羊油)"
+   },
+   "LTPE.TeaBagAcorn": {
+    "en": "Acorn Tea Bag",
+    "ch": "橡實茶包",
+    "cn": "橡实茶包"
+   },
+   "LTPE.TeaBagAcorn_Box": {
+    "en": "Box of Tea Bags - Acorn",
+    "ch": "盒裝橡實茶包",
+    "cn": "橡实茶包 (整盒)"
+   },
+   "LTPE.TeaBagAcorn_OpenBox": {
+    "en": "Box of Tea Bags - Acorn (Opened)",
+    "ch": "盒裝橡實茶包 (已開啟)",
+    "cn": "橡实茶包 (整盒, 已打开)"
+   },
+   "LTPE.TeaBagBlack": {
+    "en": "Black Tea Bag",
+    "ch": "紅茶包",
+    "cn": "红茶包"
+   },
+   "LTPE.TeaBagBlackBerry": {
+    "en": "Blackberry Tea Bag",
+    "ch": "黑莓茶包",
+    "cn": "黑莓茶包"
+   },
+   "LTPE.TeaBagBlackBerry_Box": {
+    "en": "Box of Tea Bags - Blackberry",
+    "ch": "盒裝黑莓茶包",
+    "cn": "黑莓茶包 (整盒)"
+   },
+   "LTPE.TeaBagBlackBerry_OpenBox": {
+    "en": "Box of Tea Bags - Blackberry (Opened)",
+    "ch": "盒裝黑莓茶包 (已開啟)",
+    "cn": "黑莓茶包 (整盒, 已打开)"
+   },
+   "LTPE.TeaBagBlackSage": {
+    "en": "Black Sage Tea Bag",
+    "ch": "黑鼠尾草茶包",
+    "cn": "黑鼠尾草茶包"
+   },
+   "LTPE.TeaBagBlackSage_Box": {
+    "en": "Box of Tea Bags - Black Sage",
+    "ch": "盒裝黑鼠尾草茶包",
+    "cn": "黑鼠尾草茶包 (整盒)"
+   },
+   "LTPE.TeaBagBlackSage_OpenBox": {
+    "en": "Box of Tea Bags - Black Sage (Opened)",
+    "ch": "盒裝黑鼠尾草茶包 (已開啟)",
+    "cn": "黑鼠尾草茶包 (整盒, 已打开)"
+   },
+   "LTPE.TeaBagBlack_Box": {
+    "en": "Box of Tea Bags - Black",
+    "ch": "盒裝紅茶包",
+    "cn": "红茶包 (整盒)"
+   },
+   "LTPE.TeaBag_Box": {
+    "en": "Box of Tea Bags - Black",
+    "ch": "盒裝紅茶包",
+    "cn": "红茶包 (整盒)"
+   },
+   "LTPE.TeaBagBlack_OpenBox": {
+    "en": "Box of Tea Bags - Black (Opened)",
+    "ch": "盒裝紅茶包 (已開啟)",
+    "cn": "红茶包 (整盒, 已打开)"
+   },
+   "LTPE.TeaBag_OpenBox": {
+    "en": "Box of Tea Bags - Black (Opened)",
+    "ch": "盒裝紅茶包 (已開啟)",
+    "cn": "红茶包 (整盒, 已打开)"
+   },
+   "LTPE.TeaBagBlueBerry": {
+    "en": "Blueberry Tea Bag",
+    "ch": "藍莓茶包",
+    "cn": "蓝莓茶包"
+   },
+   "LTPE.TeaBagBlueBerry_Box": {
+    "en": "Box of Tea Bags - Blueberry",
+    "ch": "盒裝藍莓茶包",
+    "cn": "蓝莓茶包 (整盒)"
+   },
+   "LTPE.TeaBagBlueBerry_OpenBox": {
+    "en": "Box of Tea Bags - Blueberry (Opened)",
+    "ch": "盒裝藍莓茶包 (已開啟)",
+    "cn": "蓝莓茶包 (整盒, 已打开)"
+   },
+   "LTPE.TeaBagChamomile": {
+    "en": "Chamomile Tea Bag",
+    "ch": "洋甘菊茶包",
+    "cn": "洋甘菊茶包"
+   },
+   "LTPE.TeaBagChamomile_Box": {
+    "en": "Box of Tea Bags - Chamomile",
+    "ch": "盒裝洋甘菊茶包",
+    "cn": "洋甘菊茶包 (整盒)"
+   },
+   "LTPE.TeaBagChamomile_OpenBox": {
+    "en": "Box of Tea Bags - Chamomile (Opened)",
+    "ch": "盒裝洋甘菊茶包 (已開啟)",
+    "cn": "洋甘菊茶包 (整盒, 已打开)"
+   },
+   "LTPE.TeaBagCommonMallow": {
+    "en": "Common Mallow Tea Bag",
+    "ch": "錦葵茶包",
+    "cn": "锦葵茶包"
+   },
+   "LTPE.TeaBagCommonMallow_Box": {
+    "en": "Box of Tea Bags - Mallow",
+    "ch": "盒裝錦葵茶包",
+    "cn": "锦葵茶包 (整盒)"
+   },
+   "LTPE.TeaBagCommonMallow_OpenBox": {
+    "en": "Box of Tea Bags - Mallow (Opened)",
+    "ch": "盒裝錦葵茶包 (已開啟)",
+    "cn": "锦葵茶包 (整盒, 已打开)"
+   },
+   "LTPE.TeaBagEmpty": {
+    "en": "Empty Tea Bag",
+    "ch": "空茶包",
+    "cn": "空茶包"
+   },
+   "LTPE.TeaBagEmpty_Box": {
+    "en": "Box of Tea Bags - Empty",
+    "ch": "盒裝空茶包",
+    "cn": "空茶包 (整盒)"
+   },
+   "LTPE.TeaBagEmpty_OpenBox": {
+    "en": "Box of Tea Bags - Empty (Opened)",
+    "ch": "盒裝空茶包 (已開啟)",
+    "cn": "空茶包 (整盒, 已打开)"
+   },
+   "LTPE.TeaBagGinseng": {
+    "en": "Ginseng Tea Bag",
+    "ch": "人參茶包",
+    "cn": "人参茶包"
+   },
+   "LTPE.TeaBagGinseng_Box": {
+    "en": "Box of Tea Bags - Ginseng",
+    "ch": "盒裝人參茶包",
+    "cn": "人参茶包 (整盒)"
+   },
+   "LTPE.TeaBagGinseng_OpenBox": {
+    "en": "Box of Tea Bags - Ginseng (Opened)",
+    "ch": "盒裝人參茶包 (已開啟)",
+    "cn": "人参茶包 (整盒, 已打开)"
+   },
+   "LTPE.TeaBagGreen": {
+    "en": "Green Tea Bag",
+    "ch": "綠茶包",
+    "cn": "绿茶包"
+   },
+   "LTPE.TeaBagGreen_Box": {
+    "en": "Box of Tea Bags - Green",
+    "ch": "盒裝綠茶包",
+    "cn": "绿茶包 (整盒)"
+   },
+   "LTPE.TeaBagGreen_OpenBox": {
+    "en": "Box of Tea Bags - Green (Opened)",
+    "ch": "盒裝綠茶包 (已開啟)",
+    "cn": "绿茶包 (整盒, 已打开)"
+   },
+   "LTPE.TeaBagLavenderPetals": {
+    "en": "Lavender Tea Bag",
+    "ch": "薰衣草茶包",
+    "cn": "薰衣草茶包"
+   },
+   "LTPE.TeaBagLavenderPetals_Box": {
+    "en": "Box of Tea Bags - Lavender",
+    "ch": "盒裝薰衣草茶包",
+    "cn": "薰衣草茶包 (整盒)"
+   },
+   "LTPE.TeaBagLavenderPetals_OpenBox": {
+    "en": "Box of Tea Bags - Lavender (Opened)",
+    "ch": "盒裝薰衣草茶包 (已開啟)",
+    "cn": "薰衣草茶包 (整盒, 已打开)"
+   },
+   "LTPE.TeaBagLemon": {
+    "en": "Lemon Tea Bag",
+    "ch": "檸檬茶包",
+    "cn": "柠檬茶包"
+   },
+   "LTPE.TeaBagLemonGrass": {
+    "en": "Lemongrass Tea Bag",
+    "ch": "檸檬草茶包",
+    "cn": "柠檬草茶包"
+   },
+   "LTPE.TeaBagLemonGrass_Box": {
+    "en": "Box of Tea Bags - Lemongrass",
+    "ch": "盒裝檸檬草茶包",
+    "cn": "柠檬草茶包 (整盒)"
+   },
+   "LTPE.TeaBagLemonGrass_OpenBox": {
+    "en": "Box of Tea Bags - Lemongrass (Opened)",
+    "ch": "盒裝檸檬草茶包 (已開啟)",
+    "cn": "柠檬草茶包 (整盒, 已打开)"
+   },
+   "LTPE.TeaBagLemon_Box": {
+    "en": "Box of Tea Bags - Lemon",
+    "ch": "盒裝檸檬茶包",
+    "cn": "柠檬茶包 (整盒)"
+   },
+   "LTPE.TeaBagLemon_OpenBox": {
+    "en": "Box of Tea Bags - Lemon (Opened)",
+    "ch": "盒裝檸檬茶包 (已開啟)",
+    "cn": "柠檬茶包 (整盒, 已打开)"
+   },
+   "LTPE.TeaBagLime": {
+    "en": "Lime Tea Bag",
+    "ch": "萊姆茶包",
+    "cn": "酸橙茶包"
+   },
+   "LTPE.TeaBagLime_Box": {
+    "en": "Box of Tea Bags - Lime",
+    "ch": "盒裝萊姆茶包",
+    "cn": "酸橙茶包 (整盒)"
+   },
+   "LTPE.TeaBagLime_OpenBox": {
+    "en": "Box of Tea Bags - Lime (Opened)",
+    "ch": "盒裝萊姆茶包 (已開啟)",
+    "cn": "酸橙茶包 (整盒, 已打开)"
+   },
+   "LTPE.TeaBagMarigold": {
+    "en": "Marigold Tea Bag",
+    "ch": "萬壽菊茶包",
+    "cn": "万寿菊茶包"
+   },
+   "LTPE.TeaBagMarigold_Box": {
+    "en": "Box of Tea Bags - Marigold",
+    "ch": "盒裝萬壽菊茶包",
+    "cn": "万寿菊茶包 (整盒)"
+   },
+   "LTPE.TeaBagMarigold_OpenBox": {
+    "en": "Box of Tea Bags - Marigold (Opened)",
+    "ch": "盒裝萬壽菊茶包 (已開啟)",
+    "cn": "万寿菊茶包 (整盒, 已打开)"
+   },
+   "LTPE.TeaBagMint": {
+    "en": "Mint Tea Bag",
+    "ch": "薄荷茶包",
+    "cn": "薄荷茶包"
+   },
+   "LTPE.TeaBagMint_Box": {
+    "en": "Box of Tea Bags - Mint",
+    "ch": "盒裝薄荷茶包",
+    "cn": "薄荷茶包 (整盒)"
+   },
+   "LTPE.TeaBagMint_OpenBox": {
+    "en": "Box of Tea Bags - Mint (Opened)",
+    "ch": "盒裝薄荷茶包 (已開啟)",
+    "cn": "薄荷茶包 (整盒, 已打开)"
+   },
+   "LTPE.TeaBagNettles": {
+    "en": "Nettle Tea Bag",
+    "ch": "蕁麻茶包",
+    "cn": "荨麻茶包"
+   },
+   "LTPE.TeaBagNettles_Box": {
+    "en": "Box of Tea Bags - Nettle",
+    "ch": "盒裝蕁麻茶包",
+    "cn": "荨麻茶包 (整盒)"
+   },
+   "LTPE.TeaBagNettles_OpenBox": {
+    "en": "Box of Tea Bags - Nettle (Opened)",
+    "ch": "盒裝蕁麻茶包 (已開啟)",
+    "cn": "荨麻茶包 (整盒, 已打开)"
+   },
+   "LTPE.TeaBagOrange": {
+    "en": "Orange Tea Bag",
+    "ch": "柳橙茶包",
+    "cn": "橙子茶包"
+   },
+   "LTPE.TeaBagOrange_Box": {
+    "en": "Box of Tea Bags - Orange",
+    "ch": "盒裝柳橙茶包",
+    "cn": "橙子茶包 (整盒)"
+   },
+   "LTPE.TeaBagOrange_OpenBox": {
+    "en": "Box of Tea Bags - Orange (Opened)",
+    "ch": "盒裝柳橙茶包 (已開啟)",
+    "cn": "橙子茶包 (整盒, 已打开)"
+   },
+   "LTPE.TeaBagPoppyPods": {
+    "en": "Poppy Tea Bag",
+    "ch": "罌粟茶包",
+    "cn": "罂粟茶包"
+   },
+   "LTPE.TeaBagPoppyPods_Box": {
+    "en": "Box of Tea Bags - Poppy",
+    "ch": "盒裝罌粟茶包",
+    "cn": "罂粟茶包 (整盒)"
+   },
+   "LTPE.TeaBagPoppyPods_OpenBox": {
+    "en": "Box of Tea Bags - Poppy (Opened)",
+    "ch": "盒裝罌粟茶包 (已開啟)",
+    "cn": "罂粟茶包 (整盒, 已打开)"
+   },
+   "LTPE.TeaBagRosePetal": {
+    "en": "Rose Petal Tea Bag",
+    "ch": "玫瑰花瓣茶包",
+    "cn": "玫瑰花瓣茶包"
+   },
+   "LTPE.TeaBagRosePetal_Box": {
+    "en": "Box of Tea Bags - Rose",
+    "ch": "盒裝玫瑰茶包",
+    "cn": "玫瑰茶包 (整盒)"
+   },
+   "LTPE.TeaBagRosePetal_OpenBox": {
+    "en": "Box of Tea Bags - Rose (Opened)",
+    "ch": "盒裝玫瑰茶包 (已開啟)",
+    "cn": "玫瑰茶包 (整盒, 已打开)"
+   },
+   "LTPE.TeaBagRosehips": {
+    "en": "Rosehip Tea Bag",
+    "ch": "玫瑰果茶包",
+    "cn": "玫瑰果茶包"
+   },
+   "LTPE.TeaBagRosehips_Box": {
+    "en": "Box of Tea Bags - Rosehip",
+    "ch": "盒裝玫瑰果茶包",
+    "cn": "玫瑰果茶包 (整盒)"
+   },
+   "LTPE.TeaBagRosehips_OpenBox": {
+    "en": "Box of Tea Bags - Rosehip (Opened)",
+    "ch": "盒裝玫瑰果茶包 (已開啟)",
+    "cn": "玫瑰果茶包 (整盒, 已打开)"
+   },
+   "LTPE.TeaBagSeed": {
+    "en": "Seed Packet - Tea",
+    "ch": "茶樹種子包",
+    "cn": "茶树种子包"
+   },
+   "LTPE.TeaBagSeed_Empty": {
+    "en": "Empty Seed Packet - Tea",
+    "ch": "茶樹種子包 (空)",
+    "cn": "茶树种子包 (空)"
+   },
+   "LTPE.TeaBagThistle": {
+    "en": "Thistle Tea Bag",
+    "ch": "薊草茶包",
+    "cn": "洋蓟茶包"
+   },
+   "LTPE.TeaBagThistle_Box": {
+    "en": "Box of Tea Bags - Thistle",
+    "ch": "盒裝薊草茶包",
+    "cn": "洋蓟茶包 (整盒)"
+   },
+   "LTPE.TeaBagThistle_OpenBox": {
+    "en": "Box of Tea Bags - Thistle (Opened)",
+    "ch": "盒裝薊草茶包 (已開啟)",
+    "cn": "洋蓟茶包 (整盒, 已打开)"
+   },
+   "LTPE.TeaBagWildGarlic": {
+    "en": "Wild Garlic Tea Bag",
+    "ch": "野蒜茶包",
+    "cn": "野蒜茶包"
+   },
+   "LTPE.TeaBagWildGarlic_Box": {
+    "en": "Box of Tea Bags - Garlic",
+    "ch": "盒裝野蒜茶包",
+    "cn": "野蒜茶包 (整盒)"
+   },
+   "LTPE.TeaBagWildGarlic_OpenBox": {
+    "en": "Box of Tea Bags - Garlic (Opened)",
+    "ch": "盒裝野蒜茶包 (已開啟)",
+    "cn": "野蒜茶包 (整盒, 已打开)"
+   },
+   "LTPE.TeaLeaves": {
+    "en": "Tea Leaves",
+    "ch": "茶葉",
+    "cn": "茶叶"
+   },
+   "LTPE.TeaLeavesDried": {
+    "en": "Tea Leaves (Dried)",
+    "ch": "茶葉 (乾燥)",
+    "cn": "茶叶 (干燥)"
+   },
+   "LTPE.TeaSeed": {
+    "en": "Tea Seeds",
+    "ch": "茶樹種子",
+    "cn": "茶树种子"
+   },
+   "LTPE.TurkeyFillet_Salted": {
+    "en": "Salted Turkey Fillet",
+    "ch": "鹽漬火雞胸肉",
+    "cn": "盐渍火鸡胸肉"
+   },
+   "LTPE.TurkeyLegs_Salted": {
+    "en": "Salted Turkey Leg",
+    "ch": "鹽漬火雞腿",
+    "cn": "盐渍火鸡腿"
+   },
+   "LTPE.TurkeyWings_Salted": {
+    "en": "Salted Turkey Wings",
+    "ch": "鹽漬火雞翅",
+    "cn": "盐渍火鸡翅"
+   },
+   "LTPE.UnCookedBaconChips": {
+    "en": "Baking Tray with Bacon Bits",
+    "ch": "烤板 (培根碎)",
+    "cn": "烤板 (培根碎)"
+   },
+   "LTPE.UnCookedBaconStrips": {
+    "en": "Baking Tray with Bacon Strips",
+    "ch": "烤板 (培根片)",
+    "cn": "烤板 (培根片)"
+   },
+   "LTPE.Venison_Salted": {
+    "en": "Salted Venison",
+    "ch": "鹽漬鹿肉",
+    "cn": "盐渍鹿肉"
+   },
+   "MGsMRE.AirdropHDR": {
+    "en": "Humanitarian Daily Ration",
+    "ch": "人道主義每日口糧",
+    "cn": "人道主义每日口粮"
+   },
+   "MGsMRE.AntifreezeTonic": {
+    "en": "Siphoned Radiator-Fluid Antifreeze Tonic",
+    "ch": "抽吸水箱防凍液提神飲",
+    "cn": "抽吸水箱防冻液提神饮"
+   },
+   "MGsMRE.ArmyMedkit": {
+    "en": "Army Medkit",
+    "ch": "軍用急救包",
+    "cn": "军用急救包"
+   },
+   "MGsMRE.AtomLocust": {
+    "en": "Atom's Radiance Honey-Glazed Locust Cluster",
+    "ch": "原子光輝蜜汁烤蝗蟲團",
+    "cn": "原子光辉蜜汁烤蝗虫团"
+   },
+   "MGsMRE.BeondegiCan": {
+    "en": "Beondegi Silkworm Can",
+    "ch": "韓式蠶蛹罐頭",
+    "cn": "韩式蚕蛹罐头"
+   },
+   "MGsMRE.BergamotHoney": {
+    "en": "Bergamot and Wildflower Honey Electrolyte Sachet",
+    "ch": "佛手柑野花蜜電解質沖泡包",
+    "cn": "佛手柑野花蜜电解质冲泡包"
+   },
+   "MGsMRE.BlueBasil": {
+    "en": "Blueberry and Basil Cube",
+    "ch": "藍莓與羅勒方塊",
+    "cn": "蓝莓与罗勒方块"
+   },
+   "MGsMRE.BrahminConfit": {
+    "en": "Brahmin and Cactus Confit",
+    "ch": "婆羅門牛與仙人掌油封肉",
+    "cn": "婆罗门牛与仙人掌油封肉"
+   },
+   "MGsMRE.BrahminConfitHot": {
+    "en": "Hot Brahmin-Tongue and Cactus-Heart Confit",
+    "ch": "婆羅門牛舌與仙人掌心油封肉 (熱)",
+    "cn": "婆罗门牛舌与仙人掌心油封肉 (热)"
+   },
+   "MGsMRE.BrahminConfitOpen": {
+    "en": "Brahmin-Tongue and Cactus-Heart Confit",
+    "ch": "婆羅門牛舌與仙人掌心油封肉",
+    "cn": "婆罗门牛舌与仙人掌心油封肉"
+   },
+   "MGsMRE.BrocCalendula": {
+    "en": "Broccoli and Calendula Cube",
+    "ch": "青花菜與金盞花方塊",
+    "cn": "西兰花与金盏花方块"
+   },
+   "MGsMRE.CargoHold": {
+    "en": "Cargo-Hold Soy-Bacon Strip",
+    "ch": "貨艙大豆培根條",
+    "cn": "货舱大豆培根条"
+   },
+   "MGsMRE.CargoHoldPack": {
+    "en": "Cargo-Hold Vacuum-Sealed Soy-Bacon Strip",
+    "ch": "貨艙真空密封大豆培根條",
+    "cn": "货舱真空密封大豆培根条"
+   },
+   "MGsMRE.CarrotChamomile": {
+    "en": "Carrot and Chamomile Cube",
+    "ch": "紅蘿蔔與洋甘菊方塊",
+    "cn": "胡萝卜与洋甘菊方块"
+   },
+   "MGsMRE.CarrotFudge": {
+    "en": "Wartime Carrot Fudge",
+    "ch": "戰時紅蘿蔔軟糖",
+    "cn": "战时胡萝卜软糖"
+   },
+   "MGsMRE.CauliEchinacea": {
+    "en": "Cauliflower and Echinacea Cube",
+    "ch": "花椰菜與紫錐花方塊",
+    "cn": "花菜与紫锥菊方块"
+   },
+   "MGsMRE.CellBlockChips": {
+    "en": "Commissary Spicy Corn Chips",
+    "ch": "監獄福利社辣味玉米片",
+    "cn": "监狱小卖部辣味玉米片"
+   },
+   "MGsMRE.CellBlockSpread": {
+    "en": "Cell Block Spread Kit",
+    "ch": "牢房大雜燴套組",
+    "cn": "牢房大杂烩套装"
+   },
+   "MGsMRE.CellHooch": {
+    "en": "Cellblock Hooch",
+    "ch": "牢房私釀酒",
+    "cn": "牢房私酿酒"
+   },
+   "MGsMRE.CharredMatrix": {
+    "en": "Charred Cassava and Seed Matrix",
+    "ch": "焦烤樹薯與種籽壓塊",
+    "cn": "焦烤木薯与籽粒压块"
+   },
+   "MGsMRE.CherrySumac": {
+    "en": "Cherry and Sumac Cube",
+    "ch": "櫻桃與鹽膚木方塊",
+    "cn": "樱桃与盐肤木果方块"
+   },
+   "MGsMRE.ChildrenAtom": {
+    "en": "The Children of Atom Glow-In-The-Dark Communion Pack",
+    "ch": "原子神教夜光聖餐包",
+    "cn": "原子神教夜光圣餐包"
+   },
+   "MGsMRE.ChitinRation": {
+    "en": "Chitin Forward Ration",
+    "ch": "幾丁質前線口糧",
+    "cn": "甲壳素前线口粮"
+   },
+   "MGsMRE.ChitinShake": {
+    "en": "Cricket Protein Shake",
+    "ch": "蟋蟀蛋白奶昔",
+    "cn": "蟋蟀蛋白奶昔"
+   },
+   "MGsMRE.CocoWormwood": {
+    "en": "Coconut and Wormwood Cube",
+    "ch": "椰子與苦艾方塊",
+    "cn": "椰子与苦艾方块"
+   },
+   "MGsMRE.CommissaryRamen": {
+    "en": "Commissary Ramen",
+    "ch": "監獄福利社泡麵",
+    "cn": "监狱小卖部方便面"
+   },
+   "MGsMRE.CossackCamp": {
+    "en": "Cossacks' Evening - Veteran Camp Ration",
+    "ch": "哥薩克之夜 - 老兵營地口糧",
+    "cn": "哥萨克之夜 - 老兵营地口粮"
+   },
+   "MGsMRE.CossackVodka": {
+    "en": "Cossacks Vodka",
+    "ch": "哥薩克伏特加",
+    "cn": "哥萨克伏特加"
+   },
+   "MGsMRE.CranberryRosemary": {
+    "en": "Cranberry and Rosemary Cube",
+    "ch": "蔓越莓與迷迭香方塊",
+    "cn": "蔓越莓与迷迭香方块"
+   },
+   "MGsMRE.CraterLeather": {
+    "en": "Crater-Rim Cactus Fruit Leather",
+    "ch": "環形坑邊仙人掌果肉軟片",
+    "cn": "环形坑边仙人掌果丹皮"
+   },
+   "MGsMRE.CactusLeather": {
+    "en": "Crater-Rim Cactus Fruit Leather",
+    "ch": "環形坑邊仙人掌果肉軟片",
+    "cn": "环形坑边仙人掌果丹皮"
+   },
+   "MGsMRE.CricketBar": {
+    "en": "Cricket-Flour Protein Bar",
+    "ch": "蟋蟀粉蛋白棒",
+    "cn": "蟋蟀粉蛋白棒"
+   },
+   "MGsMRE.CryoPill": {
+    "en": "Automated Cryo-Sustenance Pill",
+    "ch": "自動低溫維生藥丸",
+    "cn": "自动低温维生药片"
+   },
+   "MGsMRE.CrystalThorn": {
+    "en": "Crystal Thorn Artifact",
+    "ch": "水晶刺神器",
+    "cn": "水晶刺神器"
+   },
+   "MGsMRE.CucumberDill": {
+    "en": "Cucumber and Dill Cube",
+    "ch": "小黃瓜與蒔蘿方塊",
+    "cn": "黄瓜与莳萝方块"
+   },
+   "MGsMRE.DFahsarah": {
+    "en": "Royal Ahsarah Rations",
+    "ch": "阿薩拉皇家口糧",
+    "cn": "阿萨拉皇家口粮"
+   },
+   "MGsMRE.DFcannedRation": {
+    "en": "Canned Ration",
+    "ch": "罐裝口糧",
+    "cn": "罐装口粮"
+   },
+   "MGsMRE.DFcannedRationOpen": {
+    "en": "Open Canned Ration",
+    "ch": "罐裝口糧 (已開啟)",
+    "cn": "罐装口粮 (已打开)"
+   },
+   "MGsMRE.DFcaviar": {
+    "en": "Diamond Caviar",
+    "ch": "鑽石魚子醬",
+    "cn": "钻石鱼子酱"
+   },
+   "MGsMRE.DFchampers": {
+    "en": "Olivia Champagne",
+    "ch": "奧莉薇亞香檳",
+    "cn": "奥莉薇娅香槟"
+   },
+   "MGsMRE.DFcoffee": {
+    "en": "Coffee",
+    "ch": "咖啡",
+    "cn": "咖啡"
+   },
+   "MGsMRE.DFcongee": {
+    "en": "Nutritious Canned Porridge",
+    "ch": "營養罐裝粥",
+    "cn": "营养罐装粥"
+   },
+   "MGsMRE.DFcongeeClose": {
+    "en": "Canned Chicken and Grits",
+    "ch": "雞肉玉米粥罐頭",
+    "cn": "鸡肉玉米糁罐头"
+   },
+   "MGsMRE.DFenergyBar": {
+    "en": "Field Energy Bar",
+    "ch": "野戰能量棒",
+    "cn": "野战能量棒"
+   },
+   "MGsMRE.DFfriedNoodles": {
+    "en": "Fried Noodles",
+    "ch": "炒麵",
+    "cn": "炒面"
+   },
+   "MGsMRE.DFgoldEgg": {
+    "en": "Gold Egg",
+    "ch": "金蛋",
+    "cn": "金蛋"
+   },
+   "MGsMRE.DFgoodPorridge": {
+    "en": "Good Porridge - Purple Sweet Potato Purple Rice",
+    "ch": "好粥道 - 紫薯紫米粥",
+    "cn": "好粥道 - 紫薯紫米粥"
+   },
+   "MGsMRE.DFlemonTea": {
+    "en": "Lemon Tea",
+    "ch": "檸檬茶",
+    "cn": "柠檬茶"
+   },
+   "MGsMRE.DForangeGel": {
+    "en": "Orange Energy Gel",
+    "ch": "柳橙能量膠",
+    "cn": "橙味能量胶"
+   },
+   "MGsMRE.DFrecon": {
+    "en": "Space City Recon Rations",
+    "ch": "航天基地偵察口糧",
+    "cn": "航天基地侦察口粮"
+   },
+   "MGsMRE.DFseafoodCanned": {
+    "en": "Seafood Canned Porridge",
+    "ch": "海鮮罐裝粥",
+    "cn": "海鲜罐装粥"
+   },
+   "MGsMRE.DFsugarBun": {
+    "en": "Sugar Bun",
+    "ch": "糖三角",
+    "cn": "糖三角"
+   },
+   "MGsMRE.DFsugarFree": {
+    "en": "Sugar Free Energy Bar",
+    "ch": "無糖能量棒",
+    "cn": "无糖能量棒"
+   },
+   "MGsMRE.DFtactical": {
+    "en": "The Dam Tactical Rations",
+    "ch": "大壩戰術口糧",
+    "cn": "大坝战术口粮"
+   },
+   "MGsMRE.DFvitamins": {
+    "en": "Vitamin Effervescent Tablets",
+    "ch": "維他命發泡錠",
+    "cn": "维生素泡腾片"
+   },
+   "MGsMRE.DeadZoneTallow": {
+    "en": "Dead-Zone Wild Onion and Tallow Pemmican",
+    "ch": "死區野蔥牛脂乾肉餅",
+    "cn": "死区野葱牛羊油干肉饼"
+   },
+   "MGsMRE.DeepBulb": {
+    "en": "Deep-Space Electrolyte Rehydration Bulb",
+    "ch": "深空電解質補水球囊",
+    "cn": "深空电解质补水球囊"
+   },
+   "MGsMRE.DeepCanopy": {
+    "en": "Deep-Jungle Canopy Humid Ration",
+    "ch": "深林樹冠濕熱口糧",
+    "cn": "深林树冠湿热口粮"
+   },
+   "MGsMRE.DeepFudgeCake": {
+    "en": "Deep-Space Chocolate-Fudge 'Cake'",
+    "ch": "深空巧克力軟糖「蛋糕」",
+    "cn": "深空巧克力软糖 “蛋糕”"
+   },
+   "MGsMRE.DietSausage": {
+    "en": "Diet Sausage",
+    "ch": "低脂香腸",
+    "cn": "减肥香肠"
+   },
+   "MGsMRE.DivTonic": {
+    "en": "Divisional Tonic",
+    "ch": "師級提神飲",
+    "cn": "师级提神饮"
+   },
+   "MGsMRE.DragonWintergreen": {
+    "en": "Dragonfruit and Wintergreen Cube",
+    "ch": "火龍果與冬青方塊",
+    "cn": "火龙果与冬青方块"
+   },
+   "MGsMRE.EFTbread": {
+    "en": "Tarkov French Bakery Baguette",
+    "ch": "塔科夫法式烘焙長棍麵包",
+    "cn": "塔科夫法式烘焙法棍面包"
+   },
+   "MGsMRE.EFTmoonshine": {
+    "en": "Bottle of Fierce Hatchling Moonshine",
+    "ch": "瓶裝「兇狠跑刀崽」私釀酒",
+    "cn": "瓶装“凶狠跑刀崽”私酒"
+   },
+   "MGsMRE.EFTnoodles": {
+    "en": "Bowl of Instant Noodles",
+    "ch": "碗裝泡麵",
+    "cn": "碗 (方便面)"
+   },
+   "MGsMRE.EFTnoodlesPack": {
+    "en": "Pack of Instant Noodles",
+    "ch": "袋裝泡麵",
+    "cn": "袋装方便面"
+   },
+   "MGsMRE.EFTpineapple": {
+    "en": "Sachet of Army Pineapple Juice",
+    "ch": "袋裝軍用鳳梨汁",
+    "cn": "袋装军用菠萝汁"
+   },
+   "MGsMRE.EFTratCola": {
+    "en": "Can of RatCola Soda",
+    "ch": "罐裝 RatCola 汽水",
+    "cn": "罐装 RatCola 汽水"
+   },
+   "MGsMRE.EFTslickers": {
+    "en": "Slickers Chocolate Bar",
+    "ch": "Slickers 巧克力棒",
+    "cn": "Slickers 巧克力棒"
+   },
+   "MGsMRE.EFTsprats": {
+    "en": "Opened Can of Sprats",
+    "ch": "罐裝小鯡魚 (已開啟)",
+    "cn": "罐装小鲱鱼 (已打开)"
+   },
+   "MGsMRE.EFTspratsSealed": {
+    "en": "Can of Sprats",
+    "ch": "罐裝小鯡魚",
+    "cn": "罐装小鲱鱼"
+   },
+   "MGsMRE.EFTvitamins": {
+    "en": "Bottle of OLOLO Multivitamins",
+    "ch": "瓶裝 OLOLO 綜合維他命",
+    "cn": "瓶装 OLOLO 复合维生素"
+   },
+   "MGsMRE.EspressoCocoaPaste": {
+    "en": "Ristretto Espresso and Dark Cacao Paste",
+    "ch": "極濃義式濃縮咖啡黑可可醬",
+    "cn": "极浓意式浓缩咖啡黑可可酱"
+   },
+   "MGsMRE.FalloutJack": {
+    "en": "Fallout-Shelter Apple Jack Syrup",
+    "ch": "核爆避難所蘋果烈酒糖漿",
+    "cn": "核爆避难所苹果烈酒糖浆"
+   },
+   "MGsMRE.FigGouda": {
+    "en": "Artisanal Fig -Walnut and Aged Gouda Brick",
+    "ch": "手工無花果核桃熟成高達乳酪磚",
+    "cn": "手工无花果核桃陈年高达奶酪砖"
+   },
+   "MGsMRE.FizzWafer": {
+    "en": "Fizzing Hydration Wafer",
+    "ch": "發泡補水薄片",
+    "cn": "泡腾补水薄片"
+   },
+   "MGsMRE.FizzWaferSachet": {
+    "en": "Fizzing Hydration Wafer Sachet",
+    "ch": "發泡補水薄片小包",
+    "cn": "泡腾补水薄片小包"
+   },
+   "MGsMRE.GoldenPilaf": {
+    "en": "Smoked Mirelurk Sausage and Fungus Pilaf",
+    "ch": "煙燻泥沼蟹香腸真菌抓飯",
+    "cn": "烟熏泥沼蟹香肠真菌抓饭"
+   },
+   "MGsMRE.GoldenPilafHot": {
+    "en": "Hot Golden Spike Smoked Mirelurk Sausage and Fallout Fungus Pilaf",
+    "ch": "黃金道釘煙燻泥沼蟹香腸輻射真菌抓飯 (熱)",
+    "cn": "黄金道钉烟熏泥沼蟹香肠辐射真菌抓饭 (热)"
+   },
+   "MGsMRE.GoldenPilafOpen": {
+    "en": "Golden Spike Smoked Mirelurk Sausage and Fallout Fungus Pilaf",
+    "ch": "黃金道釘煙燻泥沼蟹香腸輻射真菌抓飯",
+    "cn": "黄金道钉烟熏泥沼蟹香肠辐射真菌抓饭"
+   },
+   "MGsMRE.GrapeThyme": {
+    "en": "Concord Grape and Thyme Cube",
+    "ch": "康科德葡萄與百里香方塊",
+    "cn": "康科德葡萄与百里香方块"
+   },
+   "MGsMRE.HDRBar": {
+    "en": "Wrapped High-Energy Pulse Bar",
+    "ch": "高能豆類能量棒 (包裝)",
+    "cn": "高能豆类能量棒 (包装)"
+   },
+   "MGsMRE.HDRBarOpen": {
+    "en": "High-Energy Pulse Bar",
+    "ch": "高能豆類能量棒",
+    "cn": "高能豆类能量棒"
+   },
+   "MGsMRE.HDRBiscuit": {
+    "en": "HDR Compressed Wheat Biscuit",
+    "ch": "HDR 壓縮小麥餅乾",
+    "cn": "HDR 压缩小麦饼干"
+   },
+   "MGsMRE.HDRDrink": {
+    "en": "HDR Rehydration Beverage",
+    "ch": "HDR 補水飲料",
+    "cn": "HDR 补水饮料"
+   },
+   "MGsMRE.HDRPaste": {
+    "en": "Fortified Vegetable Paste",
+    "ch": "強化蔬菜泥",
+    "cn": "强化蔬菜泥"
+   },
+   "MGsMRE.HDRvegBiscuit": {
+    "en": "Wheat Biscuit with Vegetable Paste",
+    "ch": "蔬菜泥小麥餅乾",
+    "cn": "蔬菜泥小麦饼干"
+   },
+   "MGsMRE.HawthornSage": {
+    "en": "Hawthorn Berry and Sage Cube",
+    "ch": "山楂果與鼠尾草方塊",
+    "cn": "山楂果与鼠尾草方块"
+   },
+   "MGsMRE.HomeFrontRation": {
+    "en": "The Homefront Ration",
+    "ch": "大後方口糧",
+    "cn": "大后方口粮"
+   },
+   "MGsMRE.WrappedTrenchCake": {
+    "en": "The Homefront Ration",
+    "ch": "大後方口糧",
+    "cn": "大后方口粮"
+   },
+   "MGsMRE.HomefrontGingerBeer": {
+    "en": "Glass of Fox Gemmerbier",
+    "ch": "玻璃杯 (Fox 薑汁啤酒)",
+    "cn": "玻璃杯 (Fox 姜汁啤酒)"
+   },
+   "MGsMRE.HomefrontGingerBeerPowder": {
+    "en": "Fox Brand Gemmerbier Poeier",
+    "ch": "Fox 牌薑汁啤酒粉",
+    "cn": "Fox 牌姜汁啤酒粉"
+   },
+   "MGsMRE.HoneyNibs": {
+    "en": "Cacao and Wild Honey Nibs",
+    "ch": "野蜂蜜裹可可碎粒",
+    "cn": "野蜂蜜裹可可碎粒"
+   },
+   "MGsMRE.HotCornSoup": {
+    "en": "Hot Corn Soup Can",
+    "ch": "罐裝玉米濃湯 (熱)",
+    "cn": "罐装玉米浓汤 (热)"
+   },
+   "MGsMRE.HotLemon": {
+    "en": "Hot Lemon Can",
+    "ch": "罐裝檸檬飲 (熱)",
+    "cn": "罐装柠檬饮料 (热)"
+   },
+   "MGsMRE.HouseChips": {
+    "en": "House Chips - Commemorative Chocolate Casino Chips",
+    "ch": "莊家籌碼 - 紀念巧克力賭場籌碼",
+    "cn": "庄家筹码 - 纪念巧克力赌场筹码"
+   },
+   "MGsMRE.HydroponicPaste": {
+    "en": "Hydroponic Algae-Blend Nutrient Paste",
+    "ch": "水耕藻類複合營養糊",
+    "cn": "水培藻类复合营养糊"
+   },
+   "MGsMRE.IsoKelpJelly": {
+    "en": "Isotonic Kelp Jelly",
+    "ch": "等滲海帶果凍",
+    "cn": "等渗海带果冻"
+   },
+   "MGsMRE.LastMealBeverage": {
+    "en": "The Last Meal Beverage",
+    "ch": "最後一餐飲料",
+    "cn": "最后一餐饮料"
+   },
+   "MGsMRE.LastMealPowder": {
+    "en": "Last Request Beverage Powder",
+    "ch": "最後心願飲料粉",
+    "cn": "最后心愿饮料粉"
+   },
+   "MGsMRE.LastRequestMeal": {
+    "en": "The Last Request Meal",
+    "ch": "最後心願餐點",
+    "cn": "最后心愿餐点"
+   },
+   "MGsMRE.LastRequestTray": {
+    "en": "The Last Request Tray",
+    "ch": "最後心願餐盤",
+    "cn": "最后心愿餐盘"
+   },
+   "MGsMRE.LemonGinger": {
+    "en": "Lemon and Ginger Cube",
+    "ch": "檸檬與生薑方塊",
+    "cn": "柠檬与生姜方块"
+   },
+   "MGsMRE.LemongrassWild": {
+    "en": "Lemongrass and Wild Ginger Brew",
+    "ch": "香茅野薑茶飲",
+    "cn": "香茅野姜茶饮"
+   },
+   "MGsMRE.LiquidFudge": {
+    "en": "Zero-G Liquid Chocolate Fudge",
+    "ch": "零重力液態巧克力軟糖",
+    "cn": "零重力液态巧克力软糖"
+   },
+   "MGsMRE.LuckyCasino": {
+    "en": "The Wasteland Prospector's Lucky 38 Casino Ration",
+    "ch": "廢土探礦者的幸運 38 賭場口糧",
+    "cn": "废土探矿者的幸运 38 赌场口粮"
+   },
+   "MGsMRE.LuxMRE": {
+    "en": "Luxury MRE - Artisanal Collection",
+    "ch": "豪華 MRE - 手工精選系列",
+    "cn": "豪华 MRE - 手工精选系列"
+   },
+   "MGsMRE.MagicVodka": {
+    "en": "Magic Vodka",
+    "ch": "魔法伏特加",
+    "cn": "魔法伏特加"
+   },
+   "MGsMRE.MamasBeads": {
+    "en": "Mama's Beads Artifact",
+    "ch": "媽媽的珠子神器",
+    "cn": "妈妈的珠子神器"
+   },
+   "MGsMRE.MealwormBolognese": {
+    "en": "Mealworm Bolognese",
+    "ch": "麵包蟲波隆那肉醬",
+    "cn": "面包虫波隆那肉酱"
+   },
+   "MGsMRE.MealwormBologneseOpen": {
+    "en": "Mealworm Bolognese",
+    "ch": "麵包蟲波隆那肉醬",
+    "cn": "面包虫波隆那肉酱"
+   },
+   "MGsMRE.MealwormBologneseHot": {
+    "en": "Hot Mealworm Bolognese",
+    "ch": "麵包蟲波隆那肉醬 (熱)",
+    "cn": "面包虫波隆那肉酱 (热)"
+   },
+   "MGsMRE.MesquitePaste": {
+    "en": "Honey-Mesquite Hard Paste",
+    "ch": "蜂蜜牧豆樹硬膏",
+    "cn": "蜂蜜牧豆树硬膏"
+   },
+   "MGsMRE.MirelurkMallows": {
+    "en": "Mirelurk-Egg Marshmallow Drops",
+    "ch": "泥沼蟹蛋棉花糖粒",
+    "cn": "泥沼蟹蛋棉花糖粒"
+   },
+   "MGsMRE.MiscMREbox": {
+    "en": "Box of Misc. Meals",
+    "ch": "雜項餐點盒",
+    "cn": "杂项餐盒"
+   },
+   "MGsMRE.MiscMREboxEmpty": {
+    "en": "Plain Normal Box",
+    "ch": "普通素面紙盒",
+    "cn": "普通素面纸盒"
+   },
+   "MGsMRE.MockGoose": {
+    "en": "Mock Goose",
+    "ch": "素烤鵝",
+    "cn": "素烤鹅"
+   },
+   "MGsMRE.MonolithField": {
+    "en": "Monolith Field Ration",
+    "ch": "巨石教野戰口糧",
+    "cn": "巨石教野战口粮"
+   },
+   "MGsMRE.MonolithMRE": {
+    "en": "Monolith Field Meal",
+    "ch": "巨石教野戰餐",
+    "cn": "巨石教野战餐"
+   },
+   "MGsMRE.MushroomValerian": {
+    "en": "Wild Mushroom and Valerian Cube",
+    "ch": "野菇與纈草方塊",
+    "cn": "野蘑菇与缬草方块"
+   },
+   "MGsMRE.NevermeltFruitTray": {
+    "en": "Cryo-Stasis Herbal-Fruit Preservation Tray",
+    "ch": "低溫靜滯草本水果保鮮盤",
+    "cn": "低温静滞草本水果保鲜盘"
+   },
+   "MGsMRE.NevermeltVegTray": {
+    "en": "Cryo-Stasis Herbal-Vegetable Preservation Tray",
+    "ch": "低溫靜滯草本蔬菜保鮮盤",
+    "cn": "低温静滞草本蔬菜保鲜盘"
+   },
+   "MGsMRE.NonStop": {
+    "en": "Non Stop Energy Drink",
+    "ch": "Non Stop 能量飲料",
+    "cn": "Non Stop 能量饮料"
+   },
+   "MGsMRE.NonStopLTD": {
+    "en": "Non Stop Limited Edition",
+    "ch": "Non Stop 限量版",
+    "cn": "Non Stop 限量版"
+   },
+   "MGsMRE.OdenCan": {
+    "en": "Oden Can",
+    "ch": "關東煮罐頭",
+    "cn": "关东煮罐头"
+   },
+   "MGsMRE.OnionLavender": {
+    "en": "Red Onion and Lavender Cube",
+    "ch": "紫洋蔥與薰衣草方塊",
+    "cn": "红洋葱与薰衣草方块"
+   },
+   "MGsMRE.OpenBeondegiCan": {
+    "en": "Open Beondegi Silkworm Can",
+    "ch": "韓式蠶蛹罐頭 (已開啟)",
+    "cn": "韩式蚕蛹罐头 (已打开)"
+   },
+   "MGsMRE.OrangeOriganum": {
+    "en": "Orange and Origanum Cube",
+    "ch": "柳橙與奧勒岡方塊",
+    "cn": "橙子与牛至方块"
+   },
+   "MGsMRE.PanicNumb": {
+    "en": "Panic-Numb Inhibitor Pill",
+    "ch": "恐慌抑制錠",
+    "cn": "恐慌抑制片"
+   },
+   "MGsMRE.PeasJohn": {
+    "en": "Garden Peas and St. John's Wort Cube",
+    "ch": "豌豆與聖約翰草方塊",
+    "cn": "豌豆与圣约翰草方块"
+   },
+   "MGsMRE.PersimmonMint": {
+    "en": "Persimmon and Mint Cube",
+    "ch": "柿子與薄荷方塊",
+    "cn": "柿子与薄荷方块"
+   },
+   "MGsMRE.PineFenugreek": {
+    "en": "Pineapple and Fenugreek Cube",
+    "ch": "鳳梨與葫蘆巴方塊",
+    "cn": "菠萝与胡芦巴方块"
+   },
+   "MGsMRE.PostAmpoule": {
+    "en": "Post-Awakening Revival Ampoule",
+    "ch": "甦醒後復甦安瓿",
+    "cn": "苏醒后复苏安瓿"
+   },
+   "MGsMRE.PotatoHerbPuree": {
+    "en": "Artisan Potato and Herb Purée",
+    "ch": "手工馬鈴薯香草泥",
+    "cn": "手工土豆香草泥"
+   },
+   "MGsMRE.PotatoWillow": {
+    "en": "Potato and Willow Bark Cube",
+    "ch": "馬鈴薯與柳樹皮方塊",
+    "cn": "土豆与柳树皮方块"
+   },
+   "MGsMRE.PreWarCaviar": {
+    "en": "Pre-War Caviar (Compressed Roach-Roe Spread)",
+    "ch": "戰前魚子醬 (壓縮蟑螂卵抹醬)",
+    "cn": "战前鱼子酱 (压缩蟑螂卵涂抹酱)"
+   },
+   "MGsMRE.PreWarMint": {
+    "en": "Single Pre-War Mint",
+    "ch": "單顆戰前薄荷糖",
+    "cn": "单颗战前薄荷糖"
+   },
+   "MGsMRE.PsyBlock": {
+    "en": "Psy-Block",
+    "ch": "心靈阻斷劑",
+    "cn": "心灵阻断剂"
+   },
+   "MGsMRE.R7BlueCube": {
+    "en": "Blue Cube (Pure Hydration Engine)",
+    "ch": "藍色方塊 (純淨補水引擎)",
+    "cn": "蓝色方块 (纯净补水引擎)"
+   },
+   "MGsMRE.R7CarbonCube": {
+    "en": "C Black Cube (Gastric Firewall)",
+    "ch": "C 黑色方塊 (胃部防火牆)",
+    "cn": "C 黑色方块 (胃部防火墙)"
+   },
+   "MGsMRE.R7GravityCube": {
+    "en": "G Gravity Adaptation Cube",
+    "ch": "G 重力適應方塊",
+    "cn": "G 重力适应方块"
+   },
+   "MGsMRE.R7GreenCube": {
+    "en": "Green Cube (Electrolyte Flora Infusion)",
+    "ch": "綠色方塊 (電解質植萃注入)",
+    "cn": "绿色方块 (电解质植萃注入)"
+   },
+   "MGsMRE.R7GrowthCube": {
+    "en": "G Growth and Repair Cube",
+    "ch": "G 生長與修復方塊",
+    "cn": "G 生长与修复方块"
+   },
+   "MGsMRE.R7NullCube": {
+    "en": "0 Null Control Cube",
+    "ch": "0 號空白對照方塊",
+    "cn": "0 号空白对照方块"
+   },
+   "MGsMRE.R7PinkCube": {
+    "en": "E-B Pink Cube (Amino-Protein Complex)",
+    "ch": "E-B 粉紅方塊 (胺基酸蛋白複合物)",
+    "cn": "E-B 粉红方块 (氨基酸蛋白复合物)"
+   },
+   "MGsMRE.R7Pouch": {
+    "en": "Ultra-Concentrated R-7 Series Terminal Pouch",
+    "ch": "超高濃縮 R-7 系列終端包",
+    "cn": "超高浓缩 R-7 系列终端袋"
+   },
+   "MGsMRE.R7PreservationCrystal": {
+    "en": "P Preservation Crystal (Glucose-Glass)",
+    "ch": "P 保存結晶 (葡萄糖玻璃)",
+    "cn": "P 保存结晶 (葡萄糖玻璃)"
+   },
+   "MGsMRE.R7PurgePill": {
+    "en": "P Purge Pill (Post-Thaw Detox)",
+    "ch": "P 清除藥丸 (解凍後排毒)",
+    "cn": "P 清除药片 (解冻后排毒)"
+   },
+   "MGsMRE.R7PurpleCube": {
+    "en": "S Purple Cube (Static-Filter)",
+    "ch": "S 紫色方塊 (靜噪濾波)",
+    "cn": "S 紫色方块 (静噪滤波)"
+   },
+   "MGsMRE.R7RadPill": {
+    "en": "R-7 Radiation Solder Pill",
+    "ch": "R-7 抗輻射焊補藥丸",
+    "cn": "R-7 抗辐射焊补药片"
+   },
+   "MGsMRE.R7WhiteCube": {
+    "en": "L-B White Cube (Pure Caloric Starch)",
+    "ch": "L-B 白色方塊 (純熱量澱粉)",
+    "cn": "L-B 白色方块 (纯热量淀粉)"
+   },
+   "MGsMRE.R7YellowCube": {
+    "en": "REC Yellow Cube (Neuro-Vitamin Reset)",
+    "ch": "REC 黃色方塊 (神經維他命重置)",
+    "cn": "REC 黄色方块 (神经维生素重置)"
+   },
+   "MGsMRE.RadWafer": {
+    "en": "Radiation-Shielded Hardtack Wafer",
+    "ch": "防輻射硬餅乾薄片",
+    "cn": "防辐射硬饼干薄片"
+   },
+   "MGsMRE.RadWaferPack": {
+    "en": "Wrapped Radiation-Shielded Hardtack Wafer",
+    "ch": "防輻射硬餅乾薄片 (包裝)",
+    "cn": "防辐射硬饼干薄片 (包装)"
+   },
+   "MGsMRE.RamenBrick": {
+    "en": "Commissary Ramen Brick",
+    "ch": "監獄福利社泡麵塊",
+    "cn": "监狱小卖部方便面饼"
+   },
+   "MGsMRE.ReEntry": {
+    "en": "Vault Cryo-Stasis Re-Entry Pack",
+    "ch": "避難所低溫靜滯甦醒包",
+    "cn": "避难所低温静滞苏醒包"
+   },
+   "MGsMRE.RecallBatch": {
+    "en": "Contaminated Batch Sample",
+    "ch": "受汙染批次樣本",
+    "cn": "受污染批次样本"
+   },
+   "MGsMRE.RecallCrate": {
+    "en": "Factory Recall Crate",
+    "ch": "工廠召回木箱",
+    "cn": "工厂召回箱"
+   },
+   "MGsMRE.RecallCrateEmpty": {
+    "en": "Stripped Recall Crate",
+    "ch": "清空的召回木箱",
+    "cn": "清空的召回箱"
+   },
+   "MGsMRE.RecallDoubleDessert": {
+    "en": "Double-Dessert Error Pack",
+    "ch": "雙倍甜點錯裝包",
+    "cn": "双倍甜点错装包"
+   },
+   "MGsMRE.RecallMislabeled": {
+    "en": "Mislabeled Menu 07",
+    "ch": "貼錯標籤的 07 號套餐",
+    "cn": "贴错标签的 07 号套餐"
+   },
+   "MGsMRE.SarsaparillaFizz": {
+    "en": "Sarsaparilla Fizz",
+    "ch": "沙士氣泡飲",
+    "cn": "沙士气泡饮"
+   },
+   "MGsMRE.SarsaparillaSachet": {
+    "en": "Sarsaparilla Fizz-Tab Sachet",
+    "ch": "沙士氣泡錠小包",
+    "cn": "沙士泡腾片小包"
+   },
+   "MGsMRE.SarsaparillaTablet": {
+    "en": "Sarsaparilla Fizz-Tab",
+    "ch": "沙士氣泡錠",
+    "cn": "沙士泡腾片"
+   },
+   "MGsMRE.SausageReal": {
+    "en": "Smoked Field Sausage",
+    "ch": "煙燻野戰香腸",
+    "cn": "烟熏野战香肠"
+   },
+   "MGsMRE.ScavTin": {
+    "en": "The Scavenger's Patchwork Tin",
+    "ch": "拾荒者的拼湊鐵罐",
+    "cn": "拾荒者的拼凑铁罐"
+   },
+   "MGsMRE.ScavTinEmpty": {
+    "en": "Scavenger's Patchwork Tin",
+    "ch": "拾荒者拼湊鐵罐",
+    "cn": "拾荒者拼凑铁罐"
+   },
+   "MGsMRE.ScrapBarrel": {
+    "en": "Scrap-Barrel Charcoal-Filtered Stout Powder",
+    "ch": "廢鐵桶炭濾黑啤酒粉",
+    "cn": "废铁桶炭滤黑啤酒粉"
+   },
+   "MGsMRE.ScrapBarrelStout": {
+    "en": "Scrap-Barrel Charcoal-Filtered Stout",
+    "ch": "廢鐵桶炭濾黑啤酒",
+    "cn": "废铁桶炭滤黑啤酒"
+   },
+   "MGsMRE.SeaMorelStew": {
+    "en": "Glowing Sea Morel Stew",
+    "ch": "光輝之海羊肚菌燉菜",
+    "cn": "光辉之海羊肚菌炖菜"
+   },
+   "MGsMRE.SeaMorelStewBase": {
+    "en": "Glowing Sea Morel Stew Base",
+    "ch": "光輝之海羊肚菌燉菜底料",
+    "cn": "光辉之海羊肚菌炖菜底料"
+   },
+   "MGsMRE.SealedTunaHotPlate": {
+    "en": "Sealed Tuna and Cracker Hot Plate",
+    "ch": "密封鮪魚餅乾熱盤餐",
+    "cn": "密封金枪鱼饼干热盘餐"
+   },
+   "MGsMRE.SmokedBlini": {
+    "en": "Smoked Sturgeon Roe and Blini",
+    "ch": "煙燻鱘魚子佐俄式薄餅",
+    "cn": "烟熏鲟鱼子配俄式薄饼"
+   },
+   "MGsMRE.SmokedBliniSachet": {
+    "en": "Smoked Sturgeon Roe and Blini Foil Pocket",
+    "ch": "煙燻鱘魚子佐俄式薄餅鋁箔袋",
+    "cn": "烟熏鲟鱼子配俄式薄饼铝箔袋"
+   },
+   "MGsMRE.SpicedPlantain": {
+    "en": "Spiced Wild Boar and Plantain Puree",
+    "ch": "香料野豬芭蕉泥",
+    "cn": "香料野猪芭蕉泥"
+   },
+   "MGsMRE.SpicedPlantainOpen": {
+    "en": "Open Spiced Wild Boar and Plantain Puree",
+    "ch": "香料野豬芭蕉泥 (已開啟)",
+    "cn": "香料野猪芭蕉泥 (已打开)"
+   },
+   "MGsMRE.StalkerAntidote": {
+    "en": "IP2 Antitoxin",
+    "ch": "IP2 抗毒素",
+    "cn": "IP2 抗毒素"
+   },
+   "MGsMRE.StalkerConMilk": {
+    "en": "Sealed Tin of Condensed Milk",
+    "ch": "密封煉乳罐頭",
+    "cn": "密封炼乳罐头"
+   },
+   "MGsMRE.StalkerConMilkOpen": {
+    "en": "Sweetened Condensed Milk",
+    "ch": "加糖煉乳",
+    "cn": "加糖炼乳"
+   },
+   "MGsMRE.StalkerEnergy": {
+    "en": "Stalker Energy Drink",
+    "ch": "潛行者能量飲料",
+    "cn": "潜行者能量饮料"
+   },
+   "MGsMRE.StalkerMoonlight": {
+    "en": "Moonlight Artifact",
+    "ch": "月光神器",
+    "cn": "月光神器"
+   },
+   "MGsMRE.StasisDrops": {
+    "en": "Stasis-Dormancy Glucose Gel Drops",
+    "ch": "靜滯休眠葡萄糖凝膠糖滴",
+    "cn": "静滞休眠葡萄糖凝胶糖滴"
+   },
+   "MGsMRE.StrawMasala": {
+    "en": "Strawberry and Masala Leaves Cube",
+    "ch": "草莓與咖哩葉方塊",
+    "cn": "草莓与咖喱叶方块"
+   },
+   "MGsMRE.TerraGourmet": {
+    "en": "TERRA-GOURMET VIP-01 Executive Field Ration",
+    "ch": "TERRA-GOURMET VIP-01 高階主管野戰口糧",
+    "cn": "TERRA-GOURMET VIP-01 高管野战口粮"
+   },
+   "MGsMRE.TheDeadZone": {
+    "en": "The Dead Zone MRE Container",
+    "ch": "死亡禁區 MRE 補給箱",
+    "cn": "死亡禁区 MRE 补给箱"
+   },
+   "MGsMRE.TheDeadZoneEmpty": {
+    "en": "The Dead Zone Container",
+    "ch": "死亡禁區貨箱",
+    "cn": "死亡禁区货箱"
+   },
+   "MGsMRE.TheHubPack": {
+    "en": "The Hub Merchant Caravan's Long-Haul Trail Pack",
+    "ch": "中樞市商隊遠行口糧包",
+    "cn": "中枢市商队长途口粮包"
+   },
+   "MGsMRE.TomatoAloe": {
+    "en": "Tomato and Aloe Vera Cube",
+    "ch": "番茄與蘆薈方塊",
+    "cn": "番茄与芦荟方块"
+   },
+   "MGsMRE.TouristDelight": {
+    "en": "Tourist's Delight Stew Can",
+    "ch": "遊客的喜悅燉肉罐頭",
+    "cn": "游客的喜悦炖肉罐头"
+   },
+   "MGsMRE.TouristDelightOpen": {
+    "en": "Tourist's Delight Canned Stew",
+    "ch": "遊客的喜悅罐裝燉肉",
+    "cn": "游客的喜悦罐装炖肉"
+   },
+   "MGsMRE.TouristRookie": {
+    "en": "Tourist's Delight - Rookie Field Ration",
+    "ch": "遊客的喜悅 - 新手野戰口糧",
+    "cn": "游客的喜悦 - 新手野战口粮"
+   },
+   "MGsMRE.TrenchCake": {
+    "en": "Eggless Trench Cake",
+    "ch": "無蛋戰壕蛋糕",
+    "cn": "无蛋战壕蛋糕"
+   },
+   "MGsMRE.TunaHotPlate": {
+    "en": "Tuna and Cracker Hot Plate",
+    "ch": "鮪魚餅乾熱盤餐",
+    "cn": "金枪鱼饼干热盘餐"
+   },
+   "MGsMRE.VaultGel": {
+    "en": "Vault-Tec Cryo-Sealed Gel Ration Pouch",
+    "ch": "避難所科技低溫密封凝膠口糧袋",
+    "cn": "避难所科技低温密封凝胶口粮袋"
+   },
+   "MGsMRE.VendingHaul": {
+    "en": "The Vending Point Haul",
+    "ch": "自動販賣機戰利品",
+    "cn": "自动售货机战利品"
+   },
+   "MGsMRE.VendingMilkTea": {
+    "en": "Canned Royal Milk Tea",
+    "ch": "罐裝皇家奶茶",
+    "cn": "罐装皇家奶茶"
+   },
+   "MGsMRE.WagyuTruffle": {
+    "en": "Braised Wagyu and Black Truffle Demi-Glace",
+    "ch": "慢燉和牛黑松露褐醬",
+    "cn": "慢炖和牛黑松露多蜜酱"
+   },
+   "MGsMRE.WagyuTruffleHot": {
+    "en": "Hot Braised Wagyu and Black Truffle Demi-Glace",
+    "ch": "慢燉和牛黑松露褐醬 (熱)",
+    "cn": "慢炖和牛黑松露多蜜酱 (热)"
+   },
+   "MGsMRE.WooltonPie": {
+    "en": "Woolton Pie",
+    "ch": "伍爾頓派",
+    "cn": "伍尔顿派"
+   },
+   "MGsMRE.WrappedMockGoose": {
+    "en": "Wrapped Mock Goose",
+    "ch": "素烤鵝 (包裝)",
+    "cn": "素烤鹅 (包装)"
+   },
+   "MGsMRE.YaoJerky": {
+    "en": "Dehydrated Yao Guai Jerky",
+    "ch": "脫水妖怪肉乾",
+    "cn": "脱水妖怪肉干"
+   },
+   "MGsMRE.YukaBerryTea": {
+    "en": "Mug of Yuka-Berry Tea",
+    "ch": "馬克杯 (絲蘭莓果茶)",
+    "cn": "马克杯 (丝兰浆果茶)"
+   },
+   "MGsMRE.YukaStick": {
+    "en": "Yuka-Berry Tea Stick",
+    "ch": "絲蘭莓果茶棒",
+    "cn": "丝兰浆果茶棒"
+   },
+   "MGsMRE.ZeroBrick": {
+    "en": "Zero-G Rehydrated Protein Brick",
+    "ch": "零重力復水蛋白磚",
+    "cn": "零重力复水蛋白砖"
+   },
+   "MGsMRE.ZeroBrickOpen": {
+    "en": "Open Zero-G Rehydrated Protein Brick",
+    "ch": "零重力復水蛋白磚 (已開啟)",
+    "cn": "零重力复水蛋白砖 (已打开)"
+   },
+   "MGsMRE.ZeroGmre": {
+    "en": "Deep-Space Zero-G Tactical Ration Pack",
+    "ch": "深空零重力戰術口糧包",
+    "cn": "深空零重力战术口粮包"
+   },
+   "MGsMRE.ZoneBeer": {
+    "en": "Zone Beer",
+    "ch": "禁區啤酒",
+    "cn": "禁区啤酒"
+   },
+   "MGsMRE.ZoneBread": {
+    "en": "Half-Loaf of Zone Bread",
+    "ch": "半條禁區麵包",
+    "cn": "半条禁区面包"
+   },
+   "MGsMRE.ZoneFresh": {
+    "en": "Fresh White Loaf",
+    "ch": "新鮮白麵包",
+    "cn": "新鲜白面包"
+   },
+   "MGsMRE.ZoneRyeBread": {
+    "en": "Rye Camp Loaf",
+    "ch": "黑麥營地麵包",
+    "cn": "黑麦营地面包"
+   },
+   "MGsMRE.ZoneWater": {
+    "en": "Zone Bottled Water",
+    "ch": "禁區瓶裝水",
+    "cn": "禁区瓶装水"
+   },
+   "Base.70buickGSXTire3": {
+    "en": "70 Buick GSX Rallye Tire",
+    "ch": "70款別克GSX Rallye輪胎",
+    "cn": "70款别克GSX Rallye轮胎"
+   },
+   "GunsOfTien.12G_Muzzle_Mount_Device": {
+    "en": "12 Gauge Family Muzzle Mounting Device",
+    "ch": "12號系列槍口安裝裝置",
+    "cn": "12号枪族枪口安装座"
+   },
+   "GunsOfTien.22LR_Muzzle_Mount_Device": {
+    "en": ".22 LR Family Muzzle Mounting Device",
+    "ch": ".22 LR系列槍口安裝裝置",
+    "cn": ".22 LR枪族枪口安装座"
+   },
+   "GunsOfTien.3006_Muzzle_Mount_Device": {
+    "en": ".30-06 Family Muzzle Mounting Device",
+    "ch": ".30-06系列槍口安裝裝置",
+    "cn": ".30-06枪族枪口安装座"
+   },
+   "GunsOfTien.3030_Muzzle_Mount_Device": {
+    "en": ".30-30 Family Muzzle Mounting Device",
+    "ch": ".30-30系列槍口安裝裝置",
+    "cn": ".30-30枪族枪口安装座"
+   },
+   "GunsOfTien.357_Muzzle_Mount_Device": {
+    "en": ".38 / .357 Family Muzzle Mounting Device",
+    "ch": ".38 / .357系列槍口安裝裝置",
+    "cn": ".38 / .357枪族枪口安装座"
+   },
+   "GunsOfTien.44_Muzzle_Mount_Device": {
+    "en": ".44 Family Muzzle Mounting Device",
+    "ch": ".44系列槍口安裝裝置",
+    "cn": ".44枪族枪口安装座"
+   },
+   "GunsOfTien.4570_Muzzle_Mount_Device": {
+    "en": ".45-70 Family Muzzle Mounting Device",
+    "ch": ".45-70系列槍口安裝裝置",
+    "cn": ".45-70枪族枪口安装座"
+   },
+   "GunsOfTien.50AE_Muzzle_Mount_Device": {
+    "en": ".50 AE Family Muzzle Mounting Device",
+    "ch": ".50 AE系列槍口安裝裝置",
+    "cn": ".50 AE枪族枪口安装座"
+   },
+   "GunsOfTien.762x25_Muzzle_Mount_Device": {
+    "en": "7.62x25mm Family Muzzle Mounting Device",
+    "ch": "7.62x25mm系列槍口安裝裝置",
+    "cn": "7.62x25mm枪族枪口安装座"
+   },
+   "GunsOfTien.762x54R_Muzzle_Mount_Device": {
+    "en": "7.62x54mmR Family Muzzle Mounting Device",
+    "ch": "7.62x54mmR系列槍口安裝裝置",
+    "cn": "7.62x54mmR枪族枪口安装座"
+   },
+   "GunsOfTien.9x18_Muzzle_Mount_Device": {
+    "en": "9x18mm Family Muzzle Mounting Device",
+    "ch": "9x18mm系列槍口安裝裝置",
+    "cn": "9x18mm枪族枪口安装座"
+   },
+   "GunsOfTien.Bramit_Suppressor": {
+    "en": "Bramit Suppressor (Mosin-Nagant)",
+    "ch": "Bramit消音器 (莫辛-納甘)",
+    "cn": "Bramit消音器 (莫辛-纳甘)"
+   },
+   "GunsOfTien.Clark_Compensator": {
+    "en": "Clark Compensator (9mm and .45 Pistols)",
+    "ch": "Clark補償器 (9mm與.45手槍)",
+    "cn": "Clark补偿器 (9mm和.45手枪)"
+   },
+   "GunsOfTien.Full_Choke": {
+    "en": "Full Choke (12 Gauge Shotguns)",
+    "ch": "全縮口喉縮 (12號霰彈槍)",
+    "cn": "全收束喉缩管 (12号霰弹枪)"
+   },
+   "GunsOfTien.Improved_Choke": {
+    "en": "Improved Cylinder Choke (12 Gauge Shotguns)",
+    "ch": "改良圓柱喉縮 (12號霰彈槍)",
+    "cn": "改进圆柱喉缩管 (12号霰弹枪)"
+   },
+   "GunsOfTien.Lyman_Cutts_Compensator": {
+    "en": "Lyman Cutts Compensator (12 Gauge Pump Shotguns)",
+    "ch": "Lyman Cutts補償器 (12號泵動霰彈槍)",
+    "cn": "Lyman Cutts补偿器 (12号泵动霰弹枪)"
+   },
+   "GunsOfTien.M2_Flash_Hider": {
+    "en": "M2 Flash Hider (M1 Garand)",
+    "ch": "M2消焰器 (M1加蘭德)",
+    "cn": "M2消焰器 (M1加兰德)"
+   },
+   "GunsOfTien.Maxim_Silencer": {
+    "en": "Maxim Model 15 Silencer (M1903)",
+    "ch": "Maxim 15型消音器 (M1903)",
+    "cn": "Maxim 15型消音器 (M1903)"
+   },
+   "GunsOfTien.PBS4_Suppressor": {
+    "en": "PBS-4 Suppressor (5.45x39mm AKs)",
+    "ch": "PBS-4消音器 (5.45x39mm AK系列)",
+    "cn": "PBS-4消音器 (5.45x39mm AK系列)"
+   },
+   "GunsOfTien.Spreader_Choke": {
+    "en": "Spreader Choke (12 Gauge Shotguns)",
+    "ch": "擴散喉縮 (12號霰彈槍)",
+    "cn": "扩散喉缩管 (12号霰弹枪)"
+   },
+   "GunsOfTien.TB12_Muzzle_Brake": {
+    "en": "TB-12 Muzzle Brake (12 Gauge Shotguns)",
+    "ch": "TB-12槍口制退器 (12號霰彈槍)",
+    "cn": "TB-12枪口制退器 (12号霰弹枪)"
+   },
+   "GunsOfTien.TB30_Muzzle_Brake": {
+    "en": "TB-30 Muzzle Brake (.30 Calibre and 7.62mm Weapons)",
+    "ch": "TB-30槍口制退器 (.30口徑與7.62mm槍械)",
+    "cn": "TB-30枪口制退器 (.30口径和7.62mm枪械)"
+   },
+   "GunsOfTien.TB45_Muzzle_Brake": {
+    "en": "TB-45 Muzzle Brake (.44, .45 and .50 Weapons)",
+    "ch": "TB-45槍口制退器 (.44、.45與.50槍械)",
+    "cn": "TB-45枪口制退器 (.44、.45和.50枪械)"
+   },
+   "GunsOfTien.TB6_Muzzle_Brake": {
+    "en": "TB-6 Muzzle Brake (.22, 4.6mm, 5.45mm and 5.7mm Weapons)",
+    "ch": "TB-6槍口制退器 (.22、4.6mm、5.45mm與5.7mm槍械)",
+    "cn": "TB-6枪口制退器 (.22、4.6mm、5.45mm和5.7mm枪械)"
+   },
+   "GunsOfTien.TB9_Muzzle_Brake": {
+    "en": "TB-9 Muzzle Brake (9mm, .38 and .357 Weapons)",
+    "ch": "TB-9槍口制退器 (9mm、.38與.357槍械)",
+    "cn": "TB-9枪口制退器 (9mm、.38和.357枪械)"
+   },
+   "GunsOfTien.TBLMG_Muzzle_Brake": {
+    "en": "TB-LMG Muzzle Brake (Light Machine Guns)",
+    "ch": "TB-LMG槍口制退器 (輕機槍)",
+    "cn": "TB-LMG枪口制退器 (轻机枪)"
+   },
+   "GunsOfTien.TC12_Compensator": {
+    "en": "TC-12 Compensator (12 Gauge Shotguns)",
+    "ch": "TC-12補償器 (12號霰彈槍)",
+    "cn": "TC-12补偿器 (12号霰弹枪)"
+   },
+   "GunsOfTien.TC30_Compensator": {
+    "en": "TC-30 Compensator (.30 Calibre and 7.62mm Weapons)",
+    "ch": "TC-30補償器 (.30口徑與7.62mm槍械)",
+    "cn": "TC-30补偿器 (.30口径和7.62mm枪械)"
+   },
+   "GunsOfTien.TC45_Compensator": {
+    "en": "TC-45 Compensator (.44, .45 and .50 Weapons)",
+    "ch": "TC-45補償器 (.44、.45與.50槍械)",
+    "cn": "TC-45补偿器 (.44、.45和.50枪械)"
+   },
+   "GunsOfTien.TC6_Compensator": {
+    "en": "TC-6 Compensator (.22, 4.6mm, 5.45mm and 5.7mm Weapons)",
+    "ch": "TC-6補償器 (.22、4.6mm、5.45mm與5.7mm槍械)",
+    "cn": "TC-6补偿器 (.22、4.6mm、5.45mm和5.7mm枪械)"
+   },
+   "GunsOfTien.TC9_Compensator": {
+    "en": "TC-9 Compensator (9mm, .38 and .357 Weapons)",
+    "ch": "TC-9補償器 (9mm、.38與.357槍械)",
+    "cn": "TC-9补偿器 (9mm、.38和.357枪械)"
+   },
+   "GunsOfTien.TCLMG_Compensator": {
+    "en": "TC-LMG Compensator (Light Machine Guns)",
+    "ch": "TC-LMG補償器 (輕機槍)",
+    "cn": "TC-LMG补偿器 (轻机枪)"
+   },
+   "GunsOfTien.TF12_Flash_Hider": {
+    "en": "TF-12 Flash Hider (12 Gauge Shotguns)",
+    "ch": "TF-12消焰器 (12號霰彈槍)",
+    "cn": "TF-12消焰器 (12号霰弹枪)"
+   },
+   "GunsOfTien.TF30_Flash_Hider": {
+    "en": "TF-30 Flash Hider (.30 Calibre and 7.62mm Weapons)",
+    "ch": "TF-30消焰器 (.30口徑與7.62mm槍械)",
+    "cn": "TF-30消焰器 (.30口径和7.62mm枪械)"
+   },
+   "GunsOfTien.TF45_Flash_Hider": {
+    "en": "TF-45 Flash Hider (.44, .45 and .50 Weapons)",
+    "ch": "TF-45消焰器 (.44、.45與.50槍械)",
+    "cn": "TF-45消焰器 (.44、.45和.50枪械)"
+   },
+   "GunsOfTien.TF6_Flash_Hider": {
+    "en": "TF-6 Flash Hider (.22, 4.6mm, 5.45mm and 5.7mm Weapons)",
+    "ch": "TF-6消焰器 (.22、4.6mm、5.45mm與5.7mm槍械)",
+    "cn": "TF-6消焰器 (.22、4.6mm、5.45mm和5.7mm枪械)"
+   },
+   "GunsOfTien.TF9_Flash_Hider": {
+    "en": "TF-9 Flash Hider (9mm, .38 and .357 Weapons)",
+    "ch": "TF-9消焰器 (9mm、.38與.357槍械)",
+    "cn": "TF-9消焰器 (9mm、.38和.357枪械)"
+   },
+   "GunsOfTien.TFLMG_Flash_Hider": {
+    "en": "TF-LMG Flash Hider (Light Machine Guns)",
+    "ch": "TF-LMG消焰器 (輕機槍)",
+    "cn": "TF-LMG消焰器 (轻机枪)"
+   },
+   "GunsOfTien.TS30_Suppressor": {
+    "en": "TS-30 Suppressor (.30 Calibre and 7.62mm Weapons)",
+    "ch": "TS-30消音器 (.30口徑與7.62mm槍械)",
+    "cn": "TS-30消音器 (.30口径和7.62mm枪械)"
+   },
+   "GunsOfTien.TS45_Suppressor": {
+    "en": "TS-45 Suppressor (.44, .45 and .50 Weapons)",
+    "ch": "TS-45消音器 (.44、.45與.50槍械)",
+    "cn": "TS-45消音器 (.44、.45和.50枪械)"
+   },
+   "GunsOfTien.TS6_Suppressor": {
+    "en": "TS-6 Suppressor (.22, 4.6mm, 5.45mm and 5.7mm Weapons)",
+    "ch": "TS-6消音器 (.22、4.6mm、5.45mm與5.7mm槍械)",
+    "cn": "TS-6消音器 (.22、4.6mm、5.45mm和5.7mm枪械)"
+   },
+   "GunsOfTien.TS9_Suppressor": {
+    "en": "TS-9 Suppressor (9mm, .38 and .357 Weapons)",
+    "ch": "TS-9消音器 (9mm、.38與.357槍械)",
+    "cn": "TS-9消音器 (9mm、.38和.357枪械)"
+   },
+   "GunsOfTien.TSLMG_Suppressor": {
+    "en": "TS-LMG Suppressor (Light Machine Guns)",
+    "ch": "TS-LMG消音器 (輕機槍)",
+    "cn": "TS-LMG消音器 (轻机枪)"
+   },
+   "GunsOfTienPost93.Deagle_Muzzle_Brake": {
+    "en": "Desert Eagle Muzzle Brake (.50 AE)",
+    "ch": "沙漠之鷹槍口制退器 (.50 AE)",
+    "cn": "沙漠之鹰枪口制退器 (.50 AE)"
+   },
+   "GunsOfTienPost93.KedrB_Suppressor": {
+    "en": "Kedr-B Suppressor (PP-91 Kedr)",
+    "ch": "Kedr-B消音器 (PP-91 Kedr)",
+    "cn": "Kedr-B消音器 (PP-91 Kedr)"
+   },
+   "GunsOfTienPost93.Salvo12_Suppressor": {
+    "en": "Salvo 12 Suppressor (12 Gauge Shotguns)",
+    "ch": "Salvo 12消音器 (12號霰彈槍)",
+    "cn": "Salvo 12消音器 (12号霰弹枪)"
+   },
+   "GunsOfTienPost93.Sparrow22_Suppressor": {
+    "en": "Sparrow 22 Suppressor (HK416 .22)",
+    "ch": "Sparrow 22消音器 (HK416 .22)",
+    "cn": "Sparrow 22消音器 (HK416 .22)"
+   },
+   "GunsOfTienPost93.TGPV_Suppressor": {
+    "en": "TGP-V Suppressor (SV-98)",
+    "ch": "TGP-V消音器 (SV-98)",
+    "cn": "TGP-V消音器 (SV-98)"
+   },
+   "GunsOfTienPost93.Vector_Flash_Hider": {
+    "en": "Vector Flash Hider (Vectors)",
+    "ch": "Vector消焰器 (Vector系列)",
+    "cn": "Vector消焰器 (Vector系列)"
+   },
+   "SCM.HairClipper": {
+    "en": "Hair Clipper",
+    "ch": "電動理髮器",
+    "cn": "电动理发器"
    }
   },
   "Print_Media.json": {
@@ -395209,6 +398760,486 @@
     "en": "Pulp Coffee Cherries",
     "ch": "去除咖啡果果肉",
     "cn": "去除咖啡果果肉"
+   },
+   "CarveWoodenBowls": {
+    "en": "Carve Bowls",
+    "ch": "雕刻碗",
+    "cn": "雕刻碗"
+   },
+   "CarveWoodenRollingPin": {
+    "en": "Carve Rolling Pin",
+    "ch": "雕刻擀麵杖",
+    "cn": "雕刻擀面杖"
+   },
+   "CreateOrganicCompostHS": {
+    "en": "Create Organic Compost",
+    "ch": "製作有機堆肥",
+    "cn": "制作有机堆肥"
+   },
+   "CreateOrganicFertilizerHS": {
+    "en": "Create Organic Fertilizer",
+    "ch": "製作有機肥",
+    "cn": "制作有机肥料"
+   },
+   "DryHerbs2": {
+    "en": "Dry Herbs",
+    "ch": "風乾香草",
+    "cn": "风干香草"
+   },
+   "DryMeatAR": {
+    "en": "Dry Meat",
+    "ch": "風乾肉",
+    "cn": "风干肉"
+   },
+   "DryMeatBDA": {
+    "en": "Dry Meat",
+    "ch": "風乾肉",
+    "cn": "风干肉"
+   },
+   "DryMeatCB": {
+    "en": "Dry Meat",
+    "ch": "風乾肉",
+    "cn": "风干肉"
+   },
+   "DryMeatHCB": {
+    "en": "Dry Meat",
+    "ch": "風乾肉",
+    "cn": "风干肉"
+   },
+   "DryMeatHM": {
+    "en": "Dry Meat",
+    "ch": "風乾肉",
+    "cn": "风干肉"
+   },
+   "DryMeatHS": {
+    "en": "Dry Meat",
+    "ch": "風乾肉",
+    "cn": "风干肉"
+   },
+   "DryMeatKW": {
+    "en": "Dry Meat",
+    "ch": "風乾肉",
+    "cn": "风干肉"
+   },
+   "DryMeatTPT": {
+    "en": "Dry Meat",
+    "ch": "風乾肉",
+    "cn": "风干肉"
+   },
+   "DryMeatVFX": {
+    "en": "Dry Meat",
+    "ch": "風乾肉",
+    "cn": "风干肉"
+   },
+   "DryTeaLeaves": {
+    "en": "Dry Tea Leaves",
+    "ch": "風乾茶葉",
+    "cn": "风干茶叶"
+   },
+   "DryVegatables": {
+    "en": "Dry Vegetables",
+    "ch": "風乾蔬菜",
+    "cn": "风干蔬菜"
+   },
+   "ExtractAnimalFat": {
+    "en": "Extract Reduced Animal Fat",
+    "ch": "取出熬製的動物脂肪",
+    "cn": "取出熬制的动物脂肪"
+   },
+   "ExtractFishFat": {
+    "en": "Extract Reduced Fish Fat",
+    "ch": "取出熬製的魚油",
+    "cn": "取出熬制的鱼油"
+   },
+   "ExtractLard": {
+    "en": "Extract Reduced Lard",
+    "ch": "取出熬製的豬油",
+    "cn": "取出熬制的猪油"
+   },
+   "ExtractRenderedFat": {
+    "en": "Extract Rendered Fat",
+    "ch": "取出熬製的脂肪",
+    "cn": "取出熬制的脂肪"
+   },
+   "ExtractSchmaltz": {
+    "en": "Extract Reduced  Schmaltz",
+    "ch": "取出熬製的禽脂",
+    "cn": "取出熬制的禽脂"
+   },
+   "ExtractTallow": {
+    "en": "Extract Reduced Tallow",
+    "ch": "取出熬製的牛脂",
+    "cn": "取出熬制的牛羊油"
+   },
+   "FillAnimalFat": {
+    "en": "Fill Vessel with Raw Animal Fat",
+    "ch": "將生動物脂肪裝入鍋具",
+    "cn": "将生动物脂肪装入锅具"
+   },
+   "FillFishFat": {
+    "en": "Fill Vessel with Raw Fish Fat",
+    "ch": "將生魚油裝入鍋具",
+    "cn": "将生鱼油装入锅具"
+   },
+   "FillLard": {
+    "en": "Fill Vessel with Raw Lard",
+    "ch": "將生豬油裝入鍋具",
+    "cn": "将生猪油装入锅具"
+   },
+   "FillRenderedFat": {
+    "en": "Prepare Fat for Rendering",
+    "ch": "準備熬製脂肪",
+    "cn": "准备熬制脂肪"
+   },
+   "FillSchmaltz": {
+    "en": "Fill Vessel with Raw Schmaltz",
+    "ch": "將生禽脂裝入鍋具",
+    "cn": "将生禽脂装入锅具"
+   },
+   "FillTallow": {
+    "en": "Fill Vessel with Raw Tallow",
+    "ch": "將生牛脂裝入鍋具",
+    "cn": "将生牛羊油装入锅具"
+   },
+   "GetBakedFruitFromPan": {
+    "en": "Get Baked Fruit from Pan",
+    "ch": "從烤盤取出烘烤水果",
+    "cn": "从烤盘取出烘烤水果"
+   },
+   "GetBakedVegatablesFromPan": {
+    "en": "Get Baked Vegetables from Pan",
+    "ch": "從烤盤取出烘烤蔬菜",
+    "cn": "从烤盘取出烘烤蔬菜"
+   },
+   "Make2Plates": {
+    "en": "Divide Food into 2 Plates",
+    "ch": "將食物分成2盤",
+    "cn": "将食物分成2盘"
+   },
+   "Make4Plates": {
+    "en": "Divide Food into 4 Plates",
+    "ch": "將食物分成4盤",
+    "cn": "将食物分成4盘"
+   },
+   "MakeBowlsOfSugarbeet": {
+    "en": "Make Bowls of Sugar Beet",
+    "ch": "製作碗裝甜菜",
+    "cn": "制作碗装甜菜"
+   },
+   "MakeCubeSugar": {
+    "en": "Make Sugar Cubes",
+    "ch": "製作大塊方糖",
+    "cn": "制作大块方糖"
+   },
+   "MakeCuredFish": {
+    "en": "Make Cured Fish",
+    "ch": "製作臘魚",
+    "cn": "制作腊鱼"
+   },
+   "MakeCuredFish2": {
+    "en": "Make Cured Fish",
+    "ch": "製作臘魚",
+    "cn": "制作腊鱼"
+   },
+   "MakeCuredMeat2HS": {
+    "en": "Make Cured Meat",
+    "ch": "製作醃肉",
+    "cn": "制作腌肉"
+   },
+   "MakeCuredMeatHS": {
+    "en": "Make Cured Meat",
+    "ch": "製作醃肉",
+    "cn": "制作腌肉"
+   },
+   "MakeGrassBale": {
+    "en": "Make Grass Bale",
+    "ch": "製作青草捆",
+    "cn": "制作青草捆"
+   },
+   "MakeHayBale": {
+    "en": "Make Hay Bale",
+    "ch": "製作乾草捆",
+    "cn": "制作干草捆"
+   },
+   "MakeJar2HS": {
+    "en": "Make Jar of Preserved Food (Meats)",
+    "ch": "製作罐裝醃製食品 (肉類)",
+    "cn": "制作罐装食品 (肉类)"
+   },
+   "MakeJar3HS": {
+    "en": "Make Jar of Preserved Food (Corned)",
+    "ch": "製作罐裝食品 (鹹肉)",
+    "cn": "制作罐装食品 (咸肉)"
+   },
+   "MakeJarMushrooms": {
+    "en": "Make Jarred Mushrooms",
+    "ch": "製作罐裝蘑菇",
+    "cn": "制作罐装蘑菇"
+   },
+   "MakeJarOfFruit": {
+    "en": "Make Jar of Fruit",
+    "ch": "製作罐裝水果",
+    "cn": "制作罐装水果"
+   },
+   "MakeJarredEggs": {
+    "en": "Make Jarred Eggs",
+    "ch": "製作罐裝蛋",
+    "cn": "制作罐装蛋"
+   },
+   "MakeMarinade": {
+    "en": "Make Bowl of Marinade",
+    "ch": "製作一碗醃料",
+    "cn": "制作一碗腌料"
+   },
+   "MakePemmicanMeat3HS": {
+    "en": "Make Pemmican without Berries",
+    "ch": "製作乾肉餅 (不含漿果)",
+    "cn": "制作干肉饼 (不含浆果)"
+   },
+   "MakePemmicanMeatHS": {
+    "en": "Make Pemmican",
+    "ch": "製作乾肉餅",
+    "cn": "制作干肉饼"
+   },
+   "MakeSugarFromCubeSugar": {
+    "en": "Crush Sugar Cubes",
+    "ch": "碾碎大塊方糖",
+    "cn": "碾碎大块方糖"
+   },
+   "MakeSugarUsingSugarbeet": {
+    "en": "Make Sugar from Sugar Beets",
+    "ch": "用甜菜製糖",
+    "cn": "用甜菜制糖"
+   },
+   "MakeTeaMug": {
+    "en": "Brew Tea",
+    "ch": "泡茶",
+    "cn": "泡茶"
+   },
+   "MakeTeaMugVFX": {
+    "en": "Brew Tea",
+    "ch": "泡茶",
+    "cn": "泡茶"
+   },
+   "MakeTeaTeacup": {
+    "en": "Brew Tea",
+    "ch": "泡茶",
+    "cn": "泡茶"
+   },
+   "MakeTeaTeacupVFX": {
+    "en": "Brew Tea",
+    "ch": "泡茶",
+    "cn": "泡茶"
+   },
+   "MakeTeabags": {
+    "en": "Make 5 Tea Bags ",
+    "ch": "製作5個茶包",
+    "cn": "制作5个茶包"
+   },
+   "MakeTeabagsEmpty": {
+    "en": "Make 5 Tea Bags (Empty)",
+    "ch": "製作5個茶包 (空)",
+    "cn": "制作5个茶包 (空)"
+   },
+   "OpenBoxOfPreservedJarsHS": {
+    "en": "Open Box of Food Jars (Preserved)",
+    "ch": "開啟整盒罐裝醃製食品",
+    "cn": "打开整盒罐装腌制食品"
+   },
+   "OpenBoxOfTeaBags": {
+    "en": "Open Box of Tea Bags",
+    "ch": "開啟盒裝茶包",
+    "cn": "打开盒装茶包"
+   },
+   "OpenBoxOfUncookedJarsHS": {
+    "en": "Open Box of Food Jars (Uncooked)",
+    "ch": "打開整盒罐裝食品 (未烹飪)",
+    "cn": "打开整盒罐装食品 (未烹饪)"
+   },
+   "OpenJarOfEggs": {
+    "en": "Open Jar of Preserved Food (Eggs)",
+    "ch": "開啟罐裝醃製食品 (蛋)",
+    "cn": "打开罐装食品 (蛋)"
+   },
+   "OpenJarOfFood2HS": {
+    "en": "Open Jar of Preserved Food (Meats)",
+    "ch": "開啟罐裝醃製食品 (肉類)",
+    "cn": "打开罐装食品 (肉类)"
+   },
+   "OpenJarOfFood3HS": {
+    "en": "Open Jar of Preserved Food (Corned)",
+    "ch": "打開罐裝食品 (鹹肉)",
+    "cn": "打开罐装食品 (咸肉)"
+   },
+   "OpenJarOfFruit": {
+    "en": "Open Jar of Preserved Food (Fruits)",
+    "ch": "開啟罐裝醃製食品 (水果)",
+    "cn": "打开罐装食品 (水果)"
+   },
+   "OpenJarOfMushrooms": {
+    "en": "Open Jar of Preserved Food (Mushrooms)",
+    "ch": "開啟罐裝醃製食品 (蘑菇)",
+    "cn": "打开罐装食品 (蘑菇)"
+   },
+   "OpenStewedJarOfMeat": {
+    "en": "Open Jar of Preserved Food (Stews)",
+    "ch": "開啟罐裝醃製食品 (燉肉)",
+    "cn": "打开罐装食品 (炖肉)"
+   },
+   "PackJarsFoodHS": {
+    "en": "Pack 6 Jars of Uncooked Food in Box",
+    "ch": "將 6 罐未烹飪食品裝箱",
+    "cn": "将 6 罐未烹饪食品装箱"
+   },
+   "PackPreservedJarsFoodHS": {
+    "en": "Pack 6 Jars of Preserved Food in Box",
+    "ch": "將 6 罐醃製食品裝箱",
+    "cn": "将 6 罐腌制食品装箱"
+   },
+   "PackageHomasBaconBitsSnack": {
+    "en": "Package Bacon Bits Snack",
+    "ch": "包裝培根碎零食",
+    "cn": "包装培根碎零食"
+   },
+   "PackageHomasBaconStripsSnack": {
+    "en": "Package Bacon Strips Snack",
+    "ch": "包裝培根片零食",
+    "cn": "包装培根片零食"
+   },
+   "PackageHomasSnack(Fruits)": {
+    "en": "Package Fruit Snacks",
+    "ch": "包裝水果零食",
+    "cn": "包装水果零食"
+   },
+   "PackageHomasSnack(Vegtables)": {
+    "en": "Package Vegetable Snacks",
+    "ch": "包裝蔬菜零食",
+    "cn": "包装蔬菜零食"
+   },
+   "PrepareBakedFruits": {
+    "en": "Prepare Baked Fruits",
+    "ch": "準備烘烤水果",
+    "cn": "准备烘烤水果"
+   },
+   "PrepareBakedVegtables": {
+    "en": "Prepare Baked Vegetables",
+    "ch": "準備烘烤蔬菜",
+    "cn": "准备烘烤蔬菜"
+   },
+   "PrepareEggsForJarring": {
+    "en": "Prepare Eggs for Jarring",
+    "ch": "準備裝罐用的蛋",
+    "cn": "准备装罐用的蛋"
+   },
+   "PrepareEmptyHomasSnackBag": {
+    "en": "Prepare Empty Homas Snack Bag",
+    "ch": "準備霍馬斯零食袋 (空)",
+    "cn": "准备霍马斯零食袋 (空)"
+   },
+   "PrepareEmptyHomasSnackBag(Used)": {
+    "en": "Prepare Used Homas Snack Bag",
+    "ch": "準備用過的霍馬斯零食袋",
+    "cn": "准备用过的霍马斯零食袋"
+   },
+   "PrepareHomasBaconBitsSnack": {
+    "en": "Prepare Bacon Bits",
+    "ch": "準備培根碎",
+    "cn": "准备培根碎"
+   },
+   "PrepareHomasBaconStrips": {
+    "en": "Prepare Bacon Strips",
+    "ch": "準備培根片",
+    "cn": "准备培根片"
+   },
+   "PrepareHomasSnackFromBakedFruits": {
+    "en": "Prepare Fruit Snacks",
+    "ch": "準備水果零食",
+    "cn": "准备水果零食"
+   },
+   "PrepareHomasSnackFromBakedVegtables": {
+    "en": "Prepare Vegetable Snacks",
+    "ch": "準備蔬菜零食",
+    "cn": "准备蔬菜零食"
+   },
+   "PrepareMushroomsToJar": {
+    "en": "Prepare Mushrooms for Jarring",
+    "ch": "準備裝罐用的蘑菇",
+    "cn": "准备装罐用的蘑菇"
+   },
+   "PrepareStewedMeatToPutIntoJar": {
+    "en": "Prepare Stewed Meat for Jarring",
+    "ch": "準備裝罐用的燉肉",
+    "cn": "准备装罐用的炖肉"
+   },
+   "PutPreparedEggsIntoJar": {
+    "en": "Make Jar of Preserved Food (Eggs)",
+    "ch": "製作罐裝醃製食品 (蛋)",
+    "cn": "制作罐装食品 (蛋)"
+   },
+   "PutPreparedMushroomsIntoJar": {
+    "en": "Make Jar of Preserved Food (Mushrooms)",
+    "ch": "製作罐裝醃製食品 (蘑菇)",
+    "cn": "制作罐装食品 (蘑菇)"
+   },
+   "PutStewedMeatIntoJar": {
+    "en": "Make Jar of Preserved Food (Stews)",
+    "ch": "製作罐裝醃製食品 (燉肉)",
+    "cn": "制作罐装食品 (炖肉)"
+   },
+   "PutTeaInBox": {
+    "en": "Pack 10 Tea Bags in Box",
+    "ch": "將 10 個茶包裝盒",
+    "cn": "将 10 个茶包装盒"
+   },
+   "ReduceFatHS": {
+    "en": "Prepare Meat for Fat Reduction",
+    "ch": "準備熬製脂肪的肉",
+    "cn": "准备熬制脂肪的肉"
+   },
+   "ReduceMeatLardHS": {
+    "en": "Prepare Meat for Lard Reduction",
+    "ch": "準備熬製豬油的肉",
+    "cn": "准备熬制猪油的肉"
+   },
+   "ReduceSchmaltzHS": {
+    "en": "Prepare Meat for Schmaltz Reduction",
+    "ch": "準備熬製禽脂的肉",
+    "cn": "准备熬制禽脂的肉"
+   },
+   "RemoveOmelette": {
+    "en": "Get Omelette",
+    "ch": "取出煎蛋捲",
+    "cn": "取出煎蛋卷"
+   },
+   "SaltMeat": {
+    "en": "Salt Meat",
+    "ch": "鹽漬肉類",
+    "cn": "盐渍肉类"
+   },
+   "TakeTeaBagFromBoxVFX": {
+    "en": "Take Tea Bag from Box",
+    "ch": "從盒中取出茶包",
+    "cn": "从盒中取出茶包"
+   },
+   "UnbaleGrassBale": {
+    "en": "Unbale Grass Bale",
+    "ch": "拆開青草捆",
+    "cn": "拆开青草捆"
+   },
+   "UnbaleHayBale": {
+    "en": "Unbale Hay Bale",
+    "ch": "拆開乾草捆",
+    "cn": "拆开干草捆"
+   },
+   "UnpackBoxOfTea": {
+    "en": "Unpack Box of Tea Bags",
+    "ch": "拆開盒裝茶包",
+    "cn": "打开盒装茶包"
+   },
+   "base:tea growing season": {
+    "en": "Tea Growing Season",
+    "ch": "茶樹生長季",
+    "cn": "茶树生长季"
    }
   },
   "Sandbox.json": {
@@ -456210,9 +460241,9 @@
     "cn": "扩大枪械出现范围"
    },
    "Sandbox_GunsOfTien_ExtendLootAreas_tooltip": {
-    "en": "Zombies carry guns far more often, and every gun, Guns of Marz's included, turns up in more places that bend reality but still make sense in game. Most police officers, soldiers, bandits, hunters, park rangers, survivalists and militia carry a gun (the game arms about one police zombie in four and one soldier or hunter in fifty), ghillie snipers always their rifle. Guns of Marz's post-1993 guns reach gun stores, SWAT armouries and police and civilian zombies, its short submachine guns shoulder holsters and drug labs, its imported pistols holsters, its Russian rifles criminals and survivalists, its M79 and M60 more soldiers, its Double Deuce hunters and its cowboy rifles gun stores and ranger stations. Guns that were still rare are found far more often: crowded spawners turn up more, and a gun that shared one slot with its siblings gets one of its own. With the Post-93 add-on, regular police also carry submachine guns, criminals Grozas, UMP45s and Vector 9mms, survivalists SCAR-Ls, HK416s and Groza-1s, civilians Five-seveNs and Vector SDPs, and the Post-93 civilian rifles can take the place of the game's own semi-automatic rifle wherever it spawns, homes included (only while Guns of Marz's vanilla weapon replacement is on). Guns of Marz's own guns get rarer in the spawners other guns join.\nOff = guns only turn up where they would in reality. A change takes effect the next time the game is loaded.",
-    "ch": "殭屍更常帶槍. 所有槍械, 包括馬茲槍械的槍, 都可能出現在更多地點. 有些地點不盡符合現實, 但在遊戲中仍說得通. 大多數警察、士兵、強盜、獵人、護林員、生存主義者與民兵殭屍都會帶槍; 穿吉利服的狙擊手一定帶著步槍. 相較之下, 原版大約每4名警察殭屍有1名帶槍, 士兵或獵人殭屍則是每50名有1名. 馬茲槍械中1993年後的槍會出現在槍店、SWAT軍械庫及警察與平民殭屍身上. 肩掛槍套與製毒場所可能出現短衝鋒槍, 槍套裡可能有進口手槍, 罪犯與生存主義者可能帶著俄製步槍. 更多士兵會帶著M79或M60, 獵人可能帶著Stolzer & Son of Kansas 2號口徑步槍, 槍店與護林站則可能找到牛仔步槍. 原本稀有的槍也更常見: 如果同一份掉落清單裡有很多種槍可抽, 就會更常抽到這份清單; 原本共用一個抽選名額的同系列槍款, 現在各有一個名額. 啟用Post-93擴充包後, 一般警察也可能帶著衝鋒槍, 罪犯可能帶著Groza、UMP45或Vector 9mm衝鋒槍, 生存主義者可能帶著SCAR-L、HK416或Groza-1, 平民則可能帶著赫斯塔爾57手槍或Vector 9mm手槍. 若馬茲槍械的「啟用原版武器替換」已開啟, 任何原本會出現原版半自動步槍 (JS-14式步槍) 的地方, 包括住家, 都可能改為出現Post-93的民用步槍. 其他槍款加入同一份掉落清單後, 抽到馬茲槍械原有槍款的機會會降低.\n關閉 = 槍械只會出現在符合現實的地點. 變更會在下次載入遊戲時生效.",
-    "cn": "僵尸更常带枪. 所有枪械, 包括Marz的枪械中的枪, 都可能出现在更多地方. 有些地点不完全符合现实, 但在游戏中仍说得通. 大多数警察、士兵、匪徒、猎人、护林员、生存主义者和民兵僵尸都会带枪; 身穿吉利服的狙击手一定带着步枪. 相比之下, 原版大约每4名警察僵尸中有1名带枪, 士兵或猎人僵尸则是每50名中有1名. Marz的枪械中1993年后的枪会出现在枪店、SWAT军械库以及警察和平民僵尸身上. 肩挂枪套和制毒场所可能出现短冲锋枪, 枪套里可能有进口手枪, 罪犯和生存主义者可能带着俄制步枪. 更多士兵会带着M79或M60, 猎人可能带着Stolzer & Son of Kansas 2号口径步枪, 枪店和护林站则可能找到牛仔步枪. 原本稀有的枪也更常见: 如果同一份掉落列表里有很多枪型可抽取, 这份列表就会更常被抽中; 原本共用一个抽取名额的同系列枪型, 现在各有一个名额. 启用Post-93扩展包后, 普通警察也可能携带冲锋枪, 罪犯可能携带Groza、UMP45或Vector 9mm冲锋枪, 生存主义者可能携带SCAR-L、HK416或Groza-1, 平民则可能携带赫斯塔尔57手枪或Vector 9mm手枪. 如果在Marz的枪械中开启了“启用原版武器替换”, 任何原本会出现原版半自动步枪 (JS-14式步枪) 的地方, 包括住宅, 都可能改为出现Post-93的民用步枪. 其他枪型加入同一份掉落列表后, 抽到Marz的枪械原有枪型的机会会降低.\n关闭 = 枪械只会出现在符合现实的地点. 更改将在下次加载游戏时生效."
+    "en": "Zombies carry guns far more often, and every gun, Guns of Marz's included, turns up in more places that bend reality but still make sense in game. Most police officers, soldiers, bandits, hunters, park rangers, survivalists and militia carry a gun (the game arms about one police zombie in four and one soldier or hunter in fifty), ghillie snipers always their rifle. Guns of Marz's post-1993 guns reach gun stores, SWAT armouries and police and civilian zombies, its short submachine guns shoulder holsters and drug labs, its imported pistols holsters, its Russian rifles criminals and survivalists, its M79 and M60 more soldiers, its Double Deuce hunters and its cowboy rifles gun stores and ranger stations. Guns that were still rare are found far more often: crowded spawners turn up more, and a gun that shared one slot with its siblings gets one of its own. Attachments (muzzle devices, chokes and suppressors, optics, foregrips, lights and lasers, bayonets) turn up in more places too: pistol and shotgun counters, police and army armouries, pawn shops, hunting lockers, home gun cabinets, survivalists' and hunters' trucks. With the Post-93 add-on, regular police also carry submachine guns, criminals Grozas, UMP45s and Vector 9mms, survivalists SCAR-Ls, HK416s and Groza-1s, civilians Five-seveNs and Vector SDPs, and the Post-93 civilian rifles can take the place of the game's own semi-automatic rifle wherever it spawns, homes included (only while Guns of Marz's vanilla weapon replacement is on). Guns of Marz's own guns get rarer in the spawners other guns join.\nOff = guns only turn up where they would in reality. A change takes effect the next time the game is loaded.",
+    "ch": "殭屍更常帶槍. 所有槍械, 包括馬茲槍械的槍, 都可能出現在更多地點. 有些地點不盡符合現實, 但在遊戲中仍說得通. 大多數警察、士兵、強盜、獵人、護林員、生存主義者與民兵殭屍都會帶槍; 穿吉利服的狙擊手一定帶著步槍. 相較之下, 原版大約每4名警察殭屍有1名帶槍, 士兵或獵人殭屍則是每50名有1名. 馬茲槍械中1993年後的槍會出現在槍店、SWAT軍械庫及警察與平民殭屍身上. 肩掛槍套與製毒場所可能出現短衝鋒槍, 槍套裡可能有進口手槍, 罪犯與生存主義者可能帶著俄製步槍. 更多士兵會帶著M79或M60, 獵人可能帶著Stolzer & Son of Kansas 2號口徑步槍, 槍店與護林站則可能找到牛仔步槍. 原本稀有的槍也更常見: 如果同一份掉落清單裡有很多種槍可抽, 就會更常抽到這份清單; 原本共用一個抽選名額的同系列槍款, 現在各有一個名額. 配件 (槍口裝置、喉縮與消音器、光學瞄具、前握把、戰術手電筒與雷射、刺刀) 也會出現在更多地點: 手槍與霰彈槍櫃台、警用與軍用軍械庫、當鋪、狩獵儲物櫃、家用槍櫃, 以及生存主義者與獵人的貨車. 啟用Post-93擴充包後, 一般警察也可能帶著衝鋒槍, 罪犯可能帶著Groza、UMP45或Vector 9mm衝鋒槍, 生存主義者可能帶著SCAR-L、HK416或Groza-1, 平民則可能帶著赫斯塔爾57手槍或Vector 9mm手槍. 若馬茲槍械的「啟用原版武器替換」已開啟, 任何原本會出現原版半自動步槍 (JS-14式步槍) 的地方, 包括住家, 都可能改為出現Post-93的民用步槍. 其他槍款加入同一份掉落清單後, 抽到馬茲槍械原有槍款的機會會降低.\n關閉 = 槍械只會出現在符合現實的地點. 變更會在下次載入遊戲時生效.",
+    "cn": "僵尸更常带枪. 所有枪械, 包括Marz的枪械中的枪, 都可能出现在更多地方. 有些地点不完全符合现实, 但在游戏中仍说得通. 大多数警察、士兵、匪徒、猎人、护林员、生存主义者和民兵僵尸都会带枪; 身穿吉利服的狙击手一定带着步枪. 相比之下, 原版大约每4名警察僵尸中有1名带枪, 士兵或猎人僵尸则是每50名中有1名. Marz的枪械中1993年后的枪会出现在枪店、SWAT军械库以及警察和平民僵尸身上. 肩挂枪套和制毒场所可能出现短冲锋枪, 枪套里可能有进口手枪, 罪犯和生存主义者可能带着俄制步枪. 更多士兵会带着M79或M60, 猎人可能带着Stolzer & Son of Kansas 2号口径步枪, 枪店和护林站则可能找到牛仔步枪. 原本稀有的枪也更常见: 如果同一份掉落列表里有很多枪型可抽取, 这份列表就会更常被抽中; 原本共用一个抽取名额的同系列枪型, 现在各有一个名额. 配件 (枪口装置、喉缩管和消音器、光学瞄具、前握把、战术手电和激光、刺刀) 也会出现在更多地点: 手枪和霰弹枪柜台、警用和军用军械库、当铺、狩猎储物柜、家用枪柜, 以及生存主义者和猎人的卡车. 启用Post-93扩展包后, 普通警察也可能携带冲锋枪, 罪犯可能携带Groza、UMP45或Vector 9mm冲锋枪, 生存主义者可能携带SCAR-L、HK416或Groza-1, 平民则可能携带赫斯塔尔57手枪或Vector 9mm手枪. 如果在Marz的枪械中开启了“启用原版武器替换”, 任何原本会出现原版半自动步枪 (JS-14式步枪) 的地方, 包括住宅, 都可能改为出现Post-93的民用步枪. 其他枪型加入同一份掉落列表后, 抽到Marz的枪械原有枪型的机会会降低.\n关闭 = 枪械只会出现在符合现实的地点. 更改将在下次加载游戏时生效."
    },
    "Sandbox_GunsOfTien_FixedBayonets": {
     "en": "Toggle Bayonet Usage",
@@ -457499,16 +461530,6 @@
     "ch": "你同時最多能擁有的崗哨數量. 每個崗哨可容納任意數量的寵物.",
     "cn": "你同时最多能拥有的岗哨数量. 每个岗哨可容纳任意数量的宠物."
    },
-   "Sandbox_GunsOfTien_UpdateSavedParts": {
-    "en": "Update Parts on Saved Guns",
-    "ch": "更新已存檔槍械的零件",
-    "cn": "更新已存档枪械的零件"
-   },
-   "Sandbox_GunsOfTien_UpdateSavedParts_tooltip": {
-    "en": "Guns saved with a part they no longer take have it taken off and put beside them (Guns of Marz's bipod on the G36C, M4A1, XM177 and MP5s, the foregrips on the CAR-15). The old 9x19mm SMG Family Muzzle Mounting Device is swapped for the 9x19mm Family Muzzle Mounting Device, on guns and loose. Each area is checked as it loads, each player's inventory 10 seconds after joining and each vehicle once loaded, and again whenever they load again.\nOff = nothing is checked, which saves that work once a world has been played through. Parts not changed yet stay as they are (an old mount still works as the new one). A change takes effect at once.",
-    "ch": "如果存檔中的槍械裝有不再相容的零件, 系統會卸下零件並放在槍旁 (例如 G36C、M4A1、XM177 與 MP5 系列上的馬茲槍械模組兩腳架, 以及 CAR-15 上的前握把). 舊的9x19mm衝鋒槍系列槍口安裝裝置, 無論裝在槍上還是單獨存放, 都會換成9x19mm系列槍口安裝裝置. 每個區域在載入時檢查, 每位玩家的物品欄在加入後10秒檢查, 每輛載具在載入完成後檢查, 之後每次重新載入時都會再檢查一次.\n關閉 = 不檢查. 在這個世界玩過一輪後關閉, 可省下檢查的開銷. 尚未更新的零件維持原樣 (舊的安裝裝置仍可當作新的使用). 變更立即生效.",
-    "cn": "如果存档中的枪械装有不再兼容的部件, 系统会拆下部件并放在枪旁 (例如 G36C、M4A1、XM177 和 MP5 系列上来自“Marz的枪械”模组的两脚架, 以及 CAR-15 上的前握把). 旧的9x19mm冲锋枪族枪口安装座, 无论装在枪上还是单独存放, 都会换成9x19mm枪族枪口安装座. 每个区域在加载时检查, 每位玩家的物品栏在加入后10秒检查, 每辆载具在加载完成后检查, 之后每次重新加载时都会再检查一次.\n关闭 = 不检查. 在这个世界玩过一轮后关闭, 可省去检查的开销. 尚未更新的部件保持原样 (旧的安装座仍可当作新的使用). 更改立即生效."
-   },
    "Sandbox_BPE_NightfallCue": {
     "en": "Nightfall screams",
     "ch": "入夜尖嘯",
@@ -458523,6 +462544,181 @@
     "en": "Create a pickup when a body part is severed. Turning this off keeps the wound and its effects and preserves existing items.",
     "ch": "身體部位斷落時, 生成可拾取物品. 關閉此選項仍會保留傷口及其效果, 並保留現有物品.",
     "cn": "身体部位断落时, 生成可拾取物品. 关闭此选项仍会保留伤口及其效果, 并保留现有物品."
+   },
+   "Sandbox_LTP_BeveragesLootRarity": {
+    "en": "Loot Rarity: Beverages",
+    "ch": "物資稀有度: 飲料",
+    "cn": "物资稀有度: 饮料"
+   },
+   "Sandbox_LTP_BeveragesLootRarity_tooltip": {
+    "en": "Controls the loot rarity of LTPE juice bottles and jars. Does not affect vanilla items or other mods.",
+    "ch": "控制 LTPE 瓶裝與罐裝果汁的物資稀有度. 不影響原版物品或其他模組.",
+    "cn": "控制 LTPE 瓶装与罐装果汁的物资稀有度. 不影响原版物品或其他模组."
+   },
+   "Sandbox_LTP_LootRarity_option1": {
+    "en": "None (0%%)",
+    "ch": "無 (0%%)",
+    "cn": "无 (0%%)"
+   },
+   "Sandbox_LTP_LootRarity_option2": {
+    "en": "Extremely Rare (10%%)",
+    "ch": "極度罕見 (10%%)",
+    "cn": "极度罕见 (10%%)"
+   },
+   "Sandbox_LTP_LootRarity_option3": {
+    "en": "Rare (25%%)",
+    "ch": "罕見 (25%%)",
+    "cn": "罕见 (25%%)"
+   },
+   "Sandbox_LTP_LootRarity_option4": {
+    "en": "Normal (100%%)",
+    "ch": "正常 (100%%)",
+    "cn": "正常 (100%%)"
+   },
+   "Sandbox_LTP_LootRarity_option5": {
+    "en": "Common (200%%)",
+    "ch": "常見 (200%%)",
+    "cn": "常见 (200%%)"
+   },
+   "Sandbox_LTP_LootRarity_option6": {
+    "en": "Very Common (300%%)",
+    "ch": "非常常見 (300%%)",
+    "cn": "非常常见 (300%%)"
+   },
+   "Sandbox_LTP_LootRarity_option7": {
+    "en": "Abundant (500%%)",
+    "ch": "豐富 (500%%)",
+    "cn": "丰富 (500%%)"
+   },
+   "Sandbox_LTP_PreservationIngredientsLootRarity": {
+    "en": "Loot Rarity: Preservation Ingredients",
+    "ch": "物資稀有度: 保存原料",
+    "cn": "物资稀有度: 保存原料"
+   },
+   "Sandbox_LTP_PreservationIngredientsLootRarity_tooltip": {
+    "en": "Controls the loot rarity of LTPE preservation ingredients. Does not affect vanilla items or other mods.",
+    "ch": "控制 LTPE 保存原料的物資稀有度. 不影響原版物品或其他模組.",
+    "cn": "控制 LTPE 保存原料的物资稀有度. 不影响原版物品或其他模组."
+   },
+   "Sandbox_LTP_PreservedFoodsLootRarity": {
+    "en": "Loot Rarity: Preserved Foods",
+    "ch": "物資稀有度: 保存食品",
+    "cn": "物资稀有度: 保存食品"
+   },
+   "Sandbox_LTP_PreservedFoodsLootRarity_tooltip": {
+    "en": "Controls the loot rarity of LTPE preserved foods. Does not affect vanilla items or other mods.",
+    "ch": "控制 LTPE 保存食品的物資稀有度. 不影響原版物品或其他模組.",
+    "cn": "控制 LTPE 保存食品的物资稀有度. 不影响原版物品或其他模组."
+   },
+   "Sandbox_LTP_SeedsAgriculturalProductsLootRarity": {
+    "en": "Loot Rarity: Seeds & Agricultural Products",
+    "ch": "物資稀有度: 種子與農產品",
+    "cn": "物资稀有度: 种子与农产品"
+   },
+   "Sandbox_LTP_SeedsAgriculturalProductsLootRarity_tooltip": {
+    "en": "Controls the loot rarity of LTPE seeds, seed packets, leaves and sheaves. Does not affect vanilla items or other mods.",
+    "ch": "控制 LTPE 種子, 種子包, 葉片與作物捆的物資稀有度. 不影響原版物品或其他模組.",
+    "cn": "控制 LTPE 种子, 种子包, 叶片与作物捆的物资稀有度. 不影响原版物品或其他模组."
+   },
+   "Sandbox_MGsMRE_SpawnConcepts": {
+    "en": "Concept Rations",
+    "ch": "概念口糧",
+    "cn": "概念口粮"
+   },
+   "Sandbox_MGsMRE_SpawnConcepts_tooltip": {
+    "en": "Toggle the concept batch: Airdrop HDR, Ration-Book Repack, Cell Block Spread, Chitin Ration, Vending Point Haul, Factory Recall Crate, Last Request Tray,.",
+    "ch": "切換概念批次口糧: 空投 HDR, 依配給手冊重新分裝的口糧, 牢房大雜燴, 幾丁質口糧, 自動販賣機戰利品, 工廠召回木箱, 最後心願餐盤.",
+    "cn": "切换概念批次口粮: 空投 HDR、按配给本重新分装的口粮、牢房大杂烩、甲壳素口粮、自动售货机战利品、工厂召回箱、最后心愿餐盘."
+   },
+   "Sandbox_MGsMRE_SpawnDeltaForce": {
+    "en": "Spawn Delta Force Rations",
+    "ch": "生成三角洲行動口糧",
+    "cn": "生成三角洲行动口粮"
+   },
+   "Sandbox_MGsMRE_SpawnDeltaForce_tooltip": {
+    "en": "Royal Ahsarah, Space City Recon and The Dam Tactical rations spawn in the world.",
+    "ch": "在世界中生成阿薩拉皇家, 航天基地偵察與大壩戰術口糧.",
+    "cn": "在世界中生成阿萨拉皇家、航天基地侦察和大坝战术口粮."
+   },
+   "Sandbox_MGsMRE_SpawnSTALKER": {
+    "en": "S.T.A.L.K.E.R. Zone Rations",
+    "ch": "S.T.A.L.K.E.R. 禁區口糧",
+    "cn": "S.T.A.L.K.E.R. 禁区口粮"
+   },
+   "Sandbox_MGsMRE_SpawnSTALKER_tooltip": {
+    "en": "Toggle Zone-themed sets: Tourist's Delight rookie ration, Cossacks' Evening veteran ration, Monolith Field Ration.",
+    "ch": "切換禁區主題套組: 遊客的喜悅新手口糧, 哥薩克之夜老兵口糧, 巨石教野戰口糧.",
+    "cn": "切换禁区主题套装: 游客的喜悦新手口粮、哥萨克之夜老兵口粮、巨石教野战口粮."
+   },
+   "Sandbox_BPE_RoamingChimeraChance": {
+    "en": "Roaming volatiles that are Chimeras (%%)",
+    "ch": "遊蕩夜魔為奇美拉的比例 (%%)",
+    "cn": "游荡夜魔为奇美拉的比例 (%%)"
+   },
+   "Sandbox_BPE_RoamingChimeraChance_tooltip": {
+    "en": "Share of roaming night volatiles that are a Chimera, as a rare encounter away from the lairs. Killing one does not clear its lair. Needs Enable Chimera lairs. Default: 0 (off).",
+    "ch": "夜間在外遊蕩的夜魔中, 屬於奇美拉的比例. 遠離巢窟時也可能罕見地遇到奇美拉, 但擊殺牠不會清除其巢窟. 需開啟「啟用奇美拉巢窟」. 預設: 0 (關閉).",
+    "cn": "夜间在外游荡的夜魔中, 奇美拉所占的比例. 远离巢窟时也有小概率遇到奇美拉, 但击杀它不会清除其巢窟. 需开启“启用奇美拉巢窟”. 默认: 0 (关闭)."
+   },
+   "Sandbox_GunsOfTien_MigrateSavedParts": {
+    "en": "Update Parts on Saved Guns",
+    "ch": "更新已存檔槍械的零件",
+    "cn": "更新已存档枪械的零件"
+   },
+   "Sandbox_GunsOfTien_MigrateSavedParts_tooltip": {
+    "en": "Brings parts saved in a world up to date, on guns and loose. Parts a gun no longer takes are taken off and put beside it (Guns of Marz's bipod on the G36C, M4A1, XM177 and MP5s, the foregrips on the CAR-15). Merged parts are swapped for the item they became: the old 9x19mm SMG Family Muzzle Mounting Device for the 9x19mm Family Muzzle Mounting Device, the two old Clark Compensators (9mm Pistols, .45 Pistols) for the Clark Compensator (9mm and .45 Pistols). Each area is checked as it loads, each player's inventory 10 seconds after joining and each vehicle once loaded, and again whenever they load again.\nOff = nothing is checked, which saves that work once a world has been played through. Parts not changed yet stay as they are and keep working. A change takes effect at once.",
+    "ch": "將存檔世界中的零件更新至最新版本, 無論裝在槍上或單獨存放. 槍械不再相容的零件會被卸下並放在槍旁 (G36C、M4A1、XM177 與 MP5 系列上的馬茲槍械兩腳架, 以及 CAR-15 上的前握把). 已合併的零件會替換為合併後的物品: 舊的9x19mm衝鋒槍系列槍口安裝裝置會換成9x19mm系列槍口安裝裝置, 舊的兩款Clark補償器 (9mm手槍、.45手槍) 會換成Clark補償器 (9mm與.45手槍). 每個區域在載入時檢查, 每位玩家的物品欄在加入後 10 秒檢查, 每輛載具在載入完成後檢查, 之後每次重新載入時都會再檢查一次.\n關閉 = 不檢查, 在這個世界玩過一輪後可省下這些開銷. 尚未變更的零件會維持原樣並繼續運作. 變更立即生效.",
+    "cn": "将存档世界中的零件更新至最新版本, 无论装在枪上还是单独存放. 枪械不再兼容的零件会被拆下并放在枪旁 (G36C、M4A1、XM177 和 MP5 系列上的Marz的枪械两脚架, 以及 CAR-15 上的前握把). 已合并的零件会替换为合并后的物品: 旧的9x19mm冲锋枪族枪口安装座会换成9x19mm枪族枪口安装座, 旧的两款Clark补偿器 (9mm手枪、.45手枪) 会换成Clark补偿器 (9mm和.45手枪). 每个区域在加载时检查, 每位玩家的物品栏在加入后 10 秒检查, 每辆载具在加载完成后检查, 之后每次重新加载时都会再检查一次.\n关闭 = 不检查, 在这个世界玩过一轮后可省去这部分开销. 尚未变更的零件会保持原样并继续工作. 更改立即生效."
+   },
+   "Sandbox_SC_BreathCalm": {
+    "en": "Deep Breathing: Calm (%%)",
+    "ch": "深呼吸: 平靜效果 (%%)",
+    "cn": "深呼吸: 平静效果 (%%)"
+   },
+   "Sandbox_SC_BreathCalm_tooltip": {
+    "en": "How much Deep Breathing lowers stress (15%% of full at 100), panic (20) and boredom (5). One and a half times as much outdoors with no zombies near; half for claustrophobic characters indoors or agoraphobic ones outdoors.",
+    "ch": "設為 100 時, 深呼吸會降低壓力、恐慌與無聊, 降幅依序為各自滿值的 15、20 與 5%%; 在室外且附近沒有殭屍時, 效果為 1.5 倍. 有幽閉恐懼的角色在室內, 或有廣場恐懼症的角色在室外時, 效果為一般情況的一半.",
+    "cn": "设为 100 时, 深呼吸会降低压力、恐慌和无聊, 降幅依次为各自上限的 15、20 和 5%%; 在室外且附近没有僵尸时, 效果为 1.5 倍. 有幽闭恐惧的角色在室内, 或有开阔恐惧的角色在室外时, 效果为通常的一半."
+   },
+   "Sandbox_SC_BreathCooldownMinutes": {
+    "en": "Deep Breathing: Cooldown (minutes)",
+    "ch": "深呼吸: 冷卻時間 (分鐘)",
+    "cn": "深呼吸: 冷却时间 (分钟)"
+   },
+   "Sandbox_SC_BreathCooldownMinutes_tooltip": {
+    "en": "Game minutes before you can use Deep Breathing again. 0 = no cooldown.",
+    "ch": "再次使用深呼吸前需等待的遊戲分鐘數. 0 = 無冷卻時間.",
+    "cn": "再次使用深呼吸前需等待的游戏分钟数. 0 = 无冷却时间."
+   },
+   "Sandbox_SC_BreathEndurance": {
+    "en": "Deep Breathing: Endurance Restored (%%)",
+    "ch": "深呼吸: 耐力恢復 (%%)",
+    "cn": "深呼吸: 耐力恢复 (%%)"
+   },
+   "Sandbox_SC_BreathEndurance_tooltip": {
+    "en": "Endurance given back when Deep Breathing finishes, before the Fitness bonus. You also count as resting while breathing, so endurance recovers as if sitting down.",
+    "ch": "完成深呼吸時恢復的耐力, 尚未計入體格加成. 深呼吸期間也視為休息, 耐力會像坐下休息時一樣恢復.",
+    "cn": "完成深呼吸时恢复的耐力, 尚未计入体格加成. 深呼吸期间也算作休息, 耐力会像坐下休息时一样恢复."
+   },
+   "Sandbox_SC_FitnessBonus": {
+    "en": "Fitness Bonus per Level (%%)",
+    "ch": "每級體格加成 (%%)",
+    "cn": "每级体格加成 (%%)"
+   },
+   "Sandbox_SC_FitnessBonus_tooltip": {
+    "en": "Each Fitness level makes stretching and the endurance from Deep Breathing this much stronger. 10 = twice as strong at Fitness 10.",
+    "ch": "每提升一級體格, 伸展效果與深呼吸恢復的耐力就會依此比例增加. 設為 10 時, 體格 10 級的效果為原本的兩倍.",
+    "cn": "体格每升一级, 伸展效果和深呼吸恢复的耐力就会按此比例增加. 设为 10 时, 体格 10 级的效果是原来的两倍."
+   },
+   "Sandbox_SC_StretchStrength": {
+    "en": "Stretch: Strain Relief (%%)",
+    "ch": "伸展: 緩解肌肉拉傷 (%%)",
+    "cn": "伸展: 缓解肌肉拉伤 (%%)"
+   },
+   "Sandbox_SC_StretchStrength_tooltip": {
+    "en": "How much one stretch eases muscle strain: 10 to 20 per strained body part at 100, before the Fitness bonus.",
+    "ch": "單次伸展緩解肌肉拉傷的幅度. 設為 100 時, 每個拉傷部位減少 10 至 20 點, 尚未計入體格加成.",
+    "cn": "单次伸展缓解肌肉拉伤的幅度. 设为 100 时, 每个拉伤部位减少 10 至 20 点, 尚未计入体格加成."
    }
   },
   "Tooltip.json": {
@@ -469933,9 +474129,9 @@
     "cn": "蒸煮餐盘装的牛肉配荞麦粥 (Govjadina s Grechkoy), 1 号套餐的核心\n软嫩的炖牛肉铺在 Grechka 上, 也就是俄罗斯人最爱的烤荞麦粒\n士兵的慰藉美食, 管饱, 咸香, 熟悉得没完没了"
    },
    "Tooltip_MGsMRE_KeycardBlueMarking": {
-    "en": "Single-use plastic keycard with a Blue colour marking -Probably for identification\nThe logo covered by the Marking resembles the TerraGroup Labs logo\nVery special item to Keep ON you wherever you go...",
-    "ch": "一次性塑膠鑰匙卡, 上有藍色標記, 大概是用來識別的\n被標記蓋住的標誌看起來很像泰拉集團實驗室的標誌\n非常特別的物品, 無論去哪裡都要帶在身上…",
-    "cn": "一次性塑料钥匙卡, 带有蓝色标记, 大概是用于识别的\n被标记盖住的标志看起来很像泰拉集团实验室的标志\n非常特别的物品, 无论去哪里都要带在身上…"
+    "en": "Single-use plastic keycard with a Blue colour marking -Probably for identification\nThe logo covered by the Marking resembles the TerraGroup Labs logo",
+    "ch": "一次性塑膠鑰匙卡, 上有藍色標記, 大概是用來識別的\n被標記蓋住的標誌看起來很像泰拉集團實驗室的標誌",
+    "cn": "一次性塑料钥匙卡, 带有蓝色标记, 大概是用于识别的\n被标记盖住的标志看起来很像泰拉集团实验室的标志"
    },
    "Tooltip_MGsMRE_KikimoraPacket": {
     "en": "Flexible waterproofed pouch made from Woven cattail fibers Lined with a\nThin flexible polymer Skin and sealed with a Pine-tar toggle",
@@ -475388,9 +479584,9 @@
     "cn": "皮革工作手套. 扳手打滑时能减轻大部分擦伤或割伤, 也能保护双手不被温热的散热器、水管或引擎烫伤 (最高约 220 C).<br>引擎刚高负荷运转过时, 这副手套挡不住排气管的高温. 皮革会吸收电池酸液, 防不了酸液."
    },
    "Tooltip_Memorial": {
-    "en": "Read the Snake Legion Memorial",
-    "ch": "閱讀 Snake 軍團紀念碑",
-    "cn": "阅读 Snake 军团纪念碑"
+    "en": "Allows you to read the commemorative plaque bearing the names of those who support and belong to the Snake Legion.",
+    "ch": "可閱讀刻有 Snake 軍團支持者與成員名字的紀念牌匾.",
+    "cn": "可以阅读刻有 Snake 军团支持者与成员名字的纪念牌匾."
    },
    "Tooltip_BII_KeyCollected": {
     "en": "Collected",
@@ -475471,6 +479667,1086 @@
     "en": "Remove the pulp with a knife (5 cherries) to get coffee beans",
     "ch": "用刀去除 5 顆咖啡果的果肉, 即可取得未晾乾的咖啡豆",
     "cn": "用刀去掉5颗咖啡果的果肉, 可得到未晾干的咖啡豆"
+   },
+   "Tooltip_food_MakeJerky": {
+    "en": "%%1 Jerky",
+    "ch": "%%1肉乾",
+    "cn": "%%1肉干"
+   },
+   "Tooltip_food_Omelette": {
+    "en": "%%1",
+    "ch": "%%1",
+    "cn": "%%1"
+   },
+   "Tooltip_food_Plate": {
+    "en": "Plate of %%1",
+    "ch": "一盤%%1",
+    "cn": "一盘%%1"
+   },
+   "Tooltip_food_SaltedMeat": {
+    "en": "Salted %%1",
+    "ch": "鹽漬%%1",
+    "cn": "盐渍%%1"
+   },
+   "Tooltip_item_Marinade": {
+    "en": "Can be used to marinate Jerky and spice Meals.",
+    "ch": "可用於醃漬肉乾與為餐點調味.",
+    "cn": "可用于腌制肉干和为餐点调味."
+   },
+   "Tooltip_item_SaltedMeat": {
+    "en": "Salted meat is Safe to eat.",
+    "ch": "鹽漬肉可直接食用.",
+    "cn": "盐渍肉可直接食用."
+   },
+   "Tooltip_MGsMRE_RadWaferPack": {
+    "en": "Wrapped Radiation-Shielded Hardtack Wafer",
+    "ch": "防輻射硬餅乾薄片 (包裝)",
+    "cn": "防辐射硬饼干薄片 (包装)"
+   },
+   "Tooltip_MGsMRE_YukaBerryTea": {
+    "en": "Mug of Yuka-Berry Tea",
+    "ch": "馬克杯 (絲蘭莓果茶)",
+    "cn": "马克杯 (丝兰浆果茶)"
+   },
+   "Tooltip_MGsMRE_AirdropHDR": {
+    "en": "Designed to offend no one.\nNo pork, no alcohol, no military markings.",
+    "ch": "設計理念是不冒犯任何人.\n無豬肉, 無酒精, 無軍事標記.",
+    "cn": "设计宗旨是不冒犯任何人.\n无猪肉, 无酒精, 无军事标记."
+   },
+   "Tooltip_MGsMRE_AntifreezeTonic": {
+    "en": "Terrifyingly sweet bright Neon-blue liquid siphoned from a Pre-war truck engine Block\nBecause it contains high-concentration Glycols -Desperate wastelanders occasionally Risk organ failure\nFor a temporary Euphoric sugar rush and warming Sensation in sub-zero nuclear Winters",
+    "ch": "從戰前卡車引擎本體抽出的霓虹藍色液體, 甜得嚇人\n裡頭含有高濃度的二醇類化合物, 絕望的廢土客有時仍冒著器官衰竭的風險喝下它\n只為在零下的核冬天裡換取糖分帶來的片刻亢奮與暖意",
+    "cn": "从战前卡车发动机缸体抽出的亮蓝色液体泛着霓虹光泽, 甜得吓人\n里面含有高浓度的二醇类化合物, 走投无路的废土客有时还是会冒着器官衰竭的风险喝下去\n只为在零下的核冬天里换来糖分带来的片刻兴奋和暖意"
+   },
+   "Tooltip_MGsMRE_ArmyMedkit": {
+    "en": "Blood coagulants, painkillers, antibiotics and immunostimulants.\nStandard issue for army personnel. Heals 25 points of Health per use\nAnd eases pain, flu, food sickness, infection, stress and panic.",
+    "ch": "內含凝血劑, 止痛藥, 抗生素與免疫刺激劑.\n軍隊人員的制式配備. 每次使用可恢復 25 點生命值\n並舒緩疼痛, 流感, 食物中毒, 感染, 壓力與恐慌.",
+    "cn": "含有凝血剂, 止痛药, 抗生素和免疫刺激剂.\n军队人员的制式配发品. 每次使用可恢复 25 点生命值\n并缓解疼痛, 流感, 食物中毒, 感染, 压力和恐慌."
+   },
+   "Tooltip_MGsMRE_AtomLocust": {
+    "en": "Whole roasted desert Locusts coated in thick Wild-harvested radioactive-flower honey\nOffering a sweet and Surprisingly nutty crunch",
+    "ch": "整隻烘烤的沙漠蝗蟲, 裹上濃稠的野生輻射花蜂蜜\n口感香甜, 並帶著出乎意料的堅果酥脆感",
+    "cn": "整只烘烤的沙漠蝗虫, 裹上浓稠的野生辐射花蜂蜜\n口感香甜, 还带着出人意料的坚果酥脆感"
+   },
+   "Tooltip_MGsMRE_BeondegiCan": {
+    "en": "Silkworm pupae, street-food classic.",
+    "ch": "蠶蛹, 街頭經典小吃.",
+    "cn": "蚕蛹, 街头经典小吃."
+   },
+   "Tooltip_MGsMRE_BergamotHoney": {
+    "en": "Fragrant Earl-Grey-style bergamot citrus and Wildflower honey syrup\nFortified with mineral Salts for rapid Post-sprint sharp and Floral rehydration",
+    "ch": "帶有伯爵茶風味的清香佛手柑柑橘與野花蜂蜜糖漿\n額外強化礦物鹽, 衝刺後可迅速補充清爽帶花香的水分",
+    "cn": "带有伯爵茶风味的清香佛手柑柑橘与野花蜂蜜糖浆\n强化添加矿物盐, 冲刺后可迅速补充清爽带花香的水分"
+   },
+   "Tooltip_MGsMRE_BlueBasil": {
+    "en": "Crystal-clear nevermelt ice Block encasing\nRipe wild blueberries and fresh Sweet basil leaves",
+    "ch": "晶瑩剔透的不融冰塊, 封存著\n熟透的野生藍莓與新鮮甜羅勒葉",
+    "cn": "晶莹剔透的不融冰块, 封存着\n熟透的野生蓝莓和新鲜甜罗勒叶"
+   },
+   "Tooltip_MGsMRE_BrahminConfit": {
+    "en": "Slow-cooked tongue-and-heart Muscle fibers Preserved in a thick Spiced oil",
+    "ch": "慢火燉煮的牛舌與牛心肌纖維, 封存在濃郁的香料油中",
+    "cn": "慢火炖煮的牛舌与牛心肌纤维, 封存在浓郁的香料油中"
+   },
+   "Tooltip_MGsMRE_BrahminConfitHot": {
+    "en": "Hot Slow-cooked tongue-and-heart Muscle fibers\nPreserved in a thick Spiced oil derived from wild Gourds and desert Sage\nIt is remarkably Tender and bursting with Savoury umami flavours\nMaking it a prized Delicacy among wastelanders",
+    "ch": "加熱過的慢火燉煮牛舌與牛心肌纖維\n封存在以野生葫蘆與沙漠鼠尾草提煉的濃郁香料油中\n肉質極為軟嫩, 滿口濃郁鮮香\n是廢土客之間備受珍視的珍饈",
+    "cn": "加热过的慢火炖煮牛舌与牛心肌纤维\n封存在以野生葫芦和沙漠鼠尾草提炼的浓郁香料油中\n肉质极为软嫩, 满口浓郁鲜香\n是废土客之间备受珍视的美味"
+   },
+   "Tooltip_MGsMRE_BrahminConfitOpen": {
+    "en": "Slow-cooked tongue-and-heart Muscle fibers\nPreserved in a thick Spiced oil derived from wild Gourds and desert Sage\nIt is remarkably Tender and bursting with Savoury umami flavours\nMaking it a prized Delicacy among wastelanders",
+    "ch": "慢火燉煮的牛舌與牛心肌纖維\n封存在以野生葫蘆與沙漠鼠尾草提煉的濃郁香料油中\n肉質極為軟嫩, 滿口濃郁鮮香\n是廢土客之間備受珍視的珍饈",
+    "cn": "慢火炖煮的牛舌与牛心肌纤维\n封存在以野生葫芦和沙漠鼠尾草提炼的浓郁香料油中\n肉质极为软嫩, 满口浓郁鲜香\n是废土客之间备受珍视的美味"
+   },
+   "Tooltip_MGsMRE_BrocCalendula": {
+    "en": "Crystal-clear nevermelt ice Block encasing\nTender broccoli florets and bright Orange calendula flowers",
+    "ch": "晶瑩剔透的不融冰塊, 封存著\n鮮嫩青花菜花蕾與亮橘色金盞花",
+    "cn": "晶莹剔透的不融冰块, 封存着\n鲜嫩西兰花花蕾和亮橙色金盏花"
+   },
+   "Tooltip_MGsMRE_CargoHold": {
+    "en": "Heavily cured chewy protein Strip that mimics the smokey savouriness of Bacon\nWithout requiring refrigeration or a Cooking skillet",
+    "ch": "重度醃製、富有嚼勁的蛋白條, 模仿出培根的煙燻鹹香\n不需要冷藏, 也不用平底鍋烹調",
+    "cn": "重度腌制、富有嚼劲的蛋白条, 模仿出培根的烟熏咸香\n无需冷藏, 也不用煎锅烹饪"
+   },
+   "Tooltip_MGsMRE_CargoHoldPack": {
+    "en": "Flexible oil-proof polymer pouch Containing a heavily cured Chewy protein strip",
+    "ch": "柔韌的防油聚合物袋, 裡面裝著一條重度醃製、富有嚼勁的蛋白條",
+    "cn": "柔韧的防油聚合物袋, 里面装着一条重度腌制、富有嚼劲的蛋白条"
+   },
+   "Tooltip_MGsMRE_CarrotChamomile": {
+    "en": "Crystal-clear nevermelt ice Block encasing\nSweet carrot slices and Delicate chamomile flower heads",
+    "ch": "晶瑩剔透的不融冰塊, 封存著\n香甜紅蘿蔔片與小巧的洋甘菊花朵",
+    "cn": "晶莹剔透的不融冰块, 封存着\n香甜的胡萝卜片和小巧的洋甘菊花朵"
+   },
+   "Tooltip_MGsMRE_CarrotFudge": {
+    "en": "Sweetness rationed to a square.",
+    "ch": "配給成一小方塊的甜味.",
+    "cn": "配给成一小方块的甜味."
+   },
+   "Tooltip_MGsMRE_CauliEchinacea": {
+    "en": "Crystal-clear nevermelt ice Block encasing\nCauliflower florets and vibrant Purple echinacea blossoms",
+    "ch": "晶瑩剔透的不融冰塊, 封存著\n花椰菜花蕾與盛開的鮮紫色紫錐花",
+    "cn": "晶莹剔透的不融冰块, 封存着\n花菜花蕾和盛开的鲜紫色紫锥菊"
+   },
+   "Tooltip_MGsMRE_CellBlockChips": {
+    "en": "Flamin' hot corn chips from the commissary sheet.\nThe block's number one treat and trading chip.",
+    "ch": "監獄福利社採購單上的火辣玉米片.\n整個監區最受歡迎的零嘴兼交易籌碼.",
+    "cn": "监狱小卖部采购单上的火辣玉米片.\n整个监区最受欢迎的零食兼交易筹码."
+   },
+   "Tooltip_MGsMRE_CellBlockSpread": {
+    "en": "Commissary gourmet. Luxury improvised from nothing.",
+    "ch": "監獄福利社美食. 從零即興拼湊出的奢華享受.",
+    "cn": "监狱小卖部美食. 从零即兴拼凑出的奢华享受."
+   },
+   "Tooltip_MGsMRE_CellHooch": {
+    "en": "Fermented with ambition in a quiet corner.",
+    "ch": "在安靜角落裡懷著野心釀出來的私酒.",
+    "cn": "在安静角落里怀着野心发酵出来的私酒."
+   },
+   "Tooltip_MGsMRE_CharredMatrix": {
+    "en": "Toasted cassava root Cake pressed with wild pumpkin Seeds and palm Sugar",
+    "ch": "烤樹薯根餅, 與野生南瓜籽和棕櫚糖一起壓製而成",
+    "cn": "烤木薯根饼, 与野生南瓜籽和棕榈糖一起压制而成"
+   },
+   "Tooltip_MGsMRE_CherrySumac": {
+    "en": "Crystal-clear nevermelt ice Block encasing\nDark red cherries and wild Sumac botanical clusters",
+    "ch": "晶瑩剔透的不融冰塊, 封存著\n深紅櫻桃與野生鹽膚木果穗",
+    "cn": "晶莹剔透的不融冰块, 封存着\n深红色的樱桃和野生盐肤木果穗"
+   },
+   "Tooltip_MGsMRE_ChildrenAtom": {
+    "en": "Religious survivalism centered around Reverence for radiation and Glowing flora and fauna\nTranslucent phosphorescent yellow Retort pouch that emits a faint Green eerie glow in the Dark\nWith a twist-tie made from a Stripped fiber-optic cable wrapped Around the pouch",
+    "ch": "以崇敬輻射與發光動植物為核心的宗教求生主義\n半透明磷光黃色調理袋, 在黑暗中散發出微弱詭異的綠光\n袋口纏著一根剝去外皮的光纖電纜當束帶",
+    "cn": "以崇敬辐射与发光动植物为核心的宗教求生主义\n半透明磷光黄色蒸煮袋, 在黑暗中散发出微弱诡异的绿光\n袋口缠着一根剥去外皮的光纤电缆当作扎带"
+   },
+   "Tooltip_MGsMRE_ChitinRation": {
+    "en": "Something the Military is ACTUALLY testing.\nThe future of protein has six legs.",
+    "ch": "軍方「真的」在測試的東西.\n蛋白質的未來有六條腿.",
+    "cn": "军方 “真的” 在测试的东西.\n蛋白质的未来有六条腿."
+   },
+   "Tooltip_MGsMRE_ChitinShake": {
+    "en": "Meal-replacement shake of cricket flour and ambition.\nChalky going down. Protein coming up.",
+    "ch": "由蟋蟀粉與野心調成的代餐奶昔.\n喝下去粉粉的. 蛋白質倒是實實在在.",
+    "cn": "由蟋蟀粉和野心调成的代餐奶昔.\n喝下去粉粉的. 蛋白质倒是实实在在."
+   },
+   "Tooltip_MGsMRE_CocoWormwood": {
+    "en": "Crystal-clear nevermelt ice Block encasing\nRich coconut chunks and bitter Wormwood fronds",
+    "ch": "晶瑩剔透的不融冰塊, 封存著\n滋味濃郁的椰肉塊與苦澀的苦艾葉",
+    "cn": "晶莹剔透的不融冰块, 封存着\n香浓的椰肉块和苦涩的苦艾叶"
+   },
+   "Tooltip_MGsMRE_CommissaryRamen": {
+    "en": "Prison currency. Prison comfort.\nBoil, wait, trade the seasoning.",
+    "ch": "監獄貨幣. 監獄慰藉.\n煮沸, 等待, 拿調味包去換東西.",
+    "cn": "监狱货币. 监狱慰藉.\n煮沸, 等待, 拿调料包去换东西."
+   },
+   "Tooltip_MGsMRE_CossackCamp": {
+    "en": "Veteran camp ration for when the Geiger counter finally goes quiet.",
+    "ch": "給蓋格計數器終於安靜下來時享用的老兵營地口糧.",
+    "cn": "给盖革计数器终于安静下来时享用的老兵营地口粮."
+   },
+   "Tooltip_MGsMRE_CossackVodka": {
+    "en": "Cossacks vodka. Radiation fears it. Veterans fear running out of it.",
+    "ch": "哥薩克伏特加. 輻射怕它. 老兵怕喝光它.",
+    "cn": "哥萨克伏特加. 辐射怕它. 老兵怕喝光它."
+   },
+   "Tooltip_MGsMRE_CranberryRosemary": {
+    "en": "Crystal-clear nevermelt ice Block encasing\nTart crimson cranberries and fresh Rosemary sprigs",
+    "ch": "晶瑩剔透的不融冰塊, 封存著\n味酸的深紅色蔓越莓與新鮮迷迭香嫩枝",
+    "cn": "晶莹剔透的不融冰块, 封存着\n酸味浓郁的深红色蔓越莓和新鲜迷迭香嫩枝"
+   },
+   "Tooltip_MGsMRE_CraterLeather": {
+    "en": "Dark leathery sheet of Dehydrated prickly-pear pulp rolled up Tightly in a scrap of Canvas\nOffering a tart intensely sweet Blast of hydration and natural Electrolytes",
+    "ch": "深色皮革狀的脫水仙人掌果泥薄片, 緊緊捲在一塊帆布碎布裡\n帶來酸中帶濃甜的水分補給與天然電解質",
+    "cn": "深色皮革状的脱水仙人掌果泥薄片, 紧紧卷在一块帆布碎布里\n带来酸中带浓甜的水分补给和天然电解质"
+   },
+   "Tooltip_MGsMRE_CricketBar": {
+    "en": "Cricket flour, oats, and courage.",
+    "ch": "蟋蟀粉, 燕麥, 還有勇氣.",
+    "cn": "蟋蟀粉, 燕麦, 还有勇气."
+   },
+   "Tooltip_MGsMRE_CryoPill": {
+    "en": "Smooth metallic gray Parmaceutical capsule containing\na Highly concentrated dose of Freeze-dried vitamins and Mineral salts\nDesigned to sustain a Dormant occupant for decades without Waking them",
+    "ch": "光滑的金屬灰色藥用膠囊, 內含\n高濃縮劑量的冷凍乾燥維他命與礦物鹽\n專為維持休眠者數十年生命而不將其喚醒而設計",
+    "cn": "光滑的金属灰色药用胶囊, 内含\n高浓缩剂量的冻干维生素和矿物盐\n专为维持休眠者数十年生命而不将其唤醒而设计"
+   },
+   "Tooltip_MGsMRE_CrystalThorn": {
+    "en": "Crystallized shard born of a chemical anomaly.\nHold it close and the Zone's whispers lose their grip.\nKeep on you to help fight off panic and stress.\nWhile on your character, the crystal increases run speed by 25%%.",
+    "ch": "誕生於化學異常點的結晶碎片.\n把它貼身帶著, 禁區的低語便難以左右心神.\n隨身攜帶有助於緩解恐慌與緊張.\n帶在身上時, 此結晶可使奔跑速度提升 25%%.",
+    "cn": "诞生于化学异常点的结晶碎片.\n贴身带着它, 禁区的低语便难以左右你的心智.\n随身携带有助于缓解恐慌和紧张.\n带在身上时, 该结晶可使奔跑速度提高 25%%."
+   },
+   "Tooltip_MGsMRE_CucumberDill": {
+    "en": "Crystal-clear nevermelt ice Block encasing\nCrisp cucumber rounds and Feathery dill sprigs",
+    "ch": "晶瑩剔透的不融冰塊, 封存著\n爽脆的小黃瓜圓片與羽狀蒔蘿嫩枝",
+    "cn": "晶莹剔透的不融冰块, 封存着\n爽脆的黄瓜圆片与羽状莳萝嫩枝"
+   },
+   "Tooltip_MGsMRE_DFahsarah": {
+    "en": "Royalty-grade rations from the Ahsarah sands.\nFit for a king. Priced for an operator.",
+    "ch": "來自阿薩拉大漠的皇家口糧.\n規格是給國王的. 價錢是開給幹員的.",
+    "cn": "来自阿萨拉大漠的皇家口粮.\n国王享用的规格. 给干员开的价."
+   },
+   "Tooltip_MGsMRE_DFcannedRation": {
+    "en": "Sealed Canned Ration.",
+    "ch": "密封罐裝口糧.",
+    "cn": "密封罐装口粮."
+   },
+   "Tooltip_MGsMRE_DFcannedRationOpen": {
+    "en": "A kind of Military food that has the characteristics of High solid content,\nHigh vacuum, long shelf life, Solid packaging, etc.",
+    "ch": "一種軍用食品, 具備高固形物含量,\n高真空度, 保存期限長, 包裝堅固等特點.",
+    "cn": "一种军用食品, 具有高固形物含量,\n高真空度, 长保质期, 包装坚固等特点."
+   },
+   "Tooltip_MGsMRE_DFcaviar": {
+    "en": "Caviar 'Diamond' is renowned worldwide for its Extreme rarity and exclusive\nuse of top-grade Sturgeon. It's not merely a delicasy but a Symbol of status.\nFrequently appearing in top-tier Restaurants and lavish settings.",
+    "ch": "「鑽石」魚子醬以極度稀有與嚴選\n頂級鱘魚聞名全球. 它不只是珍饈美味, 更是身分的象徵.\n常見於頂級餐廳與奢華場合.",
+    "cn": "“钻石”鱼子酱以极度稀有和专选\n顶级鲟鱼而闻名全球. 它不仅是一道珍馐, 更是身份的象征.\n频频亮相于顶级餐厅与奢华场合."
+   },
+   "Tooltip_MGsMRE_DFchampers": {
+    "en": "A sparkling wine from the Champagne region of France.\nKnown for its unique Taste and bubbles.\nOften used to celebrate Important occasions and Festivals.",
+    "ch": "產自法國香檳區的氣泡酒.\n以獨特風味與細緻氣泡聞名.\n常用於慶祝重要場合與節慶.",
+    "cn": "产自法国香槟区的起泡酒.\n以独特口感与细腻气泡闻名.\n常用于庆祝重要场合与节日."
+   },
+   "Tooltip_MGsMRE_DFcoffee": {
+    "en": "Coffee. A drink made from Roasted and ground coffee Beans.",
+    "ch": "咖啡. 以烘焙研磨咖啡豆沖煮而成的飲品.",
+    "cn": "咖啡. 由烘焙研磨咖啡豆制成的饮品."
+   },
+   "Tooltip_MGsMRE_DFcongee": {
+    "en": "Delicious canned nutritional Porridge, rich in protein,\nDietary fiber and various trace Elements.",
+    "ch": "美味的罐裝營養粥, 富含蛋白質,\n膳食纖維與多種微量元素.",
+    "cn": "美味的罐装营养粥, 富含蛋白质,\n膳食纤维和多种微量元素."
+   },
+   "Tooltip_MGsMRE_DFcongeeClose": {
+    "en": "Sealed can of premium Congee.",
+    "ch": "密封的頂級粥罐頭.",
+    "cn": "密封的精品粥罐头."
+   },
+   "Tooltip_MGsMRE_DFenergyBar": {
+    "en": "Made according to sophisticated and High standards.\nThis military energy bar is Rich in all kinds of Energy needed for field Battles.\nIncreases muscle glycogen Storage and prevents Soreness.",
+    "ch": "依循嚴謹高標準製成.\n這款軍用能量棒富含野外作戰所需的各式能量.\n可增加肌肝醣儲備並預防痠痛.",
+    "cn": "遵循严苛的高标准制成.\n这款军用能量棒富含野外作战所需的各类能量.\n可增加肌糖原储备并预防酸痛."
+   },
+   "Tooltip_MGsMRE_DFfriedNoodles": {
+    "en": "This food is made with Traditional oriental food technology\nIt's both delicious and Nutritious.",
+    "ch": "採用傳統東方食品工藝製作\n既美味又營養.",
+    "cn": "采用传统东方食品工艺制成\n既美味又营养."
+   },
+   "Tooltip_MGsMRE_DFgoldEgg": {
+    "en": "A boiled egg Painted with pure edible Gold.\nMaybe the inside is Edible gold as well...",
+    "ch": "刷上純食用金箔的水煮蛋.\n說不定裡面也是食用金…",
+    "cn": "涂满纯食用金箔的水煮蛋.\n说不定里面也是食用金…"
+   },
+   "Tooltip_MGsMRE_DFgoodPorridge": {
+    "en": "Drink good porridge on Laba.",
+    "ch": "臘八喝好粥.",
+    "cn": "腊八喝好粥."
+   },
+   "Tooltip_MGsMRE_DFlemonTea": {
+    "en": "Thinly slice a lemon after Soaking it in hot water. After that, soak the Slices\nIn water again, and add Honey and tea to make this Premium drink.",
+    "ch": "將檸檬泡過熱水後切成薄片. 接著再將檸檬片\n泡入水中, 加入蜂蜜與茶調製而成的頂級飲品.",
+    "cn": "将柠檬用热水浸泡后切成薄片. 随后再将柠檬片\n浸入水中, 加入蜂蜜与茶调配而成的精品饮品."
+   },
+   "Tooltip_MGsMRE_DForangeGel": {
+    "en": "This gel is made by Concentrating a sports drink into Jelly-like form\nWith pharmaceutical compounds. It contains complex carbohydrates Derived from\nMonosaccharides such as glucose or Fructose.",
+    "ch": "此凝膠是將運動飲料搭配藥用成分濃縮成\n果凍狀製成. 內含由葡萄糖或果糖等單醣\n衍生而成的複合碳水化合物.",
+    "cn": "该凝胶是将运动饮料配合药用成分浓缩成\n果冻状制成的. 内含由葡萄糖或果糖等单糖\n衍生而来的复合碳水化合物."
+   },
+   "Tooltip_MGsMRE_DFrecon": {
+    "en": "Recon loadout for the Space City sprawl.\nIn, out, nobody logged your visit.",
+    "ch": "專為航天基地大片園區配發的偵察口糧.\n快進, 快出, 沒人留下你的來訪紀錄.",
+    "cn": "专为航天基地大片园区配发的侦察口粮.\n快进, 快出, 没人记下你来过."
+   },
+   "Tooltip_MGsMRE_DFseafoodCanned": {
+    "en": "Delicious canned seafood Porridge, simmered with large Pieces\nof Fish, Shrimp and Shellfish as the base.",
+    "ch": "美味的罐裝海鮮粥, 以大塊\n魚肉, 鮮蝦與貝類為基底慢火熬煮而成.",
+    "cn": "美味的罐装海鲜粥, 以大块\n鱼肉, 鲜虾和贝类为基底慢火熬煮而成."
+   },
+   "Tooltip_MGsMRE_DFsugarBun": {
+    "en": "A special triangular dessert Decorated with\nEdible gold edges, extremely high in Calories.",
+    "ch": "飾有食用金邊的特殊三角甜點,\n熱量極高.",
+    "cn": "缀有食用金边的特制三角甜点,\n热量极高."
+   },
+   "Tooltip_MGsMRE_DFsugarFree": {
+    "en": "An energy bar made of Carbohydrates and protein.\nPerfect for post-workout Muscle recovery and energy Replenishment.",
+    "ch": "由碳水化合物與蛋白質製成的能量棒.\n非常適合運動後的肌肉恢復與能量補充.",
+    "cn": "由碳水化合物和蛋白质制成的能量棒.\n非常适合运动后的肌肉恢复与能量补充."
+   },
+   "Tooltip_MGsMRE_DFtactical": {
+    "en": "Zero Dam tactical issue. For operators who exfil on schedule.",
+    "ch": "零號大壩戰術配發. 獻給準時撤離的幹員.",
+    "cn": "零号大坝战术配发. 献给准时撤离的干员."
+   },
+   "Tooltip_MGsMRE_DFvitamins": {
+    "en": "Orange-flavoured, used to supplement Vitamins by dissolving\nEffervescent tablets in 200ml Of water. But we're going to Eat it as is now.",
+    "ch": "柳橙口味, 原先是將發泡錠溶於 200ml 水中\n用來補充維他命. 但我們現在打算直接嚼著吃.",
+    "cn": "橙子口味, 原本是将泡腾片溶于 200ml 水中\n用来补充维生素的. 但我们现在打算直接干吃."
+   },
+   "Tooltip_MGsMRE_DeadZoneTallow": {
+    "en": "Rugged slab of dried Brahmin meat mixed with rendered Suet and wild bitter Onions\nEngineered to stay edible for Years without refrigeration",
+    "ch": "粗糙厚實的婆羅門牛肉乾塊, 混入熬製板油與野生苦洋蔥\n專為免冷藏也能保存數年仍可食用而設計",
+    "cn": "粗犷厚实的婆罗门牛肉干块, 混入炼制牛板油与野生苦洋葱\n专为无需冷藏也能保存数年仍可食用而设计"
+   },
+   "Tooltip_MGsMRE_DeepBulb": {
+    "en": "Translucent rubber drink pouch Filled with a drink that Were mixed from a\nTart citrus-flavoured powder and Cabin grey-water\nProviding vital salts lost During endless hours of EVA spacewalks",
+    "ch": "半透明橡膠水袋, 裡頭裝著以酸爽柑橘風味粉與\n艙內回收灰水沖調而成的飲品\n用來補充在漫長艙外太空漫步中流失的關鍵鹽分",
+    "cn": "半透明橡胶饮水袋, 里面装着由酸爽柑橘味粉与\n舱内回收灰水调配而成的饮品\n用于补充在漫长舱外太空行走中流失的关键盐分"
+   },
+   "Tooltip_MGsMRE_DeepCanopy": {
+    "en": "Engineered for dense wet Tropical rainforests\nFocusing on moisture-resistant Packaging -High-potassium roots and Biting spices",
+    "ch": "專為潮濕茂密的熱帶雨林環境設計\n主打防潮包裝, 搭配高鉀根莖食材與嗆辣香料",
+    "cn": "专为湿热茂密的热带雨林环境设计\n主打防潮包装, 搭配高钾根茎食材与辛辣香料"
+   },
+   "Tooltip_MGsMRE_DeepFudgeCake": {
+    "en": "Somewhere on the Darkside -The Liquid Chocolate Fudge is strong with this Hardtack",
+    "ch": "在黑暗面的某處, 這塊硬餅乾裡的液態巧克力軟糖原力格外強大",
+    "cn": "在黑暗面的某处, 这块硬饼干里的液态巧克力软糖原力格外强大"
+   },
+   "Tooltip_MGsMRE_DietSausage": {
+    "en": "Doctor's sausage. The Zone's most trusted physician.",
+    "ch": "醫生香腸. 禁區裡最值得信賴的醫師.",
+    "cn": "医生香肠. 禁区里最值得信赖的医师."
+   },
+   "Tooltip_MGsMRE_DivTonic": {
+    "en": "Sparkling electrolyte drink containing Harmless phosphors that\nCauses it to literally Shimmer under UV or low light",
+    "ch": "含有無害螢光劑的氣泡電解質飲料,\n在紫外線或微光下真的會閃閃發亮",
+    "cn": "含有无害荧光剂的碳酸电解质饮料,\n在紫外线或弱光下真的会微微发亮"
+   },
+   "Tooltip_MGsMRE_DragonWintergreen": {
+    "en": "Crystal-clear nevermelt ice Block encasing\nDiced pink dragonfruit and Fresh wintergreen sprigs",
+    "ch": "晶瑩剔透的不融冰塊, 封存著\n粉紅火龍果丁與新鮮冬青嫩枝",
+    "cn": "晶莹剔透的不融冰块, 封存着\n粉红火龙果丁与新鲜冬青嫩枝"
+   },
+   "Tooltip_MGsMRE_EFTbread": {
+    "en": "A traditional French baguette baked in full compliance with the 1993 French Bread Decree.\nMany TerraGroup employees were willing to take quite a detour on their way to work just to pick one up.\nIt's easily recognized by the distinctive -Cocaoo_- stamp the baker marked on every loaf.\nAnd my jaw is getting more exercise than my trigger finger.",
+    "ch": "完全遵照 1993 年法國麵包法令烘焙的傳統法式長棍麵包.\n許多泰拉集團員工上班途中就算大繞遠路也甘願去買一條.\n麵包師在每條麵包上壓印的獨特「Cocaoo_」戳記讓人一眼就能認出.\n嚼起來我的下巴練得比扣扳機的手指還勤快.",
+    "cn": "完全遵照 1993 年法国面包法令烘焙的传统法式长棍面包.\n许多泰拉集团员工上班途中哪怕绕一大圈也甘愿去买一根.\n面包师在每根面包上印下的独特“Cocaoo_”戳记让人一眼就能认出.\n嚼起来我的下巴比扣扳机的手指练得还狠."
+   },
+   "Tooltip_MGsMRE_EFTmoonshine": {
+    "en": "Blyat... that burns like jet fuel. Could trade this to a scav for a graphics card, or just drink my pain away right here.\nA first-class moonshine straight from the Hideout.\nSixfold distillation, purification, crystallization, and ionization of the boiling process\nLed to the creation of this 79-degree drink. Remember that drinking alcohol can lead to tragic consequences.",
+    "ch": "Blyat… 辣得跟噴射機燃油一樣. 可以拿去跟 Scav 換張顯示卡, 或者乾脆就在這喝掉忘卻煩惱.\n直接來自藏身處的頭等私釀酒.\n歷經六重蒸餾, 純化, 結晶與沸騰離子化工序\n才造就這瓶 79 度烈酒. 請謹記, 飲酒可能招致慘痛後果.",
+    "cn": "Blyat… 呛得跟航空燃油一样. 可以拿去跟拾荒者换张显卡, 或者干脆就在这儿一饮而尽借酒消愁.\n直接出自藏身处的头等私酿酒.\n历经六重蒸馏, 提纯, 结晶与沸腾离子化工序\n才酿成这款 79 度烈酒. 请谨记, 饮酒可能招致惨痛后果."
+   },
+   "Tooltip_MGsMRE_EFTnoodles": {
+    "en": "Rehydrated Instant Noodles. Soothing, comforting and a luxury in a city that's burning.\nActually tastes like real food. Almost makes me forget I'm three corners away from getting shot.",
+    "ch": "泡好的泡麵. 暖胃又撫慰人心, 在這座燃燒的城市裡簡直是奢侈品.\n吃起來真的像正經食物. 差點讓我忘了轉過三個街角就會吃子彈.",
+    "cn": "泡好的方便面. 暖胃又抚慰人心, 在这座燃烧的城市里简直是奢侈品.\n吃起来居然真像正经食物. 差点让我忘了再转过三个拐角就可能挨枪子."
+   },
+   "Tooltip_MGsMRE_EFTnoodlesPack": {
+    "en": "Dry brick of noodles in a dark corner while footsteps echo down the hall. Classic Tarkov fine dining.\nA pack of instant noodles. No hot water? Too bad. Eat it dry.",
+    "ch": "聽著走廊迴盪的腳步聲, 躲在陰暗角落啃乾麵塊. 經典塔科夫精緻餐飲.\n一包泡麵. 沒熱水? 真倒楣. 直接乾吃吧.",
+    "cn": "听着走廊回荡的脚步声, 窝在阴暗角落啃干面饼. 经典塔科夫精致餐饮.\n一包方便面. 没热水? 算你倒霉. 直接干啃吧."
+   },
+   "Tooltip_MGsMRE_EFTpineapple": {
+    "en": "Nothing says -tactical operator- like slurping warm pineapple juice behind cover while reloading mags.\nRussian Army reconstituted pineapple juice.\nIt's hard to imagine a better source of carbs and vitamins under blockade conditions.",
+    "ch": "躲在掩體後邊換彈匣邊大口吸著溫熱鳳梨汁, 沒有什麼比這更有「戰術幹員」的架勢了.\n俄軍還原鳳梨汁.\n在封鎖狀態下, 很難想像還有比這更好的碳水化合物與維他命來源.",
+    "cn": "躲在掩体后边换弹匣边大口嗦着温热菠萝汁, 没有什么比这更有“战术干员”的范儿了.\n俄军还原菠萝汁.\n在封锁条件下, 很难想象还有比这更好的碳水化合物与维生素来源."
+   },
+   "Tooltip_MGsMRE_EFTratCola": {
+    "en": "Fizzy, cheap, and full of sugar. Fuel of champions, and guys camping D-2 with an impact grenade.\nLimited edition RatCola from the General Sam brand.\nThe secret recipe of this cola still remains a mystery.",
+    "ch": "氣足, 便宜又滿滿是糖. 冠軍的能量來源, 也是那群拿著瞬爆手榴彈蹲點 D-2 傢伙的最愛.\nGeneral Sam 品牌推出的限量版 RatCola.\n這款可樂的秘密配方至今仍是個謎.",
+    "cn": "气足, 便宜又全是糖. 冠军的能量来源, 也是那帮攥着瞬爆手雷蹲守 D-2 的老六的最爱.\nGeneral Sam 品牌推出的限量版 RatCola.\n这款可乐的秘密配方至今仍是个谜."
+   },
+   "Tooltip_MGsMRE_EFTslickers": {
+    "en": "Slickers bar out of a scav's pocket. Half-melted, zero dignity, keeps me from blacking out before extract.\nA sweet nutritional bar for a quick bite.\nWell balanced in proteins, fiber and vitamins, but a bit over the top in sweetness.",
+    "ch": "從 Scav 口袋裡摸出來的 Slickers 巧克力棒. 融化了一半, 毫無尊嚴可言, 但能撐著讓我在撤離前不至於昏倒.\n適合快速果腹的甜味營養棒.\n蛋白質, 纖維與維他命比例均衡, 就是甜得有點過頭.",
+    "cn": "从拾荒者口袋里摸出来的 Slickers 巧克力棒. 化了一半, 毫无尊严可言, 但能撑着让我在撤离前不至于两眼一黑.\n适合快速垫肚子的甜味营养棒.\n蛋白质, 膳食纤维和维生素配比均衡, 就是甜得有点过头."
+   },
+   "Tooltip_MGsMRE_EFTsprats": {
+    "en": "Opened can of delicacy sprats. My gear's gonna smell like a Shoreline pier for a week.\nBut it keeps my energy up for another lap around Interchange.",
+    "ch": "已開啟的精製小鯡魚罐頭. 我的裝備接下來一週都會像海岸線碼頭一樣腥.\n但靠它撐著, 又能去立交橋再跑一圈.",
+    "cn": "已打开的精致小鲱鱼罐头. 我的装备接下来一周都会像海岸线码头一样腥.\n但靠它顶着, 还能再去立交桥多跑一圈."
+   },
+   "Tooltip_MGsMRE_EFTspratsSealed": {
+    "en": "Delicacy sprats from the Alconafter company.",
+    "ch": "Alconafter 公司出品的精製小鯡魚.",
+    "cn": "Alconafter 公司出品的精致小鲱鱼."
+   },
+   "Tooltip_MGsMRE_EFTvitamins": {
+    "en": "A bottle with multivitamins.\nA demanded item in conditions of reduced immunity.",
+    "ch": "一瓶綜合維他命.\n在免疫力低下時極為搶手的物資.",
+    "cn": "一瓶复合维生素.\n在免疫力下降时十分紧俏的物资."
+   },
+   "Tooltip_MGsMRE_EspressoCocoaPaste": {
+    "en": "Thick bitter-sweet Coffee-and-dark-chocolate squeeze Paste\nEngineered to snap exhaustion and Mental fog without carrying a Bulky thermos",
+    "ch": "濃稠苦甜的咖啡黑巧克力擠壓糊\n專為免攜帶笨重保溫瓶就能一掃疲憊與腦霧而設計",
+    "cn": "浓稠苦甜的咖啡黑巧克力挤压膏\n专为无需携带笨重保温杯就能驱散疲惫与思维迟钝而设计"
+   },
+   "Tooltip_MGsMRE_FalloutJack": {
+    "en": "Thick amber-colored synthetic Cider concentrate salvaged from a Deep-earth pantry\nSo intensely sweet and Alcoholic it burns the throat Straight from the foil pouch",
+    "ch": "從深層地下儲藏室搶救出來的濃稠琥珀色合成蘋果酒濃縮液\n甜度與酒精度都高得驚人, 直接從鋁箔袋喝下去辣喉無比",
+    "cn": "从深层地下储藏室抢救出来的浓稠琥珀色合成苹果酒浓缩液\n甜度与酒精度都高得惊人, 直接对着铝箔袋喝下去烧喉无比"
+   },
+   "Tooltip_MGsMRE_FigGouda": {
+    "en": "Sweet dried figs -Sharp aged Gouda and\nToasted Walnuts pressed into a neat Travel slab",
+    "ch": "香甜無花果乾, 風味濃烈的熟成高達乳酪與\n烘烤核桃, 壓製成方正俐落的旅行食物塊",
+    "cn": "香甜无花果干, 风味浓烈的陈年高达奶酪与\n烘烤核桃, 压制成规整利落的旅行食物块"
+   },
+   "Tooltip_MGsMRE_FizzWafer": {
+    "en": "Dry disk that dissolves Directly on the tongue\nRapidly restoring hydration Without requiring liquid Water",
+    "ch": "放在舌頭上就會直接融化的乾燥薄片\n不需液態水就能迅速補充水分",
+    "cn": "放在舌头上就会直接融化的干燥薄片\n无需液态水就能迅速补充水分"
+   },
+   "Tooltip_MGsMRE_FizzWaferSachet": {
+    "en": "Foil sachet with one Fizzing Hydration Wafer",
+    "ch": "內含一片發泡補水薄片的鋁箔小袋",
+    "cn": "装有一片泡腾补水薄片的铝箔小袋"
+   },
+   "Tooltip_MGsMRE_GoldenPilaf": {
+    "en": "Sealed Golden Spike main course. Snap, peel, plate.",
+    "ch": "密封的黃金道釘主菜. 折開, 撕膜, 裝盤.",
+    "cn": "密封的黄金道钉主菜. 掰开, 撕膜, 装盘."
+   },
+   "Tooltip_MGsMRE_GoldenPilafHot": {
+    "en": "Heated through. The House serves it warm tonight.",
+    "ch": "已徹底加熱. 今晚莊家熱騰騰上菜.",
+    "cn": "已彻底加热. 今晚庄家热腾腾上菜."
+   },
+   "Tooltip_MGsMRE_GoldenPilafOpen": {
+    "en": "Cave-truffle rice, river-crustacean sausage, mutant-boar fat.\nGolden Spike standard.",
+    "ch": "洞穴松露飯, 河裡的甲殼動物做的香腸, 變種野豬油.\n黃金道釘標準規格.",
+    "cn": "洞穴松露饭, 河里的甲壳动物做的香肠, 变异野猪油.\n黄金道钉标准规格."
+   },
+   "Tooltip_MGsMRE_GrapeThyme": {
+    "en": "Crystal-clear nevermelt ice Block encasing\nSweet purple grapes and Delicate garden thyme sprigs",
+    "ch": "晶瑩剔透的不融冰塊, 封存著\n香甜紫葡萄與纖細的庭園百里香嫩枝",
+    "cn": "晶莹剔透的不融冰块, 封存着\n香甜紫葡萄与纤细的园艺百里香嫩枝"
+   },
+   "Tooltip_MGsMRE_HDRBar": {
+    "en": "Wrapped High-energy Pulse bar.",
+    "ch": "包裝好的高能豆類能量棒.",
+    "cn": "包装好的高能豆类能量棒."
+   },
+   "Tooltip_MGsMRE_HDRBarOpen": {
+    "en": "High-energy pulse bar. Fuel. Not food",
+    "ch": "高能豆類能量棒. 是燃料. 不是食物",
+    "cn": "高能豆类能量棒. 是燃料. 不是食物"
+   },
+   "Tooltip_MGsMRE_HDRBiscuit": {
+    "en": "Compressed wheat biscuit of magnificent neutrality.\nCalories: yes. Joy: no.",
+    "ch": "淡而無味到令人嘆為觀止的壓縮小麥餅乾.\n熱量: 有. 快樂: 無.",
+    "cn": "寡淡到令人叹为观止的压缩小麦饼干.\n热量: 有. 快乐: 无."
+   },
+   "Tooltip_MGsMRE_HDRDrink": {
+    "en": "Citrus rehydration beverage.\nTastes like permission to continue.",
+    "ch": "柑橘補水飲料.\n喝起來像一張「准予繼續活下去」的許可證.",
+    "cn": "柑橘补水饮料.\n喝起来就像一张“准许继续撑下去”的许可证."
+   },
+   "Tooltip_MGsMRE_HDRPaste": {
+    "en": "Fortified vegetable paste. Tastes like a committee.",
+    "ch": "強化蔬菜泥. 吃起來滿滿委員會開會決議的味道.",
+    "cn": "强化蔬菜泥. 吃起来满嘴委员会开会拍板的味道."
+   },
+   "Tooltip_MGsMRE_HDRvegBiscuit": {
+    "en": "The vegetable option. Same magnificent neutrality.\nCalories: yes. Joy: pending.",
+    "ch": "蔬菜口味選項. 同樣淡而無味到令人嘆為觀止.\n熱量: 有. 快樂: 待審核.",
+    "cn": "蔬菜口味选项. 同样寡淡到令人叹为观止.\n热量: 有. 快乐: 待审批."
+   },
+   "Tooltip_MGsMRE_HawthornSage": {
+    "en": "Crystal-clear nevermelt ice Block encasing\nForaged red hawthorn berries and Velvet sage leaves",
+    "ch": "晶瑩剔透的不融冰塊, 封存著\n野生採集的紅山楂果與絨毛鼠尾草葉",
+    "cn": "晶莹剔透的不融冰块, 封存着\n野外采集的红山楂果与绒毛鼠尾草叶"
+   },
+   "Tooltip_MGsMRE_HomeFrontRation": {
+    "en": "Wartime kitchen wisdom packed tight. Scarcity was the recipe.\nHomefront rationing is a government system used during wars to limit civilian consumption of\nscarce food, fuel, and materials so military forces and vital industries get enough supplies.\nIt typically relies on ration books, stamps or points, price controls, and public conservation campaigns.",
+    "ch": "緊密打包的戰時廚房智慧. 匱乏就是它的食譜.\n大後方配給制是戰爭期間政府為了限制民間消耗\n稀缺食物, 燃料與物資的制度, 讓軍隊與關鍵產業能獲得充足補給.\n通常仰賴配給本, 配給券或點數, 物價管制與全民節約運動來推行.",
+    "cn": "紧密打包的战时厨房智慧. 匮乏就是它的食谱.\n大后方配给制是战争期间政府用来限制民间消耗\n稀缺食物, 燃料和物资的制度, 以确保军队与重要产业获得充足补给.\n通常依托配给本, 票证或点数, 价格管制和公众节约运动来实施."
+   },
+   "Tooltip_MGsMRE_HomefrontGingerBeer": {
+    "en": "Homemade roar in a bottle.\nGinger, sugar, and stubbornness.",
+    "ch": "裝在瓶裡的自製狂嘯.\n生薑, 糖, 還有一股倔強.",
+    "cn": "装在瓶里的自制咆哮.\n生姜, 糖, 还有一股倔劲."
+   },
+   "Tooltip_MGsMRE_HomefrontGingerBeerPowder": {
+    "en": "Wartime fizz, rationed by the spoonful.\nAdd water, sugar and patience.",
+    "ch": "按匙配給的戰時氣泡飲.\n加水, 加糖, 再加上耐心.",
+    "cn": "按勺配给的战时气泡饮.\n加水, 加糖, 再加上耐心."
+   },
+   "Tooltip_MGsMRE_HoneyNibs": {
+    "en": "Crushed sun-dried raw Cacao beans coated in thick Dark forest honey",
+    "ch": "日曬生可可豆碎, 裹上濃稠的深色森林蜂蜜",
+    "cn": "日晒生可可豆碎, 裹上浓稠的深色森林蜂蜜"
+   },
+   "Tooltip_MGsMRE_HotCornSoup": {
+    "en": "Sweet corn soup, served hot from the machine.",
+    "ch": "甜玉米濃湯, 從販賣機裡熱呼呼出爐.",
+    "cn": "甜玉米浓汤, 从贩卖机里热乎乎取出的."
+   },
+   "Tooltip_MGsMRE_HotLemon": {
+    "en": "Hot lemon. Winter's smallest mercy.",
+    "ch": "熱檸檬飲. 寒冬裡最微小的一點慈悲.",
+    "cn": "热柠檬饮. 寒冬里最微小的一点仁慈."
+   },
+   "Tooltip_MGsMRE_HouseChips": {
+    "en": "Milk chocolate casino chips in Art Deco foil.\nThe one bet the House always pays out.",
+    "ch": "以裝飾藝術風格鋁箔包裝的牛奶巧克力賭場籌碼.\n莊家唯一一定會派彩的賭注.",
+    "cn": "用装饰艺术风格铝箔包装的牛奶巧克力赌场筹码.\n庄家唯一一定会赔付的赌注."
+   },
+   "Tooltip_MGsMRE_HydroponicPaste": {
+    "en": "Collapsible clear plastic Tube filled with a smooth Emerald-green gel\nRich in omega fatty Acids and synthetic vitamins -Engineered for rapid\nStraw-like consumption Inside a bulky spacesuit helmet",
+    "ch": "可摺疊的透明塑膠軟管, 內裝滑順的翡翠綠凝膠\n富含 Omega 脂肪酸與合成維他命, 專為在笨重的\n太空衣頭盔內像吸管一樣快速吸食而設計",
+    "cn": "可折叠透明塑料软管, 内装顺滑的翡翠绿凝胶\n富含 Omega 脂肪酸与合成维生素, 专为在笨重的\n宇航服头盔内像吸管一样快速吸食而设计"
+   },
+   "Tooltip_MGsMRE_IsoKelpJelly": {
+    "en": "Smooth slippery hydration Gel made from purified Seawater and agar-agar\nFlavoured with natural Cucumber and Mint\nIt provides zero-spill Hydration without the risk of loose Liquids ruining electronics",
+    "ch": "以純化海水與洋菜製成的滑順補水凝膠\n帶有天然小黃瓜與薄荷風味\n提供零潑灑的補水方式, 免除液體亂飄毀壞電子設備的風險",
+    "cn": "由纯化海水与琼脂制成的顺滑补水凝胶\n带有天然黄瓜和薄荷风味\n提供零泼洒的补水方式, 避免散逸液体损坏电子设备的风险"
+   },
+   "Tooltip_MGsMRE_LastMealBeverage": {
+    "en": "The final toast, mixed.\nWater, powder, and a deep breath.",
+    "ch": "最後一次舉杯, 飲料已經調好了.\n水, 沖泡粉, 還有一口深呼吸.",
+    "cn": "最后一杯祝酒饮, 已冲好.\n水, 冲泡粉, 还有一口深呼吸."
+   },
+   "Tooltip_MGsMRE_LastMealPowder": {
+    "en": "Sweetened iced-tea powder from the final menu.\nThey never refuse the last drink.",
+    "ch": "最後一餐附的甜冰茶粉.\n他們從不拒絕最後一杯飲料.",
+    "cn": "出自最后菜单的甜冰茶粉.\n他们从不拒绝最后一杯饮品."
+   },
+   "Tooltip_MGsMRE_LastRequestMeal": {
+    "en": "Fried chicken, cheeseburger, fries, a single olive and cherry pie.\nEverything on the final order, one tray.",
+    "ch": "炸雞, 起司漢堡, 薯條, 一顆橄欖與櫻桃派.\n最後一餐點的全部菜色, 都在這一盤裡.",
+    "cn": "炸鸡, 芝士汉堡, 薯条, 一颗橄榄和樱桃派.\n最后点单的全部菜品, 尽在这一盘中."
+   },
+   "Tooltip_MGsMRE_LastRequestTray": {
+    "en": "Last meals, recreated.\nOrder like it's your final morning.",
+    "ch": "重現經典最後一餐.\n就當作是你的最後一個早晨來點餐吧.",
+    "cn": "重现经典最后一餐.\n就当作是你的最后一个早晨来点餐吧."
+   },
+   "Tooltip_MGsMRE_LemonGinger": {
+    "en": "Crystal-clear nevermelt ice Block encasing\nBright lemon wheels and spicy Ginger root slices",
+    "ch": "晶瑩剔透的不融冰塊, 封存著\n鮮亮檸檬圓片與辛辣薑片",
+    "cn": "晶莹剔透的不融冰块, 封存着\n鲜亮柠檬圆片与辛辣姜片"
+   },
+   "Tooltip_MGsMRE_LemongrassWild": {
+    "en": "Aromatic spicy tea Drink designed to\nSettle tropical stomach Upsets and boost Circulation",
+    "ch": "芳香辛辣的茶飲, 專門設計來\n安撫熱帶地區的腸胃不適並促進血液循環",
+    "cn": "芳香辛辣的茶饮, 专门用于\n缓解热带地区的肠胃不适并促进血液循环"
+   },
+   "Tooltip_MGsMRE_LiquidFudge": {
+    "en": "Rich non-separating cocoa Paste infused with milk Proteins and unrefined Coconut oil\nIt remains pliable and Spreadable from -10°C up to 50°C",
+    "ch": "不油水分離的濃郁可可膏, 融入牛奶蛋白與未精製椰子油\n從 -10°C 到 50°C 都能保持柔軟好塗抹",
+    "cn": "不油水分离的浓郁可可膏, 融入牛奶蛋白与未精炼椰子油\n从 -10°C 到 50°C 都能保持柔韧易涂抹"
+   },
+   "Tooltip_MGsMRE_LuckyCasino": {
+    "en": "Sealed like the ace up your sleeve. Snap the glow tab and let it heat.\nThe House always eats well.",
+    "ch": "密封得就像藏在袖子裡的王牌. 折斷發光拉片就能開始加熱.\n莊家永遠吃得很好.",
+    "cn": "密封得就像藏在袖子里的王牌. 掰断发光拉片就能开始加热.\n庄家永远吃得很好."
+   },
+   "Tooltip_MGsMRE_LuxMRE": {
+    "en": "Deep forest-green resealable Stand-up foil pouch\nTrimmed with double-ruled Metallic gold borders -Horizontal accent bars and Stamped gold lettering\nThis high-end ration pack Replaces standard military bulk Fare with\nRich small-batch comfort food Sealed for long-term survival",
+    "ch": "深森林綠的可重複密封立式鋁箔袋\n飾以雙線金屬金邊, 橫向飾條與燙金字樣\n這款高階口糧包以濃郁的小批次暖心美食取代\n制式大宗軍糧, 並嚴密封裝以供長期求生",
+    "cn": "深森林绿的可重复密封立式铝箔袋\n饰有双线金属金边, 横向饰条与烫金字样\n这款高端口粮包以浓郁的小批量暖心美食取代\n制式大宗军粮, 并严密封存以供长期求生"
+   },
+   "Tooltip_MGsMRE_MagicVodka": {
+    "en": "One sip and the whispers go quiet. Psi-comfort in a bottle.",
+    "ch": "喝一口, 低語就安靜了. 裝在瓶子裡的心靈撫慰.",
+    "cn": "喝一口, 低语就安静了. 装在瓶子里的心灵抚慰."
+   },
+   "Tooltip_MGsMRE_MamasBeads": {
+    "en": "Thermal artifact that radiates gentle warmth.\nThe hearth you carry - eases aches and steadies the hand.\nKeep on you to help fight off pain and stress.\nWhile on your character, the beads gradually heals you.",
+    "ch": "散發溫和暖意的熱能神器.\n隨身攜帶的爐火, 能緩和痠痛並穩住雙手.\n帶在身上有助於緩解疼痛與緊張.\n隨身攜帶時, 珠串會慢慢恢復你的生命值.",
+    "cn": "散发温和暖意的热能神器.\n随身携带的炉火, 能缓解酸痛并稳住双手.\n带在身上有助于缓解疼痛和紧张.\n随身携带时, 珠串会慢慢恢复你的生命值."
+   },
+   "Tooltip_MGsMRE_MealwormBolognese": {
+    "en": "Protein-per-gram champion of modern science.",
+    "ch": "現代科學中每克蛋白質含量的冠軍.",
+    "cn": "现代科学中每克蛋白质含量的冠军."
+   },
+   "Tooltip_MGsMRE_MealwormBologneseHot": {
+    "en": "Heated through. Sauce of the future.\nNobody asks twice.",
+    "ch": "已徹底加熱. 未來的醬汁.\n沒人會想多問第二句.",
+    "cn": "已彻底加热. 未来的酱汁.\n没人会多问第二句."
+   },
+   "Tooltip_MGsMRE_MealwormBologneseOpen": {
+    "en": "Opened. It really does look like bolognese.\nMostly because it is.",
+    "ch": "已開啟. 它看起來真的就像波隆那肉醬.\n主要因為它本來就是.",
+    "cn": "已打开. 看起来还真像波隆那肉酱.\n主要是因为它本来就是."
+   },
+   "Tooltip_MGsMRE_MesquitePaste": {
+    "en": "Nutrient-dense slab of Ground mesquite pods -Wild desert honey and crushed Roasted crickets\nPressed into a dense Block that can be broken off Piece by piece for sustained Energy",
+    "ch": "高營養密度的塊狀口糧, 由研磨牧豆樹莢, 野生沙漠蜂蜜與碾碎的烘烤蟋蟀製成\n壓實成緻密方塊, 可一小塊一小塊掰下來吃, 持續補充能量",
+    "cn": "高营养密度的块状口粮, 由研磨牧豆树荚, 野生沙漠蜂蜜和碾碎的烤蟋蟀制成\n压成致密方块, 可以一小块一小块掰下来吃, 持续提供能量"
+   },
+   "Tooltip_MGsMRE_MirelurkMallows": {
+    "en": "Gelatinous rubbery white Sweets made from wild Root starch\nAnd salvaged sugars -They look like small Translucent reptile eggs\nAnd burst with a faint sweet Vanilla-fish flavour",
+    "ch": "以野生根莖澱粉與搶救來的糖製成的彈牙膠質白色軟糖\n外觀像一顆顆半透明的小型爬蟲類蛋\n咬開會散發出淡淡的香甜香草魚腥味",
+    "cn": "以野生根茎淀粉与回收糖制成的胶质弹牙白色软糖\n外观像一颗颗半透明的小型爬行动物蛋\n咬开后会迸发出淡淡的香甜香草鱼腥味"
+   },
+   "Tooltip_MGsMRE_MiscMREbox": {
+    "en": "A box of the Unclassifiable -Somebody packed it with Conviction",
+    "ch": "一盒難以歸類的雜錦餐點, 打包它的人肯定充滿信念",
+    "cn": "一盒难以归类的杂烩餐食, 打包它的人绝对充满信念"
+   },
+   "Tooltip_MGsMRE_MiscMREboxEmpty": {
+    "en": "The plain box Outlasted the oddities",
+    "ch": "這只普通的紙箱撐得比裡頭那些古怪玩意還久",
+    "cn": "这个普通的箱子撑得比里面那些古怪玩意儿还久"
+   },
+   "Tooltip_MGsMRE_MockGoose": {
+    "en": "Lentils and bread pretending, beautifully.",
+    "ch": "扁豆和麵包扮起烤鵝, 還真有那麼一回事.",
+    "cn": "扁豆和面包扮成烤鹅, 还真像那么回事."
+   },
+   "Tooltip_MGsMRE_MonolithField": {
+    "en": "No manufacturer. No expiry date. No questions.\nThe crystals hum if you hold it too long.",
+    "ch": "無製造商. 無有效期限. 別多問.\n拿在手裡太久, 裡面的結晶會發出低鳴.",
+    "cn": "无制造商. 无保质期. 别多问.\n拿在手里太久, 里面的晶体会发出低鸣."
+   },
+   "Tooltip_MGsMRE_MonolithMRE": {
+    "en": "Monolith field meal. Contents that shouldn't exist.\nYou feel stronger. Don't think about why.",
+    "ch": "巨石教野戰餐. 裡面裝著不該存在的東西.\n你感覺更有力量了. 別去想為什麼.",
+    "cn": "巨石教野战餐. 里面装着不该存在的东西.\n你感觉更有力量了. 别去想为什么."
+   },
+   "Tooltip_MGsMRE_MushroomValerian": {
+    "en": "Crystal-clear nevermelt ice Block encasing\nWoodland mushrooms and delicate Valerian flower clusters",
+    "ch": "晶瑩剔透的不融冰塊, 封存著\n林地蘑菇與細緻的纈草花簇",
+    "cn": "晶莹剔透的不融冰块, 封存着\n林地蘑菇和精致的缬草花簇"
+   },
+   "Tooltip_MGsMRE_NevermeltFruitTray": {
+    "en": "Multi-compartment Cryo-stasis preservation tray Maintaining a\nPristine assortment of frozen Fresh fruits and botanical Herbs",
+    "ch": "多隔間低溫靜滯保鮮托盤, 完好保存著\n各式冷凍新鮮水果與植物草藥",
+    "cn": "多隔间低温静滞保鲜托盘, 完好保存着\n各式冷冻新鲜水果和植物草药"
+   },
+   "Tooltip_MGsMRE_NevermeltVegTray": {
+    "en": "Multi-compartment Cryo-stasis preservation tray securing a hermetically Sealed grid of\nFrozen botanical -Mushroom and root Vegetable cubes with medicinal-grade Plants",
+    "ch": "多隔間低溫靜滯保鮮托盤, 氣密分格封存著\n冷凍植物、蘑菇與根莖蔬菜塊, 以及藥用級草本植物",
+    "cn": "多隔间低温静滞保鲜托盘, 气密分格封存着\n冷冻植物、蘑菇和根茎蔬菜块, 以及药用级草本植物"
+   },
+   "Tooltip_MGsMRE_NonStop": {
+    "en": "Non Stop energy drink. Outrunning a Bloodsucker since 2012.",
+    "ch": "Non Stop 能量飲料. 自 2012 年起助你跑贏吸血怪.",
+    "cn": "Non Stop 能量饮料. 自 2012 年起助你跑赢吸血怪."
+   },
+   "Tooltip_MGsMRE_NonStopLTD": {
+    "en": "Non Stop Limited Edition. The Zone's finest caffeine.",
+    "ch": "Non Stop 限量版. 禁區裡最頂級的咖啡因.",
+    "cn": "Non Stop 限量版. 禁区里最顶级的咖啡因."
+   },
+   "Tooltip_MGsMRE_OdenCan": {
+    "en": "Winter fish-cake stew in a can.",
+    "ch": "罐裝冬季關東煮魚板燉湯.",
+    "cn": "罐装冬季关东煮鱼饼炖汤."
+   },
+   "Tooltip_MGsMRE_OnionLavender": {
+    "en": "Crystal-clear nevermelt ice Block encasing\nPurple red-onion wedges and Aromatic lavender sprigs",
+    "ch": "晶瑩剔透的不融冰塊, 封存著\n紫紅洋蔥塊與芳香薰衣草嫩枝",
+    "cn": "晶莹剔透的不融冰块, 封存着\n紫红洋葱块和芳香薰衣草嫩枝"
+   },
+   "Tooltip_MGsMRE_OpenBeondegiCan": {
+    "en": "Unsealed pupae. The street corner is gone.\nEat them anyway.",
+    "ch": "已開封的蠶蛹. 那個街角已不復存在.\n管它的, 照吃吧.",
+    "cn": "已开封的蚕蛹. 那个街角已不复存在.\n不管怎样, 照吃吧."
+   },
+   "Tooltip_MGsMRE_OrangeOriganum": {
+    "en": "Crystal-clear nevermelt ice Block encasing\nFresh orange slices and aromatic Origanum sprigs",
+    "ch": "晶瑩剔透的不融冰塊, 封存著\n新鮮柳橙片與芳香的奧勒岡嫩枝",
+    "cn": "晶莹剔透的不融冰块, 封存着\n新鲜橙片和芳香牛至嫩枝"
+   },
+   "Tooltip_MGsMRE_PanicNumb": {
+    "en": "Small pharmaceutical tablet that Temporarily shuts down panic and Stress\nAnd boosts endurance -Allowing the survivor to get out of Dangerous situations easier",
+    "ch": "能暫時切斷恐慌與緊張感的藥錠\n同時提升耐力, 讓倖存者更容易脫離險境",
+    "cn": "能暂时切断恐慌和紧张感的药片\n同时提升耐力, 让幸存者更容易脱离险境"
+   },
+   "Tooltip_MGsMRE_PeasJohn": {
+    "en": "Crystal-clear nevermelt ice Block encasing\nSweet green garden peas and Golden St. John's Wort blossoms",
+    "ch": "晶瑩剔透的不融冰塊, 封存著\n香甜的翠綠豌豆與金黃聖約翰草花朵",
+    "cn": "晶莹剔透的不融冰块, 封存着\n香甜的青豌豆和金黄圣约翰草花朵"
+   },
+   "Tooltip_MGsMRE_PersimmonMint": {
+    "en": "Crystal-clear nevermelt ice Block encasing\nSweet persimmon wedges and fresh Mint leaves",
+    "ch": "晶瑩剔透的不融冰塊, 封存著\n香甜柿子塊與新鮮薄荷葉",
+    "cn": "晶莹剔透的不融冰块, 封存着\n香甜柿子块和新鲜薄荷叶"
+   },
+   "Tooltip_MGsMRE_PineFenugreek": {
+    "en": "Crystal-clear nevermelt ice Block encasing\nGolden pineapple chunks and fresh Fenugreek sprigs",
+    "ch": "晶瑩剔透的不融冰塊, 封存著\n金黃鳳梨塊與新鮮葫蘆巴嫩枝",
+    "cn": "晶莹剔透的不融冰块, 封存着\n金黄菠萝块和新鲜胡芦巴嫩枝"
+   },
+   "Tooltip_MGsMRE_PostAmpoule": {
+    "en": "Small glass vial of Blue-tinted rehydration serum to Clear neural fog",
+    "ch": "一小支玻璃瓶裝著淡藍色補水血清, 能讓昏沉的腦袋清醒過來",
+    "cn": "小玻璃瓶里装着淡蓝色补水血清, 能让昏沉的头脑恢复清醒"
+   },
+   "Tooltip_MGsMRE_PotatoHerbPuree": {
+    "en": "Forest-green and gold Foil pouch containing\nVelvety butter-whipped Potato purée seasoned with fine Aromatic herbs",
+    "ch": "森林綠配金色的鋁箔袋, 內裝\n絲滑的奶油打發馬鈴薯泥, 以精選芳香草本調味",
+    "cn": "森林绿配金色的铝箔袋, 内装\n丝滑的黄油打发土豆泥, 以精选芳香香草调味"
+   },
+   "Tooltip_MGsMRE_PotatoWillow": {
+    "en": "Crystal-clear nevermelt ice Block encasing\nCubed raw potatoes and natural Pain-relieving willow bark Splinters",
+    "ch": "晶瑩剔透的不融冰塊, 封存著\n生馬鈴薯丁與天然止痛的柳樹皮碎條",
+    "cn": "晶莹剔透的不融冰块, 封存着\n生土豆丁和天然止痛的柳树皮碎条"
+   },
+   "Tooltip_MGsMRE_PreWarCaviar": {
+    "en": "Technically insect eggs from deep-vault hydroponics.\nWhipped with old-world mustard. Don't think about it.",
+    "ch": "嚴格來說是深層避難所水耕系統產出的昆蟲卵.\n拌入舊世界芥末打發而成. 別細想.",
+    "cn": "严格来说是深层避难所水培系统产出的昆虫卵.\n拌入旧世界芥末打发而成. 别细想."
+   },
+   "Tooltip_MGsMRE_PsyBlock": {
+    "en": "Blocks avalanche-like nerve impulses.\nShort-term loss of all emotion - and the whispers stop.\nGreatly reduces stress and panic.",
+    "ch": "阻斷雪崩般的神經衝動.\n短時間內失去一切情緒, 而那些低語聲也停了下來.\n大幅降低緊張與恐慌.",
+    "cn": "阻断雪崩般的神经冲动.\n短时间内失去一切情绪, 而那些低语声也停了下来.\n大幅降低紧张和恐慌."
+   },
+   "Tooltip_MGsMRE_R7BlueCube": {
+    "en": "A 12-hour hydrogel releasing 1.5 Liters of water.\nYou are now a Well-watered houseplant.",
+    "ch": "可持續 12 小時釋放 1.5 公升水分的水凝膠.\n你現在是一株水分充足的室內盆栽了.",
+    "cn": "可持续 12 小时释放 1.5 升水分的水凝胶.\n你现在是一株水分充足的室内盆栽了."
+   },
+   "Tooltip_MGsMRE_R7CarbonCube": {
+    "en": "Activated vault-charcoal and Medicinal clays. -Binds everything hostile in you.\nHydrate after. -Seriously !",
+    "ch": "避難所活性碳與藥用黏土, 吸附你體內所有有害物質.\n服用後記得補水, 認真的!",
+    "cn": "避难所活性炭和药用黏土, 吸附你体内所有有害物质.\n服用后记得补水, 认真的!"
+   },
+   "Tooltip_MGsMRE_R7GravityCube": {
+    "en": "Vestibular re-calibration for the Newly thawed.\nThe room stops spinning -Mostly.",
+    "ch": "專為剛解凍者設計的前庭平衡重新校準劑.\n房間不再天旋地轉了, 大致上吧.",
+    "cn": "专为刚解冻者设计的前庭平衡重新校准剂.\n房间不再天旋地转了, 大体上吧."
+   },
+   "Tooltip_MGsMRE_R7GreenCube": {
+    "en": "Compressed plant lipids -Potassium -Magnesium.\nPine-flavoured osmosis.",
+    "ch": "壓縮植物脂質、鉀與鎂.\n松木風味的滲透作用.",
+    "cn": "压缩植物脂质、钾和镁.\n松木风味的渗透作用."
+   },
+   "Tooltip_MGsMRE_R7GrowthCube": {
+    "en": "Calcifying agents and Cellular scaffolding.\nBones like rebar -Teeth like tile. -Heals for 25 Points.",
+    "ch": "鈣化劑與細胞支架.\n骨頭硬如鋼筋, 牙齒堅如瓷磚. 回復 25 點生命值.",
+    "cn": "钙化剂和细胞支架.\n骨头硬如钢筋, 牙齿坚如瓷砖. 恢复 25 点生命值."
+   },
+   "Tooltip_MGsMRE_R7NullCube": {
+    "en": "A lattice of structurally Reinforced nothing.\nIt works because you believe. -Vault-Tec thanks you for Your participation.",
+    "ch": "一塊結構強化的「純粹虛無」晶格.\n只要你相信就有效. 避難所科技感謝您的參與.",
+    "cn": "一块结构强化的“纯粹虚无”晶格.\n只要你相信就有效. 避难所科技感谢您的参与."
+   },
+   "Tooltip_MGsMRE_R7PinkCube": {
+    "en": "Synthetic amino acids against Muscle atrophy.\nFaintly, defiantly strawberry.",
+    "ch": "預防肌肉萎縮的合成胺基酸.\n帶著一絲倔強的淡淡草莓味.",
+    "cn": "预防肌肉萎缩的合成氨基酸.\n带着一丝倔强的淡淡草莓味."
+   },
+   "Tooltip_MGsMRE_R7Pouch": {
+    "en": "Sleek completely non-reflective Matte black polymer bag With sharp edges.\nIt features a unique Clear static-cling tear Strip that pulls away with a Satisfying clean pop.",
+    "ch": "線條俐落、完全不反光的霧面黑色聚合物袋, 邊緣銳利.\n配有獨特的透明靜電貼合撕條, 拉開時會發出清脆俐落的啪一聲.",
+    "cn": "线条利落、完全不反光的哑光黑色聚合物袋, 边缘锐利.\n配有独特的透明静电贴合撕条, 拉开时会发出清脆利落的啪一声."
+   },
+   "Tooltip_MGsMRE_R7PreservationCrystal": {
+    "en": "Glucose-glass proteins -Take minutes before freeze-down.\nWinter's insurance policy.",
+    "ch": "葡萄糖玻璃蛋白, 在進入冷凍程序前幾分鐘服用.\n嚴冬裡的保命保單.",
+    "cn": "葡萄糖玻璃蛋白, 在进入冷冻程序前几分钟服用.\n严冬里的保命保单."
+   },
+   "Tooltip_MGsMRE_R7PurgePill": {
+    "en": "The exit phase. -Flushes everything the Pod left behind. -All of it.",
+    "ch": "脫離階段專用. 徹底沖掉休眠艙留在體內的一切殘留. 全部清光.",
+    "cn": "脱离阶段专用. 彻底冲掉休眠舱留在体内的一切残留. 全部清光."
+   },
+   "Tooltip_MGsMRE_R7PurpleCube": {
+    "en": "Slow-dissolving neuro-gel for Occupants thawing next to Reactor floors.\nThe vault is quiet. -Now you are too.",
+    "ch": "緩溶神經凝膠, 供在反應爐樓層旁解凍的避難所居民使用.\n避難所很安靜. 現在你也安靜了.",
+    "cn": "缓溶神经凝胶, 供在反应堆楼层旁解冻的避难所居民使用.\n避难所很安静. 现在你也安静了."
+   },
+   "Tooltip_MGsMRE_R7RadPill": {
+    "en": "Lead-dense DNA shielding. -Gamma has to knock first.",
+    "ch": "鉛級密度的 DNA 防護罩. 連伽瑪射線進來都得先敲門.",
+    "cn": "铅级密度的 DNA 防护罩. 连伽马射线进来都得先敲门."
+   },
+   "Tooltip_MGsMRE_R7WhiteCube": {
+    "en": "Ultra-purified starch -A flatlined 2,000-calorie day.\nHunger simply resigns.",
+    "ch": "超高純度澱粉, 讓一整天平穩維持在 2,000 大卡.\n飢餓感直接宣布投降.",
+    "cn": "超高纯度淀粉, 让一整天平稳维持在 2,000 大卡.\n饥饿感直接宣布投降."
+   },
+   "Tooltip_MGsMRE_R7YellowCube": {
+    "en": "Neural stimulants and mild sedatives.\nSleep debt deleted -Vault-Brite optimism engaged.",
+    "ch": "神經興奮劑與溫和鎮靜劑.\n睡眠債一筆勾銷, Vault-Brite 樂觀模式啟動.",
+    "cn": "神经兴奋剂和温和镇静剂.\n睡眠债一笔勾销, Vault-Brite 乐观模式启动."
+   },
+   "Tooltip_MGsMRE_RadWafer": {
+    "en": "Thick exceptionally dense Cracker baked with high-density Grain substitutes and fortified with\nCalcium-boron compounds to help Mitigate cosmic ray exposure during Long-haul transit",
+    "ch": "厚實且極度密實的餅乾, 以高密度穀物替代品烘焙, 並強化添加\n鈣硼化合物, 協助在長途航行中減輕宇宙射線暴露",
+    "cn": "厚实且极度紧实的咸饼干, 以高密度谷物替代品烘焙, 并强化添加\n钙硼化合物, 协助在长途航行中减轻宇宙射线暴露"
+   },
+   "Tooltip_MGsMRE_RamenBrick": {
+    "en": "Prison currency. Prison comfort.",
+    "ch": "監獄貨幣. 監獄慰藉.",
+    "cn": "监狱货币. 监狱慰藉."
+   },
+   "Tooltip_MGsMRE_ReEntry": {
+    "en": "Retro-Futuristic Underground Bunker Pouch\nSleek silver vacuum-sealed Foil with cold-fusion Branding and sterile corporate Typography",
+    "ch": "復古未來風格的地下地堡袋\n俐落的銀色真空密封鋁箔, 印有冷核融合品牌標誌與冰冷制式的企業字型",
+    "cn": "复古未来风格的地下地堡袋\n利落的银色真空密封铝箔, 印有冷核聚变品牌标志和冰冷刻板的企业字体"
+   },
+   "Tooltip_MGsMRE_RecallBatch": {
+    "en": "Contaminated batch sample. Recalled for a reason.",
+    "ch": "受汙染的批次樣本. 會被召回不是沒有原因的.",
+    "cn": "受污染的批次样本. 会被召回不是没有原因的."
+   },
+   "Tooltip_MGsMRE_RecallCrate": {
+    "en": "Factory QC rejects. Every pull is a gamble.\nDessert jackpot or batch 447",
+    "ch": "工廠品管刷下來的貨. 每抽一件都是賭一把.\n是甜點大獎, 還是 447 號批次?",
+    "cn": "工厂质检没过关的货. 每抽一件都得赌一把.\n是甜点大奖, 还是 447 号批次?"
+   },
+   "Tooltip_MGsMRE_RecallCrateEmpty": {
+    "en": "Stripped recall crate -Everything shipped back but the crate",
+    "ch": "被搬空的召回貨箱, 除了箱子本身以外全都退運回去了",
+    "cn": "被搬空的召回货箱, 除了箱子本身以外全都退运回去了"
+   },
+   "Tooltip_MGsMRE_RecallDoubleDessert": {
+    "en": "Packing error in your favour.",
+    "ch": "對你有利的包裝失誤.",
+    "cn": "对你有利的包装失误."
+   },
+   "Tooltip_MGsMRE_RecallMislabeled": {
+    "en": "The label says Menu 07. The label lies.",
+    "ch": "標籤寫著 07 號餐. 標籤在說謊.",
+    "cn": "标签写着 07 号餐. 标签在说谎."
+   },
+   "Tooltip_MGsMRE_SarsaparillaSachet": {
+    "en": "Casino-stamped foil sachet. Snap it open, drop the tab.\nThe pop is the best part.",
+    "ch": "印有賭場戳記的鋁箔小包. 撕開包裝, 丟進發泡錠.\n啵的那一聲才是最棒的部分.",
+    "cn": "印有赌场戳记的铝箔小包. 撕开包装, 丢进泡腾片.\n啵的那一声才是最棒的部分."
+   },
+   "Tooltip_MGsMRE_SarsaparillaTablet": {
+    "en": "One tab turns stagnant canteen water into root-beer tonic.\nWintergreen and a whisper of caffeine.",
+    "ch": "一錠就能把水壺裡的死水變成沙士風味提神飲.\n帶著冬青香氣與一絲咖啡因.",
+    "cn": "一片就能把水壶里的死水变成根汁汽水风味提神饮.\n带着冬青香气和一丝咖啡因."
+   },
+   "Tooltip_MGsMRE_SausageReal": {
+    "en": "Smoked field sausage. Real one, not the diet kind.",
+    "ch": "煙燻野戰香腸. 貨真價實的那種, 不是低脂香腸.",
+    "cn": "烟熏野战香肠. 货真价实的那种, 不是减肥香肠."
+   },
+   "Tooltip_MGsMRE_ScavTin": {
+    "en": "Improvised Wasteland DIY -A repurposed motor oil Tin held shut with electrical Tape\nAnd dipped in molten candle Wax to make it completely Waterproof",
+    "ch": "廢土即興 DIY, 用舊機油罐改裝並以絕緣膠帶封緊\n再浸入融化的蠟燭蠟中, 讓它徹底防水",
+    "cn": "废土即兴 DIY, 用旧机油罐改装并以电工胶带封紧\n再浸入融化的蜡烛蜡中, 让它彻底防水"
+   },
+   "Tooltip_MGsMRE_ScavTinEmpty": {
+    "en": "Unsealed repurposed motor oil Tin with electrical Tape and molten candle Wax left on it\nUse it as storage For some loose items that's Just laying around",
+    "ch": "已拆封的改裝舊機油罐, 上頭還留著絕緣膠帶與融化過的蠟燭蠟\n可以拿來收納四處散落的零碎物品",
+    "cn": "已拆封的改装旧机油罐, 上头还留着电工胶带和融化过的蜡烛蜡\n可以拿来存放四处散落的零碎物品"
+   },
+   "Tooltip_MGsMRE_ScrapBarrel": {
+    "en": "Coarse dark brown powder Blend sealed in a foil Sachet\nMade from roasted Chicory -Scorched barley scraps and Powdered activated charcoal\nIt turns murky ditch Water into a muddy bitter Brew that coats the stomach and Masks the taste of stagnant Iron",
+    "ch": "密封在鋁箔小包裡的深棕色粗粉混合料\n由烘焙菊苣、焦烤大麥碎渣與活性碳粉製成\n能把混濁的溝水調成濃稠苦澀的飲品, 保護胃壁並掩蓋死水的鐵鏽味",
+    "cn": "密封在铝箔小包里的深棕色粗粉混合料\n由烘焙菊苣、焦烤大麦碎渣和活性炭粉制成\n能把浑浊的沟水调成浓稠苦涩的饮品, 护胃并掩盖死水的铁锈味"
+   },
+   "Tooltip_MGsMRE_ScrapBarrelStout": {
+    "en": "Mug of Scrap-Barrel Charcoal-Filtered Stout",
+    "ch": "一馬克杯廢鐵桶炭濾黑啤酒",
+    "cn": "一马克杯废铁桶炭滤黑啤酒"
+   },
+   "Tooltip_MGsMRE_SeaMorelStew": {
+    "en": "Rehydrated Sea Morel Stew Base",
+    "ch": "加水還原的光輝之海羊肚菌燉菜底料",
+    "cn": "加水复原的光辉之海羊肚菌炖菜底料"
+   },
+   "Tooltip_MGsMRE_SeaMorelStewBase": {
+    "en": "Dried bioluminescent mushrooms -Radioactive-zone lichen and Dehydrated\nRoot vegetables that impart a Savoury earthy and slightly metallic Flavour profile",
+    "ch": "乾燥的生物發光蘑菇、輻射區地衣與脫水\n根莖蔬菜, 帶來鹹香、帶土香且略帶金屬味的風味層次",
+    "cn": "干燥的生物发光蘑菇、辐射区地衣和脱水\n根茎蔬菜, 带来咸香、带泥土香且略带金属味的风味层次"
+   },
+   "Tooltip_MGsMRE_SealedTunaHotPlate": {
+    "en": "Sealed for the hot plate ritual.\nEat it slow.",
+    "ch": "先密封好, 留待享用熱盤餐的儀式.\n慢慢吃.",
+    "cn": "先封好, 留到享用热盘餐的仪式上.\n慢慢吃."
+   },
+   "Tooltip_MGsMRE_SmokedBlini": {
+    "en": "Salty briny smoked Sturgeon caviar paired with Dense buckwheat mini-cakes\nCompressed to survive air transport -Ridiculously high Energy-to-weight ratio",
+    "ch": "鹹鮮帶海味的煙燻鱘魚魚子醬, 搭配紮實的蕎麥小薄餅\n經壓縮處理以耐受空運, 能量重量比高得離譜",
+    "cn": "咸鲜带海味的烟熏鲟鱼鱼子酱, 搭配紧实的荞麦小薄饼\n经压缩处理以耐受空运, 能量重量比高得离谱"
+   },
+   "Tooltip_MGsMRE_SmokedBliniSachet": {
+    "en": "Sachet of Smoked Sturgeon Caviar and Buckwheat Mini-cakes",
+    "ch": "一小包煙燻鱘魚魚子醬與蕎麥小薄餅",
+    "cn": "一小包烟熏鲟鱼鱼子酱和荞麦小薄饼"
+   },
+   "Tooltip_MGsMRE_SpicedPlantain": {
+    "en": "Chili-rubbed Boar and Roasted plantains",
+    "ch": "抹上辣椒的野豬肉與烤芭蕉",
+    "cn": "抹上辣椒的野猪肉和烤芭蕉"
+   },
+   "Tooltip_MGsMRE_SpicedPlantainOpen": {
+    "en": "Heavy chili-rubbed Boar fat spread blended with starchy Roasted plantains",
+    "ch": "濃郁的辣椒野豬油抹醬, 拌入富含澱粉的烤芭蕉",
+    "cn": "浓郁的辣椒野猪油抹酱, 拌入富含淀粉的烤芭蕉"
+   },
+   "Tooltip_MGsMRE_StalkerAntidote": {
+    "en": "Complex antitoxin blend.\nLong-lasting chemical protection for deep anomaly runs.\nGreatly reduces toxins, poison and food sickness.",
+    "ch": "複合抗毒素配方.\n深入異常區行動時的長效化學防護.\n大幅減輕毒素、中毒與食物中毒.",
+    "cn": "复合抗毒素配方.\n深入异常区行动时的长效化学防护.\n大幅减轻毒素、中毒和食物中毒."
+   },
+   "Tooltip_MGsMRE_StalkerConMilk": {
+    "en": "Sealed tin of condensed milk. The sacred stalker sweet.",
+    "ch": "密封煉乳罐頭. 潛行者心中的神聖甜品.",
+    "cn": "密封炼乳罐头. 潜行者心中的神圣甜品."
+   },
+   "Tooltip_MGsMRE_StalkerConMilkOpen": {
+    "en": "Sgushchenka. Sweet enough to fix a bad day at the campfire.",
+    "ch": "俄式煉乳. 甜到足以在營火旁撫平一整天的糟心事.",
+    "cn": "俄式炼乳. 甜到足以在篝火旁抚平一整天的糟心事."
+   },
+   "Tooltip_MGsMRE_StalkerEnergy": {
+    "en": "Caffeine, taurine and rejuvenating vitamins.\nJust the ticket when you're too tired to push forward.",
+    "ch": "咖啡因、牛磺酸與提神維生素.\n累到走不動時正好派上用場.",
+    "cn": "咖啡因、牛磺酸和提神维生素.\n累到走不动时正好派上用场."
+   },
+   "Tooltip_MGsMRE_StalkerMoonlight": {
+    "en": "Electrostatic artifact of condensed anomaly energy.\nA faint hum keeps your legs moving and sleep at bay.\nKeep on you to help fight off fatigue and stress.\nWhile on your character, zombies 2 tiles and furher away will 'forget' you and stop chasing you.",
+    "ch": "由凝縮異常能量形成的靜電神器.\n微弱的嗡鳴聲讓雙腿持續邁進, 趕跑睡意.\n帶在身上有助於對抗疲勞與緊張.\n角色攜帶時, 距離 2 格及以上的殭屍會「忘記」你並停止追擊.",
+    "cn": "由凝缩异常能量形成的静电神器.\n微弱的嗡鸣声让双腿持续迈进, 赶跑睡意.\n带在身上有助于对抗疲劳和紧张.\n角色携带时, 距离 2 格及以上的僵尸会“忘记”你并停止追击."
+   },
+   "Tooltip_MGsMRE_StasisDrops": {
+    "en": "Small foil-backed blister Pack holding translucent High-viscosity sugar drops\nDesigned to slowly dissolve Under the tongue without producing\nExcess saliva or gas in a Zero-gravity environment",
+    "ch": "小型鋁箔背襯泡殼包裝, 內含半透明高黏度糖滴\n專為舌下緩慢融化設計, 在零重力環境中不會產生\n過多唾液或氣體",
+    "cn": "小型铝箔背衬泡罩包装, 内含半透明高黏度糖滴\n专为舌下缓慢融化设计, 在零重力环境中不会产生\n过多唾液或气体"
+   },
+   "Tooltip_MGsMRE_StrawMasala": {
+    "en": "Crystal-clear nevermelt ice Block encasing\nSliced fresh strawberries and Fragrant curry leaves",
+    "ch": "晶瑩剔透的不融冰塊, 封存著\n新鮮草莓切片與芬芳咖哩葉",
+    "cn": "晶莹剔透的不融冰块, 封存着\n新鲜草莓切片和芬芳咖喱叶"
+   },
+   "Tooltip_MGsMRE_TerraGourmet": {
+    "en": "In Tarkov, standard military rations (like Ration pack Iskra or Army crackers) taste like cardboard\nSalt and regret. Issued to grunts holding checkpoints in Norvinsk. A Luxury MRE in Tarkov isn't soft or wholesome\nIt's oligarch-grade decadence vacuum-sealed into tactical hardware and bespoke TerraGroup/Kiba-tier\nPackaging built for PMC extraction officers, private security directors, and wealthy bunker tenants\nWhom refused to eat tushonka while the city burned. Matte obsidian foil and brushed gunmetal polymer package\nWith a subtle embossed gold/copper stripe and Cyrillic/English stencil: «VIP-01 // СОХРАНЯТЬ ПРИ КОМНАТНОЙ ТЕМПЕРАТУРЕ» (Keep at Room Temperature)",
+    "ch": "在塔科夫, 標準軍用口糧 (如伊斯克拉口糧包或軍用餅乾) 吃起來像厚紙板、\n鹽巴與悔恨. 這些是配發給在諾文斯克守檢查哨的大頭兵的. 塔科夫的奢華 MRE 可不走溫馨養生路線,\n而是把寡頭等級的奢靡享樂真空密封進戰術硬體與客製化泰拉集團/Kiba 級\n包裝裡, 專為 PMC 撤離軍官、私人保全主管, 以及城市陷落火海時\n拒絕吃俄式燉肉的富豪地堡住戶打造. 霧面黑曜石色鋁箔與髮絲紋槍鐵灰聚合物包裝,\n飾有低調壓紋金/銅色條紋與俄英雙語噴印字樣: «VIP-01 // СОХРАНЯТЬ ПРИ КОМНАТНОЙ ТЕМПЕРАТУРЕ» (室溫保存)",
+    "cn": "在塔科夫, 标准军用口粮 (如伊斯克拉口粮包或军用咸饼干) 吃起来像硬纸板、\n盐和悔恨. 这些口粮发给了在诺文斯克守检查站的大兵. 塔科夫的奢华 MRE 可不是什么清淡健康餐,\n而是把寡头级别的奢靡享受真空密封进战术硬件与定制泰拉集团/Kiba 级\n包装里, 专为 PMC 撤离军官、私人安保主管, 以及在城市化作火海时\n拒绝吃俄式炖肉的富豪地堡住户打造. 哑光黑曜石色铝箔与拉丝枪灰色聚合物包装,\n饰有低调压纹金/铜色条纹和俄英双语喷印字样: «VIP-01 // СОХРАНЯТЬ ПРИ КОМНАТНОЙ ТЕМПЕРАТУРЕ» (室温保存)"
+   },
+   "Tooltip_MGsMRE_TheDeadZone": {
+    "en": "Sealed Dead Zone supply crate.\nAll three Zone rations in one haul - rookie, veteran and fanatic.",
+    "ch": "密封的死亡禁區補給箱.\n一次收齊三種禁區口糧: 新手、老兵與狂信徒.",
+    "cn": "密封的死亡禁区补给箱.\n一次收齐三种禁区口粮: 新手、老兵和狂信徒."
+   },
+   "Tooltip_MGsMRE_TheDeadZoneEmpty": {
+    "en": "Empty Dead Zone container.\n24 slots at 99 percent weight reduction - worth more than what it carried.",
+    "ch": "空的死亡禁區貨箱.\n24 格容量與百分之 99 減重, 光是箱子本身就比裡面的東西還值錢.",
+    "cn": "空的死亡禁区货箱.\n24 格容量与百分之 99 减重, 光是箱子本身就比里面装的东西还值钱."
+   },
+   "Tooltip_MGsMRE_TheHubPack": {
+    "en": "Optimized for traders crossing Long dangerous stretches of Irradiated desert\nWhere weight and spoilage Are life-or-death factors\nHeavy canvas sleeve coated in Beeswax to make it entirely Waterproof and resistant to Sandstorms",
+    "ch": "專為穿越漫長險惡輻射沙漠的商旅最佳化設計\n在那裡重量與腐壞攸關生死\n厚重帆布套袋塗覆蜂蠟, 徹底防水並能抵禦沙塵暴",
+    "cn": "专为穿越漫长险恶辐射沙漠的商旅优化设计\n在那里重量与腐坏攸关生死\n厚重帆布套袋涂覆蜂蜡, 彻底防水并能抵御沙尘暴"
+   },
+   "Tooltip_MGsMRE_TomatoAloe": {
+    "en": "Crystal-clear nevermelt ice Block encasing\nSliced garden tomatoes and Fresh aloe vera fronds",
+    "ch": "晶瑩剔透的不融冰塊, 封存著\n田園番茄切片與新鮮蘆薈葉",
+    "cn": "晶莹剔透的不融冰块, 封存着\n田园番茄切片和新鲜芦荟叶"
+   },
+   "Tooltip_MGsMRE_TouristDelight": {
+    "en": "The legendary canned stew. Every stalker's backpack smells of it.",
+    "ch": "傳說中的燉肉罐頭. 每個潛行者的背包裡都是這股味道.",
+    "cn": "传说中的炖肉罐头. 每个潜行者的背包里都是这股味道."
+   },
+   "Tooltip_MGsMRE_TouristDelightOpen": {
+    "en": "Monotonous but reliable canned stew. Eat around the dents.",
+    "ch": "單調但可靠的燉肉罐頭. 記得避開凹痕處吃.",
+    "cn": "单调但可靠的炖肉罐头. 记得避开凹痕处吃."
+   },
+   "Tooltip_MGsMRE_TouristRookie": {
+    "en": "Rookie field ration of the Zone. Stew, bread and optimism in one wrapper.",
+    "ch": "禁區的新手野戰口糧. 燉肉、麵包與樂觀全包在一起.",
+    "cn": "禁区的新手野战口粮. 炖肉、面包和乐观全装在一个包装里."
+   },
+   "Tooltip_MGsMRE_TrenchCake": {
+    "en": "Eggless, butterless, defiant.\nThe mail baked this from the pantry.",
+    "ch": "無蛋、無奶油, 依然倔強不屈.\n靠儲藏室裡僅存的食材烤好、隨郵包寄來的.",
+    "cn": "无蛋、无黄油, 依然倔强不屈.\n用储藏室里仅存的食材烤好、随邮包寄来的."
+   },
+   "Tooltip_MGsMRE_TunaHotPlate": {
+    "en": "The hot plate ritual. Eat it slow.",
+    "ch": "享用熱盤餐的儀式. 慢慢吃.",
+    "cn": "享用热盘餐的仪式. 慢慢吃."
+   },
+   "Tooltip_MGsMRE_VaultGel": {
+    "en": "Thick industrial-grade polymer Pouch filled with a dense\nNutrient-dense nutrient Paste that remains semi-frozen Until cracked\nEngineered to slowly thaw Via body heat while locked inside a Stasis pod",
+    "ch": "厚實的工業級聚合物軟袋, 內裝濃稠的\n高密度營養膏, 在折斷開封前保持半冷凍狀態\n專為鎖在靜滯艙內時透過體溫緩慢解凍而設計",
+    "cn": "厚实的工业级聚合物软袋, 内装浓稠的\n高密度营养膏, 在折断开启前保持半冷冻状态\n专为锁在静滞舱内时通过体温缓慢解冻而设计"
+   },
+   "Tooltip_MGsMRE_VendingHaul": {
+    "en": "Hot cans from a glowing box in the rain.",
+    "ch": "雨中那台發著光的自動販賣機吐出的熱罐頭.",
+    "cn": "雨中那台亮着灯的自动售货机吐出的热罐头."
+   },
+   "Tooltip_MGsMRE_VendingMilkTea": {
+    "en": "Royal milk tea, canned hot from the glowing box.\nThe luxury of a warmer world.",
+    "ch": "皇家奶茶, 從發光販賣機裡買到的熱罐裝.\n屬於一個更溫暖世界的奢侈享受.",
+    "cn": "皇家奶茶, 从发光贩卖机里买到的热罐装.\n属于一个更温暖世界的奢侈享受."
+   },
+   "Tooltip_MGsMRE_WagyuTruffle": {
+    "en": "Rich gelatinous braised Wagyu and black Truffle reduction\nThat melts into a glossy Savoury demi-glace once heated",
+    "ch": "濃郁膠質滿滿的燉和牛與黑松露濃縮醬\n加熱後化為油亮鹹香的法式濃褐醬",
+    "cn": "富含胶质的慢炖和牛配黑松露浓缩酱汁\n一加热就化成油亮咸香的多蜜酱"
+   },
+   "Tooltip_MGsMRE_WagyuTruffleHot": {
+    "en": "Hot glossy savoury Demi-glace of\nRich gelatinous braised Wagyu and black Truffle reduction\nstraight-up decadent Compared to canned stew",
+    "ch": "熱騰騰、油亮鹹香的法式濃褐醬, 由\n濃郁膠質滿滿的燉和牛與黑松露濃縮醬製成\n比起罐頭燉肉簡直奢華到不行",
+    "cn": "热腾腾、油亮咸香的多蜜酱, 用的是\n富含胶质的慢炖和牛与黑松露浓缩酱汁.\n比起罐头炖肉, 简直奢侈透了"
+   },
+   "Tooltip_MGsMRE_WooltonPie": {
+    "en": "Potato, carrot, oatmeal, dignity.",
+    "ch": "馬鈴薯、紅蘿蔔、燕麥片, 還有尊嚴.",
+    "cn": "土豆、胡萝卜、燕麦片, 还有尊严."
+   },
+   "Tooltip_MGsMRE_WrappedMockGoose": {
+    "en": "Lentils and bread, dressed for dinner.\nThe performance starts when unwrapped.",
+    "ch": "扁豆與麵包, 盛裝打扮準備上桌.\n拆開包裝的那一刻, 好戲才真正上場.",
+    "cn": "扁豆和面包, 盛装打扮准备上桌.\n拆开包装的那一刻, 好戏才真正上演."
+   },
+   "Tooltip_MGsMRE_WrappedTrenchCake": {
+    "en": "Eggless, butterless, defiant - still sealed in paper.\nThe pantry waits.",
+    "ch": "無蛋、無奶油, 依然倔強不屈, 還包在油紙裡密封著.\n儲藏室靜靜等待著.",
+    "cn": "无蛋、无黄油, 依然倔强不屈, 还包在纸里密封着.\n储藏室静静等待着."
+   },
+   "Tooltip_MGsMRE_YaoJerky": {
+    "en": "Leathery pitch-black strips of Mutated bear meat\nCured in a spicy Gunpowder and wild Pepper brine\nIt requires intense Chewing and delivers a smoky Gamey punch",
+    "ch": "堅韌如皮革、漆黑發亮的突變熊肉條\n以辛辣的火藥與野生胡椒滷水醃製\n需要用力咀嚼, 入口帶有煙燻與濃烈的野味衝擊",
+    "cn": "坚韧如皮革、漆黑发亮的变异熊肉条\n用辛辣的火药和野生胡椒卤水腌制\n需要用力咀嚼, 入口带有烟熏和浓烈的野味冲击"
+   },
+   "Tooltip_MGsMRE_YukaStick": {
+    "en": "Dried hollow yucca stems Stuffed with crushed Dried tea leaves and Wild mint\nYou use the stem Itself as both the Straw and the tea infuser",
+    "ch": "乾燥的中空絲蘭莖, 塞滿壓碎的乾茶葉與野生薄荷\n整根莖幹本身就能同時當作吸管與泡茶濾管使用",
+    "cn": "干燥的中空丝兰茎, 塞满压碎的干茶叶和野生薄荷\n整根茎干本身就能同时当作吸管和泡茶滤管使用"
+   },
+   "Tooltip_MGsMRE_ZeroBrick": {
+    "en": "Rehydrated compressed block of Freeze-dried beef and soy Protein",
+    "ch": "復水後的冷凍乾燥牛肉與大豆蛋白壓縮塊",
+    "cn": "复水后的冻干牛肉与大豆蛋白压缩块"
+   },
+   "Tooltip_MGsMRE_ZeroBrickOpen": {
+    "en": "Compressed block of freeze-dried Beef and soy protein\nThat were pierced with a Water-feed needle -Expanding it into a savoury Stew-like consistency",
+    "ch": "冷凍乾燥牛肉與大豆蛋白壓縮塊\n以注水針刺穿後膨脹成鹹香如燉肉般的稠厚口感",
+    "cn": "冻干牛肉与大豆蛋白压缩块\n经注水针刺穿后膨胀成咸香如炖肉般的稠厚口感"
+   },
+   "Tooltip_MGsMRE_ZeroGmre": {
+    "en": "Heavy-duty vacuum-sealed Two-tone retort pouch in matte Charcoal grey and Olive drab\nStamped with bold yellow MRE lettering -An orbital delta-wing emblem And industrial serial barcodes\nExplicitly rated -FOR microgravity / ZERO-G CONSUMPTION ONLY- this long-haul orbital Ration pack is\nEngineered with zero-crumb Cohesive pastes -Self-sealing fluid ports and High-density calories\nDesigned to sustain deep-space Transit crews without floating Debris or refrigeration",
+    "ch": "重型真空密封雙色殺菌軟袋, 採用霧面炭灰與橄欖綠配色\n印有粗體黃色 MRE 字樣、軌道三角翼徽章與工業序號條碼\n明確標示「僅限微重力 / 零重力環境食用」, 這款長途軌道口糧包\n採用零碎屑黏合膏體、自封式液體注入口與高密度熱量配方\n專為維繫深空航行組員所需而設計, 不會產生漂浮碎屑也無須冷藏",
+    "cn": "重型真空密封双色蒸煮袋, 采用哑光炭灰与橄榄绿配色\n印有粗体黄色 MRE 字样、轨道三角翼徽章和工业序列条码\n明确标示“仅限微重力 / 零重力环境食用”, 这款长途轨道口粮包\n采用零碎屑黏合膏体、自封式液体注入口和高密度热量配方\n专为维系深空航行乘员所需而设计, 不会产生漂浮碎屑也无需冷藏"
+   },
+   "Tooltip_MGsMRE_ZoneBeer": {
+    "en": "Zone-brewed beer. Best drunk warm beside a cold anomaly.",
+    "ch": "禁區自釀啤酒. 最適合在冰冷的異常現象旁溫著喝.",
+    "cn": "禁区自酿啤酒. 最适合在冰冷的异常现象旁温着喝."
+   },
+   "Tooltip_MGsMRE_ZoneBread": {
+    "en": "Half a grey Zone loaf. Tougher than it looks.",
+    "ch": "半條灰撲撲的禁區麵包. 比看起來還要硬得多.",
+    "cn": "半条灰扑扑的禁区面包. 比看起来还要硬得多."
+   },
+   "Tooltip_MGsMRE_ZoneFresh": {
+    "en": "FRESH bread. In the Zone. Miracles do happen.",
+    "ch": "「新鮮」麵包. 在禁區裡. 奇蹟真的會發生.",
+    "cn": "“新鲜”面包. 在禁区里. 奇迹真的会发生."
+   },
+   "Tooltip_MGsMRE_ZoneRyeBread": {
+    "en": "Rye camp loaf. Harder than a Pseudodog's skull. Still good.",
+    "ch": "營地黑麥麵包. 比偽犬的頭骨還硬. 不過還是挺好吃.",
+    "cn": "营地黑麦面包. 比伪犬的头骨还硬. 不过还是挺好吃."
+   },
+   "Tooltip_MGsMRE_ZoneWater": {
+    "en": "Plain clean bottled water. In the Zone, that's wealth.",
+    "ch": "普通的乾淨瓶裝水. 在禁區裡, 這就是財富.",
+    "cn": "普通的干净瓶装水. 在禁区里, 这就是财富."
+   },
+   "Tooltip_HairClipper": {
+    "en": "Pela's ultimate tool. If he doesn't have hair, nobody in Knox County will.",
+    "ch": "Pela 的終極神器. 既然他沒有頭髮, 整個諾克斯縣的人都別想有.",
+    "cn": "Pela 的终极利器. 既然他没头发, 整个诺克斯县谁也别想留."
+   },
+   "Tooltip_ZombieShaved": {
+    "en": "Bald Zombies: %1/%2",
+    "ch": "已剃成光頭的殭屍: %1/%2",
+    "cn": "已剃成光头的僵尸: %1/%2"
    }
   },
   "UI.json": {
@@ -615568,6 +620844,196 @@
     "en": "Downward stomp",
     "ch": "向下踩踏",
     "cn": "向下踩踏"
+   },
+   "UI_MPOptim_SetNote_JVM_AmbientZoneScan": {
+    "en": "Takes effect on the next launch.",
+    "ch": "下次啟動遊戲時生效.",
+    "cn": "下次启动游戏时生效."
+   },
+   "UI_MPOptim_SetNote_JVM_AssetPixelDecode": {
+    "en": "Takes effect on the next launch.",
+    "ch": "下次啟動遊戲時生效.",
+    "cn": "下次启动游戏时生效."
+   },
+   "UI_MPOptim_SetNote_JVM_AtlasSpriteBatch": {
+    "en": "Takes effect on the next launch.",
+    "ch": "下次啟動遊戲時生效.",
+    "cn": "下次启动游戏时生效."
+   },
+   "UI_MPOptim_SetNote_JVM_BloodTextureAppend": {
+    "en": "Takes effect on the next launch.",
+    "ch": "下次啟動遊戲時生效.",
+    "cn": "下次启动游戏时生效."
+   },
+   "UI_MPOptim_SetNote_JVM_HalfResolutionFog": {
+    "en": "Takes effect on the next launch.",
+    "ch": "下次啟動遊戲時生效.",
+    "cn": "下次启动游戏时生效."
+   },
+   "UI_MPOptim_SetNote_JVM_PlayerSightBatch": {
+    "en": "Takes effect on the next launch.",
+    "ch": "下次啟動遊戲時生效.",
+    "cn": "下次启动游戏时生效."
+   },
+   "UI_MPOptim_SetNote_JVM_ResidentPuddles": {
+    "en": "Takes effect on the next launch.",
+    "ch": "下次啟動遊戲時生效.",
+    "cn": "下次启动游戏时生效."
+   },
+   "UI_MPOptim_SetNote_JVM_RetainedPanelDraw": {
+    "en": "Takes effect on the next launch.",
+    "ch": "下次啟動遊戲時生效.",
+    "cn": "下次启动游戏时生效."
+   },
+   "UI_MPOptim_SetNote_JVM_ZombieModelBatch": {
+    "en": "Takes effect on the next launch.",
+    "ch": "下次啟動遊戲時生效.",
+    "cn": "下次启动游戏时生效."
+   },
+   "UI_MPOptim_SetTip_JVM_AmbientZoneScan": {
+    "en": "Reuses the same map zone search for nearby ambient sounds during each update.",
+    "ch": "每次更新時, 附近環境音效重複使用同一次地圖區域搜尋結果.",
+    "cn": "每次更新时, 附近环境音效复用同一次地图区域搜索结果."
+   },
+   "UI_MPOptim_SetTip_JVM_AssetPixelDecode": {
+    "en": "Decodes large PNG textures in parallel during loading.",
+    "ch": "載入時平行解碼大型 PNG 材質.",
+    "cn": "加载时并行解码大型 PNG 纹理."
+   },
+   "UI_MPOptim_SetTip_JVM_AtlasSpriteBatch": {
+    "en": "Groups compatible draws that share a sprite atlas to reduce graphics driver work.",
+    "ch": "將共用同一個精靈圖集且相容的繪製作業合併為批次, 以減少顯示卡驅動程式的負擔.",
+    "cn": "将共用同一精灵图集的兼容绘制合批, 以减轻显卡驱动程序负担."
+   },
+   "UI_MPOptim_SetTip_JVM_BloodTextureAppend": {
+    "en": "Adds the first blood decal to a clean chunk without redrawing it when safe. Uses the regular blood path while PZOE is loaded.",
+    "ch": "可安全略過重繪時, 直接在乾淨的區塊加上第一處血跡貼圖, 不必重繪整個區塊. 只要 PZOE 已載入, 就沿用原本的血跡繪製流程.",
+    "cn": "可以安全跳过重绘时, 直接在干净的区块加上第一处血迹贴图, 无需重绘整个区块. 只要 PZOE 已加载, 就沿用原有的血迹绘制流程."
+   },
+   "UI_MPOptim_SetTip_JVM_FastJavaCalls": {
+    "en": "Every time Lua (mods', the game's and this one's) calls into the game, such as zombie:getX(), the game finds the method by reflection and converts each value through lookup tables. Methods called often get a small direct caller instead. It only takes calls it can make exactly as the game does; everything else, and every error, still goes the game's own way. Most noticeable with big Lua mods such as Project A-Life.",
+    "ch": "每次 Lua 程式碼 (不論來自遊戲本體、本模組或其他模組) 呼叫遊戲方法時, 例如 zombie:getX(), 遊戲都要透過反射尋找方法, 並查表轉換每個值. 啟用後, 常用方法會改用精簡的直接呼叫函式. 只有行為與遊戲原本完全一致的呼叫才會走這條捷徑; 其餘呼叫與所有錯誤仍由遊戲照原本的方式處理. 使用 Project A-Life 這類大型 Lua 模組時效果最明顯.",
+    "cn": "每次 Lua 代码 (无论来自游戏本体、本模组还是其他模组) 调用游戏方法时, 例如 zombie:getX(), 游戏都要通过反射查找方法, 并查表转换每个值. 启用后, 常用方法会改用精简的直接调用器. 只有行为与游戏原本完全一致的调用才会走这条路径; 其余调用和所有错误仍由游戏按原有方式处理. 使用 Project A-Life 这类大型 Lua 模组时效果最明显."
+   },
+   "UI_MPOptim_SetTip_JVM_HalfResolutionFog": {
+    "en": "Draws the game's fog at half resolution on supported render paths. Fog edges may look softer.",
+    "ch": "在支援的渲染路徑上以半解析度繪製遊戲霧氣. 霧氣邊緣可能會顯得較柔和.",
+    "cn": "在支持的渲染路径上以半分辨率绘制游戏雾气. 雾气边缘可能会显得更柔和."
+   },
+   "UI_MPOptim_SetTip_JVM_LuaMethodCache": {
+    "en": "Before Lua can call a method on a game object, the game looks it up through several tables, on every call. The answer is now kept per kind of object and method name, and dropped as soon as any table it came from changes, so mods that add or replace game methods from Lua still work at once.",
+    "ch": "Lua 在呼叫遊戲物件上的方法前, 遊戲每次都必須逐一翻查好幾張表. 現在查詢結果會依物件類型與方法名稱快取下來, 一旦來源表有任何變動就會立即清除, 因此從 Lua 新增或替換遊戲方法的模組依然會即時生效.",
+    "cn": "Lua 调用游戏对象上的方法前, 游戏每次都要依次查找多张表. 现在查询结果会按对象类型和方法名缓存下来, 一旦涉及的表发生任何变动便立即清除, 因此从 Lua 新增或替换游戏方法的模组仍会立刻生效."
+   },
+   "UI_MPOptim_SetTip_JVM_PlayerSightBatch": {
+    "en": "Groups compatible sight checks for nearby zombies while keeping the same visibility rules.",
+    "ch": "檢查附近殭屍的可見性時, 將相容的視線檢查放在同一批處理. 可見性判定規則不變.",
+    "cn": "检查附近僵尸的可见性时, 将兼容的视线检查放在同一批处理. 可见性判定规则不变."
+   },
+   "UI_MPOptim_SetTip_JVM_ResidentPuddles": {
+    "en": "Keeps puddle geometry on the graphics card at medium and high puddle quality.",
+    "ch": "水窪品質為中或高時, 將水窪幾何資料常駐在顯示卡上.",
+    "cn": "水洼质量为中或高时, 将水洼几何数据常驻在显卡上."
+   },
+   "UI_MPOptim_SetTip_JVM_RetainedPanelDraw": {
+    "en": "Reuses the background and border of stock UI panels until their drawing settings change.",
+    "ch": "重複使用原版介面面板的背景與邊框, 直到其繪製設定變更為止.",
+    "cn": "复用原版界面面板的背景和边框, 直到其绘制设置发生变化为止."
+   },
+   "UI_MPOptim_SetTip_JVM_ZombieModelBatch": {
+    "en": "Batches compatible zombie model draws to reduce graphics driver work in crowds.",
+    "ch": "將相容的殭屍模型繪製合併為批次, 減少屍群中顯示卡驅動程式的負擔.",
+    "cn": "将兼容的僵尸模型绘制合批处理, 减轻尸群场景下显卡驱动程序的负担."
+   },
+   "UI_MPOptim_Set_JVM_AmbientZoneScan": {
+    "en": "Ambient Audio Zone Scan",
+    "ch": "環境音效區域掃描",
+    "cn": "环境音效区域扫描"
+   },
+   "UI_MPOptim_Set_JVM_AssetPixelDecode": {
+    "en": "Parallel PNG Decoding",
+    "ch": "平行解碼 PNG",
+    "cn": "并行解码 PNG"
+   },
+   "UI_MPOptim_Set_JVM_AtlasSpriteBatch": {
+    "en": "Atlas Sprite Batching",
+    "ch": "精靈圖集批次繪製",
+    "cn": "精灵图集批处理"
+   },
+   "UI_MPOptim_Set_JVM_BloodTextureAppend": {
+    "en": "Blood Decal Append",
+    "ch": "附加血跡貼圖",
+    "cn": "追加血迹贴图"
+   },
+   "UI_MPOptim_Set_JVM_FastJavaCalls": {
+    "en": "Fast Lua Calls Into the Game",
+    "ch": "加速 Lua 呼叫遊戲方法",
+    "cn": "加速 Lua 调用游戏方法"
+   },
+   "UI_MPOptim_Set_JVM_HalfResolutionFog": {
+    "en": "Half-Resolution Fog",
+    "ch": "半解析度霧氣",
+    "cn": "半分辨率雾气"
+   },
+   "UI_MPOptim_Set_JVM_LuaMethodCache": {
+    "en": "Remember Lua Method Lookups",
+    "ch": "快取 Lua 方法查詢",
+    "cn": "缓存 Lua 方法查找"
+   },
+   "UI_MPOptim_Set_JVM_PlayerSightBatch": {
+    "en": "Player Sight Batching",
+    "ch": "玩家視線批次檢查",
+    "cn": "玩家视线批处理"
+   },
+   "UI_MPOptim_Set_JVM_ResidentPuddles": {
+    "en": "Resident Puddle Geometry",
+    "ch": "常駐水窪幾何資料",
+    "cn": "常驻水洼几何数据"
+   },
+   "UI_MPOptim_Set_JVM_RetainedPanelDraw": {
+    "en": "Retained UI Panel Drawing",
+    "ch": "保留式介面面板繪製",
+    "cn": "保留式界面面板绘制"
+   },
+   "UI_MPOptim_Set_JVM_ZombieModelBatch": {
+    "en": "Zombie Model Batching",
+    "ch": "殭屍模型批次繪製",
+    "cn": "僵尸模型批处理"
+   },
+   "UI_MPOptim_V2_ALifeBody": {
+    "en": "Project A-Life is on. PZOAmodOptim, PZO's add-on for it, runs A-Life's checks on every zombie and every loaded square in Java and speeds up its NPC perception and combat lookups. NPCs behave the same.",
+    "ch": "Project A-Life 已開啟. PZOAmodOptim 是 PZO 為它打造的附加元件, 會改用 Java 執行 A-Life 對每隻殭屍與每個已載入地塊的檢查, 並加速 NPC 的感知與戰鬥查詢. NPC 行為完全不變.",
+    "cn": "Project A-Life 已开启. PZOAmodOptim 是 PZO 为它打造的附加组件, 会改用 Java 运行 A-Life 对每只僵尸和每个已加载地块的检查, 并加速其 NPC 感知与战斗查找. NPC 行为完全不变."
+   },
+   "UI_MPOptim_V2_ALifeGetIt": {
+    "en": "Get PZOAmodOptim from the Steam Workshop, turn it on next to Project A-Life, then restart the game.",
+    "ch": "從 Steam 創意工坊取得 PZOAmodOptim, 與 Project A-Life 一同啟用, 然後重新啟動遊戲.",
+    "cn": "从 Steam 创意工坊获取 PZOAmodOptim, 与 Project A-Life 一同启用, 然后重启游戏."
+   },
+   "UI_MPOptim_V2_ALifeInstalledOff": {
+    "en": "The add-on is installed but not turned on. Turn on PZOAmodOptim next to Project A-Life in the mod list, then restart the game.",
+    "ch": "此附加元件已安裝但尚未啟用. 請在模組清單中與 Project A-Life 一同啟用 PZOAmodOptim, 然後重新啟動遊戲.",
+    "cn": "此附加组件已安装但尚未启用. 请在模组列表中与 Project A-Life 一同启用 PZOAmodOptim, 然后重启游戏."
+   },
+   "UI_MPOptim_V2_ALifeOpenWorkshop": {
+    "en": "Open Workshop page",
+    "ch": "開啟創意工坊頁面",
+    "cn": "打开创意工坊页面"
+   },
+   "UI_MPOptim_V2_ALifeOpenedWorkshop": {
+    "en": "Opened the Workshop page and copied the link.",
+    "ch": "已開啟創意工坊頁面並複製連結.",
+    "cn": "已打开创意工坊页面并复制链接."
+   },
+   "UI_MPOptim_V2_ALifeTitle": {
+    "en": "PZO add-on for Project A-Life",
+    "ch": "Project A-Life 專用 PZO 附加元件",
+    "cn": "Project A-Life 专用 PZO 附加组件"
+   },
+   "UI_MPOptim_V2_ALifeToast": {
+    "en": "Project A-Life is on without PZOAmodOptim, PZO's add-on that makes A-Life much lighter on the CPU.",
+    "ch": "Project A-Life 已開啟, 但未啟用 PZOAmodOptim (可大幅降低 A-Life CPU 負擔的 PZO 附加元件).",
+    "cn": "Project A-Life 已开启, 但未启用 PZOAmodOptim (可大幅降低 A-Life CPU 负担的 PZO 附加组件)."
    }
   },
   "MakeUp.json": {
@@ -619461,6 +624927,11 @@
     "en": "Coffee Bush",
     "ch": "咖啡灌木",
     "cn": "咖啡灌木"
+   },
+   "Farming_Tea": {
+    "en": "Tea",
+    "ch": "茶樹",
+    "cn": "茶树"
    }
   },
   "Moodles.json": {
@@ -623362,6 +628833,66 @@
     "en": "RadArchery",
     "ch": "RadArchery",
     "cn": "RadArchery"
+   },
+   "EC_WaterPipes_WaterPipe": {
+    "en": "Fluid Pipe",
+    "ch": "水管",
+    "cn": "水管"
+   },
+   "EC_WaterPipes_WaterPipeDrip": {
+    "en": "Drip Emitter",
+    "ch": "滴灌頭",
+    "cn": "滴灌头"
+   },
+   "EC_WaterPipes_WaterPipeHidden": {
+    "en": "Concealed Fluid Pipe",
+    "ch": "暗埋水管",
+    "cn": "暗埋水管"
+   },
+   "EC_WaterPipes_WaterPipeHumiditySensor": {
+    "en": "Soil Moisture Sensor",
+    "ch": "土壤濕度感測器",
+    "cn": "土壤湿度传感器"
+   },
+   "EC_WaterPipes_WaterPipeRiser": {
+    "en": "Vertical Fluid Pipe",
+    "ch": "豎向水管",
+    "cn": "竖向水管"
+   },
+   "EC_WaterPipes_WaterPipeRiserHidden": {
+    "en": "Concealed Vertical Fluid Pipe",
+    "ch": "暗埋豎向水管",
+    "cn": "暗埋竖向水管"
+   },
+   "EC_WaterPipes_WaterPipeRouter": {
+    "en": "Fluid Router",
+    "ch": "流體分流器",
+    "cn": "流体分流器"
+   },
+   "EC_WaterPipes_WaterPipeSprinkler": {
+    "en": "Sprinkler",
+    "ch": "灑水器",
+    "cn": "洒水器"
+   },
+   "EC_WaterPipes_WaterPipeValve": {
+    "en": "Shut-off Valve",
+    "ch": "截止閥",
+    "cn": "截止阀"
+   },
+   "EC_WaterPipes_WaterPressureGauge": {
+    "en": "Pressure Gauge",
+    "ch": "壓力錶",
+    "cn": "压力表"
+   },
+   "EC_WaterPipes_WaterPump": {
+    "en": "Water Pump",
+    "ch": "水泵",
+    "cn": "水泵"
+   },
+   "EC_WaterPipes_WaterPurifierElectric": {
+    "en": "Water Purifier (Electric)",
+    "ch": "淨水器 (電動)",
+    "cn": "净水器 (电动)"
    }
   },
   "Tikitown.json": {

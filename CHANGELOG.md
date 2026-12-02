@@ -4,6 +4,32 @@
 
 格式基於 [Keep a Changelog](https://keepachangelog.com/zh-TW/1.1.0/)，版本號遵循 `{PZ版本}-{Mod主版本}.{次版本}.{修訂}` 格式。
 
+## [Unreleased]
+
+### Added
+
+- **12 個 MOD 更新後新增的文字補上繁簡中文（1,110 項）。**
+  - Long Term Preservation Extended 的乾燥與烘烤蔬果、霍馬斯零食、茶包、烤盤料理、鹽漬肉、熬油與罐裝食品（553 項）。
+  - The MRE Chronicles 的 S.T.A.L.K.E.R.、三角洲行動、逃離塔科夫、異塵餘生聯動口糧、不融冰塊與生成設定（435 項）；另補 3 道加熱料理的熱食名稱（6 項）。
+  - Guns of Marz Extension: Guns of Tien 的槍口安裝裝置、消音器、喉縮與存檔遷移選項（51 項）、Project Zomboid Optimiser 的新最佳化設定（38 項）。
+  - Water Pipes（12 項）、PH's Self Care 的伸展與深呼吸設定（10 項）、Snake's ModPack 的光頭殭屍紀錄與彩蛋（4 項）、Smart Animal Waste（3 項）、Blackout Predators Extended 的奇美拉（2 項）、that DAMN Library 與 More Car Features + Spawn Zones Expansion（各 1 項）。
+  > 技術要點：追蹤器 2026-12-03 #1583–#1614「可能過時」（32 個 MOD），steamcmd 重抓 31 個對上 tracker state；Snake's ModPack 排程後又更新，重抽英文（多 1 項）。7 路翻譯（agy）＋GPT 對抗複核 5 組，提了 108 條、採納 100 條；不採納的是點名原版物品要照官方簡中（「孢子甘蓝」）、本體 Bacon Strip＝培根片、同英文已出貨的配方名。MRE 的 6 個加熱名稱鍵上游 Translate 沒有、Lua 用英文 fallback，走 own 層。17 個 MOD 只是先加了 42.23 Pre-Release 版本夾，有效分支沒變，不用改譯文。
+
+### Changed
+
+- **MOD 改了英文的已出貨文字跟著改（44 項）。**
+  - Long Term Preservation Extended 的罐裝果汁與醃製食品配方、熬油配方（22 項）。
+  - The MRE Chronicles（7 項）、Guns of Tien（5 項）、PH's Self Care 拿掉按摩後的說明（4 項）、Smart Animal Waste（4 項）、Snake's ModPack（2 項）。
+  > 技術要點：As1 衍生層改 `sources/ch`＋`cn_overrides`，own 層經 `apply_translations` 更新，Smart Animal Waste 自帶 CN 走 own 目錄。Guns of Tien 拿掉的 2 個存檔沙盒選項 Lua 已不使用，從 own 層刪除。
+
+### Fixed
+
+- **Guns of Marz 拿掉舊版子 MOD 後，條件譯文與裁決跟著更新（#1615，142 條）。**
+  - Guns of Marz 的「步槍與霰彈槍」物品名恢復出貨，戰術換彈的沙盒說明改回現行英文的譯法。
+  - Long Term Preservation Extended 8 種烤板棒狀食品的簡中維持「X (整托)」，和同 MOD 的鹹餅乾一致。
+- Long Term Preservation Extended 奶油南瓜汁的簡中原本寫成「西葫芦汁」，和櫛瓜汁同名，改成「笋瓜汁」（4 項）。
+  > 技術要點：條件譯文依 owner 帶回舊組重簽 78 組、退役 10 組、`Recipes|DryFish` 多 2 個 LTPE owner；`MakeJar`／`OpenJarOfFood` 英文只修拼字（Vegtables→Vegetables），GPT-6.2 Astra（max）與 Claude 確認沿用核准。裁決重簽 46 條、刪 10 條，unship 3 個 STANAG 換簽名、FakeItem 解除。
+
 ## [42.22.2-1.85.0] - 2026-12-01
 
 ### Added
