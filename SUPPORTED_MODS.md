@@ -10,7 +10,7 @@
 > 「涵蓋範圍」欄若有 ⚠️，代表該 MOD 有部分文字沒有走遊戲的翻譯機制（Lua 寫死、自有文字系統等），本包（以及任何翻譯包）都無法覆蓋，該部分會維持英文。
 > 此欄為**遇到才查證**的登記，並非全庫普查；空白只代表未發現或未查證，不保證完全涵蓋。
 
-共支援 **1520 個 Workshop 模組**（2200 個 mod ID）；另 **16 個已下架**（翻譯保留，見文末）。
+共支援 **1520 個 Workshop 模組**（2201 個 mod ID）；另 **16 個已下架**（翻譯保留，見文末）。
 
 | MOD | 中文名稱 | 摘要 | Mod IDs | 鍵數 | 覆寫本體 | 涵蓋範圍 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1402,7 +1402,7 @@
 | [Snake's ModPack Build 42](https://steamcommunity.com/sharedfiles/filedetails/?id=3800233932) | Snake 模組包 Build 42 | 整合料理、農漁業、彈藥製作、汽車維修、服飾、工具與多張地圖的模組包。 | `SMP_AmmoMaker`, `SMP_AquaFarm`, `SMP_AquaFarmResources`, `SMP_BarcoAbandonado`, `SMP_BatesMetalicos`, `SMP_CustomMapBridge`, `SMP_Factory`, `SMP_LeGourmetUltimate`, `SMP_LootZetaEnhancedEdition`, `SMP_MilitaryComplex`, `SMP_NumarkComplex`, `SMP_ROxygenTank`, `SMP_RPropaneTank`, `SMP_SkillsMag`, `SMP_SnakeMechanicalOverhaul`, `SMP_SnakeUtilsPack`, `SMP_SnakeClothingMod`, `SMP_SnakeMansion`, `SMP_SnakeVille`, `SMP_TableSaw`, `SMP_ZStreamersCars` | 4574 | ⚠️ ≥22 | — |
 | [RPG Inventory - NeatUI [SP/MP]](https://steamcommunity.com/sharedfiles/filedetails/?id=3800660445) | — | — | `RPGInventory` | 364 | — | — |
 | [ShadowZ](https://steamcommunity.com/sharedfiles/filedetails/?id=3800671550) | — | — | `ShadowZ` | 43 | — | — |
-| [Stay With Me - Companion NPC [B42]](https://steamcommunity.com/sharedfiles/filedetails/?id=3800989007) | — | — | `Bridge` | 3665 | — | — |
+| [Stay With Me - Companion NPC [B42]](https://steamcommunity.com/sharedfiles/filedetails/?id=3800989007) | — | — | `Bridge`, `BridgeViewpointFix` | 3665 | — | — |
 | [Brita's Weapon Pack B42 Unofficial Port](https://steamcommunity.com/sharedfiles/filedetails/?id=3801670664) | Brita 武器包 B42 非官方移植版 | 以 Gunworks 框架將 Brita 武器包的槍械、彈匣、彈藥與配件移植到 B42。 | `BritaGunworksArmorCompat`, `BritaGunworksHotBrassViewpoint`, `BritaGunworksLegacyMagazines`, `BritaGunworksLocal`, `BritaGunworksViewpointCompatibility` | 338 | ⚠️ ≥16 | — |
 | [[42.20.4MP] Gunworks Heavy Ordnance](https://steamcommunity.com/sharedfiles/filedetails/?id=3802070967) | — | — | `HeavyOrdnance` | 7 | — | — |
 | [True Swimming](https://steamcommunity.com/sharedfiles/filedetails/?id=3802372726) | — | — | `TrueSwimming` | 27 | — | — |
