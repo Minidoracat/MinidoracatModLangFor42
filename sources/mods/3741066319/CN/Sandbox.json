@@ -1,0 +1,20 @@
+{
+  "Sandbox_RRH2": "真实室温 (Real Room Heat 2.0)",
+  "Sandbox_RRH2_BodyTempRework": "体温重构",
+  "Sandbox_RRH2_BodyTempRework_tooltip": "默认: 禁用. 在受支持的42.21.0版单人与多人中, 让身体反应采用RRH的房间温度. 保暖部分沿用原生体温调节; 缺失的寒冷部分使用限幅的核心温度与分区皮肤修正. 多人联机下的修正由服务器负责, 原生模拟照常运行. 车内仍采用游戏原本的身体反应. 多人联机下的新陈代谢, 干燥与热伤害保持原生行为.",
+  "Sandbox_RRH2_DebugMode": "调试模式 (仅管理员)",
+  "Sandbox_RRH2_DebugMode_tooltip": "默认: 禁用. 启用服务器诊断, 以及仅管理员可用的供暖信息, 加热器信息与温度浮层工具 (单人模式同样可用). 警告: 诊断采集与日志会增加服务器负载并造成卡顿. 仅用于排查问题. 禁用时会跳过可选的调试采集; 正常的供暖模拟与多人同步仍会运行. 更改此选项后需重启服务器/世界并让客户端重新连接.",
+  "Sandbox_RRH2_DigitalClock": "电子表时钟",
+  "Sandbox_RRH2_DigitalClock_option1": "原版时钟",
+  "Sandbox_RRH2_DigitalClock_option2": "不显示时钟",
+  "Sandbox_RRH2_DigitalClock_option3": "RRH时钟",
+  "Sandbox_RRH2_DigitalClock_tooltip": "默认: RRH时钟.\n原版时钟: 真实室温不改动游戏时钟.\n不显示时钟: 隐藏游戏屏幕上的时钟.\nRRH时钟: 用真实室温自带的时钟替换游戏时钟, 显示真实室温所模拟的房间温度. 右键点击可更改颜色.\nLua Digital Watch UI为可选模组. 若已加载, 其时钟在任何模式下都会显示, 并显示真实室温的温度.",
+  "Sandbox_RRH2_DisableVanillaIndoorBaseline": "禁用原版22°C室内基线",
+  "Sandbox_RRH2_DisableVanillaIndoorBaseline_tooltip": "默认: 禁用. 在城市供电可用时, 移除原版自动施加的22°C室内温度基线, 包括寒冷天气的供暖与炎热天气的降温. 房间温度改由真实室温的模拟决定, 包括加热器, 保温与室外天气. 电力与原版室内照明仍按正常供电运行.",
+  "Sandbox_RRH2_GeneratorBuildingLinks": "发电机重构",
+  "Sandbox_RRH2_GeneratorBuildingLinks_tooltip": "默认: 禁用. 发电机改用RRH的行为: 必须在发电机的菜单中连接到附近的建筑. 停电期间, 已连接的发电机只为该建筑内的用电设备供电. 游戏的\"发电机供电范围\"被设为1. 禁用: 发电机与原版完全一致. 加载LG Extended Electricity模组时, 无论此选项如何设置, 发电机始终遵循原版与LG的规则.",
+  "Sandbox_RRH2_HeatPumpMaxRange": "热泵管路范围 (格)",
+  "Sandbox_RRH2_HeatPumpMaxRange_tooltip": "默认: 6. 热泵室内机与室外机之间, 以及FROSTLINE CR-65各机组之间允许的最大水平距离 (以格计). 不计层数, 因此地下室或地堡里的室内机可以连接地面或上方平屋顶上的室外机. 调低此值会使机组间距过大的现有系统停机, 其面板显示\"管路过长\", 直到机组被移近并重新连接.",
+  "Sandbox_RRH2_TemperatureViewRework": "温度视图重构",
+  "Sandbox_RRH2_TemperatureViewRework_tooltip": "默认: 禁用. 用RRH视图替换角色的温度页签, 并提供身体部位对比与核心温度历史. 即使窗口关闭也照常收集历史: 15分钟窗口, 正常速度下每5秒采样一次, 随游戏速度与暂停同步. 进出建筑与载具的标记在采样时记录. 历史只保存在内存中, 仅限本次会话. 不改变温度模拟, 也不会启用体温重构. 禁用后恢复原版视图并停止收集历史."
+}

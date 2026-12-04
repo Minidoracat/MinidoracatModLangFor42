@@ -4,6 +4,46 @@
 
 格式基於 [Keep a Changelog](https://keepachangelog.com/zh-TW/1.1.0/)，版本號遵循 `{PZ版本}-{Mod主版本}.{次版本}.{修訂}` 格式。
 
+## [Unreleased]
+
+### Added
+
+- **21 個 MOD 更新後新增的文字補上繁簡中文（1,599 項）。**
+  - Stay With Me 同伴 NPC 的讀書與收禮反應、家務與看家工作、翻牆與車內台詞、除錯面板與沙盒設定（566 項）。
+  - Living World 的交談視窗、話題與回答、心願委託、關係階段與新說明頁（438 項）；Smart Animal Waste 的回收箱地圖標記、儲物容器取用與堆肥紀錄（43 項）。
+  - Burd's Survival Journals 的除錯面板、日記匯出匯入與基準資料訊息（143 項）。
+  - Senator 武術核心的手動出招提示與連段（101 項）、Airdrop 的 PVP 區域設定（65 項）、My So-Called Toy 的車輛與特質收藏卡（54 項）。
+  - Guns of 93（41 項）、Manual Save & Slot Manager（38 項）、Spare Engine Parts Crafting（28 項）、Knox Packs（24 項）。
+  - Guns of Tien（14 項）、倖存者簡報（11 項）、'69 Chevrolet Camaro（10 項）、詳細技能提示（9 項），其餘 6 個 MOD 各 1–5 項。
+  > 技術要點：追蹤器 2026-12-04 #1616–#1649「可能過時」（33 個 MOD），steamcmd 重抓 33 個都對上 tracker state。缺口以 prep 為準（1,598 鍵）：Stay With Me 的 issue 只列最新一輪 +2，前一輪新增的約 540 鍵在更早的 tracker commit。7 路翻譯（agy）＋GPT 對抗複核 7 組，提了 159 條、全數採納；Living World 說明頁引用的交談視窗標籤，跟著複核後的標籤定稿改。'69 Camaro 的尖刺防撞犁配方，上游翻譯檔把鍵拼成 `69camaroMakeFrontSpoikedPlow`、script 宣告的是 `…SpikedPlow`，補上正確鍵。8 個 MOD 只動了 42.23 Pre-Release 版本夾，Wandering Hordes 只是子 MOD 資料夾改名，有效分支的鍵與英文都沒變，不用改譯文。
+- **As1「統一模組漢化」v3.15.0 新收、本包原本沒翻的 188 項補上繁中。**
+  - Sandevistan（66 項）、Vietnam War Rations（47 項）、Better Building Plus（17 項）、Radio Trader（9 項）、Wingsmith 飛機零件（7 項）等。
+  > 技術要點：追蹤器 #1632。Knox Inventory 測試台 531 鍵照 2026-10-22 裁定登記 unshipped 第六類，不出貨。Better Building Plus 的藍圖與 Wingsmith 的 7 個飛機零件，As1 只給 B42 不讀的 `ItemName_` 前綴鍵（Wingsmith 上游自己的翻譯檔也是），補上裸鍵（verify [15]）。
+
+### Changed
+
+- **簡中改用 As1 v3.15.0 的新版譯文（約 16,400 項）。** 繁中不受影響。
+  - 這些文字原本由本包自行翻譯，As1 收錄後簡中照 As1（共 21,818 項，其中約 5,400 項和本包原譯相同），共 49 個 MOD。
+  - 最多的是 Living NPC（5,124 項）、Casualties Undead（1,982 項）、Lost Province（1,756 項）、Senator 武術核心（1,579 項）。
+  - 其次是 Definitive Descriptions（1,548 項）、Real Room Heat 2.0（1,501 項）、Sandevistan（1,126 項）、Better Building Plus（1,012 項）。
+  - As1 譯錯的 487 項保留本包原譯，例：照舊版英文翻的沙盒預設值與按鍵、G4 Operator 譯成「执政官」、Kerenzikov 譯成「黑蕾丝」。
+  - 多個 MOD 共用的 Brita 彈匣名只照其中一個 MOD 寫型號、電台雜訊 `<bzzt>` 也被翻掉，這些也保留原譯。
+  > 技術要點：追蹤器 #1632。`as1-list` 2,075 項、名冊補登 0；`snapshot.json` 重釘 v3.15.0（time_updated 1796297170；As1 拿掉 `42.22/`，`source_tree` 改 `42`；90 檔、唯一鍵 236,612、歸屬 231,674、覆蓋 96.2%）。split 帶 `--allow-low-evidence`，接受 632 條 owner edge 消失（上游改版移除，EN 鏡像都在）。worklist 23,116 鍵：22,308 鍵原在 own 層，繁中移進 `sources/ch` 並刪 own 條目；81 鍵是 As1 收了上游已刪的鍵，從 git 歷史取回舊譯；188 鍵由本包補繁中、531 鍵 Knox 測試台、8 鍵空白值。`judge` 初篩 844 鍵＋機械掃描 222 鍵，3 路代理裁決，`cn_overrides` 491 鍵（保留原譯 487、另寫新譯 3、空白 1）；裁決時順帶修正繁中 5 鍵（例：生命徵象面板的 `MIN-1` 是每分鐘次數，原譯「最低-1」）。3 個 owner 裁決錨點改用 As1 值（AN-94、城市迷彩 ALICE 背包、WD-40）。
+- **MOD 改了英文的已出貨文字跟著改（62 項）。**
+  - Manual Save & Slot Manager 與 Smart Animal Waste（各 10 項）、Spare Engine Parts Crafting 與 Living World（各 6 項）。
+  - Burd's Survival Journals（5 項）、Stay With Me、Knox Packs、Plysken Solar Revolution（各 4 項），其他 7 個 MOD 各 1–3 項。
+  > 技術要點：As1 衍生層改 `sources/ch`＋`cn_overrides`，own 層經 `apply_translations` 更新，Living World 與 Smart Animal Waste 走 own 目錄。上游刪掉的 7 個鍵移除本包譯文。
+
+### Fixed
+
+- **複核時找出的舊譯錯誤（50 項）。**
+  - Burd's Survival Journals 把書寫用的筆寫成「鋼筆」（原版的普通筆叫「原子筆」），改成「原子筆、鉛筆等書寫工具」（5 項）。
+  - Stay With Me 的座位視窗寫死「她」，男性同伴也會看到，改成「同伴」；漂白劑與清潔液照原版流體名（2 項）。
+  - My So-Called Toy 的珂賽特模型簡中照官方車名「珂赛特」（8 項）；Airdrop 的「啟用軍方空投」其實是允不允許軍用物資，改成「允許軍用物資」（1 項）。
+  - Senator 武術核心 4 個連段的簡中（例：「八臂连击终结」改「八肢连招」）。
+  - '69 Chevrolet Camaro 的配方名與車名繁中統一寫「雪佛蘭Camaro」，和物品名一致；車頂架的「容量」改「儲物空間」、車名多出的「製作」拿掉（27 項）。Spare Engine Parts Crafting 的配方名照原版物品名「引擎零件」（3 項）。
+  > 技術要點：As1 層以 `sources/ch`＋`cn_overrides` 修，own 層經 `apply_translations`。另一個 MOD 的 '79 Camaro 物品名也寫「科邁羅」，整個 MOD 一致，不動。
+
 ## [42.22.2-1.86.0] - 2026-12-03
 
 ### Added
