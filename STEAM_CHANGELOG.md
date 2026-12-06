@@ -1,37 +1,35 @@
-[h1][B42]繁體簡體模組翻譯 By Minidoracat 如一漢化組 42.22.2-1.87.0[/h1]
-[i]2026-12-04[/i]
+[h1][B42]繁體簡體模組翻譯 By Minidoracat 如一漢化組 42.22.2-1.88.0[/h1]
+[i]2026-12-06[/i]
 
 [b]English summary[/b]
 [list]
-[*] New text from 21 recently updated mods is now translated (1,599 entries), mostly Stay With Me companion lines, Living World conversations and Burd's Survival Journals.
-[*] Simplified Chinese now follows the As1 unified mod translation v3.15.0 for about 16,400 texts; 487 As1 mistranslations keep our earlier wording. Traditional Chinese is unchanged.
-[*] Added Traditional Chinese for 188 texts newly covered by As1, such as Sandevistan and Vietnam War Rations.
-[*] Updated 62 texts whose English changed, and fixed 50 older mistranslations found in review, including the '69 Camaro naming and Burd's writing tools.
+[*] New text from 9 recently updated mods is now translated (303 entries), mostly Exotic Dancer Profession Christmas outfits, MRE Chronicles accessory packs, Guns of Tien and Escape From Zomboid Firearms.
+[*] Updated 48 texts whose English changed, including MRE ration descriptions, Stay With Me settings labels and the Advanced Health System uses-remaining tooltip.
+[*] Fixed 8 older wordings in Exotic Dancer Profession, Stay With Me, IDBFS and Escape From Zomboid Firearms.
 [/list]
 
 [h3]✨ Added[/h3]
 [list]
-[*] [b]21 個 MOD 更新後新增的文字補上繁簡中文（1,599 項）。[/b]
+[*] [b]9 個 MOD 更新後新增的文字補上繁簡中文（303 項）。[/b]
 [list]
-[*] Stay With Me 同伴 NPC 的讀書與收禮反應、家務與看家工作、車內台詞與沙盒設定（566 項）。
-[*] Living World 的交談視窗、話題、心願委託與新說明頁（438 項）；Burd's Survival Journals 的日記匯出匯入（143 項）。
-[*] Senator 武術核心（101 項）、Airdrop（65 項）、My So-Called Toy（54 項）、Smart Animal Waste（43 項）、Guns of 93（41 項）等另外 18 個 MOD。
+[*] Mattnetic's Exotic Dancer Profession 的聖誕節服裝、新舞步與換裝選項（81 項）。
+[*] The MRE Chronicles 的配件包 B、C、新口糧與零食、技能書沙盒選項（76 項）；兩條燕麥說明補上物品實際讀取的鍵（2 項）。
+[*] Guns of Tien 的 ASh-12、AN-94 與 12.7x55mm 彈藥（57 項）；Escape From Zomboid Firearms 的空彈殼與材質選項（49 項）。
+[*] Stay With Me 同伴 NPC 的設定分頁、外觀編輯的體型級距與打破窗戶（35 項）；其餘 2 個 MOD 共 3 項。
 [/list]
-[*] [b]As1 v3.15.0 新收的 188 項補上繁中[/b]：Sandevistan、Vietnam War Rations、Better Building Plus、Radio Trader、Wingsmith 飛機零件等。
 [/list]
 
 [h3]🔄 Changed[/h3]
 [list]
-[*] [b]簡中改用 As1 v3.15.0 的新版譯文（約 16,400 項）[/b]，繁中不受影響：Living NPC、Casualties Undead、Lost Province、Senator 武術核心等 49 個 MOD。As1 譯錯的 487 項保留本包原譯。
-[*] [b]MOD 改了英文的已出貨文字跟著改（62 項）[/b]：Manual Save & Slot Manager、Smart Animal Waste、Spare Engine Parts Crafting、Living World 等 15 個 MOD。
+[*] [b]8 個 MOD 改了英文的 48 項跟著重譯。[/b]
+[list]
+[*] The MRE Chronicles 口糧內容物的說明改成完整描述（24 項）；Stay With Me 的設定選項改成不分男女的短標籤（14 項）。
+[*] Advanced Health System 的剩餘次數提示跟上新版格式，數字才會正確代入（2 項）；電擊器、縫合器的「剩餘電量」改成「剩餘次數」。
+[*] TheShortcut 的「透明度」改成「不透明度」（2 項），其餘 4 個 MOD 共 6 項。
 [/list]
-
-[h3]🔧 Fixed[/h3]
+[*] [b]修正 4 個 MOD 已出貨譯文的用詞（8 項）。[/b]
 [list]
-[*] [b]複核時找出的舊譯錯誤（50 項）。[/b]
-[list]
-[*] '69 Chevrolet Camaro 的配方名與車名繁中統一寫「雪佛蘭Camaro」（27 項）。
-[*] Burd's Survival Journals 的書寫工具不再寫成「鋼筆」；Stay With Me 的座位視窗不再對男性同伴寫「她」。
-[*] My So-Called Toy 的珂賽特、Airdrop 的「允許軍用物資」、Senator 武術核心的連段、Spare Engine Parts Crafting 的引擎零件。
+[*] Exotic Dancer 的舞蹈說明把肌肉疲勞誤寫成拉傷；簡中「体质」改成原版的「体格」，觀眾範圍單位改成「格」。
+[*] Stay With Me 缺撬棍的提示改成不分男女；IDBFS 建造壓榨機的配方名改成和物品同名；EFZ 簡中準星亮度改「分划亮度」。
 [/list]
 [/list]
