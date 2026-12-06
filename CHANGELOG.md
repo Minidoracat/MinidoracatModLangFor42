@@ -4,6 +4,28 @@
 
 格式基於 [Keep a Changelog](https://keepachangelog.com/zh-TW/1.1.0/)，版本號遵循 `{PZ版本}-{Mod主版本}.{次版本}.{修訂}` 格式。
 
+## [Unreleased]
+
+### Added
+
+- **9 個 MOD 更新後新增的文字補上繁簡中文（303 項）。**
+  - Mattnetic's Exotic Dancer Profession 的聖誕節服裝、新舞步與換裝選項（81 項）。
+  - The MRE Chronicles 的配件包 B、C、新口糧與零食、技能書沙盒選項（76 項）；兩條燕麥說明補上物品實際讀取的鍵（2 項）。
+  - Guns of Tien 的 ASh-12、AN-94 與 12.7x55mm 彈藥（57 項）；Escape From Zomboid Firearms 的空彈殼與材質選項（49 項）。
+  - Stay With Me 同伴 NPC 的設定分頁、外觀編輯的體型級距與打破窗戶（35 項）；其餘 2 個 MOD 共 3 項。
+  > 技術要點：追蹤器 2026-12-05 #1651–#1662「可能過時」（9 個 MOD），steamcmd 重抓 9 個，8 個對上 tracker state；Guns of Tien 在追蹤器之後又更新，重抽英文基準、照現行版翻（多 77 鍵、刪 2 鍵）。缺口以 prep 為準（301 鍵）。4 路翻譯（agy）＋GPT 複核 4 組，提了 19 條、全數採納。MRE 上游翻譯檔把兩條燕麥說明的鍵拼成 `Tooltip_MGsMRE_IntantOatsBerry`、`…IstantOatsMixedBerry`，script 宣告的是 `…InstantOatsBerry`、`…InstantOatsMixedBerry`，補上正確鍵。
+
+### Changed
+
+- **8 個 MOD 改了英文的 48 項跟著重譯。**
+  - The MRE Chronicles 口糧內容物的說明改成完整描述（24 項）；Stay With Me 的設定選項改成不分男女的短標籤（14 項）。
+  - Advanced Health System 的剩餘次數提示跟上新版格式，數字才會正確代入（2 項）；電擊器、縫合器的「剩餘電量」改成「剩餘次數」。
+  - TheShortcut 的「透明度」改成「不透明度」（2 項），其餘 4 個 MOD 共 6 項。
+- **修正 4 個 MOD 已出貨譯文的用詞（8 項）。**
+  - Exotic Dancer 的舞蹈說明把肌肉疲勞誤寫成拉傷；簡中「体质」改成原版的「体格」，觀眾範圍單位改成「格」。
+  - Stay With Me 缺撬棍的提示改成不分男女；IDBFS 建造壓榨機的配方名改成和物品同名；EFZ 簡中準星亮度改「分划亮度」。
+  > 技術要點：AHS 上游把 `%d/%d` 改成 `%s/%s`，Lua 以帶參 `getTextOrNull(key, remaining, maxUses)` 取值。Charges 用在皮膚縫合器、霧化器、電擊器，不是電量。Need_Crowbar 不在 `BridgeData.GENDERED_KEYS`、沒有 Male 版，男性同伴也讀這句。
+
 ## [42.22.2-1.87.0] - 2026-12-04
 
 ### Added
