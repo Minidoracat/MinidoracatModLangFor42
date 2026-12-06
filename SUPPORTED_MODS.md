@@ -10,7 +10,7 @@
 > 「涵蓋範圍」欄若有 ⚠️，代表該 MOD 有部分文字沒有走遊戲的翻譯機制（Lua 寫死、自有文字系統等），本包（以及任何翻譯包）都無法覆蓋，該部分會維持英文。
 > 此欄為**遇到才查證**的登記，並非全庫普查；空白只代表未發現或未查證，不保證完全涵蓋。
 
-共支援 **1519 個 Workshop 模組**（2194 個 mod ID）；另 **17 個已下架**（翻譯保留，見文末）。
+共支援 **1518 個 Workshop 模組**（2193 個 mod ID）；另 **18 個已下架**（翻譯保留，見文末）。
 
 | MOD | 中文名稱 | 摘要 | Mod IDs | 鍵數 | 覆寫本體 | 涵蓋範圍 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -965,7 +965,6 @@
 | ['76 Chrysler New Yorker](https://steamcommunity.com/sharedfiles/filedetails/?id=3730833846) | — | — | `76chryslerNewYorker` | 27 | — | — |
 | [FARP: Tactical Survival Relaxation](https://steamcommunity.com/sharedfiles/filedetails/?id=3731451178) | — | — | `Farp` | 21 | — | — |
 | [JB's Zombies Can't Hide [B42 SP/MP]](https://steamcommunity.com/sharedfiles/filedetails/?id=3731516424) | — | — | `JB_ZombiesCantHide` | 10 | — | — |
-| [Slow Gas Mask Filters [B42]](https://steamcommunity.com/sharedfiles/filedetails/?id=3731771123) | — | — | `SlowGasMaskFiltersB42` | 10 | — | — |
 | [Hunting Mod Enhanced](https://steamcommunity.com/sharedfiles/filedetails/?id=3732272546) | — | — | `HuntingModEnhanced` | 218 | — | — |
 | [Traits Extended](https://steamcommunity.com/sharedfiles/filedetails/?id=3732496045) | — | — | `TraitsExtended` | 18 | — | — |
 | [[Scrap/Survival] Recycle](https://steamcommunity.com/sharedfiles/filedetails/?id=3732507384) | — | — | `SalvageWorks` | ? | — | — |
@@ -1534,7 +1533,7 @@
 | [More Builds (B42)〔原創翻譯〕](https://steamcommunity.com/sharedfiles/filedetails/?id=515555911) | 更多建築 | 新增大量原版風格家具、家電、牆面、門窗、地板與戶外物件的建造介面. | `MoreBuilds` | 1363 | — | — |
 | [US Military Pack [B 41\|42.12\|42.13]](https://steamcommunity.com/sharedfiles/filedetails/?id=612100872) | 美軍裝備包 | 新增 OCP 與 UCP 迷彩的美軍制服與多款軍用背包，殭屍生成機率可調。 | `USMilitaryPack` | 9 | — | — |
 
-## 已下架模組（17 個，翻譯保留）
+## 已下架模組（18 個，翻譯保留）
 
 以下模組已無法於 Workshop 存取（作者隱藏／移除或遭下架）。翻譯內容保留，既有訂閱者與側載玩家仍可使用；若重新上架會自動恢復追蹤並移回上表。
 
@@ -1549,6 +1548,7 @@
 | [Swim Skill](https://steamcommunity.com/sharedfiles/filedetails/?id=3654513156) | — | — | `swim_skill` | 13 | — | — | 2026-10-17 |
 | [[B42.20] Bag Upgrade Plus](https://steamcommunity.com/sharedfiles/filedetails/?id=3668094025) | — | — | `BagUpgradePlusUpdated` | 55 | — | — | 2026-10-24 |
 | [[B42.20] Bag Upgrade Plus Realistic](https://steamcommunity.com/sharedfiles/filedetails/?id=3669286020) | — | — | `BagUpgradePlusRealistic` | 55 | — | — | 2026-10-24 |
+| [Slow Gas Mask Filters [B42]](https://steamcommunity.com/sharedfiles/filedetails/?id=3731771123) | — | — | `SlowGasMaskFiltersB42` | 10 | — | — | 2026-12-06 |
 | [Claimable Outposts B42.20](https://steamcommunity.com/sharedfiles/filedetails/?id=3745620322) | — | — | `claimableoutposts`, `claimableoutposts_bandits_npc`, `claimableoutposts_guns_of_marz_legacy_loot`, `claimableoutposts_guns_of_marz_loot`, `claimableoutposts_real_firearms_loot`, `claimableoutposts_us_military_grenades_loot` | 249 | — | — | 2026-11-23 |
 | [Nuclear Protocol B42.19](https://steamcommunity.com/sharedfiles/filedetails/?id=3764265933) | — | — | `NuclearProtocolB42` | 32 | — | — | 2026-11-23 |
 | [Blackout Predators](https://steamcommunity.com/sharedfiles/filedetails/?id=3766513120) | 黑暗捕食者（Blackout Predators） | 新增夜魔捕食者，含固定巢穴系統（可設定活躍巢穴上限）與環境尖叫間隔等沙盒及選項設定。 | `blackoutpredators` | 33 | — | — | 2026-11-23 |
