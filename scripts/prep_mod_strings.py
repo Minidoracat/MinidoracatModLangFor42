@@ -614,7 +614,7 @@ def main() -> int:
     batch_owners: set[str] = set()            # 本批 wid 底下的 owner（決定 blocking 範圍）
     gap: dict[str, tuple[str, str]] = {}      # "<file>|<key>" -> (en, wid)
 
-    # prep 仍需讀 schema 9 歷史 state，故用 current＋legacy 聯集；現行 schema 10 的
+    # prep 仍需讀 schema 9 歷史 state，故用 current＋legacy 聯集；schema 10 起的
     # `backfill_done` 另用 CURRENT_EXTRACTOR_KINDS，刻意不共用。
     KNOWN_KINDS = tracker.EXTRACTOR_KINDS
 

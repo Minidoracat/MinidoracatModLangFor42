@@ -99,7 +99,7 @@ SCHEMA_VERSION = 1
 #     schema 8（2026-08-12）：上游 Translate JSON 改用 `load_upstream_json` 容錯解析
 #     結尾多餘逗號——先前整檔跳過，等於該檔的鍵對追蹤器與覆蓋率永久不存在。
 #     schema 9（2026-08-19）：`script_item`／`script_item_dn` 的 key 由裸區塊名改為完整
-#     fullType `Module.Item`（見 `_module_by_line`）。B42 查物品名走
+#     fullType `Module.Item`（module 邊界見 `_module_spans`）。B42 查物品名走
 #     Item.OnScriptsLoaded() → Translator.getItemNameFromFullType() → itemName.get(fullType)，
 #     對應出貨鍵是 ItemName.json 的裸鍵 `Module.Item`；record 少了 module 就無法把「上游有
 #     這個物品」對上「我方出貨了這個鍵」，coverage 因此完全看不到 script 物品顯示名缺口
@@ -109,13 +109,18 @@ SCHEMA_VERSION = 1
 #     schema 10：停止把 MOD Lua 納入 layer-A。專案只維護 JSON 翻譯；Lua 寫死文字或
 #     consumer 行為交由 issue 提交者向 MOD 作者回報。schema bump 讓既有 Lua records
 #     靜默重建 baseline，不因大量 removed records 開「可能過時」issue。
-EXTRACTOR_SCHEMA = 10
+#     schema 11（2026-12-06）：module 邊界改照引擎的 token 切法（`_module_spans`）。逐行版
+#     認不出「標頭同一行 `{` 後還有內容」（`module Base { imports { Base }`、整個 module 壓成
+#     一行）與「`module` 單獨一行、名字在下一行」，物品落 `?.`（5 個 wid、113 筆 item）。新舊
+#     兩版在 9,753 個 workshop script 檔只差這 113 筆、已解出的 fullType 0 筆改變，故遷移是
+#     離線把全庫 state 標成 11、只重抽輸出會變的 wid（tracker.md「改動前後必做」1）。
+EXTRACTOR_SCHEMA = 11
 
 # `script_item`／`script_item_dn` 的 key 自此 schema 起帶 module（＝可與 ItemName 出貨鍵
 # 精確比對）。低於此值的 per-mod 基準一律判「不可判定」，不得當成零缺口。
 ITEM_MODULE_SCHEMA = 9
 
-# schema 10 現行抽取面；Lua kinds 只保留在歷史 schema 9 讀取白名單。
+# schema 10 起的抽取面（11 只改 module 邊界，kinds 不變）；Lua kinds 只保留在歷史 schema 9 讀取白名單。
 TEXT_BEARING_KINDS = frozenset({"translate_en", "script_item_dn"})
 CURRENT_EXTRACTOR_KINDS = frozenset({
     "translate_en", "script_item_dn", "script_item", "script_recipe",
@@ -795,8 +800,8 @@ def _mask_comments(text: str) -> str:
     **成對**的 `/* */`——`lastIndexOf("*/")` 為 -1 時整個 while 不進、原文保留——且
     **完全不認 `//`**。故這裡刻意只遮成對 `/* */`，未閉合的 `/*` 原樣留下，`//` 一概不遮：
     `DisplayName = Foo // bar,` 的值在引擎眼中就是 `Foo // bar`（`readBlock` 的 value
-    收到逗號為止），整檔遮 `//` 會憑空改掉上游原文。行尾 `//` 裡的大括號因此仍可能墊高
-    depth，那條路由 `_module_by_line` 的毒化防線接手（退化成可見盲區，不產出錯 fullType）。
+    收到逗號為止），整檔遮 `//` 會憑空改掉上游原文。行尾 `//` 裡的大括號在引擎眼中也是
+    真的大括號，`_module_spans` 與 `_top_level_item_decls` 照樣計入，和引擎一起失準。
 
     先前只跳「整行以 `/` 開頭」的行，於是跨行 `/* … */` 內的 item 宣告照樣被抽成
     record：落在 module 之外時只是 `?.` 雜訊（可見），落在 module 之內時會變成**假
@@ -826,8 +831,9 @@ def _mask_comments(text: str) -> str:
     的 `/*U`，引擎刪 `[U, 最後的 */]` **整段**（連中間真實內容），這是巢狀整組刪除的正常
     語意，我方 `_mask_comments` 同樣如此處理，不算偏離。
 
-    同批未命中的另一項偏離：本實作把註解**換成等長空白**（行號與 offset 必須守恆，
-    `_module_by_line` 依賴逐行對位），引擎則是真的**刪除**。差別只在註解夾在識別字中間
+    同批未命中的另一項偏離：本實作把註解**換成等長空白**（offset 與行號必須守恆：非 item
+    區塊名逐行匹配，item 的 module 歸屬靠 offset），引擎則是真的**刪除**。差別只在註解
+    夾在識別字中間
     時——`it/*x*/em Foo {` 引擎接成 `item Foo {`、我方留下 `it     em Foo {` 而不認得。
     要同時保住行號對位與貼合刪除語意，得改成「刪除＋維護 offset 映射表」，成本遠高於
     收益（0 命中）。
@@ -881,20 +887,21 @@ def _top_level_item_decls(masked: str) -> list[tuple[int, int, str]]:
     `CreateFromToken()` 只處理 `token.indexOf("module") == 0` 的 token，故那種 item 不會
     被載入——仍收下但由呼叫端標成 `UNKNOWN_MODULE`（可見盲區），不當成真物品。
 
-    **已知語意偏離（實測 489 個 workshop script 檔全部 0 命中，故現況輸出與引擎一致；
-    要修必須連同 `EXTRACTOR_SCHEMA` bump 並全庫重抽——同一 schema 必須同一 parser，
-    本機樣本不是全宇宙，未訂閱 mod 若命中就會留下舊 parser 的 phantom/漏值）**：
+    **已知語意偏離（2026-12-06 在 9,753 個 workshop script 檔實測：第 1 項 1 筆、第 2 項
+    0 筆；要修必須連同 `EXTRACTOR_SCHEMA` bump，而差異面無法從 state 列舉、得全庫重抽——
+    同一 schema 必須同一 parser）**：
       1. `_ITEM_DECL_RE` 只檢查前一字元非識別字，沒有錨到 token 邊界。引擎的
          `ScriptModule.GetTokenType()` 取 `token.substring(0, indexOf('{')).trim()` 再截到
          第一個空白，故 `// item Foo {` 的 type 是 `//`、**不會**交給 item bucket；本實作
          會收下它。正解＝match 後回掃到最近的 `{`／`}`（或檔首），中間須全為空白才收。
+         實例：3723942896 `WolfBond_EvacuationLockbox_Items.txt` 的第一個 item 前有兩行
+         `//`，引擎不載入 `EvacuationLockbox`，這裡記成 `WolfBond.EvacuationLockbox`
+         （鍵已出貨＝死鍵，無害；未出貨時會被算成缺口）。
       2. `depth >= 2` 的 item 宣告一律靜默丟棄。正常情形那是巢狀層（該丟），但若大括號
          配對被墊高（行尾 `//` 裡的大括號、屬性值裸大括號），module 層的**真** item 也會
-         被丟成「連 record 都沒有」——比 `_module_by_line` 的毒化（退化成可見 `?.`）更隱蔽。
-         **沒有安全的 heuristic**：真巢狀 item 通常同樣位於實體行首（self-test 的
-         `PhantomInput` 就是），拿行首當判準會把大量巢狀 item 誤記成 `UNKNOWN_MODULE`。
-         要修就得重建可信的 token/depth 邊界（與 `parseTokens()` 同構），或把
-         `_module_by_line` 的毒化狀態一併傳進來共用同一份判斷。
+         被丟成「連 record 都沒有」。引擎數的是同一份大括號，同樣不會把它當 module 頂層
+         item，所以輸出和引擎一致；只是報表裡完全看不到（`_module_spans` 對沒收尾的
+         module 不給 span，depth 1 的 item 至少落 `?.` 可見）。
     """
     out: list[tuple[int, int, str]] = []
     depth = 0
@@ -961,18 +968,16 @@ def _item_display_name(text: str, body_start: int) -> str | None:
     return found
 
 
-# `module X { … }` 的區塊邊界（EXTRACTOR_SCHEMA=9）。只有 item 需要它——物品名查表用
-# 完整 fullType，而配方名走 `Translator.getRecipeName(裸區塊名)`、車輛名走
-# `IGUI_VehicleName<裸名>`，那些 kind 加前綴反而會讓 verify_dist [16] 的上游實據對不上。
+# `module X { … }` 的區塊邊界（EXTRACTOR_SCHEMA=9 起；11 起照引擎 token 切法，見 `_module_spans`）。
+# 只有 item 需要它——物品名查表用完整 fullType，而配方名走 `Translator.getRecipeName(裸區塊名)`、
+# 車輛名走 `IGUI_VehicleName<裸名>`，那些 kind 加前綴反而會讓 verify_dist [16] 的上游實據對不上。
 #
-# 名字的取法與 item 同源（`ScriptManager.CreateFromToken()`，`ScriptManager.java:1308-1311`）：
+# 名字的取法與 item 同源（`ScriptManager.CreateFromToken()`，`ScriptManager.java:1304-1330`）：
 # `token.split("[{}]")[0].replace("module", "").trim()`。故**不剝 `//`**——`module Base // x`
-# 的 module 名在引擎眼中真的是 `Base // x`，剝掉會產出偏離引擎的鍵，違反「module 名不可猜」
-# （實測 585 個 workshop script 檔 0 命中此形，故現況零影響）。`/* */` 已由 `_mask_comments`
-# 遮成空白，regex 尾端的 `\s*` 自然吃掉，不需另一層剝除。
-# 另注意引擎的 `replace` 是**大小寫敏感且全域**：名字裡若含小寫 tag 子字串會被挖掉
-# （`item my item x` → `my  x`）。實測 0 命中，故本實作不模擬該邊角。
-_MODULE_LINE_RE = re.compile(r"^\s*module\s+([^{}\r\n]+?)\s*(\{)?\s*$")
+# 的 module 名在引擎眼中真的是 `Base // x`，剝掉會產出偏離引擎的鍵，違反「module 名不可猜」。
+# `/* */` 已由 `_mask_comments` 遮成空白，trim 自然吃掉。引擎的 `replace` 大小寫敏感且全域
+# （`module my_module_x` 的名字是 `my__x`），這裡照做。
+_BRACE_RE = re.compile(r"[{}]")
 
 # 無法歸屬 module 的 item，其 key 用此前綴標記。**刻意不回退成裸名**：裸名混在
 # fullType 裡會被 coverage 當成另一種鍵形處理，於是「module 解析漏判」與「該 item
@@ -981,82 +986,50 @@ _MODULE_LINE_RE = re.compile(r"^\s*module\s+([^{}\r\n]+?)\s*(\{)?\s*$")
 UNKNOWN_MODULE = "?"
 
 
-def _module_by_line(lines: list[str]) -> list[str | None]:
-    """每行 → 所屬 module 名（不在任何 module 區塊內則 None）。
+def _module_spans(masked: str) -> list[tuple[int, int, str | None]]:
+    """頂層 module 區塊的 `[(body 起點, body 終點, module 名)]`，照引擎的 token 切法。
 
-    以大括號配對界定範圍，故同檔多 module 各自歸屬（#184 那個 mod 同檔就有
-    `module Base` 與 `module FrockinSplendor`），**不是取檔內第一個**。PZ 的 module
-    只能是頂層區塊，故只在 depth==0 認標頭；`{` 允許同行或下一非空行（同
-    `_SCRIPT_LINE_RE` 慣例）。
+    `ScriptParser.parseTokens()`（42.22.2 `ScriptParser.java:89-119`）只數大括號切頂層
+    token、沒有行的概念；`ScriptManager.CreateFromToken()` 只收 trim 後以 `module` 開頭的
+    token，名字＝第一個 `{` 之前的全部文字、全域 `replace("module", "")` 再 trim。所以標頭
+    同一行 `{` 後接內容、`module` 單獨一行而名字在下一行、一行好幾個 module、`} module B {`
+    都合法；`module` 前面有任何字（`dmodule`、`// note` 行、黏在前面的 `}`）整個區塊就不
+    載入。以大括號配對界定範圍，同檔多 module 各自歸屬（#184 那個 mod 同檔就有 `module Base`
+    與 `module FrockinSplendor`）。`//` 不是註解，裡面的大括號照算——和 `_top_level_item_decls`
+    同一份大括號模型，引擎失準時這裡一起失準，不會拼出引擎沒有的 fullType。
 
-    呼叫端（`_iter_script_records`）傳入的是 `_mask_comments` 遮蔽過的行，故 `/* */` 內的
-    大括號不再干擾；本函式仍自行跳 '/' 開頭的整行註解，對未遮蔽輸入也不致誤判。剩下的
-    失準來源是**行尾 `//`**（引擎不認 `//`，故不遮）與屬性值裡的裸大括號（實測 583 個
-    workshop script 檔各 0 命中）：失準後 `depth != 0` 會使後續 `module Y` 標頭永遠不被辨識，
-    Y 的 item
-    會沿用前一個 module 名而拼出**看似有效卻錯誤**的 fullType——那比落入 `UNKNOWN_MODULE`
-    更糟（錯 module 可能剛好命中另一個已出貨鍵，於是真缺口再次靜默）。故一旦在 depth>0
-    看見頂層 `module` 標頭（PZ 的 module 只能是頂層，這就是配對已失準的確證），即**毒化
-    該檔剩餘部分**：其後所有行一律不歸屬 module，item 落 `UNKNOWN_MODULE` 而顯性化。
+    落單的 `}` 照引擎處理：它結束一個沒有大括號的 token；緊貼上一個 token 結尾時引擎從
+    位置 1 起找、看不到它，那個 `}` 就黏在下一個 token 開頭。
 
-    已知殘留（fail-visible，不修）：`module X { // 註解` 這種「同行 `{` 之後還有註解」
-    整行不匹配 `_MODULE_LINE_RE`（`\\s*$` 吃不下），該 module 認不出 → 其 item 落
-    `UNKNOWN_MODULE`。實測同樣 0 命中，且後果可見而非錯值。
-
-    **已知語意偏離（實測 489 個 workshop script 檔 0 命中；要修必須連同
-    `EXTRACTOR_SCHEMA` bump 並全庫重抽）**：本函式對「整行以 `/` 開頭」`continue`，因而
-    **不計該行的大括號**。`/* */` 已由 `_mask_comments` 遮成空白（那種行的 `stripped`
-    是空的），所以這個分支現在只攔到 `//` 開頭的行——而依 `ScriptBucket.CreateFromTokenPP()`
-    的實據，引擎**不認 `//` 為註解**、那些大括號是真的。於是同一份 masked 文字有兩套
-    depth 模型：`_top_level_item_decls` 逐字元計入 `//` 行的大括號（與引擎一致），本函式
-    不計。方向是**本函式讓 module 持續過久**：`// }` 那個 `}` 引擎會算、depth 提早降回 0，
-    本函式不算、`cur` 繼續掛著，於是其後的 item 被歸到**早已關閉的 module** 而拼出看似
-    有效的錯 fullType（不是 fail-visible 的 `?.`）。錯 module 可能剛好命中另一個已出貨鍵，
-    真缺口再次靜默——與本函式毒化防線要防的失效模式同類。
+    比引擎保守的兩處（記 None，item 落 `UNKNOWN_MODULE`，可見）：名字空白或 trim 後仍含
+    換行（`module X⏎Something = 1,⏎{`：引擎照樣建出那個怪名字的 module，但它不會是出貨鍵）；
+    沒收尾的區塊不給 span（引擎的 `parseTokens()` 在這種檔不會正常結束）。
     """
-    out: list[str | None] = [None] * len(lines)
-    cur: str | None = None      # 目前生效的 module
-    pending: str | None = None  # 已見 `module X`，等它的 "{"
+    spans: list[tuple[int, int, str | None]] = []
     depth = 0
-    poisoned = False            # 大括號配對已失準 → 其後一律不歸屬
-    for i, line in enumerate(lines):
-        stripped = line.lstrip()
-        if stripped.startswith("/"):
-            out[i] = cur
+    tok = 0       # 目前頂層 token 的起點
+    first = -1    # 該 token 的第一個 `{`
+    for m in _BRACE_RE.finditer(masked):
+        i = m.start()
+        if masked[i] == "{":
+            if depth == 0:
+                first = i
+            depth += 1
             continue
-        m = _MODULE_LINE_RE.match(line)
-        if m and depth > 0:     # 頂層標頭卻在區塊內 ⇒ 配對失準（見 docstring）
-            poisoned = True
-        if poisoned:
-            out[i] = None
+        depth -= 1
+        if depth > 0:
             continue
-        if depth == 0:
-            if m:
-                # `module Rotators /* Legacy */` 真實存在；名字解不出時 cur 留 None，
-                # 該區塊內的 item 就落 UNKNOWN_MODULE（可見），而非拼出錯誤 fullType。
-                # 名字只 trim（引擎 `replace(tag,"").trim()`）；`/* */` 已由 `_mask_comments`
-                # 遮成空白，`//` 依實據**屬於名字**，都不另外剝除。
-                name = m.group(1).strip() or None
-                if m.group(2):          # `module X {` 同行：該行的 "{" 即區塊起點
-                    cur, pending, depth = name, None, 1
-                    out[i] = cur
-                else:                   # `{` 在下一非空行（regex 保證本行無大括號）
-                    pending = name
+        if depth < 0:           # 落單 `}`
+            depth = 0
+            if i == tok:        # 緊貼上一個 token：引擎從位置 1 起找，這個 `}` 黏在下一個 token 開頭
                 continue
-            if pending is not None:
-                # 空行不作廢（`module X` 與 `{` 之間空行是常見寫法）；任何其他非註解
-                # 內容出現＝該標頭沒接區塊，`pending` 必須立刻作廢——留著會讓後面第
-                # 一個無關的頂層 `{` 被誤認成它的起點，產出**看似有效卻錯誤**的
-                # fullType，比落入 UNKNOWN_MODULE 更糟（錯 module 會誤判已覆蓋）。
-                if stripped.startswith("{"):
-                    cur, pending = pending, None
-                elif stripped:
-                    pending = None
-        out[i] = cur
-        depth += line.count("{") - line.count("}")
-        if depth <= 0:
-            depth, cur = 0, None
-    return out
+        else:
+            head = masked[tok:first].strip()
+            if head.startswith("module"):
+                name = head.replace("module", "").strip()
+                spans.append((first + 1, i, name if name and "\n" not in name else None))
+        tok, first = i + 1, -1
+    return spans
 
 
 def _iter_script_records(mod_dir: Path) -> list[tuple[str, str, str, str]]:
@@ -1066,7 +1039,8 @@ def _iter_script_records(mod_dir: Path) -> list[tuple[str, str, str, str]]:
     EXTRACTOR_SCHEMA=5：掃全部 media/scripts 目錄、relpath 為 mod_dir 相對。
     同檔同名 item 重複定義時 DisplayName 取後者（PZ 後定義生效，同 translate .txt 慣例）。
     EXTRACTOR_SCHEMA=9：item 系列的 key 為完整 fullType `Module.Item`；其餘 kind 維持
-    裸區塊名（見 `_MODULE_LINE_RE` 註解）。
+    裸區塊名（見 `_module_spans` 上方註解）。EXTRACTOR_SCHEMA=11：module 歸屬改照引擎的
+    token 切法（`_module_spans`）。
     """
     records: list[tuple[str, str, str, str]] = []
     # 引擎以 equalsIgnoreCase 找 media／scripts（ScriptManager.loadScripts →
@@ -1087,10 +1061,11 @@ def _iter_script_records(mod_dir: Path) -> list[tuple[str, str, str, str]]:
                 continue
             rel = tf.relative_to(mod_dir).as_posix()
             # 遮蔽 `/* */` 後再掃：註解掉的 item 區塊在引擎眼中不存在，抽出來會變成
-            # 假缺口（見 `_mask_comments`）。行數不變，故行號與原檔一一對應。
+            # 假缺口（見 `_mask_comments`）。等長遮蔽，offset 與行號都和原檔一一對應。
             masked = _mask_comments(text)
             lines = masked.splitlines()
-            module_of = _module_by_line(lines)
+            spans = _module_spans(masked)
+            span_starts = [s for s, _, _ in spans]
             # 非 item 的區塊名維持逐行匹配——verify_dist [16] 以現行 `script_craftRecipe`
             # 集合為死鍵判定實據，放寬它的匹配會改變 gate 行為，屬另一件事。
             for i, line in enumerate(lines):
@@ -1108,11 +1083,10 @@ def _iter_script_records(mod_dir: Path) -> list[tuple[str, str, str, str]]:
             # item 走**字元級**宣告掃描（`{` 同行或換行皆可）＋ comma-token DisplayName，
             # 與 ScriptParser.readBlock 的語意一致（見 `_ITEM_DECL_RE`／`_item_display_name`）。
             dn_map: dict[str, str] = {}
-            # 行號一次算好（`count("\n", 0, pos)` 逐筆重掃前綴＝O(items × 檔長)）
-            nl_pos = [i for i, c in enumerate(masked) if c == "\n"]
             for start, body, name in _top_level_item_decls(masked):
-                ln_no = bisect.bisect_left(nl_pos, start)
-                full = f"{module_of[ln_no] or UNKNOWN_MODULE}.{name}"
+                k = bisect.bisect_right(span_starts, start) - 1
+                module = spans[k][2] if k >= 0 and start < spans[k][1] else None
+                full = f"{module or UNKNOWN_MODULE}.{name}"
                 records.append(("script_item", rel, full, full))
                 dn = _item_display_name(masked, body)
                 if dn is not None:
@@ -2627,8 +2601,9 @@ def _item_dn_stats(
       2. `mirror` — `dn_text` 缺該筆的值（鏡像整個不存在時 `dn_text` 為空，該 mod 全數
          落入這一類），取不到 DisplayName 就無法判斷上游是否只給了 item id。
       重抽無效 —
-      3. `unknown_module` — `_module_by_line` 沒解出 module（畸形檔、大括號配對失準）。
-         要修的是 parser，不是重抽。
+      3. `unknown_module` — `_module_spans` 沒解出 module。多半是上游 module 標頭格式錯
+         （`dmodule`、`module X` 沒接 `{`、item 少了 `{` 讓 module 提早關閉），引擎同樣不載入
+         那些物品；重抽無效，只能回報上游。確認是引擎接受的寫法才改 parser。
       4. `malformed` — 上游 property 沒收尾逗號，引擎的 `split("=")[1]` 把下一欄名稱一起
          吃進 DisplayName（值含換行）。是上游 script 格式錯誤，只能回報上游或個案處理。
     `idonly`（DisplayName 等於 item id 或為空白）**不是盲區**，是獨立的扣除項，另行回報。
@@ -2897,7 +2872,8 @@ def cmd_coverage(args) -> int:
                   " → 重抽該 mod 即消除，但在那之前它的缺口數是低報的")
         if parser_blind:
             print(f"  · {len(parser_blind)} 個有 module 未解出（`?.` 鍵）"
-                  " → **重抽無效**，要修的是 `_module_by_line` 的 module 邊界解析")
+                  " → **重抽無效**，多半是上游 module 標頭格式錯、引擎同樣不載入；"
+                  "確認是引擎接受的寫法才改 `_module_spans`")
         if upstream_blind:
             print(f"  · {len(upstream_blind)} 個有上游 DisplayName 夾帶下一欄（無尾逗號）"
                   " → **重抽無效**，是上游 script 格式錯誤，只能回報上游或個案處理")
@@ -3555,7 +3531,9 @@ def cmd_self_test() -> int:
             f"情境15：跨行 /* */ 內的 item 被抽成 record（會變成假缺口）：{dn}"
         assert dn.get("Ghosted.Real") == "Real Item", \
             f"情境15：註解遮蔽把同 module 的真 item 一起吃掉了：{dn}"
-        assert dn.get("Unclosed.Kept") == "Kept Item", \
+        # 未閉合的 `/*` 不遮，item 照樣抽到；但它黏在 `module Unclosed` 前面，token 不以
+        # `module` 開頭，引擎不認那個 module（schema 11 起照實記 `?.`）
+        assert dn.get("?.Kept") == "Kept Item", \
             f"情境15：未閉合 /* 被遮到檔尾（引擎不刪，這裡也不該刪）：{dn}"
         rel = "common/media/scripts/items.txt"
         assert ("script_craftRecipe", rel, "Make Hammer", "Make Hammer") in recs, \
@@ -3594,26 +3572,58 @@ def cmd_self_test() -> int:
         assert ("script_item_dn", "mods/M/42/Media/Scripts/clothing/c.txt", "Base.Capped",
                 "Capped Dir") in recs, f"情境15：`Media/Scripts` 大小寫變體被裁掉或漏抽：{recs}"
 
-    # 大括號配對向上失準（行尾註解／屬性值裡的裸 `{`）：depth 回不到 0 會讓後續 module
-    # 標頭永遠不被辨識，其 item 沿用前一個 module 名而拼出**看似有效卻錯誤**的 fullType
-    # （錯 module 可能剛好命中另一個已出貨鍵 → 真缺口再次靜默）。必須退化成可見盲區。
-    poisoned = _module_by_line([
-        "module A",
-        "{",
-        "    item X",
-        "    {",
-        "        Tags = Foo, // 這裡有個沒配對的 {",
-        "    }",
-        "}",
-        "module B",
-        "{",
-        "    item Y",
-        "    {",
-        "    }",
-        "}",
-    ])
-    assert poisoned[10] is None, \
-        f"情境15：大括號失準後 module B 的 item 被錯歸屬（應退化為 UNKNOWN_MODULE）：{poisoned}"
+    # schema 11：module 邊界照引擎的 token 切法（`_module_spans`）。合法寫法要解出 module；
+    # 引擎不載入的寫法要留 `?.`（看得見的盲區），不能拼出引擎沒有的 fullType。
+    shapes = {
+        # 標頭同一行 `{` 後還有內容（EDP `EDP_ChristmasClothing.txt`）
+        "inline_imports": ("module Base { imports { Base }\n    item SameLine\n    {\n"
+                           "        DisplayName = Same Line,\n    }\n}\n", ["Base.SameLine"]),
+        # 整個 module 壓成一行（BGWL `BGWL_9x39.txt`）
+        "one_line": ("module Base { item OneLine { DisplayName = One Line, } }\n", ["Base.OneLine"]),
+        "two_modules_one_line": ("module A { item J { } } module B { item K { } }\n", ["A.J", "B.K"]),
+        # `module` 單獨一行、名字在下一行（More Traits `ToadTems.txt`）
+        "bare_module": ("module\nMoreTraits {\n    imports {\n        Base\n    }\n"
+                        "    item NextLine\n    {\n    }\n}\n", ["MoreTraits.NextLine"]),
+        "bare_module_spaced": ("module\n\nSpacedName\n{\n    item ThirdLine\n    {\n    }\n}\n",
+                               ["SpacedName.ThirdLine"]),
+        "close_then_module": ("module A\n{\n    item J2\n    {\n    }\n} module B {\n"
+                              "    item K2\n    {\n    }\n}\n", ["A.J2", "B.K2"]),
+        # 落單 `}` 自成一個 token，不影響下一個 module
+        "stray_brace_spaced": ("module A\n{\n    item X2\n    {\n    }\n}\n}\nmodule B\n{\n"
+                               "    item Y2\n    {\n    }\n}\n", ["A.X2", "B.Y2"]),
+        # 引擎的 replace 是全域的
+        "name_has_module": ("module my_module_x {\n    item Sub\n    {\n    }\n}\n", ["my__x.Sub"]),
+        # 以下引擎都不載入：留 `?.`
+        "dmodule": ("dmodule Base\n{\n    item Typo\n    {\n    }\n}\n", ["?.Typo"]),
+        "no_brace": ("module NoBrace\n\nitem TopA\n{\n}\nitem TopB\n{\n}\n", ["?.TopA", "?.TopB"]),
+        # item 少了 `{`，它的 `}` 提早關掉 module（Authentic Z Backpacks+）
+        "early_close": ("module Early\n{\n    item Broken\n        DisplayName = Broken,\n    }\n"
+                        "    item After\n    {\n    }\n}\n", ["?.After"]),
+        "bare_then_item": ("module\nitem Header {\n    DisplayName = Header,\n}\n", ["?.Header"]),
+        # `//` 不是註解：token 以 `//` 開頭就不是 module
+        "slash_before_header": ("// note\nmodule Base\n{\n    item Slashed\n    {\n    }\n}\n",
+                                ["?.Slashed"]),
+        "slash_brace": ("module Base\n{\n    item T1\n    {\n    }\n    // }\n    item T2\n    {\n    }\n}\n"
+                        "module Next\n{\n    item T3\n    {\n    }\n}\n", ["?.T2", "Base.T1", "Next.T3"]),
+        # 落單 `}` 緊貼上一個 token：引擎看不到它，黏在下一個 token 開頭
+        "stray_brace_glued": ("module A\n{\n    item X1\n    {\n    }\n}}\nmodule B\n{\n"
+                              "    item Y1\n    {\n    }\n}\n", ["?.Y1", "A.X1"]),
+        # 大括號向上失準、module 沒收尾：不給 span，不得沿用 A 拼出錯 fullType
+        "unbalanced_up": ("module A\n{\n    item X3\n    {\n        Tags = Foo, // 沒配對的 {\n"
+                          "    }\n}\nmodule B\n{\n    item Y3\n    {\n    }\n}\n", ["?.X3"]),
+    }
+    with tempfile.TemporaryDirectory() as td:
+        sdir = Path(td) / "media" / "scripts"
+        sdir.mkdir(parents=True)
+        for fname, (body, _) in shapes.items():
+            (sdir / f"{fname}.txt").write_text(body, encoding="utf-8")
+        got: dict[str, list[str]] = {}
+        for kind, rel, key, _ in _iter_script_records(Path(td)):
+            if kind == "script_item":
+                got.setdefault(rel.rsplit("/", 1)[1][:-4], []).append(key)
+        for fname, (_, want) in shapes.items():
+            assert sorted(got.get(fname, [])) == sorted(want), \
+                f"情境15：module 邊界（{fname}）應為 {sorted(want)}，實得 {sorted(got.get(fname, []))}"
 
     # record id 的分支 tag：決定同鍵在 common 與版本夾都定義時誰勝出
     assert _branch_tag("script_item_dn|mods/M/common/media/scripts/i.txt|Base.X") == "common"
