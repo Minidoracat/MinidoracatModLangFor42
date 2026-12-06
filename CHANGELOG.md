@@ -4,6 +4,12 @@
 
 格式基於 [Keep a Changelog](https://keepachangelog.com/zh-TW/1.1.0/)，版本號遵循 `{PZ版本}-{Mod主版本}.{次版本}.{修訂}` 格式。
 
+## [Unreleased]
+
+### Fixed
+
+- **Distillery & Biofuel Framework 的 2 條提示把隨身酒壺寫成「燒瓶」，改成「酒壺」（簡中「酒壶」），和本體翻譯包的物品名一致。**
+
 ## [42.22.2-1.88.0] - 2026-12-06
 
 ### Added
