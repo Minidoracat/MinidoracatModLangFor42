@@ -91402,8 +91402,8 @@
   },
   "Sandbox.json|Sandbox_RadioTraders_KeepRepOnDeath_tooltip": {
     "as1_value": "默认关闭: 角色死亡清空你在每位商人处的声望、里程碑与传奇状态, 与新角色开局时一穷二白一致. 开启后改为死亡后保留这些进度.",
-    "value": "默认关闭: 角色死亡会清空你与每个商人的声望、里程碑和传奇身份, 就和新角色开局时没有的其他一切一样. 开启后, 你的声望会在死亡后保留下来. 需要开启“进阶交易”.",
-    "reason": "2026-12-04 As1 v3.15.0：As1 新收此鍵，漏掉前置条件「需要开启“进阶交易”」"
+    "value": "默认关闭: 角色死亡会清空你与每个商人的声望、里程碑和传奇身份, 就和新角色开局时没有的其他一切一样. 开启后, 你的声望会在死亡后保留下来. 需要开启“进阶交易”. 若未启用“声望: 死亡后保留”, 角色死亡时也会重置任务进度, 包括已完成的任务、系列任务和战绩记录.",
+    "reason": "2026-12-09 #1663–#1686 批次：上游改英文：Off by default: character death wipes your reputation, miles"
   },
   "Sandbox.json|Sandbox_RadioTraders_LegendCallFloorBoost_tooltip": {
     "as1_value": "与每位活跃商人都达成完全信任后, 传奇给每位商人的停播接听率加一个固定值, 同时按固定值压低误听呼叫率. 默认0.15. 设为0关闭.",
@@ -93034,5 +93034,70 @@
     "as1_value": "皮革决斗护臂 (右)",
     "value": "厚皮革决斗护臂 (右)",
     "reason": "2026-12-09：As1 漏了「厚」，和一般版 MZ.RightLeatherVambrace 同名；照左手厚版 MZ.LeftLeatherVambraceThick 補上（ServerPatch 交接）。"
+  },
+  "UI.json|UI_RadioTraders_BountyRow": {
+    "as1_value": "赏金: 拖车营地欠债人 (开发中)",
+    "value": "赏金: 拖车营地欠债人",
+    "reason": "2026-12-09 #1663–#1686 批次：上游 2026-11-05 拿掉 (WIP)，譯文跟著拿掉「(開發中)」"
+  },
+  "Sandbox.json|Sandbox_RadioTraders_Bounties": {
+    "as1_value": "铁壁: 赏金 (开发中)",
+    "value": "铁壁: 赏金",
+    "reason": "2026-12-09 #1663–#1686 批次：上游拿掉 (WIP)，譯文跟著拿掉「(開發中)」"
+  },
+  "UI.json|UI_SMA_MenuToLevel": {
+    "as1_value": "距离%2级还需%1%%",
+    "value": "等级 %2 进度 %1%%",
+    "reason": "2026-12-09 #1663–#1686 批次：%1 是已完成的進度百分比（SMA_StyleWindow.lua:530-537），As1 寫成「还需」方向相反"
+  },
+  "UI.json|UI_SMA_MenuToMastery": {
+    "as1_value": "距离精通%2还需%1%%",
+    "value": "精通 %2 进度 %1%%",
+    "reason": "2026-12-09 #1663–#1686 批次：%1 是已完成的進度百分比（SMA_StyleWindow.lua:494），As1 寫成「还需」方向相反"
+  },
+  "UI.json|UI_SMA_TrainTooltip": {
+    "as1_value": "原地进行空击练习, 循环使用已解锁的连招. 武术等级提升缓慢 (远慢于实战).",
+    "value": "选择一个已解锁的连招, 站在原地依次出招. 正确完成连招可训练当前流派.",
+    "reason": "2026-12-09 #1663–#1686 批次：上游改英文：Choose an unlocked combo and enter each attack while standin"
+  },
+  "IG_UI.json|IGUI_BBP_RoofHelper_Note": {
+    "as1_value": "应用后会替换此轮廓区域内已规划的任何屋顶.",
+    "value": "用上方箭头选择要铺屋顶的部分. 点选形状, 选好“屋顶”和“山墙”的样式, 再点“应用”.",
+    "reason": "2026-12-09 #1663–#1686 批次：上游改英文：Top arrows pick the part to roof. Click a shape, pick tiles,"
+  },
+  "IG_UI.json|IGUI_BBP_RoofHelper_Note2": {
+    "as1_value": "背面坡保持裸露, 与原版的每个屋顶一样: 镜头永远看不到它们.",
+    "value": "应用会替换此部分已规划的屋顶. 背面坡保持裸露.",
+    "reason": "2026-12-09 #1663–#1686 批次：上游改英文：Apply replaces the roof planned on this part. Back slopes st"
+  },
+  "Print_Text.json|Print_Text_P4MySoCalledToy:P4SpiffotchiFlier_info": {
+    "as1_value": "风靡全国, 在各地玩具店被抢购一空的Spiffotchi, 终于抵达凯莉礼品屋!\\n\\n由于需求空前高涨, 供货数量有限.\\n请前往凯莉礼品屋或你当地的玩具店, 趁现在还能买到, 尽快入手吧!",
+    "value": "人气爆棚的Spiffotchi终于抵达路易斯维尔的玩具大家族!\\n\\n趁还有现货, 快来逛逛并入手一台吧!",
+    "reason": "2026-12-09 #1663–#1686 批次：上游改英文：The wildly popular Spiffotchi has finally arrived at TOYZ TO"
+  },
+  "UI.json|UI_SMA_Combo_cFanTwin": {
+    "as1_value": "通背双贯耳",
+    "value": "扇通背、捶、双峰贯耳",
+    "reason": "2026-12-09 #1663–#1686 批次：CN 漏了 Punch（捶），對照 EN「Fan, Punch, Twin Peaks」與 CH 補上"
+  },
+  "UI.json|UI_SMA_Combo_cStampHorse": {
+    "as1_value": "震脚野马分鬃",
+    "value": "震脚、野马分鬃、推掌",
+    "reason": "2026-12-09 #1663–#1686 批次：CN 漏了 Push，對照 EN「Stamp, Wild Horse, Push」補上；Push 沿用 cStampPush「推掌」"
+  },
+  "UI.json|UI_SMA_Combo_cStampTwin": {
+    "as1_value": "震脚双贯耳",
+    "value": "震脚、推掌、双峰贯耳",
+    "reason": "2026-12-09 #1663–#1686 批次：CN 漏了 Push，對照 EN「Stamp, Push, Twin Peaks」補上；Push 沿用 cStampPush「推掌」"
+  },
+  "Tooltip.json|Tooltip_MGsMRE_NukaDrink": {
+    "as1_value": "由努卡糖浆混入水源制成的饮料",
+    "value": "由核子糖浆混入水源制成的饮料",
+    "reason": "2026-12-09 #1663–#1686 批次：Nuka-Syrup 對齊物品名 MGsMRE.NukaSyrup「核子糖浆」"
+  },
+  "Tooltip.json|Tooltip_MGsMRE_StasisNuka": {
+    "as1_value": "一杯努卡酿造饮, 消除疲劳并提升耐力",
+    "value": "一杯核子饮, 消除疲劳并提升耐力",
+    "reason": "2026-12-09 #1663–#1686 批次：Nuka-Brew 對齊物品名「能量核子飲／饮」系列的「核子飲／饮」"
   }
 }

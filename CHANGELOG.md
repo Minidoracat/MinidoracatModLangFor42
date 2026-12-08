@@ -6,9 +6,34 @@
 
 ## [Unreleased]
 
+### Added
+
+- **16 個 MOD 更新後新增的文字補上繁簡中文（1037 項）。**
+  - Radio Trader B42 的中繼站、可攜式天線、新任務、外勤日誌與戰績頁（408 項）。
+  - Project Zomboid Optimiser 的效能分析器（F9）、卡頓記錄器與新設定（314 項）。
+  - Wounds Overhaul 的手指腳趾壞死與截除、3D 縫合（97 項）；Blackout Predators Extended 的巢穴地圖與城鎮（52 項）。
+  - Better Building Plus 的屋頂助手與工作清單（42 項）；The MRE Chronicles 的新口糧（34 項）。
+  - Senators Martial Arts Core 的招式練習（26 項）；Guns of Tien 的新槍與彈匣（15 項）；Division Gadgets 的堡壘護盾與沙盒選項（14 項）。
+  - Better Bodies 的體型設定（10 項）、Stay With Me 的門與彈匣選單（9 項）、EFZ 的按鍵修復（6 項），其餘 4 個 MOD 共 10 項。
+  > 技術要點：追蹤器 2026-12-09 #1663–#1686（23 張），steamcmd 重抓 21 個全部對上 tracker state，缺口以 prep 為準（1037 鍵）。
+  > 7 路翻譯（agy）＋GPT 複核 4 組，提 73 條：採納 70 條（6 條調整措辭），駁回 3 條。
+  > Division Gadgets 的 Bulwark Shield 照 Ubisoft 繁中官方譯名「堡壘護盾」；MRE 的 CRAM 照 Fallout 中文維基「飽飽牌」。
+
+### Changed
+
+- **7 個 MOD 改了英文的 9 項跟著重譯。**
+  - Senators Martial Arts Core 的練習說明改成新的操作方式；Better Building Plus 屋頂助手的兩條提示改寫（2 項）。
+  - My So-Called Toy 的傳單換了店名（TOYZ TOYZ TOYZ）；Radio Trader 的 2 條沙盒說明，其餘 3 個 MOD 各 1 項。
+
 ### Fixed
 
 - **Medieval Z 右手的厚皮革決鬥護臂少了「厚」，和一般版同名分不出來，改成「厚皮革決鬥護臂 (右)」（簡中「厚皮革决斗护臂 (右)」）。**
+- **修正 3 個 MOD 已出貨譯文（10 項）。**
+  - Radio Trader 的懸賞上游已拿掉「(WIP)」，譯文刪掉殘留的「(開發中)」（2 項）；簡中「通讯员选项」改成「操作员选项」。
+  - Senators Martial Arts Core 簡中的等級／精通進度把百分比說反，改成「等级 %2 进度」；3 個連段名補上漏譯的招式。
+  - The MRE Chronicles 兩條核子飲料說明的名稱對齊物品名（簡中「努卡」改「核子」）。
+  > 技術要點：Alice's Duffel Bag 拿掉 `aliceSvanillaDuffelBag` 子 MOD（#1686），23 個多 owner 鍵依剩下的 owner 重新背書，譯文不變。
+  > Slow Gas Mask Filters（#1669）已下架，名冊維持 active 監看；11 筆上游已刪的 own 鍵一併移除。
 
 ## [42.22.2-1.88.1] - 2026-12-06
 
