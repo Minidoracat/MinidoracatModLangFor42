@@ -4,6 +4,12 @@
 
 格式基於 [Keep a Changelog](https://keepachangelog.com/zh-TW/1.1.0/)，版本號遵循 `{PZ版本}-{Mod主版本}.{次版本}.{修訂}` 格式。
 
+## [Unreleased]
+
+### Fixed
+
+- **Medieval Z 右手的厚皮革決鬥護臂少了「厚」，和一般版同名分不出來，改成「厚皮革決鬥護臂 (右)」（繁中）。**
+
 ## [42.22.2-1.88.1] - 2026-12-06
 
 ### Fixed
