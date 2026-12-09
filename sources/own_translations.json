@@ -133704,9 +133704,9 @@
     "cn": "金额"
    },
    "IGUI_TM42_Admin_Ambush_Hint": {
-    "en": "Ambush: when the player arrives a countdown shows on screen and then zombies appear around the point. The mission is only completed when they are all dead. Use a small arrival radius (inside the building) and a spawn radius of 2 to 6. If the player leaves the radius during the countdown, it is cancelled. If they go far away during the fight, the mission is abandoned and the zombies stay on the map. Maximum set in Sandbox (up to 500 zombies).",
-    "ch": "伏擊: 玩家抵達時, 螢幕上會顯示倒數計時, 接著殭屍會在該地點周圍出現. 必須把殭屍全部擊殺, 任務才算完成. 請使用較小的抵達半徑 (在建築物內) 與 2 到 6 的生成半徑. 如果玩家在倒數期間離開半徑範圍, 伏擊就會取消. 如果玩家在戰鬥中走得太遠, 任務會被放棄, 殭屍會留在地圖上. 上限由沙盒設定決定 (最多 500 個殭屍).",
-    "cn": "伏击: 玩家到达时, 屏幕上会显示倒计时, 随后僵尸会在该地点周围出现. 必须把僵尸全部击杀, 任务才算完成. 请使用较小的到达半径 (在建筑物内) 和 2 到 6 的生成半径. 如果玩家在倒计时期间离开半径范围, 伏击就会取消. 如果玩家在战斗中走得太远, 任务会被放弃, 僵尸会留在地图上. 上限由沙盒设置决定 (最多 500 个僵尸)."
+    "en": "Ambush: when the player arrives a countdown shows on screen and then zombies appear around the point. The mission is only completed when they are all dead. Use a small arrival radius (inside the building) and a spawn radius of 2 to 6 (up to 40 for big hordes). If the player leaves the radius during the countdown, it is cancelled. The fail area is the distance from the point beyond which the fight is lost: automatic, 60 tiles up to 60 zombies and larger for big hordes (500 zombies: about 190); set a value from 20 to 300 to fix it. On failure the mission is abandoned and the zombies stay on the map. The fight time limit also grows with the horde. Maximum zombies set in Sandbox (up to 500).",
+    "ch": "伏擊: 玩家抵達時, 螢幕上會顯示倒數計時, 接著殭屍會在該地點周圍出現. 必須把殭屍全部擊殺, 任務才算完成. 請使用較小的抵達半徑 (在建築物內) 與 2 到 6 的生成半徑 (大型屍群最高可設為 40). 如果玩家在倒數期間離開半徑範圍, 伏擊就會取消. 失敗範圍是指距離該地點多遠後戰鬥就會失敗: 設為自動時, 60 個殭屍以內為 60 格, 大型屍群會再擴大 (500 個殭屍: 約 190 格); 也可設定 20 到 300 的數值加以固定. 失敗時任務會被放棄, 殭屍會留在地圖上. 戰鬥時間上限也會隨屍群規模增加. 殭屍數量上限由沙盒設定決定 (最多 500 個).",
+    "cn": "伏击: 玩家到达时, 屏幕上会显示倒计时, 随后僵尸会在该地点周围出现. 必须把僵尸全部击杀, 任务才算完成. 请使用较小的到达半径 (在建筑物内) 和 2 到 6 的生成半径 (大型尸群最高可设为 40). 如果玩家在倒计时期间离开半径范围, 伏击就会取消. 失败范围是指距离该地点多远后战斗就会失败: 设为自动时, 60 个僵尸以内为 60 格, 大型尸群会随之扩大 (500 个僵尸: 约 190 格); 也可设置 20 到 300 的数值来固定. 失败时任务会被放弃, 僵尸会留在地图上. 战斗时间上限也会随尸群规模增加. 僵尸数量上限由沙盒设置决定 (最多 500 个)."
    },
    "IGUI_TM42_Admin_Field_AmbushCount": {
     "en": "Ambush zombies (0 = off, max set in Sandbox)",
@@ -164344,14 +164344,14 @@
     "cn": "当前没有其他玩家的上架商品."
    },
    "IGUI_TM42_UI_Market_EmptyMine": {
-    "en": "You have no active listings. Use the Sell tab to sell an item.",
-    "ch": "你目前沒有上架中的商品. 請使用「出售」分頁販售物品.",
-    "cn": "你当前没有上架中的商品. 请使用“出售”标签页出售物品."
+    "en": "You have no active listings or requests. Use the Sell and Request item tabs.",
+    "ch": "你目前沒有進行中的上架商品或求購單. 請使用「出售」與「求購物品」分頁.",
+    "cn": "你当前没有进行中的上架商品或求购单. 请使用“出售”和“求购物品”标签页."
    },
    "IGUI_TM42_UI_Market_EmptySell": {
-    "en": "None of your items can be listed right now. Only new, unused items (not worn, intact, not used up) can be sold.",
-    "ch": "你目前沒有可上架的物品. 只有全新未使用的物品 (未穿戴, 完好無損, 未消耗) 才能販售.",
-    "cn": "你当前没有可上架的物品. 只有全新未使用的物品 (未穿戴, 完好无损, 未消耗) 才能出售."
+    "en": "None of your items can be listed right now. Only new, unused items (not worn, intact, no holes or patches, not used up) can be sold.",
+    "ch": "你目前沒有可上架的物品. 只有全新未使用的物品 (未穿戴, 完好無損, 無破洞或補丁, 未消耗) 才能販售.",
+    "cn": "你当前没有可上架的物品. 只有全新未使用的物品 (未穿戴, 完好无损, 无破洞或补丁, 未消耗) 才能出售."
    },
    "IGUI_TM42_UI_Market_Err_delivery_failed": {
     "en": "The item could not be delivered. You were not charged.",
@@ -164394,9 +164394,9 @@
     "cn": "你没有这么多全新未使用的物品."
    },
    "IGUI_TM42_UI_Market_Err_not_found": {
-    "en": "That listing no longer exists.",
-    "ch": "該上架商品已不存在.",
-    "cn": "该上架商品已不存在."
+    "en": "That listing or request no longer exists.",
+    "ch": "該上架商品或求購單已不存在.",
+    "cn": "该上架商品或求购单已不存在."
    },
    "IGUI_TM42_UI_Market_Err_not_yours": {
     "en": "That listing is not yours.",
@@ -164434,14 +164434,14 @@
     "cn": "无法完成此操作. 请重试."
    },
    "IGUI_TM42_UI_Market_FeeNote": {
-    "en": "A %1 percent fee is taken from every sale, paid by the seller. When you list an item it leaves your inventory and is held by the listing; if you cancel it comes back to you.",
-    "ch": "每筆交易都會收取百分之 %1 的手續費, 由賣家負擔. 上架物品後, 物品會從你的物品欄移出並由上架單代管; 若取消上架, 物品會退還給你.",
-    "cn": "每笔交易都会收取百分之 %1 的手续费, 由卖家承担. 上架物品后, 物品会从你的物品栏移出并由上架单暂存; 如果取消上架, 物品会退还给你."
+    "en": "A fee of %1 percent applies to each sale, taken from the seller. Prices are per unit and you can buy just part of a stack. Listing an item takes it from your inventory and holds it; a buy request holds your coins until someone sells or you cancel.",
+    "ch": "每筆交易都會收取百分之 %1 的手續費, 由賣家負擔. 價格為單價, 也可只購買部分數量. 上架物品會從你的物品欄移出並由上架單代管; 求購單則會代管你的金幣, 直到有人出售或你取消.",
+    "cn": "每笔交易都会收取百分之 %1 的手续费, 由卖家承担. 价格为单价, 也可只购买部分数量. 上架物品会从你的物品栏移出并由上架单暂存; 求购单则会暂存你的金币, 直到有人出售或你取消."
    },
    "IGUI_TM42_UI_Market_Have": {
     "en": "You have %1",
-    "ch": "你有 %1 件可上架",
-    "cn": "你有 %1 件可上架"
+    "ch": "你有 %1 件",
+    "cn": "你有 %1 件"
    },
    "IGUI_TM42_UI_Market_Loading": {
     "en": "Loading listings...",
@@ -164474,9 +164474,9 @@
     "cn": "上架"
    },
    "IGUI_TM42_UI_Market_Price": {
-    "en": "Total price (coins)",
-    "ch": "總價 (金幣)",
-    "cn": "总价 (金币)"
+    "en": "Price per unit (coins)",
+    "ch": "單價 (金幣)",
+    "cn": "单价 (金币)"
    },
    "IGUI_TM42_UI_Market_Qty": {
     "en": "Quantity",
@@ -164504,9 +164504,9 @@
     "cn": "购买"
    },
    "IGUI_TM42_UI_Market_TabMine": {
-    "en": "My listings",
-    "ch": "我的上架",
-    "cn": "我的上架"
+    "en": "My offers",
+    "ch": "我的掛單",
+    "cn": "我的挂单"
    },
    "IGUI_TM42_UI_Market_TabSell": {
     "en": "Sell",
@@ -168102,6 +168102,231 @@
     "en": "While following, shut doors after you both pass through. Off by default. Work and chore door closing is not affected.",
     "ch": "跟隨時, 在你們兩人都走過後關上門. 預設關閉. 工作與家務時的關門行為不受影響.",
     "cn": "跟随时, 在你们两人都走过后关上门. 默认关闭. 工作和家务时的关门行为不受影响."
+   },
+   "IGUI_TM42_Admin_Field_AmbushFail": {
+    "en": "Fail area (tiles, 0 = automatic)",
+    "ch": "失敗範圍 (格, 0 = 自動)",
+    "cn": "失败范围 (格, 0 = 自动)"
+   },
+   "IGUI_TM42_UI_Info_Burnt": {
+    "en": "Burnt",
+    "ch": "燒焦",
+    "cn": "烧焦"
+   },
+   "IGUI_TM42_UI_Info_Charge": {
+    "en": "Charge %1%",
+    "ch": "剩餘 %1%%",
+    "cn": "剩余 %1%%"
+   },
+   "IGUI_TM42_UI_Info_Cond": {
+    "en": "Condition %1%",
+    "ch": "耐久 %1%%",
+    "cn": "耐久 %1%%"
+   },
+   "IGUI_TM42_UI_Info_Cooked": {
+    "en": "Cooked",
+    "ch": "已烹飪",
+    "cn": "已烹饪"
+   },
+   "IGUI_TM42_UI_Info_Fluid": {
+    "en": "%1 %2/%3 L",
+    "ch": "%1 %2/%3 升",
+    "cn": "%1 %2/%3 升"
+   },
+   "IGUI_TM42_UI_Info_FluidPlain": {
+    "en": "Liquid",
+    "ch": "液體",
+    "cn": "液体"
+   },
+   "IGUI_TM42_UI_Info_Fresh": {
+    "en": "Fresh",
+    "ch": "新鮮",
+    "cn": "新鲜"
+   },
+   "IGUI_TM42_UI_Info_Holes": {
+    "en": "Holes %1",
+    "ch": "破洞 %1",
+    "cn": "破洞 %1"
+   },
+   "IGUI_TM42_UI_Info_PartialIgnored": {
+    "en": "%1 with missing units do not count",
+    "ch": "%1 件用量不全不計入",
+    "cn": "%1 件用量不全不计入"
+   },
+   "IGUI_TM42_UI_Info_Patches": {
+    "en": "Patches %1",
+    "ch": "補丁 %1",
+    "cn": "补丁 %1"
+   },
+   "IGUI_TM42_UI_Info_Portion": {
+    "en": "Portion %1%",
+    "ch": "份量 %1%%",
+    "cn": "分量 %1%%"
+   },
+   "IGUI_TM42_UI_Info_Rotten": {
+    "en": "Rotten",
+    "ch": "腐爛",
+    "cn": "变质"
+   },
+   "IGUI_TM42_UI_Info_Stale": {
+    "en": "Stale",
+    "ch": "變質",
+    "cn": "陈腐"
+   },
+   "IGUI_TM42_UI_Info_Uses": {
+    "en": "Uses %1/%2",
+    "ch": "使用次數 %1/%2",
+    "cn": "使用次数 %1/%2"
+   },
+   "IGUI_TM42_UI_Market_BuySummary": {
+    "en": "Buy %1 x%2 for %3 coins.",
+    "ch": "購買 %1 x%2, 花費 %3 金幣.",
+    "cn": "购买 %1 x%2, 花费 %3 金币."
+   },
+   "IGUI_TM42_UI_Market_Cat": {
+    "en": "Category: %1",
+    "ch": "類別: %1",
+    "cn": "类别: %1"
+   },
+   "IGUI_TM42_UI_Market_Collect": {
+    "en": "Collect",
+    "ch": "領取",
+    "cn": "领取"
+   },
+   "IGUI_TM42_UI_Market_EmptyOrders": {
+    "en": "No buy requests from other players right now.",
+    "ch": "目前沒有其他玩家的求購單.",
+    "cn": "当前没有其他玩家的求购单."
+   },
+   "IGUI_TM42_UI_Market_EmptyRequest": {
+    "en": "No listings on the market right now. Use the Choose item button to request any item.",
+    "ch": "目前市集沒有任何上架商品. 請使用「選擇物品」按鈕求購任意物品.",
+    "cn": "当前市场没有任何上架商品. 请使用“选择物品”按钮求购任意物品."
+   },
+   "IGUI_TM42_UI_Market_Err_nothing_to_collect": {
+    "en": "There are no items to collect.",
+    "ch": "沒有可領取的物品.",
+    "cn": "没有可领取的物品."
+   },
+   "IGUI_TM42_UI_Market_Err_own_order": {
+    "en": "You cannot sell to your own request.",
+    "ch": "你不能向自己的求購單出售物品.",
+    "cn": "你不能向自己的求购单出售物品."
+   },
+   "IGUI_TM42_UI_Market_Err_wallet_full": {
+    "en": "Your wallet is full.",
+    "ch": "你的錢包已滿.",
+    "cn": "你的钱包已满."
+   },
+   "IGUI_TM42_UI_Market_FillSummary": {
+    "en": "Sell %1 x%2: you receive %3 coins (fee: %4).",
+    "ch": "出售 %1 x%2: 你將收到 %3 金幣 (手續費: %4).",
+    "cn": "出售 %1 x%2: 你将收到 %3 金币 (手续费: %4)."
+   },
+   "IGUI_TM42_UI_Market_Ok_order_cancel": {
+    "en": "Request cancelled, coins returned.",
+    "ch": "已取消求購, 金幣已退還.",
+    "cn": "已取消求购, 金币已退还."
+   },
+   "IGUI_TM42_UI_Market_Ok_order_collect": {
+    "en": "Items collected!",
+    "ch": "物品已領取!",
+    "cn": "物品已领取!"
+   },
+   "IGUI_TM42_UI_Market_Ok_order_fill": {
+    "en": "Sale complete!",
+    "ch": "出售完成!",
+    "cn": "出售完成!"
+   },
+   "IGUI_TM42_UI_Market_Ok_order_post": {
+    "en": "Request placed! Your coins are held until someone sells.",
+    "ch": "求購已發布! 你的金幣會先由求購單代管, 直到有人出售.",
+    "cn": "求购已发布! 你的金币会先由求购单暂存, 直到有人出售."
+   },
+   "IGUI_TM42_UI_Market_OrderFilled": {
+    "en": "%1 sold %2 x%3 to your request! Collect it in My offers.",
+    "ch": "%1 已向你的求購單出售 %3 x%2! 請到「我的掛單」領取.",
+    "cn": "%1 已向你的求购单出售 %3 x%2! 请到“我的挂单”领取."
+   },
+   "IGUI_TM42_UI_Market_OrderLine": {
+    "en": "Wants %1 - pays %2 coins each - Buyer: %3",
+    "ch": "求購 %1 件 - 每件出價 %2 金幣 - 買家: %3",
+    "cn": "求购 %1 件 - 每件出价 %2 金币 - 买家: %3"
+   },
+   "IGUI_TM42_UI_Market_OrderMineLine": {
+    "en": "%1 missing - %2 coins each - Stored to collect: %3",
+    "ch": "尚缺 %1 件 - 每件 %2 金幣 - 待領取: %3",
+    "cn": "尚缺 %1 件 - 每件 %2 金币 - 待领取: %3"
+   },
+   "IGUI_TM42_UI_Market_OrderSummary": {
+    "en": "%1 x%2: %3 coins are held until someone sells or you cancel.",
+    "ch": "%1 x%2: %3 金幣會先由求購單代管, 直到有人出售或你取消.",
+    "cn": "%1 x%2: %3 金币会先由求购单暂存, 直到有人出售或你取消."
+   },
+   "IGUI_TM42_UI_Market_PickItemBtn": {
+    "en": "Choose item",
+    "ch": "選擇物品",
+    "cn": "选择物品"
+   },
+   "IGUI_TM42_UI_Market_PickRequestItem": {
+    "en": "Choose the item you want to buy (Choose item button, or click a listing).",
+    "ch": "請選擇你要購買的物品 (按「選擇物品」按鈕, 或點選一筆上架商品).",
+    "cn": "请选择你要购买的物品 (按“选择物品”按钮, 或点击一条上架商品)."
+   },
+   "IGUI_TM42_UI_Market_PickTitle": {
+    "en": "Choose the item you want to buy",
+    "ch": "選擇你要購買的物品",
+    "cn": "选择你要购买的物品"
+   },
+   "IGUI_TM42_UI_Market_PostOrder": {
+    "en": "Place request",
+    "ch": "發布求購",
+    "cn": "发布求购"
+   },
+   "IGUI_TM42_UI_Market_PriceEach": {
+    "en": "%1 coins each",
+    "ch": "每件 %1 金幣",
+    "cn": "每件 %1 金币"
+   },
+   "IGUI_TM42_UI_Market_PriceEachTotal": {
+    "en": "%1 coins each (total %2)",
+    "ch": "每件 %1 金幣 (總計 %2)",
+    "cn": "每件 %1 金币 (总计 %2)"
+   },
+   "IGUI_TM42_UI_Market_SelectListing": {
+    "en": "Click a listing to choose the quantity.",
+    "ch": "請點選一筆上架商品以選擇數量.",
+    "cn": "请点击一条上架商品以选择数量."
+   },
+   "IGUI_TM42_UI_Market_SelectOrder": {
+    "en": "Click a request to sell to it.",
+    "ch": "請點選一筆求購單以向其出售.",
+    "cn": "请点击一条求购单以向其出售."
+   },
+   "IGUI_TM42_UI_Market_Sell": {
+    "en": "Sell",
+    "ch": "出售",
+    "cn": "出售"
+   },
+   "IGUI_TM42_UI_Market_TabOrders": {
+    "en": "Requests",
+    "ch": "求購單",
+    "cn": "求购单"
+   },
+   "IGUI_TM42_UI_Market_TabRequest": {
+    "en": "Request item",
+    "ch": "求購物品",
+    "cn": "求购物品"
+   },
+   "IGUI_PhunSprinters_lightImmunity": {
+    "en": "Light Immune Sprinters %%",
+    "ch": "光亮免疫跑屍 %%",
+    "cn": "光亮免疫跑尸%%"
+   },
+   "IGUI_PhunSprinters_lightImmunity_Tooltip": {
+    "en": "The percentage of sprinters in this zone that light does not slow, 0-100. Leave blank to use the sandbox setting",
+    "ch": "該區域內不受光照減速的跑屍百分比, 0-100. 留空則使用沙盒設定",
+    "cn": "该区域内不受光照减速的跑尸百分比, 0-100. 留空则使用沙盒设置"
    }
   },
   "ItemName.json": {
@@ -334106,6 +334331,11 @@
     "en": "Relay Solar Fixture",
     "ch": "中繼站太陽能裝置",
     "cn": "中继站太阳能装置"
+   },
+   "Base.70olds422Tire3": {
+    "en": "70 Oldsmobile 442 Tire",
+    "ch": "70款奧茲莫比爾442輪胎",
+    "cn": "70款奥兹莫比尔442轮胎"
    }
   },
   "Print_Media.json": {
@@ -413884,6 +414114,36 @@
     "en": "Zombies that Radio Traders sends as ambush or hot zone waves when no NPC mod supplies the wave run at full speed, whatever the world's zombie speed setting is. Switch off to let them move at the world's normal speed.",
     "ch": "當沒有 NPC 模組提供波次時, 電臺商人派出的伏擊或熱區殭屍波次都會全速奔跑, 不受世界原本的殭屍速度設定影響. 關閉即可讓牠們依世界一般速度移動.",
     "cn": "当没有 NPC 模组提供波次时, 电台商人派出的伏击或热区僵尸波次都会全速奔跑, 不受世界原本的僵尸速度设置影响. 关闭即可让它们按世界正常速度移动."
+   },
+   "Sandbox_PhunSprinters_LightImmunity": {
+    "en": "Light Immune Sprinters %%",
+    "ch": "光亮免疫跑屍 %%",
+    "cn": "光亮免疫跑尸%%"
+   },
+   "Sandbox_CheckpointLives": {
+    "en": "Checkpoint lives (solo stories)",
+    "ch": "檢查點生命數 (單人故事)",
+    "cn": "检查点生命数 (单人故事)"
+   },
+   "Sandbox_CheckpointLives_tooltip": {
+    "en": "Solo stories only. When the child dies, loading the save continues from the last story checkpoint, this many times. 0 makes death final. The world itself is not rolled back.",
+    "ch": "僅限單人故事. 兒童角色死亡後, 載入存檔會從上一個故事檢查點繼續, 最多這麼多次. 0 表示死亡即永久結束. 世界本身不會回溯.",
+    "cn": "仅限单人故事. 儿童角色死亡后, 加载存档会从上一个故事检查点继续, 最多这么多次. 0 表示死亡即永久结束. 世界本身不会回溯."
+   },
+   "Sandbox_PhunSprinters_LightImmunity_tooltip": {
+    "en": "The percentage of sprinters that light does not slow. Only applies where light slows sprinters: the tile based mode, or with Slow in light on. An immune sprinter still follows the rest of the mode, so with Dusk till dawn it still walks by day. 0 (the default) means light slows every sprinter. PhunZones zones can override this.",
+    "ch": "不受光照減速的跑屍百分比. 僅適用於光照會減速跑屍的情況: 格子模式, 或開啟「光亮減速效果」時. 免疫的跑屍仍遵循目前模式的其他規則, 因此在「黃昏至黎明」模式下白天仍會行走. 0 (預設值) 表示所有跑屍都會受光照減速. PhunZones 區域可以覆寫此設定.",
+    "cn": "不受光照减速的跑尸百分比. 仅适用于光照会减速跑尸的情况: 格子模式, 或开启“光亮减速效果”时. 免疫的跑尸仍遵循当前模式的其他规则, 因此在“黄昏至黎明”模式下白天仍会行走. 0 (默认值) 表示所有跑尸都会受光照减速. PhunZones 区域可以覆盖此设置."
+   },
+   "Sandbox_StoryPartyRespawnSeconds": {
+    "en": "Respawn wait (real seconds)",
+    "ch": "重生等待時間 (現實秒數)",
+    "cn": "重生等待时间 (现实秒数)"
+   },
+   "Sandbox_StoryPartyRespawnSeconds_tooltip": {
+    "en": "After a party child dies, its player waits this many real seconds before a new child can join the story. 0 means no wait. If every party child is dead, the story starts over at once; the world is kept.",
+    "ch": "小隊中的兒童角色死亡後, 該玩家必須等待這麼多現實秒數, 才能讓新的兒童角色加入故事. 0 表示無須等待. 若小隊所有兒童角色都已死亡, 故事會立即重新開始; 世界會保留.",
+    "cn": "小队中的儿童角色死亡后, 该玩家必须等待这么多现实秒数, 才能让新的儿童角色加入故事. 0 表示无需等待. 若小队所有儿童角色均已死亡, 故事会立即重新开始; 世界会保留."
    }
   },
   "Tooltip.json": {
@@ -530051,6 +530311,56 @@
     "en": "New: Runner lights and the honor roll. Runners switch on a light when it gets dark, by the game's daylight level: a light at the runner in the isometric view, a flashlight beam from the hip in Project Viewpoint's view (with the Radio Traders Viewpoint add-on). Sandbox: Basics. The first five players on each server to reach 25,000 kills are listed in the Codex tab and read out now and then on the radio net.",
     "ch": "新增: 跑腿照明燈與本服榮譽榜. 跑腿會依遊戲內的日照亮度在天黑時開燈. 在等角視角中, 燈光出現在跑腿身旁; 在 Project Viewpoint 視角中, 手電筒光束會從腰際照出 (需安裝 Radio Traders Viewpoint 附加模組). 照明選項位於沙盒的「基本設定」頁. 每個伺服器前五位達成 25,000 擊殺的玩家會登上「戰績」分頁的本服榮譽榜, 無線電網也會不時播報他們的名字.",
     "cn": "新增: 跑腿照明灯和本服荣誉榜. 跑腿会根据游戏内的日照亮度在天黑时开灯. 在等距视角下, 光源出现在跑腿身旁; 在 Project Viewpoint 视角下, 手电筒光束会从腰间照出 (需安装 Radio Traders Viewpoint 附加模组). 照明选项位于沙盒的“基础设置”页. 每个服务器前五位达到 25,000 击杀的玩家会登上“战绩”标签页的本服荣誉榜, 无线电网也会不时播报他们的名字."
+   },
+   "UI_RadioTraders_DistM": {
+    "en": "%1 m",
+    "ch": "%1 公尺",
+    "cn": "%1 米"
+   },
+   "UI_RadioTraders_RelayName_bran": {
+    "en": "Brandenburg relay",
+    "ch": "勃蘭登堡中繼站",
+    "cn": "勃兰登堡中继站"
+   },
+   "UI_RadioTraders_RelayName_irv": {
+    "en": "Irvington relay",
+    "ch": "歐文頓中繼站",
+    "cn": "欧文顿中继站"
+   },
+   "UI_RadioTraders_RelayName_loui": {
+    "en": "Louisville relay (Knox Talk Radio)",
+    "ch": "路易斯維爾中繼站 (諾克斯談話廣播)",
+    "cn": "路易斯维尔中继站 (诺克斯谈话广播)"
+   },
+   "UI_RadioTraders_RelayName_louiB": {
+    "en": "Louisville relay (93.2 LBMW)",
+    "ch": "路易斯維爾中繼站 (93.2 LBMW)",
+    "cn": "路易斯维尔中继站 (93.2 LBMW)"
+   },
+   "UI_RadioTraders_RelayName_muld": {
+    "en": "Muldraugh relay",
+    "ch": "馬爾德勞中繼站",
+    "cn": "马尔德劳中继站"
+   },
+   "UI_RadioTraders_RelayName_river": {
+    "en": "Riverside relay",
+    "ch": "河畔鎮中繼站",
+    "cn": "河畔镇中继站"
+   },
+   "UI_RadioTraders_TimeDH": {
+    "en": "%1 d %2 h",
+    "ch": "%1 天 %2 小時",
+    "cn": "%1 天 %2 小时"
+   },
+   "UI_RadioTraders_TimeHMin": {
+    "en": "%1 h %2 min",
+    "ch": "%1 小時 %2 分鐘",
+    "cn": "%1 小时 %2 分钟"
+   },
+   "UI_RadioTraders_TimeMin": {
+    "en": "%1 min",
+    "ch": "%1 分鐘",
+    "cn": "%1 分钟"
    }
   },
   "MakeUp.json": {
