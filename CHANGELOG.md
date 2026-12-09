@@ -4,6 +4,16 @@
 
 格式基於 [Keep a Changelog](https://keepachangelog.com/zh-TW/1.1.0/)，版本號遵循 `{PZ版本}-{Mod主版本}.{次版本}.{修訂}` 格式。
 
+## [Unreleased]
+
+### Added
+
+- **新支援 Project Crossed [Early Beta]（感染者大改版）：難度與開局選單、死因視窗、拆除選單與沙盒選項共 206 項繁簡中文。**
+  - 啟用這個 MOD 時，原版「殭屍化」情緒圖示改顯示 MOD 的「轉化」與新說明（2 項，條件譯文）。
+  - MOD 改寫的廣播與電視台詞（1018 項）用的都是原版的廣播鍵，本包不收。
+  > 技術要點：#1687 翻譯申請，own lane（As1 未收錄），CH 與 CN 都對照 EN 直譯；GPT 複核提 16 條全數採納（2 條調整措辭）。
+  > Moodles 2 鍵條件譯文經 GPT-6.2 Astra＋Claude 雙模型審核核准；RadioData 不在注入器 `VARIANT_FILES`，多人連線客戶端也不載入廣播腳本。
+
 ## [42.22.2-1.89.0] - 2026-12-09
 
 ### Added
