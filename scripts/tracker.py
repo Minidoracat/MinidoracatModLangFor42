@@ -772,9 +772,12 @@ def _iter_translate_records(mod_dir: Path, lang: str) -> list[tuple[str, str, st
             if not isinstance(key, str) or not key:
                 raise ValueError(f"{jf}：Translate key 須為非空字串：{key!r}")
             if not isinstance(value, str):
-                # 引擎只收字串值，非字串值（HNDLBR Preppers 非白名單檔的巢狀物件）不會被載入；
+                # 引擎對可載入的白名單檔只收字串（Translator.tryFillMapFromFile 的 (String)v，非字串整檔
+                # RuntimeException）；非白名單或死分支檔（HNDLBR Preppers 的巢狀 ENUMliterarytranslation.json）不讀。
                 # 照初版 str() 記成文字，語料仍完整、變更照樣偵測，舊 state 的雜湊也對得上。
                 # 直接拒絕會讓整個 wid 每輪都失敗、永遠不再追蹤（2026-12-10 run 48367261399）。
+                print(f"  ⚠️ Translate 非字串值已轉 str()：{jf}（{key!r} 是 {type(value).__name__}）",
+                      file=sys.stderr)
                 value = str(value)
             records.append((f"translate_{lang.lower()}", relpath, key, value))
     for tf in sorted(mod_dir.rglob("*.txt")):  # B41 格式（EXTRACTOR_SCHEMA=4）
@@ -3381,8 +3384,8 @@ def cmd_self_test() -> int:
     print("  ✅ 情境13 B42 有效分支（common+最佳版本夾／排除 root 與 legacy .txt）")
 
     # --- 情境14：尾逗號容錯；真正壞損則整個 owner/wid fail-closed ---
-    # 單檔略過會把同一 owner 的其餘檔永久寫成「完整 baseline」，因此 parse／非物件／
-    # 非字串值都必須冒泡到 caller 的 per-wid 失敗邊界。
+    # 單檔略過會把同一 owner 的其餘檔永久寫成「完整 baseline」，因此 parse／非物件／空鍵
+    # 都必須冒泡到 caller 的 per-wid 失敗邊界；非字串值照初版 str() 記成文字。
     with tempfile.TemporaryDirectory() as td:
         good_root = Path(td) / "good"
         tdir = good_root / "mods/M/42/media/lua/shared/Translate/EN"
@@ -3405,6 +3408,7 @@ def cmd_self_test() -> int:
         for case, payload, needle in (
             ("parse", b'{ "UI_Y": ', "無法解析"),
             ("array", b'["UI_Y"]', "頂層須為物件"),
+            ("empty-key", b'{"": "X"}', "非空字串"),
         ):
             bad_root = Path(td) / f"bad-{case}"
             bad_dir = bad_root / "mods/B/42/media/lua/shared/Translate/EN"
@@ -3415,13 +3419,16 @@ def cmd_self_test() -> int:
                 raise AssertionError(f"情境14：{case} JSON 未讓整個 owner/wid 失敗")
             except ValueError as exc:
                 assert needle in str(exc), f"情境14：{case} 失敗訊息不精確：{exc}"
-        # 非字串值照 str() 記成文字（不讓整個 wid 失敗），與既有 state 的表示法一致
+        # 非字串值（含帶尾逗號的巢狀物件、list/bool/null/int）照 str() 記成文字，同 wid 的正常檔不受影響
         odd_root = Path(td) / "odd-value"
         odd_dir = odd_root / "mods/B/media/lua/shared/Translate/EN"
         odd_dir.mkdir(parents=True)
-        (odd_dir / "ENUMx.json").write_bytes(b'{"en": {"A": "None", "B": "Low"}, "n": 7}')
+        (odd_dir / "UI.json").write_bytes(b'{"UI_OK": "ok"}')
+        (odd_dir / "ENUMx.json").write_bytes(
+            b'{"en": {"A": "None", "B": "Low",}, "n": 7, "arr": [1, 2], "b": true, "z": null,}')
         odd = {(r[2], r[3]) for r in _iter_translate_records(odd_root, "EN")}
-        assert odd == {("en", "{'A': 'None', 'B': 'Low'}"), ("n", "7")}, f"情境14：非字串值表示法變了：{odd}"
+        assert odd == {("UI_OK", "ok"), ("en", "{'A': 'None', 'B': 'Low'}"), ("n", "7"),
+                       ("arr", "[1, 2]"), ("b", "True"), ("z", "None")}, f"情境14：非字串值表示法變了：{odd}"
         # 巢狀陣列＋物件各一個尾逗號，逐次修好；正常檔不得標記為容錯
         multi = Path(td) / "multi.json"
         multi.write_bytes(b'{"a": ["x", "y",], "b": "z",}')
