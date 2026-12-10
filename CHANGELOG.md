@@ -6,6 +6,20 @@
 
 ## [Unreleased]
 
+### Added
+
+- **2 個 MOD 更新後新增的文字補上繁簡中文（208 項）。**
+  - The MRE Chronicles 的 66 種新口糧與食品：物品名、物品說明、暖暖包沙盒選項（138 項）。
+  - Project Zomboid Optimiser 的模組提醒（Workshop 更新通知）、存檔修復與新設定項說明（70 項）。
+  > 技術要點：追蹤器 2026-12-10 #1695–#1699（5 張），steamcmd 重抓 5 個全部對上 tracker state，缺口以 prep 為準（208 鍵、193 條字串）；2 路翻譯（agy）＋Claude 複核，改 3 條（提醒視窗的 Dismiss 改「關閉」、一條說明語句不通、Nuka-Carbon 說明）。
+  > #1695 Better Character Info、#1696 Dude Where Is My Car 只改 `42.23/` 版本夾（現行穩定版不載入）；#1697 Dead Magic 的新鍵包內已有譯文，三張都不用改。
+
+### Changed
+
+- **The MRE Chronicles 改了英文的 4 條物品說明跟著改：** 低溫艙改名「低溫休眠套艙」，其餘是上游修錯字與斷行。
+- **Project Zomboid Optimiser 6 條帶參數的介面字串跟上上游寫法（`%d`／`%s` 改 `%%d`／`%%s`），主控台不再每次記一行 `Missing arguments`。**
+  > 技術要點：這 6 鍵由 `string.format(getText(鍵), n)` 消費（`MPOptim_UI_SettingsV2.lua:620`、`MPOptim_SettingsRegistry.lua:69`），無參 `getText` 先把 `%%` 還原成 `%`。
+
 ### Fixed
 
 - **75 個 MOD 的背包「類別」欄、右鍵穿法選項與物品說明原本顯示鍵名，補上繁簡中文（283 項）。**
@@ -19,6 +33,9 @@
   > 技術要點：台北路的中文名寫在 B42 不載入的 `Items_CN.txt`（`Translator.java:247` 只讀 `.json`）；其中 175 個 DisplayName 等於 item id（含 12 道漏尾逗號的預製菜），prep 規則不列缺口，使用者 2026-12-10 核准照作者中文名補。雛菊郡照抄作者的 `CN/ItemName.json`。兩個 MOD 都是原創翻譯，新鍵落 `sources/mods/<wid>/CN/ItemName.json`＋`sources/ch/ItemName.json`。
 - **Federal Rangers Chimera 的「吉利服 (下身)」改成「吉利服 (兜帽放下)」：這件是放下兜帽的上衣款，不是下身。**
   > 技術要點：`FR_Operator_Main.txt` 的 `Ghillie_Down` 是 Jacket 部位、切換選項 `AshlandUp`；簡中偏離 As1「吉利服 [下装]」，登記 `cn_overrides.json`。
+- **The MRE Chronicles 的 Nuka-Carbon 汽水說明，繁中補上漏譯的「烤焦的」焦糖，「棱紋」改台灣用字「稜紋」。**
+- **Project Zomboid Optimiser 11 條設定說明的繁中用詞統一：「幀率」「掉幀」改「影格率」「影格率下降」，「紋理」改「材質」，「繫結」改「綁定」，和設定面板其他說明一致。**
+  > 技術要點：10 條在後備鍵 `Tooltip_MPOptim_*`（MOD 先查 `UI_MPOptim_Tooltip_*`，查不到才用它），英文相同就照 `UI_MPOptim_Tooltip_*` 的繁中；另 1 條是 `UI_MPOptim_Tooltip_JVM_BytecodeBloodCap` 的「繫結」（術語表裁定介面用「綁定」）。`SmartCap_Held` 的「鎖定幀率」是引用原版設定名，不改。
 
 ## [42.22.2-1.92.0] - 2026-12-10
 
