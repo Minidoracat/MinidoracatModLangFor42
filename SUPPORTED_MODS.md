@@ -284,7 +284,7 @@
 | [Climb](https://steamcommunity.com/sharedfiles/filedetails/?id=3389681224) | 攀爬 | 新增攀爬牆壁動作，可自訂攀爬按鍵。 | `ClimbWall` | 1 | — | — |
 | [3389805754](https://steamcommunity.com/sharedfiles/filedetails/?id=3389805754) | 武士刀刀鞘 | 新增武士刀與刀具刀鞘，可佩戴於背部、臀部或大腿。 | `TKS42` | 2 | — | — |
 | [TrapalaketownB42〔原創翻譯〕](https://steamcommunity.com/sharedfiles/filedetails/?id=3390327877) | 特拉帕湖鎮 | 名為特拉帕湖鎮的小鎮地圖。 | `TrapalaketownB42` | 2 | — | — |
-| [Daisy County B42 version〔原創翻譯〕](https://steamcommunity.com/sharedfiles/filedetails/?id=3390753141) | 雛菊郡 | 肯塔基州諾克斯縣的商業小鎮地圖，災難後繁華商業區淪為人間地獄，另有特殊物品版。 | `Daisy County B42 version`, `Daisy County B42 version(items part)` | 52 | — | — |
+| [Daisy County B42 version〔原創翻譯〕](https://steamcommunity.com/sharedfiles/filedetails/?id=3390753141) | 雛菊郡 | 肯塔基州諾克斯縣的商業小鎮地圖，災難後繁華商業區淪為人間地獄，另有特殊物品版。 | `Daisy County B42 version`, `Daisy County B42 version(items part)` | 58 | — | — |
 | [Roll](https://steamcommunity.com/sharedfiles/filedetails/?id=3391149570) | 翻滾 | 新增翻滾動作，可綁定按鍵，翻滾時有機率撲滅角色身上的火。 | `Roll` | 14 | — | — |
 | [Custom Weight](https://steamcommunity.com/sharedfiles/filedetails/?id=3391228479) | 自訂重量 | 透過沙盒設定以倍率或固定值調整任何物品重量，可依標籤或物品群組套用。 | `CustomWeight` | 80 | — | — |
 | [Dodge](https://steamcommunity.com/sharedfiles/filedetails/?id=3391244620) | 閃避 | 新增可綁定按鍵的閃避動作，讓角色能迴避攻擊。 | `Dodge` | 1 | — | — |
@@ -315,7 +315,7 @@
 | [Industrial Revolution 42](https://steamcommunity.com/sharedfiles/filedetails/?id=3400131934) | — | — | `IndustrialRevolution` | 186 | — | — |
 | [[B42]Pallontras Crossbows](https://steamcommunity.com/sharedfiles/filedetails/?id=3400528439) | Pallontras 十字弓 | 新增可製作的粗製、手持與改良十字弓，以及木製與金屬弩矢。 | `PWPNXB` | 109 | — | — |
 | [Vanilla Gear Expanded〔原創翻譯〕](https://steamcommunity.com/sharedfiles/filedetails/?id=3401134276) | 原版裝備擴充 | 新增 ATF、FBI、媒體、獄警防暴與戰術小隊等執法單位的制服與裝備。 | `VanillaGearExpanded` | 52 | — | ⚠️ 上游 VGE.Shirt_PrisonGuardRiot（Shirt - Riot Guard）的 script DisplayName 漏尾逗號，引擎會把下一欄名稱吃進顯示名，屬上游格式錯誤，翻譯包無法修補。 |
-| [Taibeiroad4 B42 test〔原創翻譯〕](https://steamcommunity.com/sharedfiles/filedetails/?id=3401261192) | 台北路 | 名為台北路的地圖（B42 測試版）。 | `Taibeiroad4` | 3 | — | — |
+| [Taibeiroad4 B42 test〔原創翻譯〕](https://steamcommunity.com/sharedfiles/filedetails/?id=3401261192) | 台北路 | 名為台北路的地圖（B42 測試版）。 | `Taibeiroad4` | 136 | — | — |
 | [[B41/B42] Nik's Hairstyles](https://steamcommunity.com/sharedfiles/filedetails/?id=3401996053) | Nik 的髮型 | 新增多款髮型，包含各式馬尾、雙馬尾與短髮造型。 | `NiksHairstyles` | 33 | — | — |
 | [Barricades, Doors, Windows, and Vehicles Hurt Zombies [B42.17+]](https://steamcommunity.com/sharedfiles/filedetails/?id=3402208866) | 路障、門窗與車輛傷害殭屍 | 殭屍攻擊路障、門窗或車輛時會受傷，傷害與血液效果可調整。 | `BarricadesHurtZombiesB42` | 43 | — | — |
 | [Tsar's Common Library B42](https://steamcommunity.com/sharedfiles/filedetails/?id=3402491515) | Tsar 通用函式庫 | Tsar 系列模組的共用函式庫，含車輛改裝零件等大量基礎內容。 | `tsarslib` | 691 | — | — |
