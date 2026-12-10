@@ -13,7 +13,7 @@ tracker.py — MinidoracatModLangFor42 雙上游追蹤器（PZ B42 如一模組�
   * 純標準函式庫（urllib / subprocess / hashlib）→ 供 `uv run scripts/tracker.py` 直接執行，CI 免裝依賴。
   * API client 免 key 為主（研究實證端點無 key 參數）；STEAM_API_KEY 為設定選項、非 429 解藥（附加而已）。
   * 交易順序：取數 → diff → 開/更 issue → 最後 commit 成功子集 state；--dry-run 保證零 issue 零 commit。
-  * 核心邏輯（diff / issue 冪等 / git 重試）皆以可注入依賴實作，供內建 self-test 二十一情境 mock 驗證。
+  * 核心邏輯（diff / issue 冪等 / git 重試）皆以可注入依賴實作，供內建 self-test 二十二情境 mock 驗證。
 
 命令（uv run scripts/tracker.py <命令>）：
   as1-list       擷取 As1 網站模組清單 → sources/as1_modlist.json（參考快照），並把標「正常」與 split 已歸屬、
@@ -26,7 +26,7 @@ tracker.py — MinidoracatModLangFor42 雙上游追蹤器（PZ B42 如一模組�
   check          僅打 API 查時間戳，寫 changed 清單 artifact（workflow check job；無寫權限）
   diff           讀 changed，下載+裁剪+抽取+diff，寫 diffs artifact（workflow download job；無 GitHub 權限）
   issue          讀 diffs，列 open issue 冪等開/更，commit 成功子集 state（workflow issue+state job）
-  self-test      內建二十一情境 mock 測試
+  self-test      內建二十二情境 mock 測試
 """
 from __future__ import annotations
 
@@ -114,17 +114,27 @@ SCHEMA_VERSION = 1
 #     一行）與「`module` 單獨一行、名字在下一行」，物品落 `?.`（5 個 wid、113 筆 item）。新舊
 #     兩版在 9,753 個 workshop script 檔只差這 113 筆、已解出的 fullType 0 筆改變，故遷移是
 #     離線把全庫 state 標成 11、只重抽輸出會變的 wid（tracker.md「改動前後必做」1）。
-EXTRACTOR_SCHEMA = 11
+#     schema 12（2026-12-10）：新增 kind `script_key`——item 宣告裡由引擎拼成翻譯鍵查表的
+#     參數（`_SCRIPT_KEY_PARAMS`：DisplayCategory、clothingExtraSubmenu、clothingItemExtraOption、
+#     CustomContextMenu、Tooltip）。這些鍵上游常只寫在 script、`Translate/EN/*.json` 沒定義，
+#     玩家看到鍵名（例 `IGUI_ItemCat_Bulldog`），先前 tracker 與 coverage 完全看不到。
+#     record 是 `(script_key, relpath, 鍵, 同一個鍵)`、不進鏡像；只新增 kind、既有 record
+#     逐筆不變，故遷移走 `build_layer_a_plan` 的 11→12 可比分支（扣掉新 kind 再比），
+#     不靜默重建，同輪真正的上游變更照常開 issue。
+EXTRACTOR_SCHEMA = 12
 
 # `script_item`／`script_item_dn` 的 key 自此 schema 起帶 module（＝可與 ItemName 出貨鍵
 # 精確比對）。低於此值的 per-mod 基準一律判「不可判定」，不得當成零缺口。
 ITEM_MODULE_SCHEMA = 9
 
-# schema 10 起的抽取面（11 只改 module 邊界，kinds 不變）；Lua kinds 只保留在歷史 schema 9 讀取白名單。
+# `script_key` 自此 schema 起才抽；低於此值且有 item 的 per-mod 基準，script 引用鍵不可判定。
+SCRIPT_KEY_SCHEMA = 12
+
+# schema 10 起的抽取面（11 只改 module 邊界；12 加 `script_key`）；Lua kinds 只保留在歷史 schema 9 讀取白名單。
 TEXT_BEARING_KINDS = frozenset({"translate_en", "script_item_dn"})
 CURRENT_EXTRACTOR_KINDS = frozenset({
     "translate_en", "script_item_dn", "script_item", "script_recipe",
-    "script_vehicle", "script_fixing", "script_craftRecipe",
+    "script_vehicle", "script_fixing", "script_craftRecipe", "script_key",
 })
 LEGACY_LUA_KINDS = frozenset({"lua_gettext", "lua_literal"})
 EXTRACTOR_KINDS = CURRENT_EXTRACTOR_KINDS | LEGACY_LUA_KINDS
@@ -930,8 +940,8 @@ def _top_level_item_decls(masked: str) -> list[tuple[int, int, str]]:
     return out
 
 
-def _item_display_name(text: str, body_start: int) -> str | None:
-    """自 item body（`{` 之後）取頂層最後一筆 `DisplayName` 值；無則 None。
+def _item_params(text: str, body_start: int) -> dict[str, str]:
+    """自 item body（`{` 之後）取頂層 comma-token 的 `{小寫參數名: p[1].strip()}`；同名取最後一筆。
 
     逐字複製引擎的兩層語意（42.20.3 反編譯）：
       1. `ScriptParser.readBlock()`：只在遇到 `,` 時 `new Value(substring(start, i))`，
@@ -943,9 +953,10 @@ def _item_display_name(text: str, body_start: int) -> str | None:
          中間），引擎顯示空白，整段 RHS 會誤抽成 `= Vepr…`（實測 Base.MagVepr）。
          `DisplayName = A = B` 同理只取 `A`。`param` 比對不分大小寫（`DoParam` 用
          `equalsIgnoreCase`）。
-      3. 空值一律回 None 並**覆寫**先前結果（後定義生效）：遊戲顯示空白，填中文＝憑空
-         造內容，同 AGENTS.md 對上游空值鍵的既有原則。
-    巢狀子區塊（component 等）內的 DisplayName 不誤歸屬——只認 depth==0 的 token。
+      3. 同名參數後定義生效；值照 `p[1].strip()` 原樣記下（含空字串、含換行），由呼叫端決定
+         怎麼用：DisplayName 空值一律當 None 並**覆寫**先前結果（遊戲顯示空白，填中文＝憑空
+         造內容，同 AGENTS.md 對上游空值鍵的既有原則）。
+    巢狀子區塊（component 等）內的參數不誤歸屬——只認 depth==0 的 token。
 
     **已知語意偏離（實測 489 個 workshop script 檔 0 命中；要修必須連同 `EXTRACTOR_SCHEMA`
     bump 並全庫重抽）**：引擎的 `readBlock()` 在子區塊 parse 完後是 recursive-return，
@@ -953,7 +964,7 @@ def _item_display_name(text: str, body_start: int) -> str | None:
     的殘料不成為 token；本實作把 `}` 之後直接當新 segment 起點，形同多切一刀。差別只在
     `{…},DisplayName = X,` 這種「子區塊收尾後緊接同一段內還塞了 property」的寫法上。
     """
-    found: str | None = None
+    params: dict[str, str] = {}
     depth = 0
     seg_start = body_start
     for i in range(body_start, len(text)):
@@ -967,10 +978,39 @@ def _item_display_name(text: str, body_start: int) -> str | None:
             seg_start = i + 1
         elif c == "," and depth == 0:
             parts = text[seg_start:i].split("=")
-            if len(parts) >= 2 and parts[0].strip().lower() == "displayname":
-                found = parts[1].strip() or None
+            if len(parts) >= 2:
+                params[parts[0].strip().lower()] = parts[1].strip()
             seg_start = i + 1
-    return found
+    return params
+
+
+# item 參數 → 引擎拿它拼出的翻譯鍵（42.22.2 反編譯）。參數名小寫（`Item.DoParam` 用 equalsIgnoreCase）。
+#   DisplayCategory          → `IGUI_ItemCat_`+v（`ISInventoryPane.lua:2554`；`Item.java:2553-2554` 存 v.trim()）
+#   clothingExtraSubmenu     → `ContextMenu_`+v（`ISInventoryPaneContextMenu.lua:4354`；`Item.java:2163`）
+#   clothingItemExtraOption  → `ContextMenu_`+每個 `v.split(";")` 元素（同檔 :4361；`Item.java:2279-2282`，
+#                              Java split 丟尾端空元素、元素不 trim）
+#   CustomContextMenu        → `ContextMenu_`+v（`Item.java:1885`）
+#   Tooltip                  → v 本身（`InventoryItem.java:1238`）
+_SCRIPT_KEY_PARAMS: dict[str, tuple[str, bool]] = {   # 參數 → (鍵前綴, 是否以 ; 拆多值)
+    "displaycategory": ("IGUI_ItemCat_", False),
+    "clothingextrasubmenu": ("ContextMenu_", False),
+    "clothingitemextraoption": ("ContextMenu_", True),
+    "customcontextmenu": ("ContextMenu_", False),
+    "tooltip": ("", False),
+}
+
+
+def _item_script_keys(params: dict[str, str]) -> set[str]:
+    """item 參數表 → 引擎會查的翻譯鍵集。值為空或含換行（上游漏逗號，引擎拿到的是怪字串）不產生。"""
+    keys: set[str] = set()
+    for param, (prefix, multi) in _SCRIPT_KEY_PARAMS.items():
+        v = params.get(param)
+        if not v or "\n" in v or "\r" in v:
+            continue
+        for part in (v.split(";") if multi else (v,)):
+            if part:
+                keys.add(prefix + part)
+    return keys
 
 
 # `module X { … }` 的區塊邊界（EXTRACTOR_SCHEMA=9 起；11 起照引擎 token 切法，見 `_module_spans`）。
@@ -1045,7 +1085,9 @@ def _iter_script_records(mod_dir: Path) -> list[tuple[str, str, str, str]]:
     同檔同名 item 重複定義時 DisplayName 取後者（PZ 後定義生效，同 translate .txt 慣例）。
     EXTRACTOR_SCHEMA=9：item 系列的 key 為完整 fullType `Module.Item`；其餘 kind 維持
     裸區塊名（見 `_module_spans` 上方註解）。EXTRACTOR_SCHEMA=11：module 歸屬改照引擎的
-    token 切法（`_module_spans`）。
+    token 切法（`_module_spans`）。EXTRACTOR_SCHEMA=12：item 參數拼出的翻譯鍵另出
+    `script_key`（見 `_SCRIPT_KEY_PARAMS`）；同 fullType 重複定義取後者，檔內聯集排序後
+    同鍵只一筆；module 解不出（`?.`，引擎不載入）不產生。
     """
     records: list[tuple[str, str, str, str]] = []
     # 引擎以 equalsIgnoreCase 找 media／scripts（ScriptManager.loadScripts →
@@ -1085,19 +1127,27 @@ def _iter_script_records(mod_dir: Path) -> list[tuple[str, str, str, str]]:
                     if not nxt.startswith("{"):
                         continue
                 records.append((f"script_{kw}", rel, name, name))
-            # item 走**字元級**宣告掃描（`{` 同行或換行皆可）＋ comma-token DisplayName，
-            # 與 ScriptParser.readBlock 的語意一致（見 `_ITEM_DECL_RE`／`_item_display_name`）。
+            # item 走**字元級**宣告掃描（`{` 同行或換行皆可）＋ comma-token 參數，
+            # 與 ScriptParser.readBlock 的語意一致（見 `_ITEM_DECL_RE`／`_item_params`）。
             dn_map: dict[str, str] = {}
+            key_map: dict[str, set[str]] = {}
             for start, body, name in _top_level_item_decls(masked):
                 k = bisect.bisect_right(span_starts, start) - 1
                 module = spans[k][2] if k >= 0 and start < spans[k][1] else None
                 full = f"{module or UNKNOWN_MODULE}.{name}"
                 records.append(("script_item", rel, full, full))
-                dn = _item_display_name(masked, body)
+                params = _item_params(masked, body)
+                dn = params.get("displayname") or None
                 if dn is not None:
                     dn_map[full] = dn   # 同檔同名重複定義取後者（PZ 後定義生效）
+                if module:
+                    # shortcut: 後者整組覆蓋；引擎對同 fullType 是逐參數累加（Item 無 reset），
+                    # 2026-12-10 本機 10,164 檔實測差異 0 檔，要改須 bump schema 重抽。
+                    key_map[full] = _item_script_keys(params)
             for full, dn in dn_map.items():
                 records.append(("script_item_dn", rel, full, dn))
+            for key in sorted(set().union(*key_map.values())):
+                records.append(("script_key", rel, key, key))
     return records
 
 
@@ -1850,21 +1900,25 @@ def build_layer_a_plan(
     if is_first_run:
         return None, new_state
     old_schema = old_mod.get("extractor_schema")
+    cmp_records = new_records
     if old_schema == EXTRACTOR_SCHEMA:
         # 純時間戳變動但語料一致 → 不開
         if old_mod.get("corpus_hash") == new_hash:
             return None, new_state
-    elif old_schema == 9:
-        # 9→10 只是停止追蹤 Lua，JSON 語料仍可比：先從舊 baseline 扣掉兩個 Lua kind 再
-        # diff，才不會把同輪真正的 JSON 變更一起吞掉（舊 corpus_hash 含 Lua，不可比）。
+    elif old_schema in (9, 11):
+        # 只改抽取面、既有 record 可比的舊 schema：舊 baseline 扣掉已停抽的 kind、新抽取扣掉
+        # 舊版沒有的 kind 再 diff，才不會把同輪真正的變更一起吞掉（舊 corpus_hash 不可比）。
+        # 9→10 停止追蹤 Lua；11→12 新增 `script_key`（無差異＝新 kind 靜默進 baseline）。
+        # 長期保留：已下架的 wid 停在舊 schema，日後重新上架靠它正確銜接。
         old_map = {
             rid: value for rid, value in old_map.items()
             if rid.partition("|")[0] not in {"lua_gettext", "lua_literal"}
         }
+        cmp_records = [r for r in new_records if r[0] != "script_key"]
     else:
         # 其他抽取器 schema 演進 → 新舊語料不可比，靜默重建 baseline（避免規則變更引發假 issue 洪水）
         return None, new_state
-    diff = diff_corpus(old_map, new_records)
+    diff = diff_corpus(old_map, cmp_records)
     if not (diff["added"] or diff["removed"] or diff["modified"]):
         return None, new_state
     plan = _format_stale_plan(workshop_id, mod_ids, diff, new_hash, attribution_keys)
@@ -2592,6 +2646,32 @@ def winning_dn_text(recs: dict, mirror: dict, eff: dict, is_eff=None) -> dict:
     return out
 
 
+def script_key_gaps(recs: dict, mirror: dict, eff: dict, is_eff=None) -> dict[str, list[str]]:
+    """本 wid 有效 script 引用、但沒有任何有效 `translate_en` 同名定義的鍵 → 候選 EN。
+
+    「有效」由 `is_eff` 判（預設 `is_effective`：translate_en 只認可載入的 `.json`；prep 傳
+    `branch_ok`，有效分支的 `_EN.txt` 也算——與它 census 的口徑一致）。上游留空也算已定義
+    （引擎查得到、顯示空白，不是缺口）。候選是其餘（死分支或 `.txt`）同名 translate_en 的
+    相異非空白鏡像值，排序回傳；空 list＝上游無任何英文。
+    """
+    chk = is_eff or is_effective
+    refs: set[str] = set()
+    defined: set[str] = set()
+    cands: dict[str, set[str]] = {}
+    for rid in recs:
+        kind, _, rest = rid.partition("|")
+        if kind not in ("script_key", "translate_en"):
+            continue
+        key = rest.partition("|")[2]
+        if chk(rid, eff):
+            (refs if kind == "script_key" else defined).add(key)
+        elif kind == "translate_en":
+            v = mirror.get(rid)
+            if isinstance(v, str) and v.strip():
+                cands.setdefault(key, set()).add(v)
+    return {k: sorted(cands.get(k, ())) for k in sorted(refs - defined)}
+
+
 def _item_dn_stats(
     schema, dn_keys: set[str], dn_text: dict[str, str],
     shipped_items: set[str], vanilla_items: set[str], item_keys: int = 0,
@@ -2644,7 +2724,7 @@ def _item_dn_stats(
     # 「上游沒給真英文名」的兩種形狀，一律扣除、不進 gap：
     #   * 值等於 item id 本身（`DisplayName = Sledgehammer_Broken`）
     #   * 值為空白（`DisplayName = ,` 或整串空白）。**這一支在 producer 路徑上不可達**：
-    #     `_item_display_name()` 對空值回 `None`，該 item 根本不產生 `script_item_dn`
+    #     `_item_params()` 對空值回空字串、`displayname` 取 `or None`，該 item 根本不產生 `script_item_dn`
     #     record。留著是 consumer 端的 fail-closed（鏡像被人工改動、或值非字串時仍成立），
     #     成本近乎零；勿因「用不到」而刪。
     # **判定必須留在這個共用函式裡**：先前 prep 自己在 `local` 那層多加一道 `.strip()`
@@ -2687,6 +2767,8 @@ def cmd_coverage(args) -> int:
         且 schema 9 起 key 帶 module，可與 `ItemName.json` 出貨鍵**精確**比對
         （不做任何 suffix 猜測，見 `_load_shipped_keys`）。
       * ``translate_en`` 缺口 — 上游 EN JSON/TXT 裡有，但未必被用到（含廢棄鍵）。
+      * ``script_key`` 缺口 — item 參數拼出、引擎會查（見 `_SCRIPT_KEY_PARAMS`），但全庫
+        沒有任何有效 `.json` 定義、我方也沒出貨的鍵＝玩家看到鍵名。路由不到檔的另計。
     schema 10 起不再統計 MOD Lua；非 JSON 根因交由 issue 提交者向 MOD 作者回報。
     vanilla 鍵一律扣除。不可判定者逐 mod 列出，既不併入缺口也不當成零缺口。
     """
@@ -2706,9 +2788,15 @@ def cmd_coverage(args) -> int:
     # `("ItemName", canonical runtime fullType)`（登記寫 `ItemName_Base.Foo` 也會落成 `Base.Foo`，與
     # `script_item_dn` 的裸 `Module.Item` 及 prep 同一個身分）。
     untr = untranslatable_matcher()
+    from coverage_survey import target_file  # lazy：coverage_survey 反向 import tracker
+    ts_items = load_timestamps()["items"]
 
     rows: list[dict] = []
-    tot = {"en": 0, "en_gap": 0, "dn": 0, "dn_gap": 0, "dn_idonly": 0, "dn_blind": 0}
+    tot = {"en": 0, "en_gap": 0, "dn": 0, "dn_gap": 0, "dn_idonly": 0, "dn_blind": 0,
+           "sk": 0, "sk_gap": 0, "sk_gap_en": 0, "sk_blind": 0, "sk_unrouted": 0}
+    en_all: set[tuple[str, str]] = set()   # 全庫有效 .json 定義的身分（script_key 扣除用）
+    sk_pending: dict[str, dict[tuple[str, str], tuple[str, list[str]]]] = {}
+    sk_undec: dict[str, str] = {}
     blind: list[tuple[str, str, set[str]]] = []   # (wid, 人讀原因, kinds)
     en_stale: list[tuple[str, int]] = []          # (wid, translate_en 的不一致 rid 數)
     for wid in sorted(mods):
@@ -2750,6 +2838,7 @@ def cmd_coverage(args) -> int:
         win: dict = {}
         stale_dn: set[str] = set()
         mirror = EN_TEXT_DIR / f"{wid}.json"
+        mdata: dict = {}
         if mirror.is_file():
             mdata = load_json(mirror)
             # **先驗 state↔鏡像 coherence**：兩個口徑的宇宙都取自 state，state 落後或值
@@ -2816,6 +2905,25 @@ def cmd_coverage(args) -> int:
             blind.append((wid, dn["why"], dn["kinds"]))
         # **totals 先累加再決定是否列表**：放在 continue 之後會把「完全無缺口」的 mod
         # 排除在分母外，覆蓋率分母因而嚴重低報（實測 EN 76,063 vs 實際 89,764）。
+        en_all |= en_ids
+        # script_key：低於 SCRIPT_KEY_SCHEMA 且有 item 的基準根本沒抽，不得當零缺口。
+        schema_ok = isinstance(schema_w, int) and schema_w >= SCRIPT_KEY_SCHEMA
+        if not schema_ok and any(r.startswith(("script_item|", "script_item_dn|")) for r in recs):
+            sk_undec[wid] = ("已下架、無法重抽" if ts_items.get(wid, {}).get("removed")
+                             else f"extractor_schema {schema_w} < {SCRIPT_KEY_SCHEMA}，重抽即消除")
+        elif schema_ok:
+            tot["sk"] += len({r.partition("|")[2].partition("|")[2] for r in recs
+                              if r.startswith("script_key|") and is_effective(r, eff)})
+            for key, cands in script_key_gaps(recs, mdata, eff).items():
+                tgt = target_file("", key)
+                if not tgt:
+                    tot["sk_unrouted"] += 1
+                    continue
+                ident = (tgt, _canon_key(f"{tgt}.json", key))
+                if (ident in shipped_ident or key in vanilla or ident[1] in vanilla
+                        or untr(*ident)):
+                    continue
+                sk_pending.setdefault(wid, {})[ident] = (key, cands)
         tot["en"] += len(en_ids); tot["en_gap"] += len(en_gap)
         tot["dn"] += dn["total"]; tot["dn_gap"] += len(dn["gap"])
         tot["dn_idonly"] += dn["idonly"]; tot["dn_blind"] += dn["blind"]
@@ -2827,6 +2935,17 @@ def cmd_coverage(args) -> int:
             "samples": sorted(dn["gap"])[:5],
         })
 
+    # 別的 wid 有效 .json 已定義＝引擎查得到（翻譯表是全域表），不算缺口；要等全庫掃完才扣得了。
+    sk_gaps: dict[str, dict[str, list[str]]] = {}
+    for wid, m in sk_pending.items():
+        g = {f"{ident[0]}|{key}": cands for ident, (key, cands) in sorted(m.items())
+             if ident not in en_all}
+        if g:
+            sk_gaps[wid] = g
+    tot["sk_gap"] = sum(len(g) for g in sk_gaps.values())
+    tot["sk_gap_en"] = sum(1 for g in sk_gaps.values() for c in g.values() if c)
+    tot["sk_blind"] = len(sk_undec)
+
     print(f"基準涵蓋 {len(mods)} 個 mod（extractor_schema={corpus_state.get('extractor_schema')}）")
     print(f"我方已出貨鍵 {len(shipped_ident)}（其中 ItemName fullType {len(shipped_items)}）"
           f"；vanilla 排除鍵 {len(vanilla)}（ItemName 檔域 {len(vanilla_items)}）")
@@ -2835,6 +2954,14 @@ def cmd_coverage(args) -> int:
     print(f"script 物品名 {tot['dn']}  → **可補的確證可見缺口 {tot['dn_gap']}**（精確比對 fullType）")
     print(f"  （另扣除 {tot['dn_idonly']} 筆 DisplayName 等於 item id 或為空白＝上游沒給真英文名）")
     print("MOD Lua 口徑：schema 10 起停用，不納入缺口、排序或 artifact")
+    print(f"script 引用鍵 {tot['sk']}  → **全庫無有效 .json 定義的缺口 {tot['sk_gap']}**"
+          f"（其中 {tot['sk_gap_en']} 個死檔／.txt 有英文可用；路由不到檔的另有 {tot['sk_unrouted']} 個）")
+    for wid, g in sorted(sk_gaps.items(), key=lambda x: (-len(x[1]), x[0]))[:10]:
+        print(f"    {wid}：{len(g)} 個，例 {list(g)[:3]}")
+    if sk_undec:
+        gone = sum(1 for v in sk_undec.values() if v.startswith("已下架"))
+        print(f"⚠️ {len(sk_undec)} 個 mod 的 script 引用鍵**不可判定**（state 未達 schema "
+              f"{SCRIPT_KEY_SCHEMA}；其中 {gone} 個已下架、無法重抽）→ 跑 `tracker.py backfill-en` 重抽")
     if en_stale:
         # 物品名不一致另計 blind；其餘（translate_en、退役／未知 kind）獨立通報。
         print()
@@ -2904,6 +3031,7 @@ def cmd_coverage(args) -> int:
             "state_mirror_incoherent": {wid: n for wid, n in sorted(en_stale)},
             "undecidable": {wid: {"why": why, "kinds": sorted(kinds)}
                             for wid, why, kinds in blind},
+            "script_key": {"gaps": sk_gaps, "undecidable": dict(sorted(sk_undec.items()))},
             "mods": {r["wid"]: {"en": r["en"], "en_gap": r["en_gap"],
                                 "item_dn": r["dn"], "item_dn_gap": r["dn_gap"]}
                      for r in rows},
@@ -3091,11 +3219,11 @@ def cmd_backfill_en(args) -> int:
 
 
 # ============================================================
-# 命令：self-test（二十一情境 mock 測試，assert-based）
+# 命令：self-test（二十二情境 mock 測試，assert-based）
 # ============================================================
 def cmd_self_test() -> int:
     print("=" * 60)
-    print("self-test：二十一情境 mock 測試")
+    print("self-test：二十二情境 mock 測試")
     print("=" * 60)
 
     def rec(kind, rel, key, val):
@@ -4090,7 +4218,81 @@ def cmd_self_test() -> int:
         subprocess.run, time.sleep = saved21
     print("  ✅ 情境21 steamcmd 逾時算一次失敗、照常重試，三次都逾時回 None（不中止整輪）")
 
-    print("\n✅ self-test 二十一情境全通過。")
+    # 情境 22（schema 12）：script 引用鍵 `script_key`——item 參數拼出、引擎會查的翻譯鍵；
+    # 舊 schema 11 基準只多這個 kind 時不得開 issue，同輪真變更照開。
+    with tempfile.TemporaryDirectory() as td:
+        root22 = Path(td)
+        sf = root22 / "mods/M/42/media/scripts/items.txt"
+        sf.parent.mkdir(parents=True)
+        sf.write_text(
+            "module Base {\n"
+            "    item A { DisplayName = Dress A, DisplayCategory = FrockinDresses, }\n"
+            "    item B { displaycategory = X, CLOTHINGEXTRASUBMENU = Up, }\n"
+            "    item C { clothingItemExtraOption = A;B;, Tooltip = Tooltip_M_X, CustomContextMenu = Sip, }\n"
+            "    item D { DisplayCategory = Old, DisplayCategory = New, }\n"
+            "    item E { DisplayCategory = , Tooltip = Tooltip_NoComma }\n"
+            "    item F { DisplayCategory = Line1\n        Icon = F, }\n"
+            "    item G {\n        component C {\n            DisplayCategory = Inner,\n        },\n"
+            "        DisplayCategory = Outer,\n    }\n"
+            "    item H { DisplayCategory = FrockinDresses, }\n"
+            "    item K { DisplayCategory = K1, }\n"
+            "    item K { DisplayCategory = K2, }\n"
+            "    /* item Z { DisplayCategory = Commented, } */\n"
+            "}\n"
+            "item Loose { DisplayCategory = Loose, }\n", encoding="utf-8")
+        recs22 = extract_corpus(root22)
+    sk22 = [r for r in recs22 if r[0] == "script_key"]
+    want22 = ["ContextMenu_A", "ContextMenu_B", "ContextMenu_Sip", "ContextMenu_Up",
+              "IGUI_ItemCat_FrockinDresses", "IGUI_ItemCat_K2", "IGUI_ItemCat_New",
+              "IGUI_ItemCat_Outer", "IGUI_ItemCat_X", "Tooltip_M_X"]
+    assert [r[2] for r in sk22] == want22 and all(r[2] == r[3] for r in sk22), \
+        f"情境22：script_key 抽取錯誤 {[r[2] for r in sk22]}"
+    assert recs22[-len(sk22):] == sk22, "情境22：script_key 須排在既有 record 之後（扣掉後順序不變）"
+    assert ("script_item_dn", "mods/M/42/media/scripts/items.txt", "Base.A", "Dress A") in recs22, \
+        "情境22：DisplayName 抽取被參數表改寫弄壞"
+    rel22 = "mods/M/42/media/scripts/items.txt"
+    json22 = "mods/M/42/media/lua/shared/Translate/EN/IG_UI.json"
+    old22 = [r for r in recs22 if r[0] != "script_key"] + [rec("translate_en", json22, "IGUI_T", "Old")]
+    st11 = {"mods": {"22": {"corpus_hash": "schema11-hash", "extractor_schema": 11,
+                            "records": records_to_map(old22)}}}
+    p22, ns22 = build_layer_a_plan("22", ["M22"], old22 + sk22, st11, set())
+    assert p22 is None and ns22["extractor_schema"] == EXTRACTOR_SCHEMA == 12 \
+        and any(r.startswith("script_key|") for r in ns22["records"]), \
+        "情境22：11→12 只多 script_key 卻開 issue，或新 kind 沒進 baseline"
+    chg22 = [r for r in old22 if r[0] != "translate_en"] + [rec("translate_en", json22, "IGUI_T", "New")]
+    p22, _ = build_layer_a_plan("22", ["M22"], chg22 + sk22, st11, set())
+    assert p22 is not None and "script_key|" not in p22["body"], \
+        "情境22：11→12 吞掉同輪真變更，或把新 kind 當新增"
+    st12 = {"mods": {"22": {"corpus_hash": corpus_hash(old22 + sk22), "extractor_schema": 12,
+                            "records": records_to_map(old22 + sk22)}}}
+    ren22 = [r if r[2] != "IGUI_ItemCat_X" else rec("script_key", rel22, "IGUI_ItemCat_Y", "IGUI_ItemCat_Y")
+             for r in old22 + sk22]
+    p22, _ = build_layer_a_plan("22", ["M22"], ren22, st12, set())
+    assert p22 is not None and "- 新增鍵：1" in p22["body"] and "- 刪除鍵：1" in p22["body"], \
+        "情境22：schema 12 類別改名應一增一刪"
+    with tempfile.TemporaryDirectory() as td:
+        no_mirror = Path(td) / "none.json"
+        sk_st = {"extractor_schema": EXTRACTOR_SCHEMA,
+                 "records": records_to_map([r for r in recs22 if r[0] != "script_item_dn"])}
+        assert backfill_done(sk_st, no_mirror), "情境22：schema 12 含 script_key 的 state 應判完成"
+        assert not backfill_done({**sk_st, "extractor_schema": 11}, no_mirror), \
+            "情境22：schema 11 應判未完成（要重抽）"
+    dead22 = "mods/M/42.12/media/lua/shared/Translate/EN/IG_UI_EN.txt"
+    leg22 = "mods/M/42.20/media/lua/shared/Translate/EN/IG_UI_EN.txt"
+    eff_rel = "mods/M/42.20/media/scripts/items.txt"
+    dead_rel = "mods/M/42.12/media/scripts/items.txt"
+    sk_recs22 = {f"script_key|{eff_rel}|K_txt": "", f"translate_en|{leg22}|K_txt": "",
+                 f"script_key|{eff_rel}|K_none": "",
+                 f"script_key|{eff_rel}|K_def": "",
+                 f"translate_en|{eff_rel.replace('scripts/items.txt', 'lua/shared/Translate/EN/IG_UI.json')}|K_def": "",
+                 f"script_key|{dead_rel}|K_dead": "", f"translate_en|{dead22}|K_dead": ""}
+    mir22 = {f"translate_en|{leg22}|K_txt": "Legacy Text",
+             f"translate_en|{eff_rel.replace('scripts/items.txt', 'lua/shared/Translate/EN/IG_UI.json')}|K_def": ""}
+    got22 = script_key_gaps(sk_recs22, mir22, resolve_effective_branches(sk_recs22))
+    assert got22 == {"K_txt": ["Legacy Text"], "K_none": []}, f"情境22：script_key_gaps 錯誤 {got22}"
+    print("  ✅ 情境22 script_key：五參數抽取、11→12 不開假 issue、backfill_done、缺口 helper")
+
+    print("\n✅ self-test 二十二情境全通過。")
     return 0
 
 
@@ -4106,7 +4308,7 @@ def main() -> None:
   uv run scripts/tracker.py as1-list               # 擷取 As1 網站名單（參考快照），As1 支援的 MOD 補登進名冊
   uv run scripts/tracker.py gen-watchlist          # metadata ∪ registry active → watchlist.json（含 As1）
   uv run scripts/tracker.py --dry-run --limit 5    # 真打 API 查 5 個時間戳，不下載/不開 issue
-  uv run scripts/tracker.py self-test              # 二十一情境 mock 測試
+  uv run scripts/tracker.py self-test              # 二十二情境 mock 測試
   uv run scripts/tracker.py check  --out c.json    # workflow check job
   uv run scripts/tracker.py diff   --in c.json --out d.json --steamcmd <path>
   uv run scripts/tracker.py issue  --in d.json     # workflow issue+state job

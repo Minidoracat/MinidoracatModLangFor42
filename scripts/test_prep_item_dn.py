@@ -47,11 +47,12 @@ CASES = 0
 
 
 def run(*, records: dict, mirror: dict, dist_items: dict, vanilla: list[str],
-        wids: list[str] | None = None, schema: object = tracker.ITEM_MODULE_SCHEMA,
+        wids: list[str] | None = None, schema: object = tracker.EXTRACTOR_SCHEMA,
         vanilla_json: dict | None = None, write_mirror: bool = True,
         second_wid: str | None = None, second_records: dict | None = None,
         second_mirror: dict | None = None, bad_hash: set[str] | None = None,
         decisions: dict | None = None, dist_cn: dict | None = None,
+        dist_ch_extra: dict | None = None,
         bad_json: bool = False, want_err: bool = False,
         records_raw: object = None, bad_mirror_top: bool = False,
         bad_ledger: str | None = None, state_entry_raw: object = None,
@@ -140,6 +141,8 @@ def run(*, records: dict, mirror: dict, dist_items: dict, vanilla: list[str],
             json.dumps(dist_cn or {}, ensure_ascii=False), encoding="utf-8")
         (dist / "ItemName.json").write_text(json.dumps(dist_items, ensure_ascii=False),
                                             encoding="utf-8")
+        for fname, data in (dist_ch_extra or {}).items():
+            (dist / fname).write_text(json.dumps(data, ensure_ascii=False), encoding="utf-8")
         out = root / "out.json"
         if old_artifact is not None:
             out.write_text(json.dumps(old_artifact, ensure_ascii=False), encoding="utf-8")
@@ -257,7 +260,7 @@ assert art["_undecidable"]["1"]["kinds"] == ["schema"], \
 #     一鍵分歧」的完整理由見 `tracker._item_dn_stats`）。
 r_bare = f"script_item_dn|{EFF}|ClassicTire1"
 rc, art = run(records={r_bare: "h-bare"}, mirror={r_bare: "Classic Tire"},
-              dist_items={}, vanilla=[], schema=tracker.ITEM_MODULE_SCHEMA)
+              dist_items={}, vanilla=[], schema=tracker.EXTRACTOR_SCHEMA)
 assert art["_gap"] == {}, f"4a. 現行 schema 的裸 key 不得冒充 gap：{art['_gap']}"
 assert art["_undecidable"]["1"]["kinds"] == ["stale_schema"], \
     f"4a. schema/key 自相矛盾未列 stale_schema：{art['_undecidable']}"
@@ -1053,5 +1056,54 @@ assert rc == 0 and art["_gap"] == {
     "Recipes|UI_TestRecipe": "Test recipe",
     "SurvivorNames|Angelo": "Angelo",
 }, f"翻譯落點必須符合各查表方式：{art['_gap']}"
+
+# script 引用鍵（tracker `script_key`）：本批引用、全庫無有效定義、未出貨的鍵。候選 EN 取
+# 死分支／`.txt`；恰一個相異值才進 `_gap`，其餘只列 `_script_keys`。
+SK_KEY = "IGUI_ItemCat_Bulldog"
+SK_FK = f"IG_UI|{SK_KEY}"
+SK = f"script_key|{EFF}|{SK_KEY}"
+SK_JE = f"translate_en|{EFF.replace('scripts/items.txt', 'lua/shared/Translate/EN/IG_UI.json')}|{SK_KEY}"
+SK_JD = f"translate_en|{DEAD.replace('scripts/items.txt', 'lua/shared/Translate/EN/IG_UI.json')}|{SK_KEY}"
+sk_recs = {SK: SK_KEY, SK_JD: "h"}
+sk_mir = {SK_JD: "Bulldog"}
+
+# sk1. 單一死檔 EN → 進 `_gap`，`_script_keys` 標 in_gap
+rc, art = run(records=sk_recs, mirror=sk_mir, dist_items={}, vanilla=[])
+assert rc == 0 and art["_gap"] == {SK_FK: "Bulldog"}, f"sk1. 死檔英文未進缺口：{art['_gap']}"
+assert art["_script_keys"][SK_FK]["in_gap"] is True, f"sk1. in_gap 未標：{art['_script_keys']}"
+
+# sk2. 上游沒任何英文 → 只進 `_script_keys`，rc 不變
+rc, art = run(records={SK: SK_KEY}, mirror={}, dist_items={}, vanilla=[])
+assert rc == 0 and art["_gap"] == {}, f"sk2. 無英文不得進缺口：rc={rc} {art['_gap']}"
+assert art["_script_keys"] == {SK_FK: {"wids": ["1"], "en": [], "in_gap": False}}, \
+    f"sk2. 無英文的引用鍵未列報告：{art['_script_keys']}"
+
+# sk3. 兩個引用者的候選英文不同 → 不挑，只列 `_script_keys`（帶兩個候選）
+rc, art = run(records=sk_recs, mirror=sk_mir, dist_items={}, vanilla=[],
+              second_wid="2", second_records=sk_recs, second_mirror={SK_JD: "Bull Dog"})
+assert rc == 0 and art["_gap"] == {}, f"sk3. 候選分歧不得進缺口：{art['_gap']}"
+assert art["_script_keys"][SK_FK] == {"wids": ["1", "2"], "en": ["Bull Dog", "Bulldog"],
+                                      "in_gap": False}, f"sk3. 分歧未列報告：{art['_script_keys']}"
+
+# sk4. 已出貨、vanilla、已裁決不補譯 → 都不出現
+for extra in ({"dist_ch_extra": {"IG_UI.json": {SK_KEY: "鬥牛犬"}}},
+              {"vanilla_json": {"keys": [SK_KEY], "scoped_keys": {"ItemName.json": []}}},
+              {"untranslatable": {f"IG_UI.json|{SK_KEY}": "測試"}}):
+    rc, art = run(records=sk_recs, mirror=sk_mir, dist_items={}, vanilla=[], **extra)
+    assert rc == 0 and art["_gap"] == {} and art["_script_keys"] == {}, \
+        f"sk4. {list(extra)} 未扣除：{art['_gap']} {art['_script_keys']}"
+
+# sk5. 本 wid 有效 .json 已定義 → 走既有 census 路徑，`_gap` 只一筆且取有效分支的英文
+rc, art = run(records={**sk_recs, SK_JE: "h"}, mirror={**sk_mir, SK_JE: "Bulldog Real"},
+              dist_items={}, vanilla=[])
+assert art["_gap"] == {SK_FK: "Bulldog Real"} and art["_script_keys"] == {}, \
+    f"sk5. 已定義鍵被 script 路徑重複處理：{art['_gap']} {art['_script_keys']}"
+
+# sk6. 本批 wid 的 state 未達 SCRIPT_KEY_SCHEMA 又有 item → 引用鍵不可判定，不得當零缺口
+r_item = f"script_item|{EFF}|Base.Dog"
+rc, art = run(records={r_item: "Base.Dog"}, mirror={}, dist_items={}, vanilla=[],
+              schema=tracker.SCRIPT_KEY_SCHEMA - 1)
+assert "schema" in art["_undecidable"].get("1", {}).get("kinds", []), \
+    f"sk6. 舊 schema 的 script 引用鍵未列不可判定：{art['_undecidable']}"
 
 print(f"PASS: prep_mod_strings 物品名缺口 {CASES} 個情境通過")

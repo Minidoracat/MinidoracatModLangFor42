@@ -10,7 +10,7 @@
 > 「涵蓋範圍」欄若有 ⚠️，代表該 MOD 有部分文字沒有走遊戲的翻譯機制（Lua 寫死、自有文字系統等），本包（以及任何翻譯包）都無法覆蓋，該部分會維持英文。
 > 此欄為**遇到才查證**的登記，並非全庫普查；空白只代表未發現或未查證，不保證完全涵蓋。
 
-共支援 **1521 個 Workshop 模組**（2200 個 mod ID）；另 **18 個已下架**（翻譯保留，見文末）。
+共支援 **1521 個 Workshop 模組**（2203 個 mod ID）；另 **18 個已下架**（翻譯保留，見文末）。
 
 | MOD | 中文名稱 | 摘要 | Mod IDs | 鍵數 | 覆寫本體 | 涵蓋範圍 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -332,7 +332,7 @@
 | [Show Sowing Season In Seed Tooltip](https://steamcommunity.com/sharedfiles/filedetails/?id=3404461962) | 種子提示顯示播種季節 | 在種子提示框顯示播種季節、生長時間、耐寒性等農耕資訊。 | `ShowSowingSeasonInTooltip` | 53 | — | — |
 | [Autotsar Motor Club B42](https://steamcommunity.com/sharedfiles/filedetails/?id=3404737883) | — | — | `amclub` | 30 | — | — |
 | [Super Bulldozer B42](https://steamcommunity.com/sharedfiles/filedetails/?id=3404791450) | — | — | `SuperBulldozer` | 47 | — | — |
-| [3404956403](https://steamcommunity.com/sharedfiles/filedetails/?id=3404956403) | N&C 的毒品 | 新增鎮靜劑、鴉片類、迷幻藥、興奮劑與大麻等毒品，含種植、製毒、成癮特質與用藥過量機制。 | — | 2 | — | — |
+| [3404956403](https://steamcommunity.com/sharedfiles/filedetails/?id=3404956403) | N&C 的毒品 | 新增鎮靜劑、鴉片類、迷幻藥、興奮劑與大麻等毒品，含種植、製毒、成癮特質與用藥過量機制。 | `N&CsNarcotics` | 2 | — | — |
 | [Mixology](https://steamcommunity.com/sharedfiles/filedetails/?id=3405131820) | Mixology 調酒 | 新增調飲相關內容，包含奶昔杯與能量飲料等液體物品。 | `DummyFluidMod`, `Mixology` | ? | — | — |
 | [Autotsar Tuning Atelier - Fjord Mustard [B42]](https://steamcommunity.com/sharedfiles/filedetails/?id=3405178154) | Autotsar 改裝工坊 - Fjord Mustard | 新增可改裝的福特野馬風格車輛，生成率可由沙盒選項調整。 | `ATA_Mustang` | 3 | — | — |
 | [MRE XIII (1993) - Meal Ready to Eat MOD Real version for build 42](https://steamcommunity.com/sharedfiles/filedetails/?id=3406930410) | MRE XIII（1993）野戰口糧 | 新增 1993 年版美軍 MRE 野戰口糧，含加熱包、附件包、沖泡飲品與整箱堆放。 | `MREXIII_RealVersion` | 69 | — | — |
@@ -354,7 +354,7 @@
 | [[B42MP] Frockin Splendor! Vol.2](https://steamcommunity.com/sharedfiles/filedetails/?id=3411888105) | 華麗服飾！Vol.2 | 新增多系列服裝，包含棉質、牛仔、皮質、正裝與鞋履等款式。 | `GanydeBielovzki's Frockin Splendor! Vol.2` | 61 | ⚠️ ≥2 | — |
 | [CarryingCapacityTweak42〔原創翻譯〕](https://steamcommunity.com/sharedfiles/filedetails/?id=3412255197) | 負重能力調整 42 | 提供調整角色負重能力的沙盒設定（B42 版）。 | `CarryingCapacityTweak42` | 4 | — | — |
 | [Bandits Extra Options](https://steamcommunity.com/sharedfiles/filedetails/?id=3412682512) | Bandits 額外選項 | 為 Bandits 匪徒模組新增生成頻率、隊伍規模、夜間行為等設定。 | `BanditsAddOptions`, `BanditsAddOptionsDay1`, `BanditsAddOptionsWeek1` | ? | — | — |
-| [3412969115](https://steamcommunity.com/sharedfiles/filedetails/?id=3412969115) | 舌尖上的中國 | 新增中國各地美食內容，並含白酒、啤酒、果酒發酵與釀造技能書。 | — | ? | — | — |
+| [3412969115](https://steamcommunity.com/sharedfiles/filedetails/?id=3412969115) | 舌尖上的中國 | 新增中國各地美食內容，並含白酒、啤酒、果酒發酵與釀造技能書。 | `Chinesecuisine4213` | ? | — | — |
 | [[ABANDONED][B42] Better Sorting](https://steamcommunity.com/sharedfiles/filedetails/?id=3413005308) | 更好的分類 | 重新整理物品顯示類別，讓物品欄分類與篩選更精細。 | `BetterSortCC42` | ? | — | — |
 | [More Damaged Objects [42MP]](https://steamcommunity.com/sharedfiles/filedetails/?id=3413150945) | 更多損壞物件 | 新增更多損壞狀態的物件，並可透過右鍵選單將傾倒物件扶正。 | `MoreDamagedObjects` | 1 | — | — |
 | [Video Game Consoles Addon - More NES Games B42 Reupload](https://steamcommunity.com/sharedfiles/filedetails/?id=3413237147) | — | — | `VGC_Addon_NESGames` | 117 | — | — |
@@ -1325,7 +1325,7 @@
 | [Sun Is Gone [SP/MP]](https://steamcommunity.com/sharedfiles/filedetails/?id=3787603803) | — | — | `SunIsGone` | 63 | — | — |
 | [BADLANDS Traits and Professions](https://steamcommunity.com/sharedfiles/filedetails/?id=3787716674) | BADLANDS 特質與職業 | 新增 19 種職業與 76 種特質，著重創傷、精神疾病與成癮等會在背景持續作用的心理狀態。 | `BadlandsCharacters` | 287 | — | — |
 | [Door, Fence & Furniture Health Display](https://steamcommunity.com/sharedfiles/filedetails/?id=3788067801) | — | — | `DoorFenceHealth` | 54 | — | — |
-| [Puffin's Retro Relics](https://steamcommunity.com/sharedfiles/filedetails/?id=3788360646) | Puffin 的復古珍藏 | 新增 1993 年以前的懷舊收藏品，包括瘋狂球、絨毛玩偶、桌遊、球隊三角旗與摔角夥伴玩偶，皆可擺設。 | — | 196 | — | — |
+| [Puffin's Retro Relics](https://steamcommunity.com/sharedfiles/filedetails/?id=3788360646) | Puffin 的復古珍藏 | 新增 1993 年以前的懷舊收藏品，包括瘋狂球、絨毛玩偶、桌遊、球隊三角旗與摔角夥伴玩偶，皆可擺設。 | `PuffinsRetroRelics` | 196 | — | — |
 | [[B42] Carlton's Better Banks](https://steamcommunity.com/sharedfiles/filedetails/?id=3789069683) | — | — | `CarltonsBetterBanks` | 10 | — | — |
 | [Knoxbound: Survivors [B42.20] [BETA]](https://steamcommunity.com/sharedfiles/filedetails/?id=3789122186) | — | — | `KnoxboundGunsOfMarzCompatibility`, `KnoxboundInventoryTetrisCompatibility`, `KnoxboundSpongieCharacterCustomisationCompatibility`, `KnoxboundSurvivors`, `KnoxboundTombPlayerBodyCompatibility` | 1342 | — | — |
 | [Long Term Preservation Extended](https://steamcommunity.com/sharedfiles/filedetails/?id=3789287166) | 長期保存擴充 | 擴充食物保存玩法，可製作罐裝食品（如罐裝酪梨醬）、果汁與罐子標籤，並加入造紙製作分類與造紙模具。 | `LongTermPreservationExtended`, `LongTermPreservationExtendedSE`, `LongTermPreservationExtendedSEUI`, `LongTermPreservationExtendedUI` | 1595 | ⚠️ ≥7 | — |

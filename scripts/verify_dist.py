@@ -1653,7 +1653,7 @@ def _oracle_watchlist_items(repo: str) -> dict[str, dict]:
 _STATE_HASH12_RE = re.compile(r"^[0-9a-f]{12}$")
 _STATE_KINDS = {
     "translate_en", "script_item_dn", "script_item", "script_recipe",
-    "script_vehicle", "script_fixing", "script_craftRecipe",
+    "script_vehicle", "script_fixing", "script_craftRecipe", "script_key",
 }
 _MIRROR_KINDS = {"translate_en", "script_item_dn"}
 

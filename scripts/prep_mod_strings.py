@@ -707,6 +707,9 @@ def main() -> int:
     # 的某個鍵，blocking conflict 就變成假陰性。值取不到，但**身分（檔|鍵）從 rid 就算得
     # 出來**，故先收下來，等本批缺口算完再取交集。
     skipped: list[tuple[str, str, set[str]]] = []   # (wid, 原因, 該 wid 的落點身分集)
+    # script 引用鍵（tracker `script_key`）→ {引用它、本 wid 卻沒有效定義的 wid: 候選 EN}；全庫收，
+    # 本批 wid 的鍵才處理（候選要看所有引用者）。
+    sk_refs: dict[str, dict[str, list[str]]] = collections.defaultdict(dict)
     for wid in sorted(state):
         loaded, why = load_wid(wid)
         if loaded is None:
@@ -743,6 +746,9 @@ def main() -> int:
             skipped.append((wid, why, ids))
             continue
         recs, mirror, eff = loaded
+        for key, cands in tracker.script_key_gaps(
+                recs, mirror, eff, is_eff=lambda r, e: branch_ok(r, e)).items():
+            sk_refs[key][wid] = cands
         # 物品名走 getItemNameFromFullType()：落點固定 ItemName、鍵為完整 fullType。
         # 判定一律委給 tracker._item_dn_stats——把 schema<9／`?.`／鏡像缺值／id-only 的
         # 判定在這裡重寫一次，兩支腳本遲早分岔。**宇宙取自 state records，值才取自鏡像**：
@@ -841,6 +847,15 @@ def main() -> int:
                     "why": "；".join(filter(None, [prev.get("why"), f"[{o}] {st['why']}"])),
                     "kinds": sorted(set(prev.get("kinds", [])) | st["kinds"]),
                 }
+        if (not (isinstance(schema, int) and schema >= tracker.SCRIPT_KEY_SCHEMA)
+                and (owners_dn or owners_item)):
+            prev = undecidable.get(wid, {})
+            undecidable[wid] = {
+                "why": "；".join(filter(None, [
+                    prev.get("why"), f"extractor_schema {schema} < {tracker.SCRIPT_KEY_SCHEMA}："
+                                     "script 引用鍵（script_key）未抽，重抽即消除"])),
+                "kinds": sorted(set(prev.get("kinds", [])) | {"schema"}),
+            }
         # 本批缺口＝逐 owner 的有效 gap 收斂後扣 shipped（已出貨的鍵不用再翻）
         local = converge_owner(recs, mirror, eff, vanilla=vanilla,
                                dn_gap={o: st["gap"] for o, st in stats.items()})
@@ -1141,6 +1156,24 @@ def main() -> int:
         if (untr(stem, tracker._canon_key(f"{stem}.json", key))
                 or f"{stem}.json|{key}" in unship_entries):
             gap.pop(fk)
+    # script 引用鍵：本批 wid 有引用、全庫沒有任何有效定義（census 是全庫、不扣 shipped）、
+    # 也沒出貨的鍵。所有引用者的候選英文 norm_en 後恰一個才進 `_gap`；0 個（上游沒英文）或
+    # 2 個以上（引用者的英文不同，要人挑）只列 `_script_keys`，不改 rc。
+    batch = set(args.wids)
+    script_keys: dict[str, dict] = {}
+    for key in sorted(k for k, refs in sk_refs.items() if batch & set(refs)):
+        tgt = target_file("", key)
+        fk = f"{tgt}|{key}"
+        if (not tgt or fk in shipped or fk in census or key in vanilla
+                or untr(tgt, tracker._canon_key(f"{tgt}.json", key))
+                or f"{tgt}.json|{key}" in unship_entries):
+            continue
+        refs = sk_refs[key]
+        by_norm = {norm_en(en): en for w in sorted(refs) for en in refs[w]}
+        if len(by_norm) == 1:
+            gap.setdefault(fk, (next(iter(by_norm.values())), min(batch & set(refs))))
+        script_keys[fk] = {"wids": sorted(refs),
+                           "en": sorted({en for c in refs.values() for en in c})}
     # 本體翻譯包同鍵：本包排在它之後，同鍵出貨會改到原版名稱（⑦ [4] 擋），要使用者裁決，不送譯者。
     # 路徑在執行期由 ROOT 推導，測試 harness 的臨時 repo 不會讀到真的 LangFor42。讀不到就不扣、
     # 寫 null 明示沒比對（CI 沒有 LangFor42；正確性仍由收尾的 ⑦ [4] 把關）。
@@ -1178,6 +1211,9 @@ def main() -> int:
         json.dump({"strings": rows, "_gap": {k: v[0] for k, v in gap.items()},
                    "_langfor42_keys": base_keys,
                    "_unchecked": unchecked, "_undecidable": undecidable,
+                   # script 引用鍵缺口（含已進 `_gap` 者，`in_gap` 標示；沒進的要人補英文或挑一個）
+                   "_script_keys": {fk: {**v, "in_gap": fk in gap}
+                                    for fk, v in script_keys.items()},
                    "_stale_decisions": redo,
                    # 條件譯文過時／分組不符者的重新分組建議（新簽名＋分組，譯文欄留給維護者重譯）
                    "_stale_variants": stale_variants,
@@ -1217,6 +1253,12 @@ def main() -> int:
             print(f"    {wid}：{info['why']}")
         if len(undecidable) > 8:
             print(f"    ...（還有 {len(undecidable) - 8} 個）")
+    sk_out = [fk for fk in script_keys if fk not in gap and fk not in (base_keys or {})]
+    if sk_out:
+        print(f"  ⚠️ {len(sk_out)} 個 script 引用鍵全庫沒有可直接用的英文"
+              "（上游沒英文或引用者英文不同；未列入缺口，見 artifact `_script_keys`）:")
+        for fk in sk_out[:8]:
+            print(f"    {fk}  {script_keys[fk]['en'][:3]}  ({', '.join(script_keys[fk]['wids'][:3])})")
     if conflicts:
         print(f"  ⚠️ {len(conflicts)} 個鍵被多個 mod 定義成不同英文（`ItemName` 是全域表，"
               "譯文須對每個 owner 都成立）:")

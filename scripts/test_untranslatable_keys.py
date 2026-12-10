@@ -140,7 +140,8 @@ check(not dup, f"entries 有 {len(dup)} 條已被 prefixes 涵蓋（如 {dup[:2]
 
 
 def run_coverage(mirrors: dict[str, dict], *, registry: dict | None = None,
-                 prefixes: dict | None = None):
+                 prefixes: dict | None = None, schema: int = tracker.ITEM_MODULE_SCHEMA,
+                 state_only: dict[str, dict] | None = None):
     """在臨時 repo 跑 `tracker.cmd_coverage()`，回 `(rc, artifact, stdout)`。
 
     state 由鏡像實值推導：record 值就是鏡像值的 hash（`records_to_map` 口徑），否則
@@ -151,7 +152,7 @@ def run_coverage(mirrors: dict[str, dict], *, registry: dict | None = None,
     """
     with tempfile.TemporaryDirectory() as td:
         t = Path(td)
-        src, en_dir, state_dir = _mk_repo(t, mirrors, registry, prefixes)
+        src, en_dir, state_dir = _mk_repo(t, mirrors, registry, prefixes, schema, state_only)
         old = (tracker.SOURCES, tracker.EN_TEXT_DIR, tracker.EN_CORPUS_HASHES_DIR)
         buf = io.StringIO()
         try:
@@ -165,15 +166,18 @@ def run_coverage(mirrors: dict[str, dict], *, registry: dict | None = None,
             tracker.SOURCES, tracker.EN_TEXT_DIR, tracker.EN_CORPUS_HASHES_DIR = old
 
 
-def _mk_repo(t: Path, mirrors: dict[str, dict], registry: dict | None, prefixes: dict | None):
-    """臨時 repo：state（由鏡像實值推 hash）、`sources/en` 鏡像、空 vanilla 基準與 registry。"""
+def _mk_repo(t: Path, mirrors: dict[str, dict], registry: dict | None, prefixes: dict | None,
+             schema: int = tracker.ITEM_MODULE_SCHEMA, state_only: dict[str, dict] | None = None):
+    """臨時 repo：state（由鏡像實值推 hash；`state_only` 是不進鏡像的 record，如 `script_key`）、
+    `sources/en` 鏡像、空 vanilla 基準與 registry。"""
     src = t / "sources"
     en_dir = src / "en"
     state_dir = t / "tracker-state"
     en_dir.mkdir(parents=True)
     state_dir.mkdir()
-    mods = {wid: {"extractor_schema": tracker.ITEM_MODULE_SCHEMA,
-                  "records": {r: tracker.value_hash(v) for r, v in m.items()}}
+    mods = {wid: {"extractor_schema": schema,
+                  "records": {**{r: tracker.value_hash(v) for r, v in m.items()},
+                              **(state_only or {}).get(wid, {})}}
             for wid, m in mirrors.items()}
     tracker.write_corpus_hashes({"mods": mods}, state_dir / "en_corpus_hashes")
     for wid, m in mirrors.items():
@@ -274,6 +278,28 @@ check("重抽即消除" in out,
       f"stale_schema 未歸進「重抽即消除」桶＝該 mod 一項行動指示都沒有：{out!r}")
 check("裸 key 殘留" in out,
       f"「重抽即消除」的文案未涵蓋 stale_schema（分類名不符實）：{out!r}")
+
+# script 引用鍵（`script_key`）：全庫無有效 .json 定義的鍵計 `sk_gap`，同一份 untranslatable
+# 登記也要扣得掉（三個 consumer 同一把尺）。
+sk_state = {"1": {f"script_key|{SCRIPTS}|IGUI_ItemCat_Dogs": "IGUI_ItemCat_Dogs",
+                  f"script_key|{SCRIPTS}|ContextMenu_Bark": "ContextMenu_Bark",
+                  f"script_item|{SCRIPTS}|Base.Dog": "Base.Dog"}}
+_, ctrl, _ = run_coverage({"1": {}}, schema=tracker.SCRIPT_KEY_SCHEMA, state_only=sk_state)
+check(ctrl["totals"]["sk_gap"] == 2,
+      f"控制組 script 引用鍵應 2 個缺口：totals={ctrl['totals']} {ctrl['script_key']}")
+_, artifact, _ = run_coverage({"1": {}}, schema=tracker.SCRIPT_KEY_SCHEMA, state_only=sk_state,
+                              registry={"IG_UI.json|IGUI_ItemCat_Dogs": "測試"})
+check(artifact["totals"]["sk_gap"] == 1,
+      f"coverage 沒用 untranslatable 扣 script 引用鍵：totals={artifact['totals']}")
+_, artifact, _ = run_coverage({"1": {}}, state_only=sk_state)
+check(artifact["totals"]["sk_gap"] == 0 and "1" in artifact["script_key"]["undecidable"],
+      f"舊 schema 有 item 的 mod 未列 script 引用鍵不可判定：{artifact['script_key']}")
+# 跨 wid 扣除要在主迴圈之後：排序在後的 wid 2 有效 .json 定義了同鍵，wid 1 的引用就不是缺口。
+_, artifact, _ = run_coverage(
+    {"1": {}, "2": {f"{EN_DIR}/IG_UI.json|IGUI_ItemCat_Dogs": "Dogs"}},
+    schema=tracker.SCRIPT_KEY_SCHEMA, state_only=sk_state)
+check(artifact["totals"]["sk_gap"] == 1,
+      f"後序 wid 的有效 .json 定義沒扣掉前序 wid 的引用鍵：totals={artifact['totals']}")
 
 # 真正玩家可見物品不得被 pattern 誤扣：registry 是逐鍵人工清單，不是 regex。
 check("Base.AxleModernTire2" not in items, "正常車零件未被扣除")
