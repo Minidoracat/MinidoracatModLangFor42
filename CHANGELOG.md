@@ -13,9 +13,10 @@
   - 雛菊郡、蕁麻鎮、末日鎮屍錄這類作者以簡中撰寫的 MOD，簡中照作者原文，繁中另外翻。
   > 技術要點：追蹤器 schema 12 新增 `script_key` 後首掃的缺口，84 個 MOD 290 鍵；4 路翻譯（agy）＋GPT 複核，採納修正 37 鍵。
   > 7 鍵玩家看不到（隱藏物品的類別、開發用分類哨兵、不會顯示的食用選項），登記 `untranslatable_keys.json` 不翻。
-- **台北路的 128 本書與 5 把傳說武器、雛菊郡的彈匣與手錶（6 項），物品名原本顯示英文拼字（如「TheLegendoftheFlyingSwordman2」），改成中文名稱。**
-  - 書名照作者的中文名（金庸、古龍小說與四大名著、七龍珠各集）；繁中用台灣通行書名與七龍珠台灣譯名（比克、達爾、貓仙人等）。
-  > 技術要點：作者的中文名寫在 B42 不載入的 `Items_CN.txt`；雛菊郡照抄作者的 `CN/ItemName.json`。兩個 MOD 都是原創翻譯，新鍵落 `sources/mods/<wid>/CN/ItemName.json`＋`sources/ch/ItemName.json`。
+- **台北路與雛菊郡 314 個物品名原本顯示英文拼字或拼音代號（如「TheLegendoftheFlyingSwordman2」「guanlie1」），改成中文名稱。**
+  - 台北路：128 本小說與七龍珠各集、60 本古籍（魯班經、本草綱目、齊民要術等），以及香菸、汽水零食、武漢小吃、燒烤、料理包、白酒、傳說武器與樂器、背包、聖衣翅膀，共 308 項；雛菊郡：彈匣與手錶 6 項。
+  - 名稱照作者的中文名；繁中用台灣通行寫法（射鵰、神鵰、料理包），七龍珠用台灣譯名（比克、達爾、貓仙人等）。作者沒給中文名的「雅典娜權杖」「射手座聖衣翅膀 (展開)」依物品自譯；香菸「1916」本來就是品牌名，不動。
+  > 技術要點：台北路的中文名寫在 B42 不載入的 `Items_CN.txt`（`Translator.java:247` 只讀 `.json`）；其中 175 個 DisplayName 等於 item id（含 12 道漏尾逗號的預製菜），prep 規則不列缺口，使用者 2026-12-10 核准照作者中文名補。雛菊郡照抄作者的 `CN/ItemName.json`。兩個 MOD 都是原創翻譯，新鍵落 `sources/mods/<wid>/CN/ItemName.json`＋`sources/ch/ItemName.json`。
 - **Federal Rangers Chimera 的「吉利服 (下身)」改成「吉利服 (兜帽放下)」：這件是放下兜帽的上衣款，不是下身。**
   > 技術要點：`FR_Operator_Main.txt` 的 `Ghillie_Down` 是 Jacket 部位、切換選項 `AshlandUp`；簡中偏離 As1「吉利服 [下装]」，登記 `cn_overrides.json`。
 
