@@ -14,6 +14,11 @@
   > 技術要點：#1694 翻譯申請，own lane（As1 未收錄），CH 與 CN 都對照 EN 直譯，不沿用作者附的簡中（約四成夾繁體字）。
   > 13 路翻譯（Claude）＋13 路 GPT 複核，修 795 鍵；兩個 MOD 與同作者 Smart Animal Waste 用同一套譯名。Mod.json 不收。
 
+### Fixed
+
+- **Frockin Splendor! Vol.1、Vol.4 的背包「類別」欄原本顯示鍵名，改成「華麗洋裝」「華麗蕾絲服飾」（2 項）。**
+  > 技術要點：上游只在 LEGACY 與根目錄 media 的 `IG_UI_EN.txt` 定義這兩個 `IGUI_ItemCat_*`，42.22.2 只讀 `.json`；補進 own_translations。
+
 ## [42.22.2-1.91.0] - 2026-12-10
 
 ### Added
