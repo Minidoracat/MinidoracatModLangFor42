@@ -10,7 +10,7 @@
 > 「涵蓋範圍」欄若有 ⚠️，代表該 MOD 有部分文字沒有走遊戲的翻譯機制（Lua 寫死、自有文字系統等），本包（以及任何翻譯包）都無法覆蓋，該部分會維持英文。
 > 此欄為**遇到才查證**的登記，並非全庫普查；空白只代表未發現或未查證，不保證完全涵蓋。
 
-共支援 **1519 個 Workshop 模組**（2198 個 mod ID）；另 **18 個已下架**（翻譯保留，見文末）。
+共支援 **1521 個 Workshop 模組**（2200 個 mod ID）；另 **18 個已下架**（翻譯保留，見文末）。
 
 | MOD | 中文名稱 | 摘要 | Mod IDs | 鍵數 | 覆寫本體 | 涵蓋範圍 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1451,6 +1451,7 @@
 | [Senators Martial Arts Core](https://steamcommunity.com/sharedfiles/filedetails/?id=3812456765) | Senator 武術核心 | 新增徒手格鬥與拳擊、泰拳、空手道、綜合格鬥、跆拳道五種武術及武術技能。 | `SenatorMartialArtsCore` | 1582 | — | — |
 | [Viewpoint - Interface](https://steamcommunity.com/sharedfiles/filedetails/?id=3812616893) | Viewpoint - 介面 | 為 Viewpoint 第一人稱模組提供完整介面，用準心選取互動、搜刮、製作與駕駛。 | `ViewpointUI` | 7 | — | — |
 | [Better Building Plus [B42 MP]](https://steamcommunity.com/sharedfiles/filedetails/?id=3812970899) | Better Building Plus 建築改良 | 用藍圖規劃並建造新建築，完工後會成為與原版房屋相同、可接水電的正式建築。 | `BetterBuildingPlus` | 1029 | — | — |
+| [Smart Crop Care [B42+]〔原創翻譯〕](https://steamcommunity.com/sharedfiles/filedetails/?id=3813011157) | 智慧作物照料 | 把木箱改造成作物箱，自動替周圍作物澆水、施肥、治療病蟲害並收成，收成物送到指定的冰箱或儲物容器。 | `SmartCropCare` | 1613 | — | — |
 | [HydeCo. Job Fair! 42.21.0](https://steamcommunity.com/sharedfiles/filedetails/?id=3813029846) | HydeCo. 就業博覽會！ | 新增 276 種職業與 28 種特質，開局即在工作地點並持有工具、鑰匙與工作服。 | `HydeCoJobFair` | 673 | — | — |
 | [Useful Pallets](https://steamcommunity.com/sharedfiles/filedetails/?id=3813053718) | 實用棧板 | 可將木板、原木、磚塊等材料堆放在棧板上儲存，製作時可直接取用。 | `UsefulPallets` | 182 | ⚠️ ≥2 | — |
 | [They Knew Continued](https://steamcommunity.com/sharedfiles/filedetails/?id=3813362974) | They Knew Continued 他們早就知道（續） | 新增治癒、延緩與預防諾克斯感染的多種藥物，為 They Knew 的延續版。 | `TheyKnewContinued`, `TheyKnewContinued_AZ`, `TheyKnewContinued_AZBP`, `TheyKnewContinued_ZVV` | 163 | — | — |
@@ -1516,6 +1517,7 @@
 | [Operator Gear [B42.20]](https://steamcommunity.com/sharedfiles/filedetails/?id=3823941573) | Operator Gear 特戰裝備 | 新增模組化胸掛與特戰背包等裝備，背包可加裝水袋。 | `OperatorGear` | 22 | — | — |
 | [Build Your Own Kayak [B42]](https://steamcommunity.com/sharedfiles/filedetails/?id=3824459820) | 自製獨木舟 | 從零打造單人獨木舟：用樹苗彎肋材、木板做縱桁、油布或皮革蒙皮，之後就能在河湖上划船、釣魚或射擊。 | `BuildYourOwnKayak` | 78 | — | — |
 | [Escape From Zomboid Firearms](https://steamcommunity.com/sharedfiles/filedetails/?id=3824755284) | Escape From Zomboid 槍械 | 加入《逃離塔科夫》的 149 把槍械、相容零件、各口徑彈藥與戰術裝置。 | `EscapeFromZomboidFirearms`, `EscapeFromZomboidFirearmsServer` | 8513 | ⚠️ ≥1 | — |
+| [Smart Animal Care [B42+]〔原創翻譯〕](https://steamcommunity.com/sharedfiles/filedetails/?id=3825737928) | 智慧牲畜照料 | 把木箱改造成牲畜箱，自動補滿飼料槽與水槽、清理畜欄，並擠奶、剪羊毛、撿蛋。 | `SmartAnimalCare` | 2199 | — | — |
 | [KI5 Engine Sounds](https://steamcommunity.com/sharedfiles/filedetails/?id=3826650541) | KI5 引擎聲 | 讓每輛 KI5 車輛都有符合真實引擎的聲音，共 24 種引擎類型。 | `KI5EngineSounds` | 11 | — | — |
 | [GarageWorks [B42]](https://steamcommunity.com/sharedfiles/filedetails/?id=3827271522) | GarageWorks 車庫收納 | 新增可焊接建造的車庫貨架，輪胎、電池、消聲器、油桶與丙烷罐放在上面大幅減重。 | `GarageWorks`, `GarageWorksSafeRemoval` | 50 | — | — |
 | [It's Quiet, Too quiet.](https://steamcommunity.com/sharedfiles/filedetails/?id=3827348913) | It's Quiet, Too quiet. 晝靜夜湧 | 白天街道空無一人，入夜後殭屍湧上街頭聚集成屍潮；殭屍視力差、聽覺敏銳。 | `QuietDark` | ? | — | — |
