@@ -13,7 +13,7 @@ tracker.py — MinidoracatModLangFor42 雙上游追蹤器（PZ B42 如一模組�
   * 純標準函式庫（urllib / subprocess / hashlib）→ 供 `uv run scripts/tracker.py` 直接執行，CI 免裝依賴。
   * API client 免 key 為主（研究實證端點無 key 參數）；STEAM_API_KEY 為設定選項、非 429 解藥（附加而已）。
   * 交易順序：取數 → diff → 開/更 issue → 最後 commit 成功子集 state；--dry-run 保證零 issue 零 commit。
-  * 核心邏輯（diff / issue 冪等 / git 重試）皆以可注入依賴實作，供內建 self-test 二十二情境 mock 驗證。
+  * 核心邏輯（diff / issue 冪等 / git 重試）皆以可注入依賴實作，供內建 self-test 二十三情境 mock 驗證。
 
 命令（uv run scripts/tracker.py <命令>）：
   as1-list       擷取 As1 網站模組清單 → sources/as1_modlist.json（參考快照），並把標「正常」與 split 已歸屬、
@@ -26,7 +26,7 @@ tracker.py — MinidoracatModLangFor42 雙上游追蹤器（PZ B42 如一模組�
   check          僅打 API 查時間戳，寫 changed 清單 artifact（workflow check job；無寫權限）
   diff           讀 changed，下載+裁剪+抽取+diff，寫 diffs artifact（workflow download job；無 GitHub 權限）
   issue          讀 diffs，列 open issue 冪等開/更，commit 成功子集 state（workflow issue+state job）
-  self-test      內建二十二情境 mock 測試
+  self-test      內建二十三情境 mock 測試
 """
 from __future__ import annotations
 
@@ -121,7 +121,13 @@ SCHEMA_VERSION = 1
 #     record 是 `(script_key, relpath, 鍵, 同一個鍵)`、不進鏡像；只新增 kind、既有 record
 #     逐筆不變，故遷移走 `build_layer_a_plan` 的 11→12 可比分支（扣掉新 kind 再比），
 #     不靜默重建，同輪真正的上游變更照常開 issue。
-EXTRACTOR_SCHEMA = 12
+#     schema 13（2026-12-10）：rid 的 relpath 正規化（`canon_relpath`）——`mods/<root>/` 之後、
+#     檔名之前，名字不分大小寫等於 media／scripts／lua／shared 的目錄段一律小寫。引擎以
+#     equalsIgnoreCase 找這四段（ZomboidFileSystem.getCanonicalFile），下載環境不同時同一份內容
+#     會以 `media/scripts`／`media/Scripts` 出現（成因推測是 Windows 沿用既有目錄的大小寫），
+#     backfill-en 把它報成一增一刪（3307376332、3798149669；排程在 Linux 上推測也會）。值不變、只有 rid 改名，
+#     遷移走離線改名＋`build_layer_a_plan` 的 12→13 可比分支（舊 rid 過 `canon_rid` 再比）。
+EXTRACTOR_SCHEMA = 13
 
 # `script_item`／`script_item_dn` 的 key 自此 schema 起帶 module（＝可與 ItemName 出貨鍵
 # 精確比對）。低於此值的 per-mod 基準一律判「不可判定」，不得當成零缺口。
@@ -745,6 +751,33 @@ _SCRIPT_LINE_RE = re.compile(r"^\s*(item|craftRecipe|recipe|vehicle|fixing)\s+([
 _TXT_KV_RE = re.compile(r'^\s*([A-Za-z0-9_.]+)\s*=\s*"(.*)"', re.MULTILINE)
 
 
+# 引擎以 equalsIgnoreCase 解析的固定目錄段：ScriptManager.loadScripts（media、scripts）與
+# LuaManager（media、lua、shared）都走 ZomboidFileSystem.getCanonicalFile(File, String)。
+_CANON_DIRS = frozenset({"media", "scripts", "lua", "shared"})
+
+
+def canon_relpath(relpath: str) -> str:
+    """rid 路徑正規形式：`mods/<root>` 與檔名原樣，其間名為 media／scripts／lua／shared 的目錄段小寫。
+
+    root 是 owner 身分（`owner_of`）、檔名是翻譯檔路由（`rid_file_key`），兩者引擎在 Linux 上分大小寫；
+    非 `mods/` 開頭的路徑整條就是 owner，原樣返回。
+    """
+    parts = relpath.split("/")
+    if parts[0] != "mods":
+        return relpath
+    for i in range(2, len(parts) - 1):
+        if parts[i].lower() in _CANON_DIRS:
+            parts[i] = parts[i].lower()
+    return "/".join(parts)
+
+
+def canon_rid(rid: str) -> str:
+    """rid（`kind|relpath|key`）的 relpath 過 `canon_relpath`。"""
+    kind, _, rest = rid.partition("|")
+    relpath, sep, key = rest.partition("|")
+    return f"{kind}|{canon_relpath(relpath)}{sep}{key}"
+
+
 def _in_translate_lang(path: Path, lang: str) -> bool:
     parts = path.parts
     if "Translate" not in parts:
@@ -776,7 +809,7 @@ def _iter_translate_records(mod_dir: Path, lang: str) -> list[tuple[str, str, st
             raise ValueError(
                 f"{jf}：Translate JSON 頂層須為物件，實得 {type(data).__name__}"
             )
-        relpath = jf.relative_to(mod_dir).as_posix()
+        relpath = canon_relpath(jf.relative_to(mod_dir).as_posix())
         for key in sorted(data):
             value = data[key]
             if not isinstance(key, str) or not key:
@@ -799,7 +832,7 @@ def _iter_translate_records(mod_dir: Path, lang: str) -> list[tuple[str, str, st
             text = tf.read_text(encoding="utf-8-sig", errors="replace")
         except OSError:
             continue
-        relpath = tf.relative_to(mod_dir).as_posix()
+        relpath = canon_relpath(tf.relative_to(mod_dir).as_posix())
         kv: dict[str, str] = {}
         for m in _TXT_KV_RE.finditer(text.replace("\r\n", "\n")):
             kv[m.group(1)] = m.group(2)  # 同檔重複鍵取後者（PZ 後定義生效；上游 .txt 偶見重複定義）
@@ -1106,7 +1139,7 @@ def _iter_script_records(mod_dir: Path) -> list[tuple[str, str, str, str]]:
                 text = tf.read_text(encoding="utf-8-sig", errors="replace")
             except OSError:
                 continue
-            rel = tf.relative_to(mod_dir).as_posix()
+            rel = canon_relpath(tf.relative_to(mod_dir).as_posix())
             # 遮蔽 `/* */` 後再掃：註解掉的 item 區塊在引擎眼中不存在，抽出來會變成
             # 假缺口（見 `_mask_comments`）。等長遮蔽，offset 與行號都和原檔一一對應。
             masked = _mask_comments(text)
@@ -1905,16 +1938,18 @@ def build_layer_a_plan(
         # 純時間戳變動但語料一致 → 不開
         if old_mod.get("corpus_hash") == new_hash:
             return None, new_state
-    elif old_schema in (9, 11):
+    elif old_schema in (9, 11, 12):
         # 只改抽取面、既有 record 可比的舊 schema：舊 baseline 扣掉已停抽的 kind、新抽取扣掉
         # 舊版沒有的 kind 再 diff，才不會把同輪真正的變更一起吞掉（舊 corpus_hash 不可比）。
-        # 9→10 停止追蹤 Lua；11→12 新增 `script_key`（無差異＝新 kind 靜默進 baseline）。
+        # 9→10 停止追蹤 Lua；11→12 新增 `script_key`（無差異＝新 kind 靜默進 baseline）；
+        # 12→13 只把 rid 路徑的固定目錄段正規化，舊 rid 過 `canon_rid` 後逐筆可比。
         # 長期保留：已下架的 wid 停在舊 schema，日後重新上架靠它正確銜接。
         old_map = {
-            rid: value for rid, value in old_map.items()
+            canon_rid(rid): value for rid, value in old_map.items()
             if rid.partition("|")[0] not in {"lua_gettext", "lua_literal"}
         }
-        cmp_records = [r for r in new_records if r[0] != "script_key"]
+        if old_schema < SCRIPT_KEY_SCHEMA:
+            cmp_records = [r for r in new_records if r[0] != "script_key"]
     else:
         # 其他抽取器 schema 演進 → 新舊語料不可比，靜默重建 baseline（避免規則變更引發假 issue 洪水）
         return None, new_state
@@ -2265,7 +2300,8 @@ def _diff_changed(changed, watchlist, steamcmd, install_dir, corpus_state, attri
                 mod_ids = items.get(wid, {}).get("mod_ids", [])
                 old_recs = (corpus_state.get("mods", {}).get(wid) or {}).get("records")
                 if not new_records and isinstance(old_recs, dict) and old_recs:
-                    # 非空→空＝幾乎必是下載殘缺（#575：200MB 的 mod 抽出 0 筆、隔日重抽 1050 筆一字不差）。
+                    # 非空→空＝下載殘缺或抽取漏掉整個目錄（#575：Frockin Vol.6 3798149669 在 Linux 抽出 0 筆、
+                    # 隔日本機重抽 1050 筆一字不差；推測是當時 `media/Scripts` 大小寫敏感比對漏掉，見 #783）。
                     # 自動排程不推進；上游真的全刪時由人工 `backfill-en --only <wid> --force` 確認後落地。
                     print(f"  ⚠️ 既有 {len(old_recs)} 筆語料這次抽取為空，疑下載殘缺，跳過（不推進狀態）：{wid}",
                           file=sys.stderr)
@@ -3219,11 +3255,11 @@ def cmd_backfill_en(args) -> int:
 
 
 # ============================================================
-# 命令：self-test（二十二情境 mock 測試，assert-based）
+# 命令：self-test（二十三情境 mock 測試，assert-based）
 # ============================================================
 def cmd_self_test() -> int:
     print("=" * 60)
-    print("self-test：二十二情境 mock 測試")
+    print("self-test：二十三情境 mock 測試")
     print("=" * 60)
 
     def rec(kind, rel, key, val):
@@ -3712,7 +3748,7 @@ def cmd_self_test() -> int:
         )
         trim_download(Path(td))
         recs = _iter_script_records(Path(td))
-        assert ("script_item_dn", "mods/M/42/Media/Scripts/clothing/c.txt", "Base.Capped",
+        assert ("script_item_dn", "mods/M/42/media/scripts/clothing/c.txt", "Base.Capped",
                 "Capped Dir") in recs, f"情境15：`Media/Scripts` 大小寫變體被裁掉或漏抽：{recs}"
 
     # schema 11：module 邊界照引擎的 token 切法（`_module_spans`）。合法寫法要解出 module；
@@ -4256,7 +4292,7 @@ def cmd_self_test() -> int:
     st11 = {"mods": {"22": {"corpus_hash": "schema11-hash", "extractor_schema": 11,
                             "records": records_to_map(old22)}}}
     p22, ns22 = build_layer_a_plan("22", ["M22"], old22 + sk22, st11, set())
-    assert p22 is None and ns22["extractor_schema"] == EXTRACTOR_SCHEMA == 12 \
+    assert p22 is None and ns22["extractor_schema"] == EXTRACTOR_SCHEMA \
         and any(r.startswith("script_key|") for r in ns22["records"]), \
         "情境22：11→12 只多 script_key 卻開 issue，或新 kind 沒進 baseline"
     chg22 = [r for r in old22 if r[0] != "translate_en"] + [rec("translate_en", json22, "IGUI_T", "New")]
@@ -4292,7 +4328,53 @@ def cmd_self_test() -> int:
     assert got22 == {"K_txt": ["Legacy Text"], "K_none": []}, f"情境22：script_key_gaps 錯誤 {got22}"
     print("  ✅ 情境22 script_key：五參數抽取、11→12 不開假 issue、backfill_done、缺口 helper")
 
-    print("\n✅ self-test 二十二情境全通過。")
+    # 情境 23（schema 13）：rid 路徑的 media／scripts／lua／shared 段正規化成小寫；root 與檔名不動，
+    # owner 與檔名路由不變；12→13 只差大小寫不開 issue，同輪真變更照開。
+    table23 = {
+        "mods/M/42/Media/Scripts/Clothing/C.txt": "mods/M/42/media/scripts/Clothing/C.txt",
+        "mods/Media/42/media/Lua/Shared/Translate/EN/UI.json": "mods/Media/42/media/lua/shared/Translate/EN/UI.json",
+        "mods/M/Media/Scripts/Scripts.txt": "mods/M/media/scripts/Scripts.txt",
+        "x/y/Media/Scripts/z.txt": "x/y/Media/Scripts/z.txt",
+    }
+    for raw, want in table23.items():
+        got = canon_relpath(raw)
+        assert got == want and canon_relpath(got) == got, f"情境23：canon_relpath({raw!r}) = {got!r}"
+        r = f"translate_en|{raw}|K"
+        assert owner_of(canon_rid(r)) == owner_of(r) and rid_file_key(canon_rid(r)) == rid_file_key(r), \
+            f"情境23：正規化改到 owner 或檔名路由：{raw}"
+    with tempfile.TemporaryDirectory() as td:
+        root23 = Path(td)
+        sf23 = root23 / "mods/M/42/Media/Scripts/Clothing/c.txt"
+        sf23.parent.mkdir(parents=True)
+        sf23.write_text("module Base {\n    item Cap { DisplayName = Cap, DisplayCategory = Hats, }\n}\n",
+                        encoding="utf-8")
+        tf23 = root23 / "mods/M/42/media/lua/Shared/Translate/EN/UI.json"
+        tf23.parent.mkdir(parents=True)
+        tf23.write_text('{"UI_A": "Alpha"}', encoding="utf-8")
+        (tf23.parent / "UI_EN.txt").write_text('UI_EN = {\n    UI_B = "Beta",\n}\n', encoding="utf-8")
+        recs23 = extract_corpus(root23)
+    rels23 = {r[1] for r in recs23}
+    assert rels23 == {"mods/M/42/media/scripts/Clothing/c.txt",
+                      "mods/M/42/media/lua/shared/Translate/EN/UI.json",
+                      "mods/M/42/media/lua/shared/Translate/EN/UI_EN.txt"}, f"情境23：抽取 relpath 未正規化 {rels23}"
+    raw23 = [(k, rel.replace("media/scripts", "Media/Scripts").replace("lua/shared", "lua/Shared"), key, v)
+             for k, rel, key, v in recs23]
+    st23 = {"mods": {"23": {"corpus_hash": corpus_hash(raw23), "extractor_schema": 12,
+                            "records": records_to_map(raw23)}}}
+    p23, ns23 = build_layer_a_plan("23", ["M23"], recs23, st23, set())
+    assert p23 is None and ns23["extractor_schema"] == EXTRACTOR_SCHEMA \
+        and all(canon_rid(r) == r for r in ns23["records"]), "情境23：12→13 只差大小寫卻開 issue，或 rid 未正規化"
+    chg23 = [r if r[2] != "UI_A" else (r[0], r[1], r[2], "Alpha 2") for r in recs23]
+    p23, _ = build_layer_a_plan("23", ["M23"], chg23, st23, set())
+    assert p23 is not None and "- 新增鍵：0" in p23["body"] and "- 刪除鍵：0" in p23["body"] \
+        and "- 修改鍵：1" in p23["body"], "情境23：12→13 吞掉同輪真變更，或大小寫差異被當成增刪"
+    st23_11 = {"mods": {"23": {"corpus_hash": "x", "extractor_schema": 11,
+                               "records": records_to_map([r for r in raw23 if r[0] != "script_key"])}}}
+    p23, _ = build_layer_a_plan("23", ["M23"], recs23, st23_11, set())
+    assert p23 is None, "情境23：11→13 只多 script_key 且只差大小寫卻開 issue"
+    print("  ✅ 情境23 rid 路徑大小寫正規化：owner／檔名不變、12→13 與 11→13 不開假 issue、真變更照開")
+
+    print("\n✅ self-test 二十三情境全通過。")
     return 0
 
 
@@ -4308,7 +4390,7 @@ def main() -> None:
   uv run scripts/tracker.py as1-list               # 擷取 As1 網站名單（參考快照），As1 支援的 MOD 補登進名冊
   uv run scripts/tracker.py gen-watchlist          # metadata ∪ registry active → watchlist.json（含 As1）
   uv run scripts/tracker.py --dry-run --limit 5    # 真打 API 查 5 個時間戳，不下載/不開 issue
-  uv run scripts/tracker.py self-test              # 二十二情境 mock 測試
+  uv run scripts/tracker.py self-test              # 二十三情境 mock 測試
   uv run scripts/tracker.py check  --out c.json    # workflow check job
   uv run scripts/tracker.py diff   --in c.json --out d.json --steamcmd <path>
   uv run scripts/tracker.py issue  --in d.json     # workflow issue+state job
