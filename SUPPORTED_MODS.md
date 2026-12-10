@@ -284,12 +284,12 @@
 | [Climb](https://steamcommunity.com/sharedfiles/filedetails/?id=3389681224) | 攀爬 | 新增攀爬牆壁動作，可自訂攀爬按鍵。 | `ClimbWall` | 1 | — | — |
 | [3389805754](https://steamcommunity.com/sharedfiles/filedetails/?id=3389805754) | 武士刀刀鞘 | 新增武士刀與刀具刀鞘，可佩戴於背部、臀部或大腿。 | `TKS42` | 2 | — | — |
 | [TrapalaketownB42〔原創翻譯〕](https://steamcommunity.com/sharedfiles/filedetails/?id=3390327877) | 特拉帕湖鎮 | 名為特拉帕湖鎮的小鎮地圖。 | `TrapalaketownB42` | 2 | — | — |
-| [Daisy County B42 version〔原創翻譯〕](https://steamcommunity.com/sharedfiles/filedetails/?id=3390753141) | 雛菊郡 | 肯塔基州諾克斯縣的商業小鎮地圖，災難後繁華商業區淪為人間地獄，另有特殊物品版。 | `Daisy County B42 version`, `Daisy County B42 version(items part)` | 2 | — | — |
+| [Daisy County B42 version〔原創翻譯〕](https://steamcommunity.com/sharedfiles/filedetails/?id=3390753141) | 雛菊郡 | 肯塔基州諾克斯縣的商業小鎮地圖，災難後繁華商業區淪為人間地獄，另有特殊物品版。 | `Daisy County B42 version`, `Daisy County B42 version(items part)` | 52 | — | — |
 | [Roll](https://steamcommunity.com/sharedfiles/filedetails/?id=3391149570) | 翻滾 | 新增翻滾動作，可綁定按鍵，翻滾時有機率撲滅角色身上的火。 | `Roll` | 14 | — | — |
 | [Custom Weight](https://steamcommunity.com/sharedfiles/filedetails/?id=3391228479) | 自訂重量 | 透過沙盒設定以倍率或固定值調整任何物品重量，可依標籤或物品群組套用。 | `CustomWeight` | 80 | — | — |
 | [Dodge](https://steamcommunity.com/sharedfiles/filedetails/?id=3391244620) | 閃避 | 新增可綁定按鍵的閃避動作，讓角色能迴避攻擊。 | `Dodge` | 1 | — | — |
 | [[B42] Homemade Things](https://steamcommunity.com/sharedfiles/filedetails/?id=3391325510) | — | — | `HomemadeThings`, `HomemadeThingsEasy`, `HomemadeThingsHard` | 52 | ⚠️ ≥2 | — |
-| [Nettle Township B42 version〔原創翻譯〕](https://steamcommunity.com/sharedfiles/filedetails/?id=3391349130) | 蕁麻鎮 | 諾克斯縣西南方一座平靜的南方小鎮地圖，此為 B42 最終版本。 | `Nettle Township B42 version`, `Nettle Township B42 version(items part)` | 2 | — | — |
+| [Nettle Township B42 version〔原創翻譯〕](https://steamcommunity.com/sharedfiles/filedetails/?id=3391349130) | 蕁麻鎮 | 諾克斯縣西南方一座平靜的南方小鎮地圖，此為 B42 最終版本。 | `Nettle Township B42 version`, `Nettle Township B42 version(items part)` | 6 | — | — |
 | [ModTag](https://steamcommunity.com/sharedfiles/filedetails/?id=3391537655) | — | — | `modtag` | 1 | — | — |
 | [[B42] Harder Hotwire](https://steamcommunity.com/sharedfiles/filedetails/?id=3391549481) | 更難的引擎短接 | 提高車輛短接發動的難度，需電工與技工技能，並可製作車鑰匙或解除短接。 | `harder_hotwire` | ? | — | — |
 | [[B42] Show Weapon Stats Plus](https://steamcommunity.com/sharedfiles/filedetails/?id=3391710239) | 武器數值顯示強化 | 在武器提示框顯示詳細數值，如最大傷害、攻速、暴擊與損壞機率等。 | `showweaponstatsplus` | ? | — | — |
@@ -314,8 +314,8 @@
 | [[B42] WarThunderVehicleLibrary](https://steamcommunity.com/sharedfiles/filedetails/?id=3399660368) | WarThunderVehicleLibrary | War Thunder 主題車輛的前置函式庫模組。 | `WarThunderVehicleLibrary` | 2 | — | — |
 | [Industrial Revolution 42](https://steamcommunity.com/sharedfiles/filedetails/?id=3400131934) | — | — | `IndustrialRevolution` | 186 | — | — |
 | [[B42]Pallontras Crossbows](https://steamcommunity.com/sharedfiles/filedetails/?id=3400528439) | Pallontras 十字弓 | 新增可製作的粗製、手持與改良十字弓，以及木製與金屬弩矢。 | `PWPNXB` | 109 | — | — |
-| [Vanilla Gear Expanded〔原創翻譯〕](https://steamcommunity.com/sharedfiles/filedetails/?id=3401134276) | 原版裝備擴充 | 新增 ATF、FBI、媒體、獄警防暴與戰術小隊等執法單位的制服與裝備。 | `VanillaGearExpanded` | 50 | — | ⚠️ 上游 VGE.Shirt_PrisonGuardRiot（Shirt - Riot Guard）的 script DisplayName 漏尾逗號，引擎會把下一欄名稱吃進顯示名，屬上游格式錯誤，翻譯包無法修補。 |
-| [Taibeiroad4 B42 test〔原創翻譯〕](https://steamcommunity.com/sharedfiles/filedetails/?id=3401261192) | 台北路 | 名為台北路的地圖（B42 測試版）。 | `Taibeiroad4` | 2 | — | — |
+| [Vanilla Gear Expanded〔原創翻譯〕](https://steamcommunity.com/sharedfiles/filedetails/?id=3401134276) | 原版裝備擴充 | 新增 ATF、FBI、媒體、獄警防暴與戰術小隊等執法單位的制服與裝備。 | `VanillaGearExpanded` | 52 | — | ⚠️ 上游 VGE.Shirt_PrisonGuardRiot（Shirt - Riot Guard）的 script DisplayName 漏尾逗號，引擎會把下一欄名稱吃進顯示名，屬上游格式錯誤，翻譯包無法修補。 |
+| [Taibeiroad4 B42 test〔原創翻譯〕](https://steamcommunity.com/sharedfiles/filedetails/?id=3401261192) | 台北路 | 名為台北路的地圖（B42 測試版）。 | `Taibeiroad4` | 3 | — | — |
 | [[B41/B42] Nik's Hairstyles](https://steamcommunity.com/sharedfiles/filedetails/?id=3401996053) | Nik 的髮型 | 新增多款髮型，包含各式馬尾、雙馬尾與短髮造型。 | `NiksHairstyles` | 33 | — | — |
 | [Barricades, Doors, Windows, and Vehicles Hurt Zombies [B42.17+]](https://steamcommunity.com/sharedfiles/filedetails/?id=3402208866) | 路障、門窗與車輛傷害殭屍 | 殭屍攻擊路障、門窗或車輛時會受傷，傷害與血液效果可調整。 | `BarricadesHurtZombiesB42` | 43 | — | — |
 | [Tsar's Common Library B42](https://steamcommunity.com/sharedfiles/filedetails/?id=3402491515) | Tsar 通用函式庫 | Tsar 系列模組的共用函式庫，含車輛改裝零件等大量基礎內容。 | `tsarslib` | 691 | — | — |
@@ -514,7 +514,7 @@
 | [More Car Features + Spawn Zones Expansion](https://steamcommunity.com/sharedfiles/filedetails/?id=3520758551) | 更多車輛功能＋生成區擴充 | 擴充車輛功能與生成設定，含自動加油、攀爬車輛與部件品質調整。 | `WayMoreCars` | 190 | — | — |
 | [[J&G] Firefighter Uniform [B42/41]](https://steamcommunity.com/sharedfiles/filedetails/?id=3521263771) | J&G 消防員制服 | 新增消防員制服、頭盔與氣瓶背包，並附多款斧頭與雪佛蘭 Suburban 消防車。 | `[J&G] Firefighter Uniform` | 63 | — | — |
 | [Extended Spices](https://steamcommunity.com/sharedfiles/filedetails/?id=3522142755) | 香料擴充 | 新增辣椒碎、辣椒粉、大蒜粉等香料及其製作配方，可加入料理。 | `ExtendedSpices` | 8 | — | — |
-| [Safeharbor Garrison〔原創翻譯〕](https://steamcommunity.com/sharedfiles/filedetails/?id=3522517059) | 安泊戍鎮 | 與軍方關係密切的肯塔基州小鎮地圖，槍枝眾多，有靶場與當鋪。 | `modid` | 2 | — | — |
+| [Safeharbor Garrison〔原創翻譯〕](https://steamcommunity.com/sharedfiles/filedetails/?id=3522517059) | 安泊戍鎮 | 與軍方關係密切的肯塔基州小鎮地圖，槍枝眾多，有靶場與當鋪。 | `modid` | 3 | — | — |
 | [Interactive Tailoring](https://steamcommunity.com/sharedfiles/filedetails/?id=3522680786) | 互動式縫紉 | 改良縫紉系統，布料補丁需與衣物匹配，匹配可獲額外經驗，不匹配則減少。 | `InteractiveTailoring` | 7 | — | — |
 | [No more wiggly vehicle](https://steamcommunity.com/sharedfiles/filedetails/?id=3523472206) | — | — | `drivestraight` | 9 | — | — |
 | [[B42/41] Real Tent!](https://steamcommunity.com/sharedfiles/filedetails/?id=3524273533) | — | — | `RealTent` | 91 | — | — |
@@ -525,7 +525,7 @@
 | [Lethal Stealth](https://steamcommunity.com/sharedfiles/filedetails/?id=3531611692) | 致命潛行 | 新增臥倒姿勢與潛行機制，蹲伏與臥倒可獲瞄準加成，參數可自訂。 | `RET_LethalStealth` | 38 | — | — |
 | [Tomb's Player Body - Goth Skin](https://steamcommunity.com/sharedfiles/filedetails/?id=3531765630) | Tomb 玩家身形 - 哥德風外觀 | 新增哥德風格的髮型、妝容與角色外觀材質。 | `TombGothHair`, `TombGothMakeup`, `TombGothTex`, `TombGothTexDOLL`, `TombGothTexNUDE` | 101 | — | — |
 | [PhunSprinters](https://steamcommunity.com/sharedfiles/filedetails/?id=3532685233) | PhunSprinters 奔跑者殭屍 | 新增奔跑者殭屍系統，可設定出現機率、黑暗閾值等多項沙盒選項。 | `phunsprinters`, `phunsprintersui` | 2 | — | — |
-| [SafeWayHamlet〔原創翻譯〕](https://steamcommunity.com/sharedfiles/filedetails/?id=3533315055) | 途安里 | 肯塔基州的小村莊地圖。 | `SafeWayHamlet` | 2 | — | — |
+| [SafeWayHamlet〔原創翻譯〕](https://steamcommunity.com/sharedfiles/filedetails/?id=3533315055) | 途安里 | 肯塔基州的小村莊地圖。 | `SafeWayHamlet` | 4 | — | — |
 | [More Uses for Lighters and Matches](https://steamcommunity.com/sharedfiles/filedetails/?id=3533994661) | 打火機與火柴更多使用次數 | 可自訂打火機與火柴的最大使用次數，延長點火工具壽命。 | `MoreUsesForLightersAndMatches` | 6 | — | — |
 | [[B42.15.2] Ogrim Mod's - Clean Rags On Clothing Washer](https://steamcommunity.com/sharedfiles/filedetails/?id=3535139736) | Ogrim 洗衣機清洗碎布 | 讓洗衣機與烘乾機可批次清洗、消毒碎布，處理速度與倍率可調。 | `GRM-CleanRagsOnClothingWasher` | 22 | — | — |
 | [UNOFFICIAL Fools New Containers for B42](https://steamcommunity.com/sharedfiles/filedetails/?id=3535295548) | Fools 的新容器（非官方移植版） | 新增彈藥箱、採集袋、置物籃、工具腰帶等上百種容器；非原作者的 B42 移植版。 | `foolcontainers42` | 81 | — | — |
@@ -1417,7 +1417,7 @@
 | [Casualties Undead (Build 42)](https://steamcommunity.com/sharedfiles/filedetails/?id=3805748433) | — | — | `CasualtiesUndead` | 1982 | — | — |
 | [This Is Me - More Character Traits](https://steamcommunity.com/sharedfiles/filedetails/?id=3806020504) | — | — | `thisIsMe-Traits`, `thisIsMe-TraitsMP`, `thisIsMeTraits_TraitsAsSkills` | 276 | — | — |
 | [Distiller's Table - Brewing [B42.21]](https://steamcommunity.com/sharedfiles/filedetails/?id=3806129323) | 蒸餾師工作臺 - 釀酒 | 新增發酵桶、蒸餾器與酒窖，可自行釀造、蒸餾、陳釀各式酒類，並加入 10 種新作物。 | `CTBrewery` | 625 | ⚠️ ≥3 | — |
-| [末日镇尸录\|Tales of Taoist Exorcism〔原創翻譯〕](https://steamcommunity.com/sharedfiles/filedetails/?id=3806373669) | 末日鎮屍錄 | 以道士身分在末日中修煉道術，使用桃木劍、八卦鏡、五雷令牌、萬魂幡等法器鎮屍驅邪，另有玄門法市、收鬼罈役鬼與殭屍王等首領。 | `TalesOfTaoistExorcism` | 247 | — | ⚠️ 簡中為作者原文（本包逐字沿用），本包只翻繁中。作者在 Lua 裡寫死了幾段簡體字：服用糯米缸時的「感染度」浮字、五雷令牌畫面上的「五雷敕令」、四個「生成飛僵／鬼新娘／白僵／黑僵（測試）」右鍵選項。這些不走翻譯表，任何翻譯包都補不了。 |
+| [末日镇尸录\|Tales of Taoist Exorcism〔原創翻譯〕](https://steamcommunity.com/sharedfiles/filedetails/?id=3806373669) | 末日鎮屍錄 | 以道士身分在末日中修煉道術，使用桃木劍、八卦鏡、五雷令牌、萬魂幡等法器鎮屍驅邪，另有玄門法市、收鬼罈役鬼與殭屍王等首領。 | `TalesOfTaoistExorcism` | 248 | — | ⚠️ 簡中為作者原文（本包逐字沿用），本包只翻繁中。作者在 Lua 裡寫死了幾段簡體字：服用糯米缸時的「感染度」浮字、五雷令牌畫面上的「五雷敕令」、四個「生成飛僵／鬼新娘／白僵／黑僵（測試）」右鍵選項。這些不走翻譯表，任何翻譯包都補不了。 |
 | [[42.21+] Animal Crates](https://steamcommunity.com/sharedfiles/filedetails/?id=3806526710) | 動物運輸箱 | 新增可製作的大小動物運輸箱，用來搬運雞、兔子、浣熊等小型動物。 | `AnimalCrates`, `AnimalCratesCompanionSupport` | 45 | — | — |
 | [True Water](https://steamcommunity.com/sharedfiles/filedetails/?id=3806657188) | True Water 真實水域 | 讓水域有實際深度，可涉水、游泳與潛水，水底能搜尋魚蝦與雜物，並新增魚叉槍、潛水衣與潛水員職業；需 True Swimming。 | `TrueWater` | 42 | — | — |
 | [Project A-Life - Jeem Extension](https://steamcommunity.com/sharedfiles/filedetails/?id=3806944055) | Project A-Life - Jeem 擴充 | Project A-Life 的附加模組，可建立基地、招募 NPC 入住並分派崗哨、工作與任務。 | `ProjectALifeJimmy` | 3656 | — | — |
