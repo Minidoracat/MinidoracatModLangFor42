@@ -16,6 +16,8 @@
 - **台北路的 128 本書與 5 把傳說武器、雛菊郡的彈匣與手錶（6 項），物品名原本顯示英文拼字（如「TheLegendoftheFlyingSwordman2」），改成中文名稱。**
   - 書名照作者的中文名（金庸、古龍小說與四大名著、七龍珠各集）；繁中用台灣通行書名與七龍珠台灣譯名（比克、達爾、貓仙人等）。
   > 技術要點：作者的中文名寫在 B42 不載入的 `Items_CN.txt`；雛菊郡照抄作者的 `CN/ItemName.json`。兩個 MOD 都是原創翻譯，新鍵落 `sources/mods/<wid>/CN/ItemName.json`＋`sources/ch/ItemName.json`。
+- **Federal Rangers Chimera 的「吉利服 (下身)」改成「吉利服 (兜帽放下)」：這件是放下兜帽的上衣款，不是下身。**
+  > 技術要點：`FR_Operator_Main.txt` 的 `Ghillie_Down` 是 Jacket 部位、切換選項 `AshlandUp`；簡中偏離 As1「吉利服 [下装]」，登記 `cn_overrides.json`。
 
 ## [42.22.2-1.92.0] - 2026-12-10
 
