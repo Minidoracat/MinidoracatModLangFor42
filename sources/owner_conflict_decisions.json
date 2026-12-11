@@ -10544,8 +10544,8 @@
     },
     "ItemName|Base.57Clip": {
       "action": "translate",
-      "signature": "a004590f698370be",
-      "reason": "2026-10-19 As1 v3.11.0 新 owner 裁決（維持現值）：兩個 Brita 系列 owner (統合版／Legacy 彈匣包 與 新 Local) 的同一 script 物品: 舊名為5.7x28mm 彈匣; Local 標成 FN57/MPA57 5.7x28 20 發彈匣, 同物. 只是 Local 改為「型號＋口徑＋容量」命名, 現行譯名未宣稱與 Local 衝突的口徑或容量, 對全部 owner 成立 (同 Base.SKSClip／Base.P90Clip 前例).",
+      "signature": "65ef768006db4ae4",
+      "reason": "2026-10-19 As1 v3.11.0 新 owner 裁決（維持現值）：兩個 Brita 系列 owner (統合版／Legacy 彈匣包 與 新 Local) 的同一 script 物品: 舊名為5.7x28mm 彈匣; Local 標成 FN57/MPA57 5.7x28 20 發彈匣, 同物. 只是 Local 改為「型號＋口徑＋容量」命名, 現行譯名未宣稱與 Local 衝突的口徑或容量, 對全部 owner 成立 (同 Base.SKSClip／Base.P90Clip 前例). ／2026-12-11 #1702／#1704：新增 owner Escape from Kentucky（scripts/Ammo/57.txt，DisplayName 'P90 50发弹匣'，MaxAmmo 50、GunType Base.P90_cat），同為 5.7x28mm 彈匣；現行譯名不宣稱型號與容量，對全部 owner 仍成立，重新背書。",
       "ch": "5.7x28mm彈匣",
       "cn": "5.7x28mm弹匣"
     },
@@ -14384,6 +14384,41 @@
       "reason": "2026-11-26 #1510–#1539：Guns of Marz 寫 Winchester 1894 Rifle，Guns of Tien 寫 Model 1894 Rifle（把廠牌 Winchester 換成 Model），指同一把槍或同一個零件；現值「溫徹斯特1894步槍」事實上仍正確（As1 慣例在槍名前加廠牌），維持現值；條件譯文 Tien 組照英文不帶廠牌。 2026-12-03 #1615：Guns of Marz（3722134990）拿掉 GunsOfMarzPreviousVersion 子 MOD，其餘 owner 英文沒變，現值仍成立，重簽。",
       "ch": "溫徹斯特1894步槍",
       "cn": "温彻斯特1894步枪"
+    },
+    "ItemName|Base.Bullets57": {
+      "action": "translate",
+      "signature": "67d9cc51e3bbb32d",
+      "reason": "2026-12-11 #1702／#1704：Escape from Kentucky 的 script DisplayName 改成複數 '5.7x28mm Rounds'，兩個 Brita owner 仍是 '5.7x28mm Round'，只差單複數、同一種 5.7x28mm 子彈；現行譯名對全部 owner 成立，維持現值。",
+      "ch": "5.7x28mm子彈",
+      "cn": "5.7x28mm子弹"
+    },
+    "ItemName|Base.Bullets57Box": {
+      "action": "translate",
+      "signature": "803a4a4a594a2484",
+      "reason": "2026-12-11 #1702／#1704：Escape from Kentucky 新增同名物品 'Box of 5.7x28mm Bullets'（scripts/Ammo/57.txt），Brita 是 'Box of 5.7x28mm Rounds'，同一種盒裝 5.7x28mm 子彈；現行譯名對全部 owner 成立，維持現值。",
+      "ch": "盒裝5.7x28mm子彈",
+      "cn": "盒装5.7x28mm子弹"
+    },
+    "ItemName|Base.Mophine": {
+      "action": "translate",
+      "signature": "e6d53e35d43e4413",
+      "reason": "2026-12-11 #1702／#1704：Escape from Kentucky 把 ItemName.json 的 'Morphine Syringe' 改成 'Morphine Injector'（作者簡中「吗啡注射器」），MFS 社群修正版仍是 'Morphine Syringe'，同一個嗎啡注射物品；現行譯名「嗎啡注射劑」對兩者都成立，維持現值。",
+      "ch": "嗎啡注射劑",
+      "cn": "吗啡注射剂"
+    },
+    "IG_UI|IGUI_MFSTrade_NeedRadio": {
+      "action": "translate",
+      "signature": "df78d3bc983cf5d9",
+      "reason": "2026-12-11 #1702／#1704：Escape from Kentucky 改成 'Radio required'，MFS 社群修正版是 'Needs a walkie-talkie'；EFK 判定用的 MFSTrade.Config.RadioItems 只列 Base.WalkieTalkie1–5 與 WalkieTalkieMakeShift（lua/shared/Trade/TradeShared.lua:37-43），作者簡中也是「需要对讲机」，現行譯名對兩者都成立，維持現值。",
+      "ch": "需要對講機",
+      "cn": "需要对讲机"
+    },
+    "IG_UI|IGUI_MFSTrade_Refresh": {
+      "action": "translate",
+      "signature": "a30e7d1880aed92a",
+      "reason": "2026-12-11 #1702／#1704：Escape from Kentucky 改成 'Next trader refresh:'，MFS 社群修正版是 'New traders in'；兩者都接在倒數時間前（EFK risky_trade.lua:468 getText(鍵)..\" \"..h:mm），現行譯名「距新商人到來」對兩者都成立，維持現值；逐 owner 譯文 EFK 組另寫「下次商人更新:」（CN “下次商人刷新:”）。",
+      "ch": "距新商人到來",
+      "cn": "距新商人到来"
     }
   }
 }

@@ -4,6 +4,22 @@
 
 格式基於 [Keep a Changelog](https://keepachangelog.com/zh-TW/1.1.0/)，版本號遵循 `{PZ版本}-{Mod主版本}.{次版本}.{修訂}` 格式。
 
+## [Unreleased]
+
+### Added
+
+- **3 個 MOD 更新後新增的文字補上繁簡中文（78 項）。**
+  - 現代槍械系統（Escape from Kentucky）的新空投系統與沙盒選項、交易 PDA 分頁、絆線詭雷、M18A1 闊劍地雷、槍盾、A10 空襲標記，以及新槍與槍械塗裝（72 項）。
+  - '93 雪佛蘭 Suburban／Silverado 的新車款 Silverado PW 與 3 個零件、'79 雪佛蘭 Camaro 的 Apocalypse 版輪胎與尾翼（6 項）。
+  > 技術要點：追蹤器 2026-12-10 #1700–#1704（5 張），steamcmd 重抓 4 個全部對上 tracker state，缺口以 prep 為準（78 鍵、77 條字串）；agy（gemini-4-neon-xhigh）翻譯＋Claude 複核。
+  > #1701 Better Containers 只改 `42.23/` 版本夾（現行穩定版不載入），不用改。
+
+### Changed
+
+- **現代槍械系統改名或新增的 6 個共用名稱，同時裝了其他槍械 MOD 時各自顯示正確名稱。**
+  - 5.7x28mm 子彈、盒裝子彈、P90 彈匣（和 Brita 系列共用），嗎啡注射器、交易「需要對講機」「下次商人更新」（和 MFS 社群修正版共用）。
+  > 技術要點：EFK 改英文後和其他 owner 不同，6 鍵登記 `owner_conflict_decisions.json`（中性譯名維持現值）並補 `owner_variants.json` 逐 owner 譯文（#1704）。
+
 ## [42.22.2-1.93.0] - 2026-12-10
 
 ### Added
