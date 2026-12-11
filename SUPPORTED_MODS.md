@@ -10,7 +10,7 @@
 > 「涵蓋範圍」欄若有 ⚠️，代表該 MOD 有部分文字沒有走遊戲的翻譯機制（Lua 寫死、自有文字系統等），本包（以及任何翻譯包）都無法覆蓋，該部分會維持英文。
 > 此欄為**遇到才查證**的登記，並非全庫普查；空白只代表未發現或未查證，不保證完全涵蓋。
 
-共支援 **1521 個 Workshop 模組**（2203 個 mod ID）；另 **18 個已下架**（翻譯保留，見文末）。
+共支援 **1522 個 Workshop 模組**（2204 個 mod ID）；另 **18 個已下架**（翻譯保留，見文末）。
 
 | MOD | 中文名稱 | 摘要 | Mod IDs | 鍵數 | 覆寫本體 | 涵蓋範圍 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1515,6 +1515,7 @@
 | [Viewpoint x A-LIFE](https://steamcommunity.com/sharedfiles/filedetails/?id=3822854313) | Viewpoint x A-LIFE 相容補丁 | 讓 Project A-Life 的 NPC 介面在 Project Viewpoint 的第一、第三人稱視角下顯示在正確位置。 | `ViewpointALife` | 39 | — | — |
 | [Loot Tracker](https://steamcommunity.com/sharedfiles/filedetails/?id=3823828778) | Loot Tracker 搜刮追蹤 | 記住你去過的建築與搜過的容器，顯示在地圖與小地圖上，也會標示物資重生時間與檢查過的車輛。 | `LootTrackerB42` | 157 | — | — |
 | [Operator Gear [B42.20]](https://steamcommunity.com/sharedfiles/filedetails/?id=3823941573) | Operator Gear 特戰裝備 | 新增模組化胸掛與特戰背包等裝備，背包可加裝水袋。 | `OperatorGear` | 22 | — | — |
+| [Loose Ends: Scenario Editor, Game Master & Story Framework〔原創翻譯〕](https://steamcommunity.com/sharedfiles/filedetails/?id=3824292323) | Loose Ends：劇本編輯器、遊戲主持與故事框架 | 依你的玩法在遊戲空檔提供目標：遠征、故事線索、技能挑戰、防守、救援、家園建設與解謎等劇本，附筆記、地圖線索與隨難度調整的獎勵；另有劇本編輯器與遊戲主持面板，支援單人與多人。 | `LooseEnds` | 1978 | — | — |
 | [Build Your Own Kayak [B42]](https://steamcommunity.com/sharedfiles/filedetails/?id=3824459820) | 自製獨木舟 | 從零打造單人獨木舟：用樹苗彎肋材、木板做縱桁、油布或皮革蒙皮，之後就能在河湖上划船、釣魚或射擊。 | `BuildYourOwnKayak` | 78 | — | — |
 | [Escape From Zomboid Firearms](https://steamcommunity.com/sharedfiles/filedetails/?id=3824755284) | Escape From Zomboid 槍械 | 加入《逃離塔科夫》的 149 把槍械、相容零件、各口徑彈藥與戰術裝置。 | `EscapeFromZomboidFirearms`, `EscapeFromZomboidFirearmsServer` | 8513 | ⚠️ ≥1 | — |
 | [Smart Animal Care [B42+]〔原創翻譯〕](https://steamcommunity.com/sharedfiles/filedetails/?id=3825737928) | 智慧牲畜照料 | 把木箱改造成牲畜箱，自動補滿飼料槽與水槽、清理畜欄，並擠奶、剪羊毛、撿蛋。 | `SmartAnimalCare` | 2199 | — | — |

@@ -169002,6 +169002,12 @@
     "en": "'93 Chevrolet Silverado PW",
     "ch": "93款雪佛蘭索羅德PW",
     "cn": "93款雪佛兰索罗德PW"
+   },
+   "IGUI_Light_CurrentLightSet_GunLight": {
+    "en": "Gun Light Battery Remaining:",
+    "ch": "槍燈剩餘電量:",
+    "cn": "战术电筒剩余电量:",
+    "_note": "ModernFirearmsSystem (3633421539) 主 MOD Escape from Kentucky4215；上游沒有任何語言定義；OnUpdateLaserAndLight.lua:143 槍燈配件說明，後接剩餘電量百分比（GetLightUsesPercent）；格式照本包 IGUI_Light_BatteryRemaining_Laser「雷射剩餘電量:」，槍燈名照 Tooltip_weapon_GunLight。"
    }
   },
   "ItemName.json": {
@@ -433852,6 +433858,42 @@
     "en": "Right click to pick a target<br>Call an A10 airstrike<br>Ignites the area and kills zombies",
     "ch": "右鍵選擇目標<br>呼叫 A10 空襲<br>點燃該區域並擊殺殭屍",
     "cn": "右键选择目标<br>呼叫 A10 空袭<br>点燃该区域并击杀僵尸"
+   },
+   "Tooltip_weapon_MinSightRange": {
+    "en": "Min Sight Range",
+    "ch": "最小視距",
+    "cn": "最小视距",
+    "_note": "ModernFirearmsSystem (3633421539) 主 MOD Escape from Kentucky4215；上游只在作者 Translate/CN/Tooltip.json 定義；GunpartTooltipCompact.lua:125 配件數值標籤，後接 ': ' 與帶正負號的數值。"
+   },
+   "Tooltip_weapon_MaxSightRange": {
+    "en": "Max Sight Range",
+    "ch": "最大視距",
+    "cn": "最大视距",
+    "_note": "ModernFirearmsSystem (3633421539) 主 MOD Escape from Kentucky4215；上游只在作者 CN 定義；GunpartTooltipCompact.lua:134 配件數值標籤，後接 ': ' 與數值。"
+   },
+   "Tooltip_weapon_Weight": {
+    "en": "Weight Change",
+    "ch": "重量增減",
+    "cn": "重量增减",
+    "_note": "ModernFirearmsSystem (3633421539) 主 MOD Escape from Kentucky4215；上游只在作者 CN 定義；GunpartTooltipCompact.lua 配件數值標籤，後接 ': ' 與帶正負號的數值。"
+   },
+   "Tooltip_weapon_LowLightBonus": {
+    "en": "Low Light Bonus",
+    "ch": "低光源加成",
+    "cn": "弱光加成",
+    "_note": "ModernFirearmsSystem (3633421539) 主 MOD Escape from Kentucky4215；上游沒有任何語言定義；GunpartTooltipCompact.lua:143 配件數值標籤（item:getLowLightBonus()），後接 ': ' 與數值。"
+   },
+   "Tooltip_weapon_Crit": {
+    "en": "Critical Chance",
+    "ch": "暴擊率",
+    "cn": "暴击率",
+    "_note": "ModernFirearmsSystem (3633421539) 主 MOD Escape from Kentucky4215；上游沒有任何語言定義；GunpartTooltipCompact.lua:188 配件數值標籤（item:getCrit()），後接 ': ' 與數值。"
+   },
+   "Tooltip_weapon_ModifyWeapon": {
+    "en": "Installed Parts",
+    "ch": "已安裝配件",
+    "cn": "已安装配件",
+    "_note": "ModernFirearmsSystem (3633421539) 主 MOD Escape from Kentucky4215；上游沒有任何語言定義；EFK_Tooltip.lua:236 槍械說明的段落標題，後接 ':'，下面逐行列出已安裝的配件。"
    }
   },
   "UI.json": {
@@ -533135,6 +533177,54 @@
     "en": "Prepare See-Through Tiles in Parallel",
     "ch": "平行準備半透明圖塊",
     "cn": "并行准备半透明图块"
+   },
+   "UI_options_AWCWF_keybind_grenade_launcher": {
+    "en": "Grenade Launcher",
+    "ch": "榴彈發射器",
+    "cn": "榴弹发射器",
+    "_note": "ModernFirearmsSystem (3633421539) 主 MOD Escape from Kentucky4215；上游只在作者 Translate/CN/UI.json 定義、沒有英文；EFK_Mod_Options.lua:193 addKeyBind 的按鍵名稱。CN 照作者，CH 依作者簡中直寫。"
+   },
+   "UI_options_AWCWF_keybind_grenade_launcher_tooltip": {
+    "en": "Toggle grenade launcher fire mode",
+    "ch": "切換榴彈發射器射擊模式",
+    "cn": "切换榴弹发射器开火模式",
+    "_note": "ModernFirearmsSystem (3633421539) 主 MOD Escape from Kentucky4215；上游只在作者 CN 定義；EFK_Mod_Options.lua:194 按鍵說明。CH 開火模式照本包 Tooltip_weapon_Selector 寫射擊模式。"
+   },
+   "UI_options_AWCWF_keybind_inspect_window": {
+    "en": "Weapon Inspect Window",
+    "ch": "檢視武器視窗",
+    "cn": "检视武器窗口",
+    "_note": "ModernFirearmsSystem (3633421539) 主 MOD Escape from Kentucky4215；上游只在作者 CN 定義；EFK_Mod_Options.lua:196 按鍵名稱。"
+   },
+   "UI_options_AWCWF_keybind_inspect_window_tooltip": {
+    "en": "Open the weapon inspect screen",
+    "ch": "開啟武器檢視介面",
+    "cn": "打开武器检视界面",
+    "_note": "ModernFirearmsSystem (3633421539) 主 MOD Escape from Kentucky4215；上游只在作者 CN 定義；EFK_Mod_Options.lua:197 按鍵說明。"
+   },
+   "UI_options_AWCWF_keybind_light_mode": {
+    "en": "Light Mode",
+    "ch": "燈光模式",
+    "cn": "灯光模式",
+    "_note": "ModernFirearmsSystem (3633421539) 主 MOD Escape from Kentucky4215；上游只在作者 CN 定義；EFK_Mod_Options.lua addKeyBind 按鍵名稱。"
+   },
+   "UI_options_AWCWF_keybind_light_mode_tooltip": {
+    "en": "Toggle tactical flashlight / light set mode",
+    "ch": "切換戰術手電筒/燈組開關模式",
+    "cn": "切换战术手电/灯组开关模式",
+    "_note": "ModernFirearmsSystem (3633421539) 主 MOD Escape from Kentucky4215；上游只在作者 CN 定義；EFK_Mod_Options.lua 按鍵說明。"
+   },
+   "UI_options_AWCWF_keybind_tactical_stance": {
+    "en": "Tactical Stance",
+    "ch": "戰術姿態",
+    "cn": "战术姿态",
+    "_note": "ModernFirearmsSystem (3633421539) 主 MOD Escape from Kentucky4215；上游只在作者 CN 定義；EFK_Mod_Options.lua 按鍵名稱。"
+   },
+   "UI_options_AWCWF_keybind_tactical_stance_tooltip": {
+    "en": "Toggle tactical weapon-holding stance",
+    "ch": "切換戰術持槍姿態",
+    "cn": "切换战术持枪姿态",
+    "_note": "ModernFirearmsSystem (3633421539) 主 MOD Escape from Kentucky4215；上游只在作者 CN 定義；EFK_Mod_Options.lua 按鍵說明。"
    }
   },
   "MakeUp.json": {
