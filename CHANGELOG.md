@@ -4,6 +4,15 @@
 
 格式基於 [Keep a Changelog](https://keepachangelog.com/zh-TW/1.1.0/)，版本號遵循 `{PZ版本}-{Mod主版本}.{次版本}.{修訂}` 格式。
 
+## [Unreleased]
+
+### Added
+
+- **新支援基礎設施修復（Infrastructure Restoration）：修理變電站與淨水廠的右鍵選單、各階段說明、狀態提示與沙盒選項共 73 項繁簡中文。**
+  > 技術要點：#1706 翻譯申請，own lane（As1 未收錄）；作者只附英文與俄文，CH 與 CN 都對照 EN 直譯，GPT 複核。
+- **新支援樂透計畫（[B42]Project Lottery）：抽獎機、抽獎與結果視窗、兌換配方與沙盒選項共 148 項繁體中文，簡體中文沿用作者自己的翻譯。**
+  > 技術要點：#1706，作者以簡中原生撰寫，CN 照抄上游（`cn_source: upstream`），只翻 CH；B41 舊鍵形 3 鍵 B42 不讀，不收（配方那鍵登記 `untranslatable_keys.json`）。
+
 ## [42.22.2-1.94.0] - 2026-12-11
 
 ### Added

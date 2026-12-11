@@ -10,7 +10,7 @@
 > 「涵蓋範圍」欄若有 ⚠️，代表該 MOD 有部分文字沒有走遊戲的翻譯機制（Lua 寫死、自有文字系統等），本包（以及任何翻譯包）都無法覆蓋，該部分會維持英文。
 > 此欄為**遇到才查證**的登記，並非全庫普查；空白只代表未發現或未查證，不保證完全涵蓋。
 
-共支援 **1522 個 Workshop 模組**（2204 個 mod ID）；另 **18 個已下架**（翻譯保留，見文末）。
+共支援 **1524 個 Workshop 模組**（2206 個 mod ID）；另 **18 個已下架**（翻譯保留，見文末）。
 
 | MOD | 中文名稱 | 摘要 | Mod IDs | 鍵數 | 覆寫本體 | 涵蓋範圍 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1188,6 +1188,7 @@
 | [Dry & Cure](https://steamcommunity.com/sharedfiles/filedetails/?id=3776848101) | — | — | `Dry&Cure` | 30 | — | — |
 | [Gyde Trait Magazines Extended](https://steamcommunity.com/sharedfiles/filedetails/?id=3776852122) | Gyde 特質雜誌擴充 | 透過閱讀雜誌習得特質（視夜如明、心靈手巧、目光如炬等），並包含耳聾等特質的角色台詞。 | `GydesTraitMagazinesExtended` | 56 | ⚠️ ≥1 | — |
 | [[SVRP] ClassicBows](https://steamcommunity.com/sharedfiles/filedetails/?id=3776949545) | 經典弓箭 | 新增複合弓、獵弓、中世紀弓與多款十字弩，搭配木質／金屬／碳製箭矢與弩箭、戰術箭袋及整包打包配方。 | `SVRPClassicBows` | 82 | — | — |
+| [[B42]Project Lottery〔原創翻譯〕](https://steamcommunity.com/sharedfiles/filedetails/?id=3776979836) | 樂透計畫 | 用撿到的現金抽獎：信用卡與股票證書可兌換鈔票，製作抽獎機後花鈔票抽服裝、武器、配件、食物、技能書與彈藥，可單抽或連抽。 | `Project_Lottery_B42` | 148 | — | — |
 | [Waterpipes (NG_Fixed)](https://steamcommunity.com/sharedfiles/filedetails/?id=3777087042) | — | — | `Waterpipes` | 49 | — | — |
 | [Boat & Crab Fishing BR](https://steamcommunity.com/sharedfiles/filedetails/?id=3777121241) | 船隻與捕魚籠 BR | 可建造並搭乘划艇與漁船（甲板可放置冷凍櫃與家具，收起前須先移除），並可製作捕蟹籠與籠子浮標。 | `BoteBR`, `CovoBR`, `FrotaBRRVAddon` | 57 | — | — |
 | [Auto All](https://steamcommunity.com/sharedfiles/filedetails/?id=3777237134) | 全自動 | 自動化烹飪、閱讀、縫紉、裝填與清洗等動作，並提供伺服器端沙盒設定可全域停用個別自動功能。 | `AutoAll` | 476 | — | — |
@@ -1500,6 +1501,7 @@
 | [ModOrderPlus - Mod Manager & Auto-Sort〔原創翻譯〕](https://steamcommunity.com/sharedfiles/filedetails/?id=3819661138) | ModOrderPlus 模組管理與自動排序 | 在一個畫面管理模組、資料夾與預設：一鍵自動排序模組與地圖的載入順序，也能自己調整；儲存前可檢視變更、還原先前的清單，還能備份個人設定或匯出伺服器清單。 | `ModOrderPlus` | 590 | — | — |
 | [Viewpoint - 3D RVs [B42.21] [WIP]](https://steamcommunity.com/sharedfiles/filedetails/?id=3820158673) | Viewpoint - 3D 露營車 | Viewpoint 附加模組，新增可走進內部的 Nomad 與 Dales Chieftain 露營車，可在車內烹飪、睡覺並擺放家具物資。 | `DeadWorksDaleRV`, `DeadWorksNomadRV` | 90 | — | — |
 | [Guns of Marz Extension: Guns of Tien](https://steamcommunity.com/sharedfiles/filedetails/?id=3820183693) | Guns of Tien 馬茲槍械彈藥擴充 | 替馬茲槍械加入 1993 年實際存在的彈藥：亞音速、空尖、軟尖、鋼芯、高壓彈等。 | `GoMExtensionGunsOfTien`, `GoMExtensionGunsOfTienPost93` | 439 | — | — |
+| [Infrastructure Restoration〔原創翻譯〕](https://steamcommunity.com/sharedfiles/filedetails/?id=3820220452) | 基礎設施修復 | 斷電斷水後修復電網與供水：修好 7 座變電站讓各區重新通電，修好南方的淨水廠恢復全地圖供水，每項分 4 個階段、需要多種技能。 | `InfraRestore` | 73 | — | — |
 | [Complete Vanilla Firearms Expansion](https://steamcommunity.com/sharedfiles/filedetails/?id=3820580321) | Complete Vanilla Firearms Expansion 原版風槍械擴充整合版 | 整合 OG VFE、S.T.A.L.K.E.R.、Post 93' 等槍械擴充，新增大量槍械與對應彈藥、彈匣與配件。 | `ExtendedVanillaWeapons` | 479 | ⚠️ ≥23 | — |
 | [PZ Relationship (Build 42)](https://steamcommunity.com/sharedfiles/filedetails/?id=3820590495) | PZ Relationship 玩家互動 | 在雙方同意下和其他玩家握手、碰拳、擁抱或慢舞。 | `PlayerGreetings` | 11 | — | — |
 | [Living NPC](https://steamcommunity.com/sharedfiles/filedetails/?id=3820700754) | Living NPC 同伴生活 | Bandits2 附加模組，讓同伴擁有個性、記憶、人際關係與日常作息，可共住、成家並長期一起生活。 | `LNPCRoadCompanion`, `LivingNPC` | 5124 | ⚠️ ≥2 | — |
