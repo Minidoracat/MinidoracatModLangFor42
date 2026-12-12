@@ -10544,8 +10544,8 @@
     },
     "ItemName|Base.57Clip": {
       "action": "translate",
-      "signature": "65ef768006db4ae4",
-      "reason": "2026-10-19 As1 v3.11.0 新 owner 裁決（維持現值）：兩個 Brita 系列 owner (統合版／Legacy 彈匣包 與 新 Local) 的同一 script 物品: 舊名為5.7x28mm 彈匣; Local 標成 FN57/MPA57 5.7x28 20 發彈匣, 同物. 只是 Local 改為「型號＋口徑＋容量」命名, 現行譯名未宣稱與 Local 衝突的口徑或容量, 對全部 owner 成立 (同 Base.SKSClip／Base.P90Clip 前例). ／2026-12-11 #1702／#1704：新增 owner Escape from Kentucky（scripts/Ammo/57.txt，DisplayName 'P90 50发弹匣'，MaxAmmo 50、GunType Base.P90_cat），同為 5.7x28mm 彈匣；現行譯名不宣稱型號與容量，對全部 owner 仍成立，重新背書。",
+      "signature": "8db73ff0316d7515",
+      "reason": "2026-10-19 As1 v3.11.0 新 owner 裁決（維持現值）：兩個 Brita 系列 owner (統合版／Legacy 彈匣包 與 新 Local) 的同一 script 物品: 舊名為5.7x28mm 彈匣; Local 標成 FN57/MPA57 5.7x28 20 發彈匣, 同物. 只是 Local 改為「型號＋口徑＋容量」命名, 現行譯名未宣稱與 Local 衝突的口徑或容量, 對全部 owner 成立 (同 Base.SKSClip／Base.P90Clip 前例). ／2026-12-11 #1702／#1704：新增 owner Escape from Kentucky（scripts/Ammo/57.txt，DisplayName 'P90 50发弹匣'，MaxAmmo 50、GunType Base.P90_cat），同為 5.7x28mm 彈匣；現行譯名不宣稱型號與容量，對全部 owner 仍成立，重新背書。／2026-12-13 #1707–#1714：新增 owner MFS 社群修正版（3780151182，ItemName.json '5.7×28mm P90 50-Round Magazine'，script Ammo/57.txt MaxAmmo 50），與既有 Escape from Kentucky（'P90 50发弹匣'）及 Brita 系列（'5.7x28mm Magazine'、'FN57/MPA57 5.7x28 20rd Mag'）同為 5.7x28mm 彈匣；現行譯名不宣稱適用槍型與裝彈數，對全部四組 owner 仍成立，原樣沿用。",
       "ch": "5.7x28mm彈匣",
       "cn": "5.7x28mm弹匣"
     },
@@ -11287,10 +11287,10 @@
     },
     "IG_UI|IGUI_CO_StatusClearGenerator": {
       "action": "translate",
-      "signature": "a777a63f7891b72f",
-      "reason": "2026-10-19 As1 v3.11.0 新 owner 裁決（維持現值）：Claimable 'Generator required' 與 Dynamic 'Need Generator' 同義. 現值兩方都成立.",
-      "ch": "已清理 - 需要發電機",
-      "cn": "已清理 - 需要发电机"
+      "signature": "1d84941d26e67c8f",
+      "reason": "2026-10-19 As1 v3.11.0 新 owner 裁決（維持現值）：Claimable 'Generator required' 與 Dynamic 'Need Generator' 同義. 現值兩方都成立.／2026-12-13 #1707–#1714：Claimable Outposts（3745620322）仍寫 'Clear - Generator required'，Dynamic Outposts（3791152383）新版支援公共電網、發電機與相容電源，已改為 'Clear - Power source required'。原裁決的「需要發電機」不再對 Dynamic Outposts 成立，改用兩方皆成立的「已清理 - 需要電源／已清理 - 需要电源」，發電機字樣保留在 Claimable Outposts 條件譯文。",
+      "ch": "已清理 - 需要電源",
+      "cn": "已清理 - 需要电源"
     },
     "Sandbox|Sandbox_ClaimableOutposts": {
       "action": "translate",
@@ -14387,15 +14387,15 @@
     },
     "ItemName|Base.Bullets57": {
       "action": "translate",
-      "signature": "67d9cc51e3bbb32d",
-      "reason": "2026-12-11 #1702／#1704：Escape from Kentucky 的 script DisplayName 改成複數 '5.7x28mm Rounds'，兩個 Brita owner 仍是 '5.7x28mm Round'，只差單複數、同一種 5.7x28mm 子彈；現行譯名對全部 owner 成立，維持現值。",
+      "signature": "f2e4c953ce8fc74d",
+      "reason": "2026-12-11 #1702／#1704：Escape from Kentucky 的 script DisplayName 改成複數 '5.7x28mm Rounds'，兩個 Brita owner 仍是 '5.7x28mm Round'，只差單複數、同一種 5.7x28mm 子彈；現行譯名對全部 owner 成立，維持現值。／2026-12-13 #1707–#1714：新增 owner MFS 社群修正版（3780151182，ItemName.json '5.7×28mm Ammo'），與既有 Escape from Kentucky（'5.7x28mm Rounds'）及 Brita 系列（'5.7x28mm Round'）同為 5.7x28mm 子彈，僅差乘號與單複數／措辭；現行譯名對全部三組 owner 仍成立，原樣沿用。",
       "ch": "5.7x28mm子彈",
       "cn": "5.7x28mm子弹"
     },
     "ItemName|Base.Bullets57Box": {
       "action": "translate",
-      "signature": "803a4a4a594a2484",
-      "reason": "2026-12-11 #1702／#1704：Escape from Kentucky 新增同名物品 'Box of 5.7x28mm Bullets'（scripts/Ammo/57.txt），Brita 是 'Box of 5.7x28mm Rounds'，同一種盒裝 5.7x28mm 子彈；現行譯名對全部 owner 成立，維持現值。",
+      "signature": "6fe67ff008cf8d3c",
+      "reason": "2026-12-11 #1702／#1704：Escape from Kentucky 新增同名物品 'Box of 5.7x28mm Bullets'（scripts/Ammo/57.txt），Brita 是 'Box of 5.7x28mm Rounds'，同一種盒裝 5.7x28mm 子彈；現行譯名對全部 owner 成立，維持現值。／2026-12-13 #1707–#1714：新增 owner MFS 社群修正版（3780151182，ItemName.json 'Boxed 5.7×28mm Ammo'），與既有 Escape from Kentucky（'Box of 5.7x28mm Bullets'）及 Brita 系列（'Box of 5.7x28mm Rounds'）同為盒裝 5.7x28mm 彈藥，僅差乘號與措辭；現行譯名對全部三組 owner 仍成立，原樣沿用。",
       "ch": "盒裝5.7x28mm子彈",
       "cn": "盒装5.7x28mm子弹"
     },
@@ -14419,6 +14419,174 @@
       "reason": "2026-12-11 #1702／#1704：Escape from Kentucky 改成 'Next trader refresh:'，MFS 社群修正版是 'New traders in'；兩者都接在倒數時間前（EFK risky_trade.lua:468 getText(鍵)..\" \"..h:mm），現行譯名「距新商人到來」對兩者都成立，維持現值；逐 owner 譯文 EFK 組另寫「下次商人更新:」（CN “下次商人刷新:”）。",
       "ch": "距新商人到來",
       "cn": "距新商人到来"
+    },
+    "ItemName|Gunpart.QBU191_cat_Skin1": {
+      "action": "translate",
+      "signature": "90a530d8f73daf7d",
+      "reason": "2026-12-13 #1707–#1714：兩方為同一件 QBU-191 槍械塗裝：Escape from Kentucky（3633421539）的 script 寫 'QBU191 枪械皮肤'，MFS 社群修正版（3780151182）的 ItemName.json 寫 'QBU-191 Weapon Skin'，僅差型號有無連字號與中英文來源。現行譯名對兩方皆成立，原樣沿用。",
+      "ch": "QBU191 槍械塗裝",
+      "cn": "QBU191 枪械皮肤"
+    },
+    "ItemName|Gunpart.QBZ191_cat_Skin1": {
+      "action": "translate",
+      "signature": "ceb56abc730319c2",
+      "reason": "2026-12-13 #1707–#1714：兩方為同一件 QBZ-191 槍械塗裝：Escape from Kentucky（3633421539）的 script 寫 'QBZ191 枪械皮肤'，MFS 社群修正版（3780151182）的 ItemName.json 寫 'QBZ-191 Weapon Skin'，僅差型號有無連字號與中英文來源。現行譯名對兩方皆成立，原樣沿用。",
+      "ch": "QBZ191 槍械塗裝",
+      "cn": "QBZ191 枪械皮肤"
+    },
+    "ItemName|Gunpart.M7_cat_Skin1": {
+      "action": "translate",
+      "signature": "5cdf2aac8f57e792",
+      "reason": "2026-12-13 #1707–#1714：兩方為同一件 M7 槍械塗裝，完全同義：Escape from Kentucky（3633421539）的 script 寫 'M7 枪械皮肤'，MFS 社群修正版（3780151182）的 ItemName.json 寫 'M7 Weapon Skin'。現行譯名對兩方皆成立，原樣沿用。",
+      "ch": "M7 槍械塗裝",
+      "cn": "M7 枪械皮肤"
+    },
+    "ItemName|Gunpart.HK416_cat_Skin1": {
+      "action": "translate",
+      "signature": "69798b381d9b9a1c",
+      "reason": "2026-12-13 #1707–#1714：兩方為同一件 HK416 槍械塗裝，完全同義：Escape from Kentucky（3633421539）的 script 寫 'HK416 枪械皮肤'，MFS 社群修正版（3780151182）的 ItemName.json 寫 'HK416 Weapon Skin'。現行譯名對兩方皆成立，原樣沿用。",
+      "ch": "HK416 槍械塗裝",
+      "cn": "HK416 枪械皮肤"
+    },
+    "ItemName|Gunpart.M9A4_cat_Skin1": {
+      "action": "translate",
+      "signature": "7bda0140306a7db7",
+      "reason": "2026-12-13 #1707–#1714：兩方為同一件 M9A4 槍械塗裝：Escape from Kentucky（3633421539）的 script 寫 'M9A4 枪械皮肤'，MFS 社群修正版（3780151182）在 ChangeWeaponSkin.lua 同時支援 M9A4_cat 與原版 Pistol（Beretta M9），故寫 'Beretta M9/M9A4 Weapon Skin'。現行譯名未宣稱僅屬於 MFS 的廠牌與 M9 相容範圍，對兩方皆成立，原樣沿用；MFS 完整名稱放條件譯文。",
+      "ch": "M9A4 槍械塗裝",
+      "cn": "M9A4 枪械皮肤"
+    },
+    "ItemName|Base.AKM_cat": {
+      "action": "translate",
+      "signature": "17198372c57de972",
+      "reason": "2026-12-13 #1707–#1714：兩方為同一把 AKM 突擊步槍，完全同義：Escape from Kentucky（3633421539）的 script 寫 'AKM突击步枪'，MFS 社群修正版（3780151182）的 ItemName.json 寫 'AKM Assault Rifle'。現行譯名對兩方皆成立，原樣沿用。",
+      "ch": "AKM 突擊步槍",
+      "cn": "AKM 突击步枪"
+    },
+    "ItemName|Gunpart.UTS15_cat_Skin1": {
+      "action": "translate",
+      "signature": "d664019015499b27",
+      "reason": "2026-12-13 #1707–#1714：兩方為同一件 UTS-15 第一款塗裝（Gunpart.UTS15_cat_Skin1）：Escape from Kentucky（3633421539）的 ItemName.json 寫 'UTS-15 Skin Mk.I'，MFS 社群修正版（3780151182）省略版本號寫 'UTS-15 Weapon Skin'，兩方並無編號矛盾。依最小改動原則維持現行譯名，MFS 省略 Mk.I 的譯法放條件譯文。",
+      "ch": "UTS-15 槍械塗裝 Mk.I",
+      "cn": "UTS-15 枪械皮肤 Mk.I"
+    },
+    "ItemName|Gunpart.G18_cat_Skin1": {
+      "action": "translate",
+      "signature": "fcd66d88494a3acc",
+      "reason": "2026-12-13 #1707–#1714：兩方為同一件 Glock 18 槍械塗裝：Escape from Kentucky（3633421539）的 script 寫 'G18 枪械皮肤'，MFS 社群修正版（3780151182）的 ItemName.json 寫 'Glock 18 Weapon Skin'，僅差簡稱與廠牌全名。現行譯名對兩方皆成立，原樣沿用。",
+      "ch": "G18 槍械塗裝",
+      "cn": "G18 枪械皮肤"
+    },
+    "ItemName|Gunpart.P90_cat_Skin1": {
+      "action": "translate",
+      "signature": "434cd7537fae1d13",
+      "reason": "2026-12-13 #1707–#1714：兩方為同一件 P90 槍械塗裝，完全同義：Escape from Kentucky（3633421539）的 script 寫 'P90 枪械皮肤'，MFS 社群修正版（3780151182）的 ItemName.json 寫 'P90 Weapon Skin'。現行譯名對兩方皆成立，原樣沿用。",
+      "ch": "P90 槍械塗裝",
+      "cn": "P90 枪械皮肤"
+    },
+    "ItemName|Gunpart.HK416D_cat_Skin1": {
+      "action": "translate",
+      "signature": "34485ce89c7a3e29",
+      "reason": "2026-12-13 #1707–#1714：兩方為同一件 HK416D 槍械塗裝，完全同義：Escape from Kentucky（3633421539）的 script 寫 'HK416D 枪械皮肤'，MFS 社群修正版（3780151182）的 ItemName.json 寫 'HK416D Weapon Skin'。現行譯名對兩方皆成立，原樣沿用。",
+      "ch": "HK416D 槍械塗裝",
+      "cn": "HK416D 枪械皮肤"
+    },
+    "ItemName|Gunpart.GunShield_cat": {
+      "action": "translate",
+      "signature": "8ec15368916f417b",
+      "reason": "2026-12-13 #1707–#1714：兩方為同一件槍盾配件，完全同義：Escape from Kentucky（3633421539）的 script 寫 '枪盾'，MFS 社群修正版（3780151182）的 ItemName.json 寫 'Gun Shield'。現行譯名對兩方皆成立，原樣沿用。",
+      "ch": "槍盾",
+      "cn": "枪盾"
+    },
+    "ItemName|Gunpart.M9A4_cat_Skin2": {
+      "action": "translate",
+      "signature": "4fcb2f8472f4e6c6",
+      "reason": "2026-12-13 #1707–#1714：兩方為同一件 M9A4 第二款槍械塗裝：Escape from Kentucky（3633421539）的 script 寫 'M9A4 枪械皮肤二号'，MFS 社群修正版（3780151182）在 ChangeWeaponSkin.lua 同時支援 M9A4_cat 與原版 Pistol（Beretta M9），故寫 'Beretta M9/M9A4 Weapon Skin II'。現行譯名未宣稱僅屬於 MFS 的廠牌與 M9 相容範圍，對兩方皆成立，原樣沿用；MFS 完整名稱放條件譯文。",
+      "ch": "M9A4 槍械塗裝二號",
+      "cn": "M9A4 枪械皮肤二号"
+    },
+    "ItemName|Gunpart.AN94_cat_Skin1": {
+      "action": "translate",
+      "signature": "2b2ef21c70fa4755",
+      "reason": "2026-12-13 #1707–#1714：兩方為同一件 AN-94 槍械塗裝：Escape from Kentucky（3633421539）的 script 寫 'AN94 枪械皮肤'，MFS 社群修正版（3780151182）的 ItemName.json 寫 'AN-94 Weapon Skin'，僅差型號有無連字號與中英文來源。現行譯名對兩方皆成立，原樣沿用。",
+      "ch": "AN94 槍械塗裝",
+      "cn": "AN94 枪械皮肤"
+    },
+    "ItemName|Base.Bullets57Carton": {
+      "action": "translate",
+      "signature": "c7ef858d3c9945ba",
+      "reason": "2026-12-13 #1707–#1714：兩方為同一種箱裝 5.7x28mm 彈藥：Escape from Kentucky（3633421539）寫 'Carton of 5.7x28mm Bullets'，MFS 社群修正版（3780151182）寫 'Carton of 5.7×28mm Ammo'，僅差乘號寫法（x 與 ×）與 Bullets／Ammo 措辭。現行譯名對兩方皆成立，原樣沿用。",
+      "ch": "箱裝5.7x28mm子彈",
+      "cn": "箱装5.7x28mm子弹"
+    },
+    "ItemName|Gunpart.M1887_cat_Skin1": {
+      "action": "translate",
+      "signature": "10bdcfac119bdf0e",
+      "reason": "2026-12-13 #1707–#1714：兩方為同一件 M1887 槍械塗裝，完全同義：Escape from Kentucky（3633421539）的 script 寫 'M1887 枪械皮肤'，MFS 社群修正版（3780151182）的 ItemName.json 寫 'M1887 Weapon Skin'。現行譯名對兩方皆成立，原樣沿用。",
+      "ch": "M1887 槍械塗裝",
+      "cn": "M1887 枪械皮肤"
+    },
+    "ItemName|Base.Godkiller_cat": {
+      "action": "translate",
+      "signature": "9ed351e5bdb85fb8",
+      "reason": "2026-12-13 #1707–#1714：兩方為同一把轉輪霰彈槍（cat_Goodkiller.txt）：Escape from Kentucky（3633421539）的 script 寫 '弑神者'，MFS 社群修正版（3780151182）的 ItemName.json 加上槍種後綴寫 'Godkiller Revolver Shotgun'。現行譯名「弒神者／弑神者」對兩方皆成立，原樣沿用；MFS 完整槍種名稱放條件譯文。",
+      "ch": "弒神者",
+      "cn": "弑神者"
+    },
+    "ItemName|Base.P90_cat": {
+      "action": "translate",
+      "signature": "060d714c94119a8d",
+      "reason": "2026-12-13 #1707–#1714：兩方為同一把 5.7x28mm P90（cat_P90.txt）：Escape from Kentucky（3633421539）的 script 寫 'P90冲锋枪'，MFS 社群修正版（3780151182）的 ItemName.json 寫 'FN P90 Personal Defense Weapon'（該 MOD 自帶 CH/CN 亦譯「FN P90 衝鋒槍／冲锋枪」）。P90 同時屬於衝鋒槍／個人防衛武器，現行譯名未宣稱矛盾資訊，對兩方皆成立，原樣沿用；MFS 含廠牌與 PDW 稱呼放條件譯文。",
+      "ch": "P90 衝鋒槍",
+      "cn": "P90 冲锋枪"
+    },
+    "ItemName|Gunpart.C96_cat_Skin1": {
+      "action": "translate",
+      "signature": "168b51ac469c9730",
+      "reason": "2026-12-13 #1707–#1714：兩方為同一件 C96 槍械塗裝，完全同義：Escape from Kentucky（3633421539）的 script 寫 'C96 枪械皮肤'，MFS 社群修正版（3780151182）的 ItemName.json 寫 'C96 Weapon Skin'。現行譯名對兩方皆成立，原樣沿用。",
+      "ch": "C96 槍械塗裝",
+      "cn": "C96 枪械皮肤"
+    },
+    "Sandbox|Sandbox_ModernFirearmsSystemSandboxGun_FN57_cat_Spawn": {
+      "action": "translate",
+      "signature": "66a821db27f5040b",
+      "reason": "2026-12-13 #1707–#1714：Escape from Kentucky（3633421539）寫 'FN Five-seveN Spawn Chance [9mm]'，MFS 社群修正版（3780151182）在 scripts/gun/57/cat_FN57.txt 已改用 efk:cat_bullets57（5.7x28mm）與 Base.MFSCP_57x28Clip20，並將沙盒選項改為 '[5.7mm]'。現行譯名中的 '[9mm]' 與 MFS 互相矛盾；比照同系列 Sandbox_ModernFirearmsSystemSandboxGun_AMB17_cat_Spawn 與 Revolver_Short_Spawn 前例，中性值省略口徑括號對兩方皆成立，各組口徑改由條件譯文顯示。",
+      "ch": "赫斯塔爾 Five-seveN 生成機率",
+      "cn": "赫斯塔尔 Five-seveN 刷新几率"
+    },
+    "Sandbox|Sandbox_ModernFirearmsSystemSandboxGun_P90_cat_Spawn": {
+      "action": "translate",
+      "signature": "73dfd1c608df5209",
+      "reason": "2026-12-13 #1707–#1714：兩方口徑皆為 [5.7mm]，Escape from Kentucky（3633421539）寫 'P90 Spawn Chance [5.7mm]'，MFS 社群修正版（3780151182）加上廠牌寫 'FN P90 Spawn Chance [5.7mm]'。現行譯名未宣稱衝突資訊，對兩方皆成立，原樣沿用；MFS 含廠牌名稱放條件譯文。",
+      "ch": "P90 生成機率 [5.7mm]",
+      "cn": "P90 刷新几率 [5.7mm]"
+    },
+    "IG_UI|IGUI_CO_MenuReconnectGenerator": {
+      "action": "translate",
+      "signature": "24f10788536561e4",
+      "reason": "2026-12-13 #1707–#1714：Claimable Outposts（3745620322）只認發電機並寫 'Reconnect Generator: %1'；Dynamic Outposts（3791152383）新版改為支援公共電網、發電機與相容電源，並將此鍵改為 'Reconnect Power: %1'。現行譯名「發電機」對 Dynamic Outposts 過窄，改用兩方都成立的「電源／电源」，兩方原稱放條件譯文。",
+      "ch": "重連電源: %1",
+      "cn": "重连电源: %1"
+    },
+    "IG_UI|IGUI_CO_MsgGeneratorReconnected": {
+      "action": "translate",
+      "signature": "9efc032441839617",
+      "reason": "2026-12-13 #1707–#1714：Claimable Outposts（3745620322）寫 'Generator reconnected.'，Dynamic Outposts（3791152383）新版改以任意相容電源恢復供電並寫 'Outpost power restored.'。現行「發電機已重連.」對 Dynamic Outposts 不成立，改為對兩方都成立的「前哨站已恢復供電.／前哨站已恢复供电.」（不限定發電機來源），兩方各自原文放條件譯文。",
+      "ch": "前哨站已恢復供電.",
+      "cn": "前哨站已恢复供电."
+    },
+    "IG_UI|IGUI_CO_MsgNoGenerator": {
+      "action": "translate",
+      "signature": "638b5c7377a3e694",
+      "reason": "2026-12-13 #1707–#1714：Claimable Outposts（3745620322）只認附近已加油且運轉中的發電機（'No active fueled generator nearby.'）；Dynamic Outposts（3791152383，ClaimableOutposts_Client.lua:2569-2580、2634-2645）改查補給箱電力並支援公共電網、發電機或相容電源（'Supply crate needs electricity (public grid, generator, or compatible power source).'）。現行「附近沒有已加油的活躍發電機.」對 Dynamic Outposts 過窄，改為兩方皆成立且不對任一方作錯誤承諾的「沒有可用的電源.／没有可用的电源.」，完整條件各自放條件譯文。",
+      "ch": "沒有可用的電源.",
+      "cn": "没有可用的电源."
+    },
+    "IG_UI|IGUI_CO_StatusInactiveGenerator": {
+      "action": "translate",
+      "signature": "0ada58097fa6a2cc",
+      "reason": "2026-12-13 #1707–#1714：Claimable Outposts（3745620322）寫 'Inactive - Generator required'，Dynamic Outposts（3791152383）新版支援任意相容電源並改寫 'Inactive - Power unavailable'。現行「需要發電機」對 Dynamic Outposts 過窄，改用兩方皆成立的「未啟用 - 需要電源／未激活 - 需要电源」（CN 沿用同 MOD 的「未激活」），各自原文放條件譯文。",
+      "ch": "未啟用 - 需要電源",
+      "cn": "未激活 - 需要电源"
     }
   }
 }

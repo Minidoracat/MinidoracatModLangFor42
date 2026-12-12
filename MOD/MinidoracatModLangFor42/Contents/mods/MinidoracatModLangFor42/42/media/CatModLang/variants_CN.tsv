@@ -262,10 +262,18 @@ c	IG_UI	IGUI_CLIP	3434653631	Advanced Warfare Community Weapons FrameWork	弹匣
 c	IG_UI	IGUI_CLIP	3616176188	GaelGunStore	弹匣类型:
 c	IG_UI	IGUI_CLIP	3633421539	Escape from Kentucky4215	弹匣
 c	IG_UI	IGUI_CLIP	3780151182	MFS_community_fix	弹匣
+c	IG_UI	IGUI_CO_MenuReconnectGenerator	3745620322	Claimable Outposts	重连发电机: %1$s
+c	IG_UI	IGUI_CO_MenuReconnectGenerator	3791152383	Dynamic Outposts	重连电源: %1$s
+c	IG_UI	IGUI_CO_MsgGeneratorReconnected	3745620322	Claimable Outposts	发电机已重连.
+c	IG_UI	IGUI_CO_MsgGeneratorReconnected	3791152383	Dynamic Outposts	前哨站已恢复供电.
+c	IG_UI	IGUI_CO_MsgNoGenerator	3745620322	Claimable Outposts	附近没有已加油的活跃发电机.
+c	IG_UI	IGUI_CO_MsgNoGenerator	3791152383	Dynamic Outposts	补给箱需要电力 (公共电网, 发电机或兼容电源).
 c	IG_UI	IGUI_CO_StatusClearCrate	3745620322	Claimable Outposts	已清理 - 需要储物箱
 c	IG_UI	IGUI_CO_StatusClearCrate	3791152383	Dynamic Outposts	已清理 - 需要储物箱
 c	IG_UI	IGUI_CO_StatusClearGenerator	3745620322	Claimable Outposts	已清理 - 需要发电机
-c	IG_UI	IGUI_CO_StatusClearGenerator	3791152383	Dynamic Outposts	已清理 - 需要发电机
+c	IG_UI	IGUI_CO_StatusClearGenerator	3791152383	Dynamic Outposts	已清理 - 需要电源
+c	IG_UI	IGUI_CO_StatusInactiveGenerator	3745620322	Claimable Outposts	未激活 - 需要发电机
+c	IG_UI	IGUI_CO_StatusInactiveGenerator	3791152383	Dynamic Outposts	未激活 - 无可用电源
 c	IG_UI	IGUI_CleanHotBar_AmmoText_Scale	3461263912	CleanHotBar	弹药文本大小
 c	IG_UI	IGUI_CleanHotBar_AmmoText_Scale	3598501350	RE Hotbar [B42]	弹药文本高度
 c	IG_UI	IGUI_CleanHotBar_AmmoText_Scale	3777433827	BritaCombinedB42	弹药文本大小
@@ -2148,6 +2156,7 @@ c	ItemName	Base.57Carton	3762355926	VFEP93	5.7mm弹药 (整件)
 c	ItemName	Base.57Carton	3820580321	ExtendedVanillaWeapons	5.7mm弹药 (整件)
 c	ItemName	Base.57Clip	3633421539	Escape from Kentucky4215	P90 50发弹匣
 c	ItemName	Base.57Clip	3777433827	BritaCombinedB42	5.7x28mm弹匣
+c	ItemName	Base.57Clip	3780151182	MFS_community_fix	5.7x28mm P90 50 发弹匣
 c	ItemName	Base.57Clip	3801670664	BritaGunworksLegacyMagazines	5.7x28mm弹匣
 c	ItemName	Base.57Clip	3801670664	BritaGunworksLocal	FN57/MPA57 5.7x28 20发弹匣
 c	ItemName	Base.58Box	3633421539	Escape from Kentucky4215	5.8mm 子弹 (整盒)
@@ -2395,6 +2404,8 @@ c	ItemName	Base.AKM	3183820077	Guns93Test	AKM自动步枪
 c	ItemName	Base.AKM	3616176188	GaelGunStore	AKM步枪
 c	ItemName	Base.AKM	3777433827	BritaCombinedB42	AKM突击步枪
 c	ItemName	Base.AKM	3801670664	BritaGunworksLocal	AKM突击步枪
+c	ItemName	Base.AKM_cat	3633421539	Escape from Kentucky4215	AKM突击步枪
+c	ItemName	Base.AKM_cat	3780151182	MFS_community_fix	AKM 突击步枪
 c	ItemName	Base.AKS74U	2961450523	Totally's Eastern Bloc Firearms Pack	AKS-74U自动步枪
 c	ItemName	Base.AKS74U	3611718925	VFES	AKS-74u自动步枪
 c	ItemName	Base.AKS74U	3761284354	VFES	AKS-74U自动步枪
@@ -2686,10 +2697,14 @@ c	ItemName	Base.Bullets50MagnumBox	3616176188	GaelGunStore	盒装.50 AE子弹 (3
 c	ItemName	Base.Bullets50MagnumBox	3623297453	GaelGunStore_Legacy	盒装.50 AE子弹
 c	ItemName	Base.Bullets57	3633421539	Escape from Kentucky4215	5.7x28mm子弹
 c	ItemName	Base.Bullets57	3777433827	BritaCombinedB42	5.7x28mm子弹
+c	ItemName	Base.Bullets57	3780151182	MFS_community_fix	5.7x28mm子弹
 c	ItemName	Base.Bullets57	3801670664	BritaGunworksLocal	5.7x28mm子弹
 c	ItemName	Base.Bullets57Box	3633421539	Escape from Kentucky4215	盒装5.7x28mm子弹
 c	ItemName	Base.Bullets57Box	3777433827	BritaCombinedB42	盒装5.7x28mm子弹
+c	ItemName	Base.Bullets57Box	3780151182	MFS_community_fix	盒装5.7x28mm子弹
 c	ItemName	Base.Bullets57Box	3801670664	BritaGunworksLocal	盒装5.7x28mm子弹
+c	ItemName	Base.Bullets57Carton	3633421539	Escape from Kentucky4215	箱装5.7x28mm子弹
+c	ItemName	Base.Bullets57Carton	3780151182	MFS_community_fix	箱装5.7x28mm子弹
 c	ItemName	Base.Bullets86	3633421539	Escape from Kentucky4215	8.6mm 子弹
 c	ItemName	Base.Bullets86	3780151182	MFS_community_fix	8.6mm系列子弹
 c	ItemName	Base.Bullets86Box	3633421539	Escape from Kentucky4215	8.6mm 子弹 (整盒)
@@ -2909,6 +2924,8 @@ c	ItemName	Base.Glock18	3820580321	ExtendedVanillaWeapons	G18 手枪
 c	ItemName	Base.Glock23	3183820077	Guns93Test	格洛克23手枪
 c	ItemName	Base.Glock23	3616176188	GaelGunStore	格洛克23手枪
 c	ItemName	Base.Glock23	3623297453	GaelGunStore_Legacy	USP-45手枪
+c	ItemName	Base.Godkiller_cat	3633421539	Escape from Kentucky4215	弑神者
+c	ItemName	Base.Godkiller_cat	3780151182	MFS_community_fix	弑神者 转轮霰弹枪
 c	ItemName	Base.GrenadeAmmo	3616176188	GaelGunStore	40mm高爆榴弹
 c	ItemName	Base.GrenadeAmmo	3633421539	Escape from Kentucky4215	下挂式榴弹
 c	ItemName	Base.GrenadeAmmo	3780151182	MFS_community_fix	下挂式榴弹
@@ -3319,6 +3336,8 @@ c	ItemName	Base.P90Clip	3616176188	GaelGunStore	FN P90 弹匣 (50 发)
 c	ItemName	Base.P90Clip	3777433827	BritaCombinedB42	5.7x28mm P90 弹匣
 c	ItemName	Base.P90Clip	3801670664	BritaGunworksLegacyMagazines	5.7x28mm P90 弹匣
 c	ItemName	Base.P90Clip	3801670664	BritaGunworksLocal	P90/AR-57 5.7x28 50发弹匣
+c	ItemName	Base.P90_cat	3633421539	Escape from Kentucky4215	P90冲锋枪
+c	ItemName	Base.P90_cat	3780151182	MFS_community_fix	赫斯塔尔 P90 个人防卫武器
 c	ItemName	Base.P99	3616176188	GaelGunStore	瓦尔特P99手枪
 c	ItemName	Base.P99	3623297453	GaelGunStore_Legacy	瓦尔特P99手枪
 c	ItemName	Base.P99_Kilin	3616176188	GaelGunStore	79式冲锋枪
@@ -4022,14 +4041,34 @@ c	ItemName	Base.zenit_rk_1	3616176188	GaelGunStore	Zenit RK-1握把
 c	ItemName	Base.zenit_rk_1	3623297453	GaelGunStore_Legacy	Zenit RK-1握把
 c	ItemName	Base.zenit_rk_5	3616176188	GaelGunStore	Zenit RK-5握把
 c	ItemName	Base.zenit_rk_5	3623297453	GaelGunStore_Legacy	Zenit RK-5握把
+c	ItemName	Gunpart.AN94_cat_Skin1	3633421539	Escape from Kentucky4215	AN94 枪械皮肤
+c	ItemName	Gunpart.AN94_cat_Skin1	3780151182	MFS_community_fix	AN-94 枪械皮肤
+c	ItemName	Gunpart.C96_cat_Skin1	3633421539	Escape from Kentucky4215	C96 枪械皮肤
+c	ItemName	Gunpart.C96_cat_Skin1	3780151182	MFS_community_fix	C96 枪械皮肤
 c	ItemName	Gunpart.Clip_9mmDrum_cat	3633421539	Escape from Kentucky4215	9mm 50 发弹鼓 (装饰件)
 c	ItemName	Gunpart.Clip_9mmDrum_cat	3780151182	MFS_community_fix	9x39mm 50 发步枪弹鼓 (装饰件)
 c	ItemName	Gunpart.Clip_9mmDrum_p_cat	3633421539	Escape from Kentucky4215	9mm 手枪弹鼓 (装饰件)
 c	ItemName	Gunpart.Clip_9mmDrum_p_cat	3780151182	MFS_community_fix	9x19mm 50 发弹鼓 (装饰件)
 c	ItemName	Gunpart.Clip_HuntingRifle	3633421539	Escape from Kentucky4215	雷明顿 MSR 弹匣 (装饰件)
 c	ItemName	Gunpart.Clip_HuntingRifle	3780151182	MFS_community_fix	雷明顿 MSR2 弹匣 (装饰件)
+c	ItemName	Gunpart.G18_cat_Skin1	3633421539	Escape from Kentucky4215	G18 枪械皮肤
+c	ItemName	Gunpart.G18_cat_Skin1	3780151182	MFS_community_fix	格洛克 18 枪械皮肤
+c	ItemName	Gunpart.GunShield_cat	3633421539	Escape from Kentucky4215	枪盾
+c	ItemName	Gunpart.GunShield_cat	3780151182	MFS_community_fix	枪盾
+c	ItemName	Gunpart.HK416D_cat_Skin1	3633421539	Escape from Kentucky4215	HK416D 枪械皮肤
+c	ItemName	Gunpart.HK416D_cat_Skin1	3780151182	MFS_community_fix	HK416D 枪械皮肤
+c	ItemName	Gunpart.HK416_cat_Skin1	3633421539	Escape from Kentucky4215	HK416 枪械皮肤
+c	ItemName	Gunpart.HK416_cat_Skin1	3780151182	MFS_community_fix	HK416 枪械皮肤
 c	ItemName	Gunpart.Harris_Open	3633421539	Escape from Kentucky4215	标准哈里斯两脚架
 c	ItemName	Gunpart.Harris_Open	3780151182	MFS_community_fix	标准哈里斯两脚架 (展开)
+c	ItemName	Gunpart.M1887_cat_Skin1	3633421539	Escape from Kentucky4215	M1887 枪械皮肤
+c	ItemName	Gunpart.M1887_cat_Skin1	3780151182	MFS_community_fix	M1887 枪械皮肤
+c	ItemName	Gunpart.M7_cat_Skin1	3633421539	Escape from Kentucky4215	M7 枪械皮肤
+c	ItemName	Gunpart.M7_cat_Skin1	3780151182	MFS_community_fix	M7 枪械皮肤
+c	ItemName	Gunpart.M9A4_cat_Skin1	3633421539	Escape from Kentucky4215	M9A4 枪械皮肤
+c	ItemName	Gunpart.M9A4_cat_Skin1	3780151182	MFS_community_fix	伯莱塔 M9/M9A4 枪械皮肤
+c	ItemName	Gunpart.M9A4_cat_Skin2	3633421539	Escape from Kentucky4215	M9A4 枪械皮肤二号
+c	ItemName	Gunpart.M9A4_cat_Skin2	3780151182	MFS_community_fix	伯莱塔 M9/M9A4 枪械皮肤 II
 c	ItemName	Gunpart.Misc_13	3633421539	Escape from Kentucky4215	十三
 c	ItemName	Gunpart.Misc_13	3780151182	MFS_community_fix	十三
 c	ItemName	Gunpart.Misc_baizhi	3633421539	Escape from Kentucky4215	白芷
@@ -4046,8 +4085,16 @@ c	ItemName	Gunpart.Misc_subieli	3633421539	Escape from Kentucky4215	苏老师
 c	ItemName	Gunpart.Misc_subieli	3780151182	MFS_community_fix	苏老师
 c	ItemName	Gunpart.Misc_zhizi	3633421539	Escape from Kentucky4215	栀子
 c	ItemName	Gunpart.Misc_zhizi	3780151182	MFS_community_fix	栀子
+c	ItemName	Gunpart.P90_cat_Skin1	3633421539	Escape from Kentucky4215	P90 枪械皮肤
+c	ItemName	Gunpart.P90_cat_Skin1	3780151182	MFS_community_fix	P90 枪械皮肤
+c	ItemName	Gunpart.QBU191_cat_Skin1	3633421539	Escape from Kentucky4215	QBU191 枪械皮肤
+c	ItemName	Gunpart.QBU191_cat_Skin1	3780151182	MFS_community_fix	QBU-191 枪械皮肤
+c	ItemName	Gunpart.QBZ191_cat_Skin1	3633421539	Escape from Kentucky4215	QBZ191 枪械皮肤
+c	ItemName	Gunpart.QBZ191_cat_Skin1	3780151182	MFS_community_fix	QBZ-191 枪械皮肤
 c	ItemName	Gunpart.Sling_cat	3633421539	Escape from Kentucky4215	轻型枪带
 c	ItemName	Gunpart.Sling_cat	3780151182	MFS_community_fix	枪背带 (轻型)
+c	ItemName	Gunpart.UTS15_cat_Skin1	3633421539	Escape from Kentucky4215	UTS-15 枪械皮肤 Mk.I
+c	ItemName	Gunpart.UTS15_cat_Skin1	3780151182	MFS_community_fix	UTS-15 枪械皮肤
 c	ItemName	Gunpart.bayonet1_cat	3633421539	BackpackSystem	M9 军用刺刀
 c	ItemName	Gunpart.bayonet1_cat	3633421539	Escape from Kentucky4215	M9 军用刺刀
 c	ItemName	Gunpart.bayonet1_cat	3780151182	MFS_community_fix	M9 军用刺刀
@@ -5040,10 +5087,14 @@ c	Sandbox	Sandbox_ModernFirearmsSystemSandboxGun_AS_VAL_cat_Spawn	3633421539	Esc
 c	Sandbox	Sandbox_ModernFirearmsSystemSandboxGun_AS_VAL_cat_Spawn	3780151182	MFS_community_fix	AS Val 消音步枪刷新几率 [9x39mm]
 c	Sandbox	Sandbox_ModernFirearmsSystemSandboxGun_Christine45_cat_Spawn	3633421539	Escape from Kentucky4215	克里斯汀 .45-70 精准射手步枪刷新几率 [.45 ACP]
 c	Sandbox	Sandbox_ModernFirearmsSystemSandboxGun_Christine45_cat_Spawn	3780151182	MFS_community_fix	克里斯汀 .45-70 精准射手步枪刷新几率 [.45-70]
+c	Sandbox	Sandbox_ModernFirearmsSystemSandboxGun_FN57_cat_Spawn	3633421539	Escape from Kentucky4215	赫斯塔尔 Five-seveN 刷新几率 [9mm]
+c	Sandbox	Sandbox_ModernFirearmsSystemSandboxGun_FN57_cat_Spawn	3780151182	MFS_community_fix	赫斯塔尔 Five-seveN 刷新几率 [5.7mm]
 c	Sandbox	Sandbox_ModernFirearmsSystemSandboxGun_HuntingRifle_Spawn	3633421539	Escape from Kentucky4215	雷明顿 MSR 刷新几率 [7.62mm]
 c	Sandbox	Sandbox_ModernFirearmsSystemSandboxGun_HuntingRifle_Spawn	3780151182	MFS_community_fix	雷明顿 MSR2 刷新几率 [7.62mm]
 c	Sandbox	Sandbox_ModernFirearmsSystemSandboxGun_M7_cat_Spawn	3633421539	Escape from Kentucky4215	M7 突击步枪刷新几率 [.38]
 c	Sandbox	Sandbox_ModernFirearmsSystemSandboxGun_M7_cat_Spawn	3780151182	MFS_community_fix	M7 战斗步枪刷新几率 [6.8mm]
+c	Sandbox	Sandbox_ModernFirearmsSystemSandboxGun_P90_cat_Spawn	3633421539	Escape from Kentucky4215	P90 刷新几率 [5.7mm]
+c	Sandbox	Sandbox_ModernFirearmsSystemSandboxGun_P90_cat_Spawn	3780151182	MFS_community_fix	赫斯塔尔 P90 刷新几率 [5.7mm]
 c	Sandbox	Sandbox_ModernFirearmsSystemSandboxGun_Revolver_Short_Spawn	3633421539	Escape from Kentucky4215	原版SN38左轮手枪刷新几率 [.38]
 c	Sandbox	Sandbox_ModernFirearmsSystemSandboxGun_Revolver_Short_Spawn	3780151182	MFS_community_fix	原版SN38左轮手枪刷新几率 [.357]
 c	Sandbox	Sandbox_ModernFirearmsSystemSandboxGun_Thompson_cat_Spawn	3633421539	Escape from Kentucky4215	汤普森冲锋枪刷新几率 [9mm]

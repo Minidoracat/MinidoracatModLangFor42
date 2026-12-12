@@ -27160,11 +27160,6 @@
     "value": "赫斯塔尔 FAL 精准射手刷新几率 [7.62mm]",
     "reason": "2026-09-24 #578/#579/#574：上游英文改值，依新英文重譯。"
   },
-  "Sandbox.json|Sandbox_ModernFirearmsSystemSandboxGun_FN57_cat_Spawn": {
-    "as1_value": "赫斯塔尔 Five-seveN 刷新几率",
-    "value": "赫斯塔尔 Five-seveN 刷新几率 [9mm]",
-    "reason": "2026-09-24 #578/#579/#574：上游英文改值，依新英文重譯。"
-  },
   "Sandbox.json|Sandbox_ModernFirearmsSystemSandboxGun_FN_Evolys_cat_Spawn": {
     "as1_value": "赫斯塔尔 Evolys 轻机枪刷新几率",
     "value": "赫斯塔尔 Evolys 轻机枪刷新几率 [7.62mm]",
@@ -58672,8 +58667,8 @@
   },
   "Sandbox.json|Sandbox_ProjectALife.ShowAdminTools_tooltip": {
     "as1_value": "生成面板, 遭遇列表, 前哨站建造器和突袭设置. 关闭这些功能可获得简洁的右键菜单; 运行时状态和创建者功能则保持不变. 服务器管理员不受影响.",
-    "value": "右键菜单中的管理员控制台, 生成面板, 遭遇列表, 哨所建造器和突袭设置. 玩家还需在选项中勾选“诊断”. 关闭此项可让右键菜单保持简洁; 编辑器 (Insert键) 和世界状态 (Home键) 仍可通过快捷键和暂停菜单打开. 服务器上的管理员不受影响.\n默认: 开启.",
-    "reason": "2026-10-13 #839：上游英文改寫（The spawn panel, encounter list, outpost… → The admin console, spawn panel, encounte…），依新英文重譯。"
+    "value": "右键菜单中的管理员控制台, 生成面板, 遭遇列表, 哨所建造器和突袭设置. 无需开启“诊断”也能看到这些条目. 关闭此项可让右键菜单保持简洁; 编辑器 (Insert键) 和世界状态 (Home键) 仍可通过快捷键和暂停菜单打开. 服务器上的管理员不受影响.\n默认: 开启.",
+    "reason": "2026-12-13 #1707–#1714 批次：上游改英文：The admin console, spawn panel, encounter list, outpost buil"
   },
   "Sandbox.json|Sandbox_ProjectALife.VehicleDamage": {
     "as1_value": "NPC会受到载具的伤害",
@@ -93119,5 +93114,145 @@
     "as1_value": "带棱玻璃瓶, 内含完全\n在数十年间分离的乌黑液体 - 浓稠焦油状糖浆沉在底部, 而完全清澈的淡琥珀色液体浮在上层 - 超高浓度药用黄樟 - 烧焦焦糖\n陈旧的化学香草味和尖锐的金属铜线余味",
     "value": "带棱玻璃瓶, 内含完全\n在数十年间分离的乌黑液体 - 浓稠焦油状糖浆沉在底部, 而完全\n清澈的淡琥珀色液体浮在上层 - 超高浓度药用黄樟 - 烧焦焦糖\n陈旧的化学香草味和尖锐的金属铜线余味",
     "reason": "2026-12-10 #1695–#1699 批次：上游改英文：Ribbed glass bottle containing a Pitch-black liquid that Has"
+  },
+  "IG_UI.json|IGUI_Knox_Act_hotbarMove": {
+    "as1_value": "按住以拖动快捷栏槽位",
+    "value": "拖动快捷栏图标",
+    "reason": "2026-12-13 #1707–#1714 批次：上游改英文：Drag a hotbar icon"
+  },
+  "IG_UI.json|IGUI_Knox_Controls_Help": {
+    "as1_value": "点击一个按键框, 然后在此窗口执行操作: 单击或双击 (可配合Shift、Ctrl或Alt), 或右键点击; 若是键盘按键, 请直接按下, 可单独按或配合Shift、Ctrl、Alt. Esc取消, Delete解除绑定. 若该操作已被其他功能占用, 原绑定将被解除. 旋转功能也可绑定到鼠标右键或中键: 手持物品时, 这将旋转物品而非打开菜单.",
+    "value": "点击动作旁的按键框, 在此窗口中输入绑定. 按键和鼠标点击可与 SHIFT、CTRL 或 ALT 组合使用. 按 ESC 取消. 按 DELETE 或 BACKSPACE 清除绑定. 已占用的快捷键会转移到新动作. 你也可以将旋转绑定到鼠标右键或中键, 以便手持物品时旋转它.",
+    "reason": "2026-12-13 #1707–#1714 批次：上游改英文：Click the field beside an action and enter the binding in th"
+  },
+  "IG_UI.json|IGUI_Knox_Controls_HelpMore": {
+    "as1_value": "游戏的物品栏按键同样可以打开和关闭Knox.",
+    "value": "游戏设置中的物品栏按键同样可以打开和关闭 Knox.",
+    "reason": "2026-12-13 #1707–#1714 批次：上游改英文：The inventory key in the game's settings also opens and clos"
+  },
+  "IG_UI.json|IGUI_Knox_Controls_VPHelp": {
+    "as1_value": "这些是Viewpoint的按键: 在此更改会同步更改Viewpoint选项中的按键. 它们仅在准星处且Knox界面关闭时生效, 且永不与Knox的按键冲突. 鼠标滚轮在面板中选择一行; 拿取键拿取所选物品或执行所选操作.",
+    "value": "这些绑定也会保存在 Viewpoint 的设置中. 在 Knox 物品栏关闭时, 用鼠标滚轮在准星处选择一行, 再按“拿取”即可拾取物品或执行操作.",
+    "reason": "2026-12-13 #1707–#1714 批次：上游改英文：These bindings are also saved in Viewpoint's settings. With "
+  },
+  "IG_UI.json|IGUI_Knox_Module_dashboard": {
+    "as1_value": "汽车仪表盘",
+    "value": "仪表盘",
+    "reason": "2026-12-13 #1707–#1714 批次：上游改英文：Dashboard"
+  },
+  "IG_UI.json|IGUI_Knox_Module_dashboard_Info": {
+    "as1_value": "采用Knox风格的汽车仪表盘, 如同真实汽车一般: 仪表和指示灯、开关、带钥匙的点火装置、可播放自定义音乐的磁带收音机, 以及暖气.",
+    "value": "用钥匙启动汽车, 操作车灯和暖气, 并收听收音机或播放你自己的音乐.",
+    "reason": "2026-12-13 #1707–#1714 批次：上游改英文：Start the car with the key, operate the lights and heater, a"
+  },
+  "IG_UI.json|IGUI_Knox_Module_fluids_Info": {
+    "as1_value": "用于将液体从一个容器倒入另一个容器的界面窗口.",
+    "value": "选择两个容器并指定要转移的液量.",
+    "reason": "2026-12-13 #1707–#1714 批次：上游改英文：Choose two containers and how much liquid to transfer."
+  },
+  "IG_UI.json|IGUI_Knox_Module_generator_Info": {
+    "as1_value": "发电机界面窗口: 油箱、启动拉绳、仪表、插座.",
+    "value": "查看燃油和负载, 加满油箱并拉动启动拉绳.",
+    "reason": "2026-12-13 #1707–#1714 批次：上游改英文：Check fuel and load, fill the tank and pull the starter cord"
+  },
+  "IG_UI.json|IGUI_Knox_Module_hotbar": {
+    "as1_value": "Knox快捷栏",
+    "value": "快捷栏",
+    "reason": "2026-12-13 #1707–#1714 批次：上游改英文：Hotbar"
+  },
+  "IG_UI.json|IGUI_Knox_Module_hotbar_Info": {
+    "as1_value": "包含双手的快捷栏. 若使用Clean UI或其他快捷栏模组, 请关闭此项.",
+    "value": "在快捷槽位旁查看你手持的物品.",
+    "reason": "2026-12-13 #1707–#1714 批次：上游改英文：See what you are holding alongside your quick slots."
+  },
+  "IG_UI.json|IGUI_Knox_Module_inventory_Info": {
+    "as1_value": "按下物品栏键时显示的Knox界面: 网格、背包窗口、检视、搜索.",
+    "value": "在背包网格中摆放物品, 搜索容器并检视找到的物品.",
+    "reason": "2026-12-13 #1707–#1714 批次：上游改英文：Arrange items in bag grids, search containers and inspect yo"
+  },
+  "IG_UI.json|IGUI_Knox_Module_menu_Info": {
+    "as1_value": "夜间营地背景, 展示你存档中的角色, 菜单项采用Knox风格, 并显示模组新闻.",
+    "value": "按Tab在展示你存档角色的夜间营地与暴风雪中的酒吧之间切换.",
+    "reason": "2026-12-13 #1707–#1714 批次：上游改英文：Press Tab to switch between the night camp with your saved c"
+  },
+  "IG_UI.json|IGUI_Knox_Module_menus": {
+    "as1_value": "菜单和对话框",
+    "value": "右键菜单",
+    "reason": "2026-12-13 #1707–#1714 批次：上游改英文：Context menu"
+  },
+  "IG_UI.json|IGUI_Knox_Module_menus_Info": {
+    "as1_value": "右键菜单和游戏询问对话框, 采用Knox风格.",
+    "value": "右键点击物品以查看其操作. 主要操作排在最前面, 其余按分组排列.",
+    "reason": "2026-12-13 #1707–#1714 批次：上游改英文：Right-click an item to see its actions. The main action come"
+  },
+  "IG_UI.json|IGUI_Knox_Module_newgame_Info": {
+    "as1_value": "游戏模式、出生点、沙盒选项、角色创建、加载界面, 以及载入、选项和模组界面的外观.",
+    "value": "在Knox界面中选择模式和出生点、配置沙盒并创建角色.",
+    "reason": "2026-12-13 #1707–#1714 批次：上游改英文：Choose a mode and spawn location, configure your sandbox and"
+  },
+  "IG_UI.json|IGUI_Knox_Module_rmenu": {
+    "as1_value": "R键菜单",
+    "value": "装填菜单",
+    "reason": "2026-12-13 #1707–#1714 批次：上游改英文：Reload menu"
+  },
+  "IG_UI.json|IGUI_Knox_Module_rmenu_Info": {
+    "as1_value": "按住装填键会用Knox菜单替代游戏的圆形菜单: 弹匣, 子弹, 枪栓. 短按仍按原样装填. 弹匣和枪上的子弹数量被隐藏: 备用弹匣在插入, 装填或卸载过后即被知晓. 关闭: 保留游戏的圆形菜单和数量显示.",
+    "value": "按住R键可选择弹匣、装填子弹或拉套筒上膛.",
+    "reason": "2026-12-13 #1707–#1714 批次：上游改英文：Hold R to select a magazine, load rounds or rack the slide."
+  },
+  "IG_UI.json|IGUI_Knox_Module_stove_Info": {
+    "as1_value": "炉灶、烤箱和微波炉的界面窗口.",
+    "value": "设置炉灶、烤箱和微波炉的温度和定时器.",
+    "reason": "2026-12-13 #1707–#1714 批次：上游改英文：Set the temperature and timer on stoves, ovens and microwave"
+  },
+  "IG_UI.json|IGUI_Knox_Module_tooltips_Info": {
+    "as1_value": "鼠标悬停物品时显示的提示框, 采用Knox风格.",
+    "value": "鼠标悬停在物品上可查看其重量、耐久度和其他属性.",
+    "reason": "2026-12-13 #1707–#1714 批次：上游改英文：Hover over an item to see its weight, condition and other pr"
+  },
+  "IG_UI.json|IGUI_Knox_Switch_news_Info": {
+    "as1_value": "在主菜单角落显示模组新闻卡片. 关闭后: 卡片消失, 新帖子不会自动弹出. 物品栏内的新闻页面保留.",
+    "value": "在主菜单角落显示模组新闻卡片. 关闭后: 不显示卡片, 但新更新的帖子仍会自动弹出一次. 物品栏内的新闻页面保留.",
+    "reason": "2026-12-13 #1707–#1714 批次：上游改英文：The mod's news cards in the corner of the main menu. Off: no"
+  },
+  "Sandbox.json|Sandbox_ProjectALife.CensusArrivalsLate_tooltip": {
+    "as1_value": "设置早期之后的替补到来速率. 到来人数会从早期速率逐渐降到这个数值; 它们只替补损失.\n默认1.0.",
+    "value": "设置早期之后的替补到来速率. 到来人数会从早期速率逐渐降到这个数值; 它们只替补损失.\n默认3.0.",
+    "reason": "2026-12-13 #1707–#1714 批次：上游改英文：Sets the replacement arrival rate after the early period. Ar"
+  },
+  "IG_UI.json|IGUI_CO_StatusClearBoth": {
+    "as1_value": "已清空 - 需要板条箱与发电机",
+    "value": "已清理 - 需要补给箱与电源",
+    "reason": "2026-12-13 #1707–#1714 批次：上游改英文：Clear - Need supply crate and power source"
+  },
+  "Tooltip.json|Tooltip_SC_Cooldown": {
+    "as1_value": "冷却中: ",
+    "value": "冷却中: %1 分钟",
+    "reason": "2026-12-13 #1707–#1714 批次：上游改英文：Cooldown: %1 min"
+  },
+  "IG_UI.json|IGUI_CO_MenuReconnectGenerator": {
+    "as1_value": "重连发电机: %1",
+    "value": "重连电源: %1",
+    "reason": "2026-12-13 #1707–#1714：共用鍵中性譯名：Claimable Outposts（3745620322）只認發電機並寫 'Reconnect Generator: "
+  },
+  "IG_UI.json|IGUI_CO_MsgGeneratorReconnected": {
+    "as1_value": "发电机已重连.",
+    "value": "前哨站已恢复供电.",
+    "reason": "2026-12-13 #1707–#1714：共用鍵中性譯名：Claimable Outposts（3745620322）寫 'Generator reconnected.'，Dyn"
+  },
+  "IG_UI.json|IGUI_CO_MsgNoGenerator": {
+    "as1_value": "附近没有已加油的活跃发电机.",
+    "value": "没有可用的电源.",
+    "reason": "2026-12-13 #1707–#1714：共用鍵中性譯名：Claimable Outposts（3745620322）只認附近已加油且運轉中的發電機（'No active fue"
+  },
+  "IG_UI.json|IGUI_CO_StatusClearGenerator": {
+    "as1_value": "已清理 - 需要发电机",
+    "value": "已清理 - 需要电源",
+    "reason": "2026-12-13 #1707–#1714：共用鍵中性譯名：Claimable Outposts（3745620322）仍寫 'Clear - Generator required"
+  },
+  "IG_UI.json|IGUI_CO_StatusInactiveGenerator": {
+    "as1_value": "未激活 - 需要发电机",
+    "value": "未激活 - 需要电源",
+    "reason": "2026-12-13 #1707–#1714：共用鍵中性譯名：Claimable Outposts（3745620322）寫 'Inactive - Generator requir"
   }
 }

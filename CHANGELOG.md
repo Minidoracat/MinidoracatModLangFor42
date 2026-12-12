@@ -4,6 +4,31 @@
 
 格式基於 [Keep a Changelog](https://keepachangelog.com/zh-TW/1.1.0/)，版本號遵循 `{PZ版本}-{Mod主版本}.{次版本}.{修訂}` 格式。
 
+## [Unreleased]
+
+### Added
+
+- **7 個 MOD 更新後新增的文字補上繁簡中文（491 項）。**
+  - Knox Inventory 的首次啟動設定精靈、設定頁各項說明與錄影工具（268 項）。
+  - Project A-Life 的審問與囚犯上下車、無線電提示，以及多人伺服器規模相關沙盒選項（112 項）。
+  - Project Zomboid Optimiser 的新設定、效能視窗與存檔修復（72 項）。
+  - 現代槍械系統社群修正版（MFS_community_fix）的新物品、配方與槍燈提示（25 項）。
+  - Vanilla Firearms Rework 的新彈匣、彈匣模型與 PSO-1 瞄準鏡（13 項）。
+  - Dynamic Outposts 的「伺服器將檢查補給箱電力」狀態（1 項）。
+  > 技術要點：追蹤器 2026-12-11 #1707–#1713，steamcmd 重抓 7 個，VFR 與 Optimiser 在追蹤器之後又更新，照現行 Workshop 版翻。
+  > agy（gemini-4-neon-xhigh）5 路翻譯＋GPT-6.3 Astra 5 路複核；缺口以 prep 為準（491 鍵、469 條字串）。
+
+### Changed
+
+- **上游改寫英文的 27 項重新翻譯**：Knox Inventory 的模組名稱與說明（20 項）、A-Life 沙盒說明（4 項）、PH's Self Care 冷卻提示改成顯示剩餘分鐘、MFS 5.7 彈匣與 Dynamic Outposts 的狀態（各 1 項）。
+- **Dynamic Outposts 改用「電源」（市電、發電機或相容電源都算），相關 5 句的共用譯文改成電源用語；只裝 Claimable Outposts 時仍顯示「發電機」。**
+  > 技術要點：#1714 與兩個 MOD 共用鍵，中性 JSON 譯文對兩邊都成立，各自的確切說法走條件譯文；FN Five-seveN 生成機率的中性譯文拿掉口徑（9mm／5.7mm 兩邊不同）。
+- **MFS 社群修正版新定義了 21 個 Escape from Kentucky 已有的物品名與生成選項，兩邊各自顯示自己的名稱（條件譯文）。**
+
+### Removed
+
+- A-Life 上游刪掉的 2 句無線電提示（新句只多了「或別在腰帶上」，已改用新句）。
+
 ## [42.22.2-1.95.0] - 2026-12-12
 
 ### Added
