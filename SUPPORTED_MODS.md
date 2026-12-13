@@ -10,7 +10,7 @@
 > 「涵蓋範圍」欄若有 ⚠️，代表該 MOD 有部分文字沒有走遊戲的翻譯機制（Lua 寫死、自有文字系統等），本包（以及任何翻譯包）都無法覆蓋，該部分會維持英文。
 > 此欄為**遇到才查證**的登記，並非全庫普查；空白只代表未發現或未查證，不保證完全涵蓋。
 
-共支援 **1525 個 Workshop 模組**（2207 個 mod ID）；另 **18 個已下架**（翻譯保留，見文末）。
+共支援 **1525 個 Workshop 模組**（2209 個 mod ID）；另 **18 個已下架**（翻譯保留，見文末）。
 
 | MOD | 中文名稱 | 摘要 | Mod IDs | 鍵數 | 覆寫本體 | 涵蓋範圍 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -802,7 +802,7 @@
 | [[B42] Sunshi's Cooler System \| (SP)](https://steamcommunity.com/sharedfiles/filedetails/?id=3682702613) | — | — | `LVGGSunshiCS`, `SunshiCS` | 2 | — | — |
 | [Equipment UI – STABLE +](https://steamcommunity.com/sharedfiles/filedetails/?id=3682936016) | — | — | `EQUIPMENT_UI`, `EQUIPMENT_UI_B42` | 22 | — | — |
 | [Zombie Penetration [B42.15]](https://steamcommunity.com/sharedfiles/filedetails/?id=3683154388) | — | — | `ZP_FirearmsPenetration_B4215`, `ZP_G93Penetration_B4215`, `ZP_GGSPenetration_B4215`, `ZP_MFSPenetration_B4215`, `ZombiePenetration_B4215` | 197 | — | — |
-| [[B42.19] Filibuster Rhymes' Certified Used Cars](https://steamcommunity.com/sharedfiles/filedetails/?id=3683878228) | — | — | `B42FRUsedCarsAnimAlpha`, `B42FRUsedCarsAnimTitle` | 402 | ⚠️ ≥3 | — |
+| [[B42.19] Filibuster Rhymes' Certified Used Cars](https://steamcommunity.com/sharedfiles/filedetails/?id=3683878228) | — | — | `B42FRUsedCars512`, `B42FRUsedCarsAnimAlpha`, `B42FRUsedCarsAnimTitle` | 402 | ⚠️ ≥3 | — |
 | [PALSJ's Customization Options [B42 Only]](https://steamcommunity.com/sharedfiles/filedetails/?id=3683898699) | — | — | `PALPal`, `PALPeeAdds`, `PALPeeDefs`, `PALPoo`, `PALShit` | 232 | — | — |
 | [Cheat Menu: Reloaded [B42 Fixed]](https://steamcommunity.com/sharedfiles/filedetails/?id=3683918273) | — | — | `CheatMenuReloaded` | 638 | — | — |
 | [PH's Self Care](https://steamcommunity.com/sharedfiles/filedetails/?id=3684225110) | — | — | `PHSelfCare` | 15 | — | — |
@@ -871,7 +871,7 @@
 | [Chinatown Expansion B42 version〔原創翻譯〕](https://steamcommunity.com/sharedfiles/filedetails/?id=3703704638) | 唐人街擴張區 | 位於馬爾德勞北部的虛構華人聚居社區地圖，商業繁榮、店鋪林立、高樓密布。 | `Chinatown Expansion B42 version`, `Chinatown Expansion B42 version (Less Traffic Jam)` | 2 | — | — |
 | ['79 Chevrolet Camaro](https://steamcommunity.com/sharedfiles/filedetails/?id=3703948448) | — | — | `79camaro` | 33 | — | — |
 | [Red Library](https://steamcommunity.com/sharedfiles/filedetails/?id=3705029261) | — | — | `REDLIBRARY` | 23 | — | — |
-| [ApocalipseBR Regioes](https://steamcommunity.com/sharedfiles/filedetails/?id=3706462687) | — | — | `ApocalipseBR_Regioes` | 125 | — | — |
+| [ApocalipseBR Regioes](https://steamcommunity.com/sharedfiles/filedetails/?id=3706462687) | — | — | `ApocalipseBR_Regioes`, `Apocalipsebr-regions` | 125 | — | — |
 | [ApocalipseBR Projeto Nemesis](https://steamcommunity.com/sharedfiles/filedetails/?id=3706463588) | — | — | `ApocalipseBrProjetoNemesis` | 43 | — | — |
 | [Animal Tracker](https://steamcommunity.com/sharedfiles/filedetails/?id=3706760910) | — | — | `animalmap_tracker` | 66 | — | — |
 | [Brazilian Clay Water Filter](https://steamcommunity.com/sharedfiles/filedetails/?id=3707424872) | — | — | `FiltroDeBarro` | 16 | — | — |
