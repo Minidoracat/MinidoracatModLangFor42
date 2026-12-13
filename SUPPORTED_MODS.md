@@ -10,7 +10,7 @@
 > 「涵蓋範圍」欄若有 ⚠️，代表該 MOD 有部分文字沒有走遊戲的翻譯機制（Lua 寫死、自有文字系統等），本包（以及任何翻譯包）都無法覆蓋，該部分會維持英文。
 > 此欄為**遇到才查證**的登記，並非全庫普查；空白只代表未發現或未查證，不保證完全涵蓋。
 
-共支援 **1524 個 Workshop 模組**（2206 個 mod ID）；另 **18 個已下架**（翻譯保留，見文末）。
+共支援 **1525 個 Workshop 模組**（2207 個 mod ID）；另 **18 個已下架**（翻譯保留，見文末）。
 
 | MOD | 中文名稱 | 摘要 | Mod IDs | 鍵數 | 覆寫本體 | 涵蓋範圍 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1520,7 +1520,7 @@
 | [Loose Ends: Scenario Editor, Game Master & Story Framework〔原創翻譯〕](https://steamcommunity.com/sharedfiles/filedetails/?id=3824292323) | Loose Ends：劇本編輯器、遊戲主持與故事框架 | 依你的玩法在遊戲空檔提供目標：遠征、故事線索、技能挑戰、防守、救援、家園建設與解謎等劇本，附筆記、地圖線索與隨難度調整的獎勵；另有劇本編輯器與遊戲主持面板，支援單人與多人。 | `LooseEnds` | 1978 | — | — |
 | [Build Your Own Kayak [B42]](https://steamcommunity.com/sharedfiles/filedetails/?id=3824459820) | 自製獨木舟 | 從零打造單人獨木舟：用樹苗彎肋材、木板做縱桁、油布或皮革蒙皮，之後就能在河湖上划船、釣魚或射擊。 | `BuildYourOwnKayak` | 78 | — | — |
 | [Escape From Zomboid Firearms](https://steamcommunity.com/sharedfiles/filedetails/?id=3824755284) | Escape From Zomboid 槍械 | 加入《逃離塔科夫》的 149 把槍械、相容零件、各口徑彈藥與戰術裝置。 | `EscapeFromZomboidFirearms`, `EscapeFromZomboidFirearmsServer` | 8513 | ⚠️ ≥1 | — |
-| [Smart Animal Care [B42+]〔原創翻譯〕](https://steamcommunity.com/sharedfiles/filedetails/?id=3825737928) | 智慧牲畜照料 | 把木箱改造成牲畜箱，自動補滿飼料槽與水槽、清理畜欄，並擠奶、剪羊毛、撿蛋。 | `SmartAnimalCare` | 2199 | — | — |
+| [Smart Animal Care [B42+]〔原創翻譯〕](https://steamcommunity.com/sharedfiles/filedetails/?id=3825737928) | 智慧牲畜照料 | 把木箱改造成牲畜箱，自動補滿飼料槽與水槽、清理畜欄，並擠奶、剪羊毛、撿蛋。 | `SmartAnimalCare` | 2219 | — | — |
 | [KI5 Engine Sounds](https://steamcommunity.com/sharedfiles/filedetails/?id=3826650541) | KI5 引擎聲 | 讓每輛 KI5 車輛都有符合真實引擎的聲音，共 24 種引擎類型。 | `KI5EngineSounds` | 11 | — | — |
 | [GarageWorks [B42]](https://steamcommunity.com/sharedfiles/filedetails/?id=3827271522) | GarageWorks 車庫收納 | 新增可焊接建造的車庫貨架，輪胎、電池、消聲器、油桶與丙烷罐放在上面大幅減重。 | `GarageWorks`, `GarageWorksSafeRemoval` | 50 | — | — |
 | [It's Quiet, Too quiet.](https://steamcommunity.com/sharedfiles/filedetails/?id=3827348913) | It's Quiet, Too quiet. 晝靜夜湧 | 白天街道空無一人，入夜後殭屍湧上街頭聚集成屍潮；殭屍視力差、聽覺敏銳。 | `QuietDark` | ? | — | — |
@@ -1535,6 +1535,7 @@
 | [Real Water (NOT Viewpoint)](https://steamcommunity.com/sharedfiles/filedetails/?id=3832474484) | Real Water 真實水體 | 大改遊戲中的水：加入游泳與水體物理等功能，幾乎每項都能在模組或沙盒設定開關。 | `RealWater` | 93 | — | — |
 | [Living World [NPC] [B42]〔原創翻譯〕](https://steamcommunity.com/sharedfiles/filedetails/?id=3837614147) | — | — | `LivingWorld` | 2656 | — | — |
 | [天地任我行（联机未测试）〔原創翻譯〕](https://steamcommunity.com/sharedfiles/filedetails/?id=3839474970) | — | — | `TianDiRenWoXing` | 363 | — | — |
+| [Kentucky Hottie Z - Collectible Magazines & Addiction System [B42]〔原創翻譯〕](https://steamcommunity.com/sharedfiles/filedetails/?id=3845829372) | Kentucky Hottie Z：雜誌收藏與成癮系統 | 收集四期雜誌與人物日誌，閱讀能改善心情、帶來技能加成，也可能產生依賴與戒斷症狀。 | `KentuckyHottieZ` | 482 | — | 雜誌圖片與閱讀介面內寫死的英文不在翻譯範圍。 |
 | [Project Crossed [Early Beta]〔原創翻譯〕](https://steamcommunity.com/sharedfiles/filedetails/?id=3850167515) | Project Crossed 感染者大改版 [早期測試版] | 以漫畫《Crossed》為靈感的高難度大改版：感染者會持武器、開車、攀爬、循血跡追蹤，並加入多種感染途徑、難度與開局選單。 | `Crossed` | 206 | ⚠️ ≥1020 | — |
 | [More Builds (B42)〔原創翻譯〕](https://steamcommunity.com/sharedfiles/filedetails/?id=515555911) | 更多建築 | 新增大量原版風格家具、家電、牆面、門窗、地板與戶外物件的建造介面. | `MoreBuilds` | 1363 | — | — |
 | [US Military Pack [B 41\|42.12\|42.13]](https://steamcommunity.com/sharedfiles/filedetails/?id=612100872) | 美軍裝備包 | 新增 OCP 與 UCP 迷彩的美軍制服與多款軍用背包，殭屍生成機率可調。 | `USMilitaryPack` | 9 | — | — |
