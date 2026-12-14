@@ -8,7 +8,8 @@ require "ISUI/ISModalRichText"
 local lang = tostring(Translator.getLanguage())
 if (lang ~= "CH" and lang ~= "CN") or not CatModLang or not CatModLang.activeOwners then return end
 
-local SEEN = "CatModLangFor42_conflicts_seen.txt" -- in Zomboid/Lua/, one signature per line, newest first
+-- One signature per line, newest first. 42.23+: written to Zomboid/mod_storage/catmodlangfor42/, read falls back to Zomboid/Lua/.
+local SEEN = "CatModLangFor42_conflicts_seen.txt"
 local SEEN_MAX = 20 -- MOD sets remembered: a server and single player each have their own
 local NOTICE_PAIRS = 3
 

@@ -1231,7 +1231,7 @@
   },
   "ContextMenu|ContextMenu_VehicleGetKeySkill": {
    "kind": "conflict",
-   "signature": "085cf62f61ff90dc",
+   "signature": "8128cc110857a89c",
    "groups": [
     {
      "owners": [
@@ -1252,7 +1252,9 @@
     },
     {
      "owners": [
-      "3640448510/Fluffy's Key Blank"
+      "3640448510/Fluffy's Key Blank",
+      "3640448510/Fluffy's Key Blank - Easy",
+      "3640448510/Fluffy's Key Blank - Realistic"
      ],
      "en": "You need a Key Blank<br>or higher skill levels<br>to make this car key",
      "ch": "你需要一把鑰匙胚<br>或更高的技能等級<br>才能製作這把車鑰匙",
@@ -1262,7 +1264,7 @@
   },
   "ContextMenu|ContextMenu_VehicleUnhotwire": {
    "kind": "conflict",
-   "signature": "6332d98a4228fdde",
+   "signature": "9230d4d2200b6223",
    "groups": [
     {
      "owners": [
@@ -1277,7 +1279,9 @@
     },
     {
      "owners": [
-      "3640448510/Fluffy's Key Blank"
+      "3640448510/Fluffy's Key Blank",
+      "3640448510/Fluffy's Key Blank - Easy",
+      "3640448510/Fluffy's Key Blank - Realistic"
      ],
      "en": "Unhotwire Engine",
      "ch": "解除引擎短接",
@@ -1287,7 +1291,7 @@
   },
   "ContextMenu|ContextMenu_VehicleUnhotwireSkill": {
    "kind": "conflict",
-   "signature": "377de4e526e2cb50",
+   "signature": "a0daca0702d66b16",
    "groups": [
     {
      "owners": [
@@ -1316,7 +1320,9 @@
     },
     {
      "owners": [
-      "3640448510/Fluffy's Key Blank"
+      "3640448510/Fluffy's Key Blank",
+      "3640448510/Fluffy's Key Blank - Easy",
+      "3640448510/Fluffy's Key Blank - Realistic"
      ],
      "en": "You need<br>higher level<br>Electrical or Mechanics<br>to unhotwire",
      "ch": "你需要<br>更高等級的<br>電工或技工<br>才能解除短接",
@@ -3090,7 +3096,7 @@
   },
   "IG_UI|IGUI_ItemCat_Light": {
    "kind": "conflict",
-   "signature": "c832111cede93dc2",
+   "signature": "2606408241b4820c",
    "groups": [
     {
      "owners": [
@@ -3100,6 +3106,14 @@
      "en": "Weapon Accessories - Lighting",
      "ch": "武器配件-照明",
      "cn": "武器配件-照明"
+    },
+    {
+     "owners": [
+      "3586216562/BetterContainers"
+     ],
+     "en": "Lighting",
+     "ch": "照明",
+     "cn": "照明"
     },
     {
      "owners": [
@@ -44345,7 +44359,7 @@
   },
   "Moodles|Moodles_Panic_desc_lvl2": {
    "kind": "vanilla",
-   "signature": "6db686f975bd90a2",
+   "signature": "6e18f30bc9178c6a",
    "vanilla_en": "Nervous and jumpy. Trembling hands.",
    "skip_owners": [],
    "groups": [
@@ -44362,10 +44376,10 @@
      "owners": [
       "3747745835/MoodleEffectsExplained"
      ],
-     "en": "Panic > 30<br>-0.2 melee damage<br>Firearm hit chance: -8 base, -1/tile<br>-2.6 melee/shove crit chance<br>-6%% Unjam chance<br>Reload speed: -0.10<br>Boredom resets to 0<br>Natural sleep blocked<br>Faster getting up<br>Foraging penalty scales with Panic",
-     "ch": "恐慌值>30<br>-0.2近戰傷害<br>槍械命中機率: -8基礎命中率, 每格距離再-1<br>-2.6近戰/推擊暴擊機率<br>-6%%排除卡殼機率<br>裝填速度: -0.10<br>無聊值歸0<br>無法自然入睡<br>起身速度加快<br>搜尋懲罰隨恐慌值增加",
-     "cn": "恐慌值>30<br>-0.2近战伤害<br>枪械命中几率: -8基础命中率, 每格距离再-1<br>-2.6近战/推击暴击几率<br>-6%%排除卡壳几率<br>装填速度: -0.10<br>无聊值归0<br>无法自然入睡<br>起身速度加快<br>搜索惩罚随恐慌值增加",
-     "approved": "2026-10-23 雙模型審核（GPT-6 Astra max＋Claude Opus 5.5）"
+     "en": "Panic > 30<br>-0.2 melee damage<br>Firearm hit chance: -8 base, -1/tile<br>-2.6 melee/shove crit chance<br>-6%% Unjam chance<br>Reload speed: -0.10<br>Boredom resets to 0<br>Natural sleep blocked<br>Faster getting up<br>Foraging penalty scales with Panic<br>Panic >= 30: Discomfort target <= 19; higher Discomfort gradually falls",
+     "ch": "恐慌值>30<br>-0.2近戰傷害<br>槍械命中機率: -8基礎命中率, 每格距離再-1<br>-2.6近戰/推擊暴擊機率<br>-6%%排除卡殼機率<br>裝填速度: -0.10<br>無聊值歸0<br>無法自然入睡<br>起身速度加快<br>搜尋懲罰隨恐慌值增加<br>恐慌值>=30: 不適值目標<=19; 較高的不適值會逐漸下降",
+     "cn": "恐慌值>30<br>-0.2近战伤害<br>枪械命中几率: -8基础命中率, 每格距离再-1<br>-2.6近战/推击暴击几率<br>-6%%排除卡壳几率<br>装填速度: -0.10<br>无聊值归0<br>无法自然入睡<br>起身速度加快<br>搜索惩罚随恐慌值增加<br>恐慌值>=30: 不适值目标<=19; 较高的不适值会逐渐下降",
+     "approved": "2026-12-14 雙模型審核（GPT-6.3 Astra xhigh＋Claude Opus 5.5）：42.23 主模組新增最後一行，其餘各行逐字沿用 2026-10-23 核准譯文"
     },
     {
      "owners": [
@@ -44398,7 +44412,7 @@
   },
   "Moodles|Moodles_Panic_desc_lvl3": {
    "kind": "vanilla",
-   "signature": "f9668810bf2742f1",
+   "signature": "ff381d34eb1aa958",
    "vanilla_en": "Shaking all over.",
    "skip_owners": [],
    "groups": [
@@ -44415,10 +44429,10 @@
      "owners": [
       "3747745835/MoodleEffectsExplained"
      ],
-     "en": "Panic > 65<br>-0.3 melee damage<br>Firearm hit chance: -12 base, -1.5/tile<br>-3.9 melee/shove crit chance<br>-9%% Unjam chance<br>Reload speed: -0.15<br>Boredom resets to 0<br>Natural sleep blocked<br>Faster getting up<br>Foraging penalty scales with Panic",
-     "ch": "恐慌值>65<br>-0.3近戰傷害<br>槍械命中機率: -12基礎命中率, 每格距離再-1.5<br>-3.9近戰/推擊暴擊機率<br>-9%%排除卡殼機率<br>裝填速度: -0.15<br>無聊值歸0<br>無法自然入睡<br>起身速度加快<br>搜尋懲罰隨恐慌值增加",
-     "cn": "恐慌值>65<br>-0.3近战伤害<br>枪械命中几率: -12基础命中率, 每格距离再-1.5<br>-3.9近战/推击暴击几率<br>-9%%排除卡壳几率<br>装填速度: -0.15<br>无聊值归0<br>无法自然入睡<br>起身速度加快<br>搜索惩罚随恐慌值增加",
-     "approved": "2026-10-23 雙模型審核（GPT-6 Astra max＋Claude Opus 5.5）"
+     "en": "Panic > 65<br>-0.3 melee damage<br>Firearm hit chance: -12 base, -1.5/tile<br>-3.9 melee/shove crit chance<br>-9%% Unjam chance<br>Reload speed: -0.15<br>Boredom resets to 0<br>Natural sleep blocked<br>Faster getting up<br>Foraging penalty scales with Panic<br>Panic >= 30: Discomfort target <= 19; higher Discomfort gradually falls",
+     "ch": "恐慌值>65<br>-0.3近戰傷害<br>槍械命中機率: -12基礎命中率, 每格距離再-1.5<br>-3.9近戰/推擊暴擊機率<br>-9%%排除卡殼機率<br>裝填速度: -0.15<br>無聊值歸0<br>無法自然入睡<br>起身速度加快<br>搜尋懲罰隨恐慌值增加<br>恐慌值>=30: 不適值目標<=19; 較高的不適值會逐漸下降",
+     "cn": "恐慌值>65<br>-0.3近战伤害<br>枪械命中几率: -12基础命中率, 每格距离再-1.5<br>-3.9近战/推击暴击几率<br>-9%%排除卡壳几率<br>装填速度: -0.15<br>无聊值归0<br>无法自然入睡<br>起身速度加快<br>搜索惩罚随恐慌值增加<br>恐慌值>=30: 不适值目标<=19; 较高的不适值会逐渐下降",
+     "approved": "2026-12-14 雙模型審核（GPT-6.3 Astra xhigh＋Claude Opus 5.5）：42.23 主模組新增最後一行，其餘各行逐字沿用 2026-10-23 核准譯文"
     },
     {
      "owners": [
@@ -44451,7 +44465,7 @@
   },
   "Moodles|Moodles_Panic_desc_lvl4": {
    "kind": "vanilla",
-   "signature": "db99f0fff7b26f2e",
+   "signature": "e08b1d17d5d424e8",
    "vanilla_en": "Arggghhh!",
    "skip_owners": [],
    "groups": [
@@ -44468,10 +44482,10 @@
      "owners": [
       "3747745835/MoodleEffectsExplained"
      ],
-     "en": "Panic > 80<br>-0.4 melee damage<br>Firearm hit chance: -16 base, -2/tile<br>-5.2 melee/shove crit chance<br>-12%% Unjam chance<br>Reload speed: -0.20<br>Boredom resets to 0<br>Natural sleep blocked<br>Faster getting up<br>Vision cone: -36°<br>Foraging penalty scales with Panic",
-     "ch": "恐慌值>80<br>-0.4近戰傷害<br>槍械命中機率: -16基礎命中率, 每格距離再-2<br>-5.2近戰/推擊暴擊機率<br>-12%%排除卡殼機率<br>裝填速度: -0.20<br>無聊值歸0<br>無法自然入睡<br>起身速度加快<br>視野錐: -36°<br>搜尋懲罰隨恐慌值增加",
-     "cn": "恐慌值>80<br>-0.4近战伤害<br>枪械命中几率: -16基础命中率, 每格距离再-2<br>-5.2近战/推击暴击几率<br>-12%%排除卡壳几率<br>装填速度: -0.20<br>无聊值归0<br>无法自然入睡<br>起身速度加快<br>视野锥: -36°<br>搜索惩罚随恐慌值增加",
-     "approved": "2026-10-23 雙模型審核（GPT-6 Astra max＋Claude Opus 5.5）"
+     "en": "Panic > 80<br>-0.4 melee damage<br>Firearm hit chance: -16 base, -2/tile<br>-5.2 melee/shove crit chance<br>-12%% Unjam chance<br>Reload speed: -0.20<br>Boredom resets to 0<br>Natural sleep blocked<br>Faster getting up<br>Vision cone: -36°<br>Foraging penalty scales with Panic<br>Panic >= 30: Discomfort target <= 19; higher Discomfort gradually falls",
+     "ch": "恐慌值>80<br>-0.4近戰傷害<br>槍械命中機率: -16基礎命中率, 每格距離再-2<br>-5.2近戰/推擊暴擊機率<br>-12%%排除卡殼機率<br>裝填速度: -0.20<br>無聊值歸0<br>無法自然入睡<br>起身速度加快<br>視野錐: -36°<br>搜尋懲罰隨恐慌值增加<br>恐慌值>=30: 不適值目標<=19; 較高的不適值會逐漸下降",
+     "cn": "恐慌值>80<br>-0.4近战伤害<br>枪械命中几率: -16基础命中率, 每格距离再-2<br>-5.2近战/推击暴击几率<br>-12%%排除卡壳几率<br>装填速度: -0.20<br>无聊值归0<br>无法自然入睡<br>起身速度加快<br>视野锥: -36°<br>搜索惩罚随恐慌值增加<br>恐慌值>=30: 不适值目标<=19; 较高的不适值会逐渐下降",
+     "approved": "2026-12-14 雙模型審核（GPT-6.3 Astra xhigh＋Claude Opus 5.5）：42.23 主模組新增最後一行，其餘各行逐字沿用 2026-10-23 核准譯文"
     },
     {
      "owners": [
@@ -45760,7 +45774,7 @@
   },
   "Moodles|Moodles_Uncomfortable_desc_lvl1": {
    "kind": "vanilla",
-   "signature": "19497be2510c5b02",
+   "signature": "a37bd9ff3939cccb",
    "vanilla_en": "You feel a little uncomfortable.",
    "skip_owners": [],
    "groups": [
@@ -45776,7 +45790,16 @@
     },
     {
      "owners": [
-      "3747745835/MoodleEffectsExplained",
+      "3747745835/MoodleEffectsExplained"
+     ],
+     "en": "Discomfort 20-39<br>+2.8 to +5.5 stress points/h in-game<br>Can rise further if bed, clothing, dragging a corpse, cold, heat, wetness, or vehicle increase discomfort<br>Panic >= 30: Discomfort target <= 19; higher Discomfort gradually falls",
+     "ch": "不適值20-39<br>每遊戲內小時+2.8至+5.5壓力值<br>若床, 衣服, 拖著屍體, 寒冷, 炎熱, 潮溼或載具增加不適感, 可能進一步上升<br>恐慌值>=30: 不適值目標<=19; 較高的不適值會逐漸下降",
+     "cn": "不适值20-39<br>每游戏内小时+2.8至+5.5压力值<br>若床, 衣服, 拖拽尸体, 寒冷, 炎热, 潮湿或载具增加不适感, 可能进一步上升<br>恐慌值>=30: 不适值目标<=19; 较高的不适值会逐渐下降",
+     "_note": "「拖拽」偏陸用語，corpus 同句一律「拖著屍體」",
+     "approved": "2026-12-14 雙模型審核（GPT-6.3 Astra xhigh＋Claude Opus 5.5）：42.23 主模組新增最後一行，其餘各行逐字沿用 2026-10-23 核准譯文"
+    },
+    {
+     "owners": [
       "3747745835/MoodleEffectsExplained_DTEM",
       "3747745835/MoodleEffectsExplained_ExpandedMoodles"
      ],
@@ -45799,7 +45822,7 @@
   },
   "Moodles|Moodles_Uncomfortable_desc_lvl2": {
    "kind": "vanilla",
-   "signature": "f830909d36d8247e",
+   "signature": "f582e365ab97e911",
    "vanilla_en": "Your clothes, the environment, or something else is making you uncomfortable and unhappy.",
    "skip_owners": [],
    "groups": [
@@ -45815,7 +45838,16 @@
     },
     {
      "owners": [
-      "3747745835/MoodleEffectsExplained",
+      "3747745835/MoodleEffectsExplained"
+     ],
+     "en": "Discomfort 40-59<br>+5.6 to +8.3 stress points/h in-game<br>Can rise further if bed, clothing, dragging a corpse, cold, heat, wetness, or vehicle increase discomfort<br>Panic >= 30: Discomfort target <= 19; higher Discomfort gradually falls",
+     "ch": "不適值40-59<br>每遊戲內小時+5.6至+8.3壓力值<br>若床, 衣服, 拖著屍體, 寒冷, 炎熱, 潮溼或載具增加不適感, 可能進一步上升<br>恐慌值>=30: 不適值目標<=19; 較高的不適值會逐漸下降",
+     "cn": "不适值40-59<br>每游戏内小时+5.6至+8.3压力值<br>若床, 衣服, 拖拽尸体, 寒冷, 炎热, 潮湿或载具增加不适感, 可能进一步上升<br>恐慌值>=30: 不适值目标<=19; 较高的不适值会逐渐下降",
+     "_note": "「拖拽」偏陸用語，corpus 同句一律「拖著屍體」",
+     "approved": "2026-12-14 雙模型審核（GPT-6.3 Astra xhigh＋Claude Opus 5.5）：42.23 主模組新增最後一行，其餘各行逐字沿用 2026-10-23 核准譯文"
+    },
+    {
+     "owners": [
       "3747745835/MoodleEffectsExplained_DTEM",
       "3747745835/MoodleEffectsExplained_ExpandedMoodles"
      ],
@@ -45838,7 +45870,7 @@
   },
   "Moodles|Moodles_Uncomfortable_desc_lvl3": {
    "kind": "vanilla",
-   "signature": "9932715322ba98fc",
+   "signature": "620d8d5bc4b78455",
    "vanilla_en": "Your clothes, the environment, or something else is making you very uncomfortable and unhappy.",
    "skip_owners": [],
    "groups": [
@@ -45854,7 +45886,16 @@
     },
     {
      "owners": [
-      "3747745835/MoodleEffectsExplained",
+      "3747745835/MoodleEffectsExplained"
+     ],
+     "en": "Discomfort 60-79<br>+8.4 to +11.1 stress points/h in-game<br>Can rise further if bed, clothing, dragging a corpse, cold, heat, wetness, or vehicle increase discomfort<br>Panic >= 30: Discomfort target <= 19; higher Discomfort gradually falls",
+     "ch": "不適值60-79<br>每遊戲內小時+8.4至+11.1壓力值<br>若床, 衣服, 拖著屍體, 寒冷, 炎熱, 潮溼或載具增加不適感, 可能進一步上升<br>恐慌值>=30: 不適值目標<=19; 較高的不適值會逐漸下降",
+     "cn": "不适值60-79<br>每游戏内小时+8.4至+11.1压力值<br>若床, 衣服, 拖拽尸体, 寒冷, 炎热, 潮湿或载具增加不适感, 可能进一步上升<br>恐慌值>=30: 不适值目标<=19; 较高的不适值会逐渐下降",
+     "_note": "「拖拽」偏陸用語，corpus 同句一律「拖著屍體」",
+     "approved": "2026-12-14 雙模型審核（GPT-6.3 Astra xhigh＋Claude Opus 5.5）：42.23 主模組新增最後一行，其餘各行逐字沿用 2026-10-23 核准譯文"
+    },
+    {
+     "owners": [
       "3747745835/MoodleEffectsExplained_DTEM",
       "3747745835/MoodleEffectsExplained_ExpandedMoodles"
      ],
@@ -45877,7 +45918,7 @@
   },
   "Moodles|Moodles_Uncomfortable_desc_lvl4": {
    "kind": "vanilla",
-   "signature": "f76b3ebbc2e9f1de",
+   "signature": "f371a8ec557ce212",
    "vanilla_en": "Your clothes, the environment, or something else is making you extremely uncomfortable and unhappy.",
    "skip_owners": [],
    "groups": [
@@ -45893,7 +45934,16 @@
     },
     {
      "owners": [
-      "3747745835/MoodleEffectsExplained",
+      "3747745835/MoodleEffectsExplained"
+     ],
+     "en": "Discomfort >= 80<br>+11.2 stress points/h in-game or more<br>Can rise further if bed, clothing, dragging a corpse, cold, heat, wetness, or vehicle increase discomfort<br>Panic >= 30: Discomfort target <= 19; higher Discomfort gradually falls",
+     "ch": "不適值>=80<br>每遊戲內小時+11.2以上壓力值<br>若床, 衣服, 拖著屍體, 寒冷, 炎熱, 潮溼或載具增加不適感, 可能進一步上升<br>恐慌值>=30: 不適值目標<=19; 較高的不適值會逐漸下降",
+     "cn": "不适值>=80<br>每游戏内小时+11.2以上压力值<br>若床, 衣服, 拖拽尸体, 寒冷, 炎热, 潮湿或载具增加不适感, 可能进一步上升<br>恐慌值>=30: 不适值目标<=19; 较高的不适值会逐渐下降",
+     "_note": "「拖拽」偏陸用語，corpus 同句一律「拖著屍體」",
+     "approved": "2026-12-14 雙模型審核（GPT-6.3 Astra xhigh＋Claude Opus 5.5）：42.23 主模組新增最後一行，其餘各行逐字沿用 2026-10-23 核准譯文"
+    },
+    {
+     "owners": [
       "3747745835/MoodleEffectsExplained_DTEM",
       "3747745835/MoodleEffectsExplained_ExpandedMoodles"
      ],
@@ -52531,50 +52581,6 @@
     }
    ]
   },
-  "Sandbox|Sandbox_IDBFS_WorldDoubleBarrelLiquidChance": {
-   "kind": "conflict",
-   "signature": "489003bf7a8d197f",
-   "groups": [
-    {
-     "owners": [
-      "3721068590/Distillery & Biofuel Framework"
-     ],
-     "en": "Liquids in Double-Barrel Containers (%)",
-     "ch": "雙桶容器中有液體 (%%)",
-     "cn": "双桶容器中有液体 (%%)"
-    },
-    {
-     "owners": [
-      "3721068590/Distillery & Biofuel Framework - New Worlds"
-     ],
-     "en": "Liquids in Double-Barrel Containers (%%)",
-     "ch": "雙桶容器中有液體 (%%)",
-     "cn": "双桶容器中有液体 (%%)"
-    }
-   ]
-  },
-  "Sandbox|Sandbox_IDBFS_WorldIndustrialTankLiquidChance": {
-   "kind": "conflict",
-   "signature": "f24701d0e86c0168",
-   "groups": [
-    {
-     "owners": [
-      "3721068590/Distillery & Biofuel Framework"
-     ],
-     "en": "Liquids in Industrial Tanks (%)",
-     "ch": "工業儲槽中有液體 (%%)",
-     "cn": "工业储罐中有液体 (%%)"
-    },
-    {
-     "owners": [
-      "3721068590/Distillery & Biofuel Framework - New Worlds"
-     ],
-     "en": "Liquids in Industrial Tanks (%%)",
-     "ch": "工業儲槽中有液體 (%%)",
-     "cn": "工业储罐中有液体 (%%)"
-    }
-   ]
-  },
   "Sandbox|Sandbox_IDBFS_WorldIndustrialTankLiquidChance_tooltip": {
    "kind": "conflict",
    "signature": "53b53dcc1e744668",
@@ -52594,50 +52600,6 @@
      "en": "Chance for industrial tanks found in the world to contain ethanol, biofuel, or gasoline. Player-built tanks always start empty.",
      "ch": "世界中找到的工業儲槽裝有乙醇, 生物燃料或汽油的機率. 玩家建造的儲槽一律從空的開始.",
      "cn": "世界中找到的工业储罐装有乙醇, 生物燃料或汽油的几率. 玩家建造的储罐总是从空的开始."
-    }
-   ]
-  },
-  "Sandbox|Sandbox_IDBFS_WorldMetalDrumLiquidChance": {
-   "kind": "conflict",
-   "signature": "e6964f805bcde5c2",
-   "groups": [
-    {
-     "owners": [
-      "3721068590/Distillery & Biofuel Framework"
-     ],
-     "en": "Liquids in Metal Drums (%)",
-     "ch": "金屬油桶中有液體 (%%)",
-     "cn": "金属油桶中有液体 (%%)"
-    },
-    {
-     "owners": [
-      "3721068590/Distillery & Biofuel Framework - New Worlds"
-     ],
-     "en": "Liquids in Metal Drums (%%)",
-     "ch": "金屬油桶中有液體 (%%)",
-     "cn": "金属油桶中有液体 (%%)"
-    }
-   ]
-  },
-  "Sandbox|Sandbox_IDBFS_WorldWoodenBarrelLiquidChance": {
-   "kind": "conflict",
-   "signature": "41efe87c810b2e69",
-   "groups": [
-    {
-     "owners": [
-      "3721068590/Distillery & Biofuel Framework"
-     ],
-     "en": "Liquids in Wooden Barrels (%)",
-     "ch": "木桶中有液體 (%%)",
-     "cn": "木桶中有液体 (%%)"
-    },
-    {
-     "owners": [
-      "3721068590/Distillery & Biofuel Framework - New Worlds"
-     ],
-     "en": "Liquids in Wooden Barrels (%%)",
-     "ch": "木桶中有液體 (%%)",
-     "cn": "木桶中有液体 (%%)"
     }
    ]
   },
@@ -53730,7 +53692,7 @@
   },
   "Sandbox|Sandbox_RefinedHotwiring_KeyMechanics": {
    "kind": "conflict",
-   "signature": "333bae9cc43ec053",
+   "signature": "937f7e6d1de2f9e4",
    "groups": [
     {
      "owners": [
@@ -53743,7 +53705,9 @@
     },
     {
      "owners": [
-      "3640448510/Fluffy's Key Blank"
+      "3640448510/Fluffy's Key Blank",
+      "3640448510/Fluffy's Key Blank - Easy",
+      "3640448510/Fluffy's Key Blank - Realistic"
      ],
      "en": "Mechanics level needed to make a key using a blank",
      "ch": "使用鑰匙胚製作鑰匙所需的技工等級",
@@ -53753,7 +53717,7 @@
   },
   "Sandbox|Sandbox_RefinedHotwiring_KeyMetalworking": {
    "kind": "conflict",
-   "signature": "b64c5ea74b74455e",
+   "signature": "038761991265e44b",
    "groups": [
     {
      "owners": [
@@ -53766,7 +53730,9 @@
     },
     {
      "owners": [
-      "3640448510/Fluffy's Key Blank"
+      "3640448510/Fluffy's Key Blank",
+      "3640448510/Fluffy's Key Blank - Easy",
+      "3640448510/Fluffy's Key Blank - Realistic"
      ],
      "en": "Welding level needed to make a key using a blank",
      "ch": "使用鑰匙胚製作鑰匙所需的金工等級",
@@ -53777,7 +53743,7 @@
   },
   "Sandbox|Sandbox_RefinedHotwiring_UnhotwireElectrical": {
    "kind": "conflict",
-   "signature": "182679bf129a9795",
+   "signature": "f6c8e07e82f233e0",
    "groups": [
     {
      "owners": [
@@ -53790,7 +53756,9 @@
     },
     {
      "owners": [
-      "3640448510/Fluffy's Key Blank"
+      "3640448510/Fluffy's Key Blank",
+      "3640448510/Fluffy's Key Blank - Easy",
+      "3640448510/Fluffy's Key Blank - Realistic"
      ],
      "en": "Electrical level needed to allow unhotwiring cars",
      "ch": "允許解除車輛短接所需的電工等級",
@@ -53800,7 +53768,7 @@
   },
   "Sandbox|Sandbox_RefinedHotwiring_UnhotwireMechanics": {
    "kind": "conflict",
-   "signature": "3d78b89905481a30",
+   "signature": "0ac278eea361b20f",
    "groups": [
     {
      "owners": [
@@ -53813,7 +53781,9 @@
     },
     {
      "owners": [
-      "3640448510/Fluffy's Key Blank"
+      "3640448510/Fluffy's Key Blank",
+      "3640448510/Fluffy's Key Blank - Easy",
+      "3640448510/Fluffy's Key Blank - Realistic"
      ],
      "en": "Mechanics level needed to allow unhotwiring cars",
      "ch": "允許解除車輛短接所需的技工等級",
@@ -71019,6 +70989,695 @@
      "en": "Inactive - Power unavailable",
      "ch": "未啟用 - 無可用電源",
      "cn": "未激活 - 无可用电源"
+    }
+   ]
+  },
+  "IG_UI|IGUI_ItemCat_Clean": {
+   "kind": "conflict",
+   "signature": "e89e1aaa692104da",
+   "groups": [
+    {
+     "owners": [
+      "2313387159/BetterSorting",
+      "3413005308/BetterSorting-42",
+      "3774523641/BetterSortingReborn"
+     ],
+     "en": "Cleaning",
+     "ch": "清潔",
+     "cn": "清洁"
+    },
+    {
+     "owners": [
+      "3586216562/BetterContainers"
+     ],
+     "en": "Household - Cleaning",
+     "ch": "家居-清潔",
+     "cn": "家居-清洁"
+    }
+   ]
+  },
+  "IG_UI|IGUI_ItemCat_ClothBack": {
+   "kind": "conflict",
+   "signature": "42ccb0f1edb3855e",
+   "groups": [
+    {
+     "owners": [
+      "2313387159/BetterSorting",
+      "3413005308/BetterSorting-42",
+      "3774523641/BetterSortingReborn"
+     ],
+     "en": "Clothing - Backpack",
+     "ch": "衣物-背包",
+     "cn": "衣物-背包"
+    },
+    {
+     "owners": [
+      "3586216562/BetterContainers"
+     ],
+     "en": "Bags - Backpacks",
+     "ch": "包袋-背包",
+     "cn": "包袋-背包"
+    }
+   ]
+  },
+  "IG_UI|IGUI_ItemCat_ClothBag": {
+   "kind": "conflict",
+   "signature": "93ff6c1747037618",
+   "groups": [
+    {
+     "owners": [
+      "2313387159/BetterSorting",
+      "3413005308/BetterSorting-42",
+      "3774523641/BetterSortingReborn"
+     ],
+     "en": "Clothing - Bag",
+     "ch": "衣物-包袋",
+     "cn": "衣物-包袋"
+    },
+    {
+     "owners": [
+      "3586216562/BetterContainers"
+     ],
+     "en": "Bags - Other",
+     "ch": "包袋-其他",
+     "cn": "包袋-其他"
+    }
+   ]
+  },
+  "IG_UI|IGUI_ItemCat_Collect": {
+   "kind": "conflict",
+   "signature": "0679eefed815fa53",
+   "groups": [
+    {
+     "owners": [
+      "2313387159/BetterSorting",
+      "3413005308/BetterSorting-42",
+      "3774523641/BetterSortingReborn"
+     ],
+     "en": "Collectable",
+     "ch": "收藏品",
+     "cn": "收藏品"
+    },
+    {
+     "owners": [
+      "3586216562/BetterContainers"
+     ],
+     "en": "Household - Collectibles",
+     "ch": "家居-收藏品",
+     "cn": "家居-收藏品"
+    }
+   ]
+  },
+  "IG_UI|IGUI_ItemCat_CraftAmmo": {
+   "kind": "conflict",
+   "signature": "8a896f0d91c3588e",
+   "groups": [
+    {
+     "owners": [
+      "2313387159/BetterSorting",
+      "3413005308/BetterSorting-42",
+      "3774523641/BetterSortingReborn"
+     ],
+     "en": "Crafting - Ammunition",
+     "ch": "製作-彈藥",
+     "cn": "制作-弹药"
+    },
+    {
+     "owners": [
+      "3586216562/BetterContainers"
+     ],
+     "en": "Ammunition - Components",
+     "ch": "彈藥-元件",
+     "cn": "弹药-组件"
+    }
+   ]
+  },
+  "IG_UI|IGUI_ItemCat_CraftMas": {
+   "kind": "conflict",
+   "signature": "470b75a766c54c70",
+   "groups": [
+    {
+     "owners": [
+      "2313387159/BetterSorting",
+      "3413005308/BetterSorting-42",
+      "3774523641/BetterSortingReborn"
+     ],
+     "en": "Crafting - Masonry",
+     "ch": "製作-石工",
+     "cn": "制作-石工"
+    },
+    {
+     "owners": [
+      "3586216562/BetterContainers"
+     ],
+     "en": "Materials - Masonry",
+     "ch": "材料-石工",
+     "cn": "材料-石工"
+    }
+   ]
+  },
+  "IG_UI|IGUI_ItemCat_CraftTailor": {
+   "kind": "conflict",
+   "signature": "b570eec4423a0a5e",
+   "groups": [
+    {
+     "owners": [
+      "2313387159/BetterSorting",
+      "3413005308/BetterSorting-42",
+      "3774523641/BetterSortingReborn"
+     ],
+     "en": "Crafting - Tailoring",
+     "ch": "製作-縫紉",
+     "cn": "制作-缝纫"
+    },
+    {
+     "owners": [
+      "3586216562/BetterContainers"
+     ],
+     "en": "Materials - Tailoring",
+     "ch": "材料-縫紉",
+     "cn": "材料-缝纫"
+    }
+   ]
+  },
+  "IG_UI|IGUI_ItemCat_Drugs": {
+   "kind": "conflict",
+   "signature": "a71b4a74b0df0bb8",
+   "groups": [
+    {
+     "owners": [
+      "2313387159/BetterSorting",
+      "2900366269/DrugMod",
+      "3404956403/N&C's Narcotics",
+      "3413005308/BetterSorting-42",
+      "3774523641/BetterSortingReborn"
+     ],
+     "en": "Drugs",
+     "ch": "藥物",
+     "cn": "药物"
+    },
+    {
+     "owners": [
+      "3586216562/BetterContainers"
+     ],
+     "en": "Smoking & Recreational Drugs",
+     "ch": "菸草與娛樂性藥物",
+     "cn": "烟草与娱乐性药物"
+    }
+   ]
+  },
+  "IG_UI|IGUI_ItemCat_FoodA": {
+   "kind": "conflict",
+   "signature": "7c7ec907a488fd91",
+   "groups": [
+    {
+     "owners": [
+      "2313387159/BetterSorting",
+      "3413005308/BetterSorting-42",
+      "3774523641/BetterSortingReborn"
+     ],
+     "en": "Food - Alcohol",
+     "ch": "食物-酒類",
+     "cn": "食物-酒类"
+    },
+    {
+     "owners": [
+      "3586216562/BetterContainers"
+     ],
+     "en": "Beverage - Alcohol",
+     "ch": "飲品-酒類",
+     "cn": "饮品-酒类"
+    }
+   ]
+  },
+  "IG_UI|IGUI_ItemCat_FoodB": {
+   "kind": "conflict",
+   "signature": "c02d2569ebb41f7a",
+   "groups": [
+    {
+     "owners": [
+      "2313387159/BetterSorting",
+      "3413005308/BetterSorting-42",
+      "3774523641/BetterSortingReborn"
+     ],
+     "en": "Food - Beverage",
+     "ch": "食物-飲品",
+     "cn": "食物-饮品"
+    },
+    {
+     "owners": [
+      "3586216562/BetterContainers"
+     ],
+     "en": "Beverage",
+     "ch": "飲品",
+     "cn": "饮品"
+    }
+   ]
+  },
+  "IG_UI|IGUI_ItemCat_Fuel": {
+   "kind": "conflict",
+   "signature": "30f0a2d76304ab77",
+   "groups": [
+    {
+     "owners": [
+      "2313387159/BetterSorting",
+      "3413005308/BetterSorting-42",
+      "3774523641/BetterSortingReborn"
+     ],
+     "en": "Fuel",
+     "ch": "燃料",
+     "cn": "燃料"
+    },
+    {
+     "owners": [
+      "3586216562/BetterContainers"
+     ],
+     "en": "Fuel - Liquid",
+     "ch": "燃料-液體",
+     "cn": "燃料-液体"
+    }
+   ]
+  },
+  "IG_UI|IGUI_ItemCat_Mech": {
+   "kind": "conflict",
+   "signature": "b8bd1a748f830de2",
+   "groups": [
+    {
+     "owners": [
+      "2313387159/BetterSorting",
+      "3413005308/BetterSorting-42",
+      "3774523641/BetterSortingReborn"
+     ],
+     "en": "Mechanics",
+     "ch": "技工",
+     "cn": "技工"
+    },
+    {
+     "owners": [
+      "3586216562/BetterContainers"
+     ],
+     "en": "Vehicles - Parts",
+     "ch": "載具-零件",
+     "cn": "载具-零件"
+    }
+   ]
+  },
+  "IG_UI|IGUI_ItemCat_SurCamp": {
+   "kind": "conflict",
+   "signature": "b4d61bce5945a706",
+   "groups": [
+    {
+     "owners": [
+      "2313387159/BetterSorting",
+      "3413005308/BetterSorting-42",
+      "3774523641/BetterSortingReborn"
+     ],
+     "en": "Survival - Camping",
+     "ch": "生存-露營",
+     "cn": "生存-露营"
+    },
+    {
+     "owners": [
+      "3586216562/BetterContainers"
+     ],
+     "en": "Camping - Equipment",
+     "ch": "露營-裝備",
+     "cn": "露营-装备"
+    }
+   ]
+  },
+  "IG_UI|IGUI_ItemCat_SurFarm": {
+   "kind": "conflict",
+   "signature": "cdd7280d7452e962",
+   "groups": [
+    {
+     "owners": [
+      "2313387159/BetterSorting",
+      "3413005308/BetterSorting-42",
+      "3774523641/BetterSortingReborn"
+     ],
+     "en": "Survival - Farming",
+     "ch": "生存-農耕",
+     "cn": "生存-农耕"
+    },
+    {
+     "owners": [
+      "3586216562/BetterContainers"
+     ],
+     "en": "Farming - Supplies",
+     "ch": "耕作-用品",
+     "cn": "农耕-用品"
+    }
+   ]
+  },
+  "IG_UI|IGUI_ItemCat_SurFish": {
+   "kind": "conflict",
+   "signature": "91716f741eddd4e4",
+   "groups": [
+    {
+     "owners": [
+      "2313387159/BetterSorting",
+      "3413005308/BetterSorting-42",
+      "3774523641/BetterSortingReborn"
+     ],
+     "en": "Survival - Fishing",
+     "ch": "生存-釣魚",
+     "cn": "生存-钓鱼"
+    },
+    {
+     "owners": [
+      "3586216562/BetterContainers"
+     ],
+     "en": "Fishing - Tackle",
+     "ch": "釣魚-釣具",
+     "cn": "钓鱼-渔具"
+    }
+   ]
+  },
+  "IG_UI|IGUI_ItemCat_SurTrap": {
+   "kind": "conflict",
+   "signature": "767411203e61418b",
+   "groups": [
+    {
+     "owners": [
+      "2313387159/BetterSorting",
+      "3413005308/BetterSorting-42",
+      "3774523641/BetterSortingReborn"
+     ],
+     "en": "Survival - Trapping",
+     "ch": "生存-誘捕",
+     "cn": "生存-诱捕"
+    },
+    {
+     "owners": [
+      "3586216562/BetterContainers"
+     ],
+     "en": "Trapping - Traps & Supplies",
+     "ch": "誘捕-陷阱與用品",
+     "cn": "诱捕-陷阱与用品"
+    }
+   ]
+  },
+  "IG_UI|IGUI_ItemCat_Hygiene": {
+   "kind": "conflict",
+   "signature": "cc45bfebf24364bf",
+   "groups": [
+    {
+     "owners": [
+      "3403870858/Lifestyle"
+     ],
+     "en": "Hygiene",
+     "ch": "衛生",
+     "cn": "卫生"
+    },
+    {
+     "owners": [
+      "3586216562/BetterContainers"
+     ],
+     "en": "Household - Hygiene",
+     "ch": "家居-衛生",
+     "cn": "家居-卫生"
+    }
+   ]
+  },
+  "IG_UI|IGUI_ItemCat_Appear": {
+   "kind": "conflict",
+   "signature": "6e6315810aa196d3",
+   "groups": [
+    {
+     "owners": [
+      "3413005308/BetterSorting-42",
+      "3774523641/BetterSortingReborn"
+     ],
+     "en": "Appearance",
+     "ch": "外觀",
+     "cn": "外观"
+    },
+    {
+     "owners": [
+      "3586216562/BetterContainers"
+     ],
+     "en": "Household - Cosmetics",
+     "ch": "家居-化妝品",
+     "cn": "家居-化妆品"
+    }
+   ]
+  },
+  "IG_UI|IGUI_ItemCat_Cont": {
+   "kind": "conflict",
+   "signature": "a3ee9f6d6a89f289",
+   "groups": [
+    {
+     "owners": [
+      "3413005308/BetterSorting-42"
+     ],
+     "en": "Container",
+     "ch": "容器",
+     "cn": "容器"
+    },
+    {
+     "owners": [
+      "3586216562/BetterContainers"
+     ],
+     "en": "Containers - Storage",
+     "ch": "容器-收納",
+     "cn": "容器-收纳"
+    }
+   ]
+  },
+  "IG_UI|IGUI_ItemCat_Cook": {
+   "kind": "conflict",
+   "signature": "5a004e972b36510f",
+   "groups": [
+    {
+     "owners": [
+      "3413005308/BetterSorting-42",
+      "3774523641/BetterSortingReborn"
+     ],
+     "en": "Cooking",
+     "ch": "烹飪",
+     "cn": "烹饪"
+    },
+    {
+     "owners": [
+      "3586216562/BetterContainers"
+     ],
+     "en": "Cooking - Cookware",
+     "ch": "烹飪-炊具",
+     "cn": "烹饪-炊具"
+    }
+   ]
+  },
+  "IG_UI|IGUI_ItemCat_Craft": {
+   "kind": "conflict",
+   "signature": "3bd11712b259207b",
+   "groups": [
+    {
+     "owners": [
+      "3413005308/BetterSorting-42",
+      "3774523641/BetterSortingReborn"
+     ],
+     "en": "Crafting",
+     "ch": "製作",
+     "cn": "制作"
+    },
+    {
+     "owners": [
+      "3586216562/BetterContainers"
+     ],
+     "en": "Materials - General",
+     "ch": "材料-一般",
+     "cn": "材料-通用"
+    }
+   ]
+  },
+  "IG_UI|IGUI_ItemCat_CraftCarp": {
+   "kind": "conflict",
+   "signature": "0eb1ca29cb064ca0",
+   "groups": [
+    {
+     "owners": [
+      "3413005308/BetterSorting-42",
+      "3774523641/BetterSortingReborn"
+     ],
+     "en": "Crafting - Carpentry",
+     "ch": "製作-木工",
+     "cn": "制作-木工"
+    },
+    {
+     "owners": [
+      "3586216562/BetterContainers"
+     ],
+     "en": "Materials - Carpentry",
+     "ch": "材料-木工",
+     "cn": "材料-木工"
+    }
+   ]
+  },
+  "IG_UI|IGUI_ItemCat_CraftElec": {
+   "kind": "conflict",
+   "signature": "332932b4e89c439f",
+   "groups": [
+    {
+     "owners": [
+      "3413005308/BetterSorting-42",
+      "3774523641/BetterSortingReborn"
+     ],
+     "en": "Crafting - Electronics",
+     "ch": "製作-電工",
+     "cn": "制作-电工"
+    },
+    {
+     "owners": [
+      "3586216562/BetterContainers"
+     ],
+     "en": "Electronics - Components",
+     "ch": "電子-元件",
+     "cn": "电子-元件"
+    }
+   ]
+  },
+  "IG_UI|IGUI_ItemCat_CraftMetal": {
+   "kind": "conflict",
+   "signature": "6c5ade1742f41bda",
+   "groups": [
+    {
+     "owners": [
+      "3413005308/BetterSorting-42",
+      "3774523641/BetterSortingReborn"
+     ],
+     "en": "Crafting - Metalworking",
+     "ch": "製作-金工",
+     "cn": "制作-金工"
+    },
+    {
+     "owners": [
+      "3586216562/BetterContainers"
+     ],
+     "en": "Materials - Metalworking",
+     "ch": "材料-金工",
+     "cn": "材料-金工"
+    }
+   ]
+  },
+  "IG_UI|IGUI_ItemCat_Elec": {
+   "kind": "conflict",
+   "signature": "d717ca3b5815b887",
+   "groups": [
+    {
+     "owners": [
+      "3413005308/BetterSorting-42",
+      "3774523641/BetterSortingReborn"
+     ],
+     "en": "Electronics",
+     "ch": "電子物品",
+     "cn": "电子物品"
+    },
+    {
+     "owners": [
+      "3586216562/BetterContainers"
+     ],
+     "en": "Electronics - Devices",
+     "ch": "電子-裝置",
+     "cn": "电子-设备"
+    }
+   ]
+  },
+  "IG_UI|IGUI_ItemCat_Furn": {
+   "kind": "conflict",
+   "signature": "309aeb60d112e0ef",
+   "groups": [
+    {
+     "owners": [
+      "3413005308/BetterSorting-42",
+      "3774523641/BetterSortingReborn"
+     ],
+     "en": "Furniture",
+     "ch": "家具",
+     "cn": "家具"
+    },
+    {
+     "owners": [
+      "3586216562/BetterContainers"
+     ],
+     "en": "Furniture - General",
+     "ch": "家具-一般",
+     "cn": "家具-通用"
+    }
+   ]
+  },
+  "IG_UI|IGUI_ItemCat_Med": {
+   "kind": "conflict",
+   "signature": "607b13774bd1b6a6",
+   "groups": [
+    {
+     "owners": [
+      "3413005308/BetterSorting-42",
+      "3774523641/BetterSortingReborn"
+     ],
+     "en": "Medical",
+     "ch": "醫療",
+     "cn": "医疗"
+    },
+    {
+     "owners": [
+      "3586216562/BetterContainers"
+     ],
+     "en": "Medical - Supplies",
+     "ch": "醫療-用品",
+     "cn": "医疗-用品"
+    }
+   ]
+  },
+  "IG_UI|IGUI_ItemCat_ToolMasonry": {
+   "kind": "conflict",
+   "signature": "5af36f28df0548aa",
+   "groups": [
+    {
+     "owners": [
+      "3586216562/BetterContainers"
+     ],
+     "en": "Tools - Masonry",
+     "ch": "工具-石工",
+     "cn": "工具-石工"
+    },
+    {
+     "owners": [
+      "3650035249/CAExtendedCategories"
+     ],
+     "en": "Tool - Masonry",
+     "ch": "工具-石工",
+     "cn": "工具-石工"
+    }
+   ]
+  },
+  "Tooltip|Tooltip_Recipe_KeyBlank": {
+   "kind": "conflict",
+   "signature": "5425f16e3ce8fa15",
+   "groups": [
+    {
+     "owners": [
+      "3640448510/Fluffy's Key Blank"
+     ],
+     "en": "Use any key and 10 pieces of gold or silver jewelry to make a blank vehicle key",
+     "ch": "使用任意鑰匙和10件金銀首飾製作鑰匙胚",
+     "cn": "使用任意钥匙和10件金银首饰制作钥匙坯"
+    },
+    {
+     "owners": [
+      "3640448510/Fluffy's Key Blank - Easy"
+     ],
+     "en": "Use any key to make a blank vehicle key",
+     "ch": "使用任意鑰匙製作鑰匙胚",
+     "cn": "使用任意钥匙制作钥匙坯"
+    },
+    {
+     "owners": [
+      "3640448510/Fluffy's Key Blank - Realistic"
+     ],
+     "en": "Use any key and any small file to make a blank vehicle key",
+     "ch": "使用任意鑰匙和任意小銼刀製作鑰匙胚",
+     "cn": "使用任意钥匙和任意小锉刀制作钥匙坯"
     }
    ]
   }

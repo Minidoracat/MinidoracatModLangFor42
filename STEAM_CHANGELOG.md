@@ -1,34 +1,26 @@
-[h1][B42]繁體簡體模組翻譯 By Minidoracat 如一漢化組 42.22.2-1.97.0[/h1]
+[h1][B42]繁體簡體模組翻譯 By Minidoracat 如一漢化組 42.23.0-1.97.1[/h1]
 [i]2026-12-14[/i]
 
 [b]English summary[/b]
 [list]
-[*] Knox Inventory's Snake minigame and CleanUI's controller shortcuts now have Traditional and Simplified Chinese translations.
-[*] The MRE Chronicles now shows Chinese names for new rations and recipes, including heated meals with or without hot sauce.
-[*] Daisy County now shows a Chinese name instead of a code in the repair list.
-[*] SSR: Quest System displays trade prices and hidden achievement counts correctly.
-[*] New Chinese tips explain bubble baths, 3D printer recycling, Dynamic Evolution Z settings and FR vehicle texture warnings.
+[*] Supports Project Zomboid 42.23.0: translations now follow the folders the new game version actually loads for each mod.
+[*] Better Containers' new item categories and options, plus Mod Manager's collection checks, now have Traditional and Simplified Chinese translations.
+[*] When Better Containers runs alongside Better Sorting or Lifestyle, shared item categories show the name used by the active mod.
+[*] Updated texts for Moodle Effects Explained, KillCount, WANTED, Better Trapping and Fluffy's Key Blank.
 [/list]
 
 [h3]✨ Added[/h3]
 [list]
-[*] Knox Inventory 的「物品欄貪吃蛇」補上 28 項繁簡中文，包含模式說明、操作提示、獎勵與計分。
-[*] CleanUI 補上控制器導覽、調整欄寬與容器按鈕大小選項；Take A Bath And Shower 補上泡泡浴、清洗瓶子與使用肥皂的選項和提示。
-[*] 3DPrinter 補上列印失敗風險、回收所需原料與空線盤數量、電源和產量提示。
-[*] FR 認證二手車補上車輛紋理尺寸警告，以及軍用車輛與飛馳·冥蛇免鑰匙的設定說明。
-[*] The MRE Chronicles 補上北方林地、凍原沼澤、熱帶海岸和 SimLife 口糧的物品名與說明，以及拆封、調味和加熱配方。河蟹、燻鴨與河鰻加熱或加辣後也會顯示中文菜名。
+[*] Better Containers 新的物品分類與選項補上 48 項繁簡中文，包含飲品、露營、液體、醫療與各類工具的細分類，以及物品來源醒目提示。
+[*] [B42] Mod Manager 的收藏集檢查、存檔模組清單與同步載入補上 25 項繁簡中文。
+[*] Tsar's Common Library、Detailed Skill Tooltips、Better Trapping 與 Better Character Info 補上新增的 7 項文字。
 [/list]
 
 [h3]🔄 Changed[/h3]
 [list]
-[*] Knox Inventory 的口袋容量明細將「雙手與腰間」改為「初始格數」，方便區分角色原有的格數與衣物提供的格數。
-[*] Dynamic Evolution Z 補上領袖屍群遷移、進化月數與擊殺降低進化門檻的選項，並更新擊殺係數範例和預設說明。
-[*] Dead Magic 的火焰箭說明改為有機會點燃目標，並補上可能引燃地面的條件。
-[*] The MRE Chronicles 更新荒野口糧清單與綜合莓果即食燕麥的說明。
-[/list]
-
-[h3]🔧 Fixed[/h3]
-[list]
-[*] 雛菊郡的修理清單不再顯示配方代碼，繁中改為「使用大人的卡片修理」，並補上「大人的卡片」物品名。
-[*] SSR: Quest System 修正交易單價與剩餘隱藏成就數的顯示。
+[*] 支援 PZ 42.23.0：依新版遊戲的版本資料夾規則判斷各 MOD 實際讀取的文字，31 個 MOD 改用 42.23 版的內容，Fluffy's Key Blank 的簡易版與寫實版也改讀各自的資料夾。
+[*] Better Containers 與 Better Sorting、Lifestyle 等同時啟用時，28 個物品分類依實際啟用的 MOD 顯示各自的分類名。
+[*] Moodle Effects Explained 的恐慌與不適說明補上新的一行：恐慌值 30 以上時，不適值目標不超過 19。
+[*] KillCount 匯出檔與 WANTED 清單檔的說明路徑改為 Zomboid/mod_storage；Better Trapping 的陷阱距離提示改為大多數陷阱至少 80 格。
+[*] Fluffy's Key Blank 的簡易版與寫實版分別顯示各自的鑰匙胚材料。
 [/list]

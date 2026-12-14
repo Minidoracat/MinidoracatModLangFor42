@@ -164,21 +164,37 @@ EXTRACTOR_KINDS = CURRENT_EXTRACTOR_KINDS | LEGACY_LUA_KINDS
 # getModVersionDirName():463、getGameVersionIntFromName():569）。
 # 42.22.2 重驗（2026-11-09，快照 42.22.2-20261109）：ZomboidFileSystem 只改 GameMode 寫法，
 # 上述方法與行號同 42.21.0；Translator 整檔未變。
-# 預設值＝玩家實跑版本（Core.gameVersion＝GameVersion(42, 22) → getInt()＝42022），不是本包
+# 42.23.0 重驗（2026-12-14，快照 42.23.0-20261214，build 27379912）：loadMod():671-699 仍只有
+# common 與版本夾兩次 searchFolders；getModVersionDirName():485 下限改取
+# Core.getBreakModGameVersion()＝GameVersion(42,0,0)，逐一走 File.list() 的夾名、`>=` 所以同值時
+# 後列者勝；getGameVersionIntFromName():591 刻度改成 major*1_000_000＋minor*1000（第三段仍丟棄、
+# minor 夾在 0..999、非數字段當 0）；遊戲端 GameVersion.getInt():55＝major*1e6＋minor*1000＋patch。
+# Translator.tryFillMapFromFile():356 仍寫死 `.json`，只改了 dev 模式 strict 的對象。
+# 預設值＝玩家實跑版本（Core.gameVersion＝GameVersion(42, 23, 0) → 42023000），不是本包
 # versionMin；PZ 每出一個 minor 版就要跟著改——漏改不會有任何 gate 變紅，新版本夾只會被靜默當成死分支。
-GAME_VERSION_INT = int(os.environ.get("PZ_GAME_VERSION_INT", "42022"))
-MIN_REQUIRED_INT = 42000  # ChooseGameInfo.getMinRequiredVersion() = GameVersion(42, 0)
+GAME_VERSION_INT = int(os.environ.get("PZ_GAME_VERSION_INT", "42023000"))
+MIN_REQUIRED_INT = 42_000_000  # Core.getBreakModGameVersion() = GameVersion(42, 0, 0)
+# 舊刻度（42022 這種 major*1000+minor）的覆寫值會讓所有版本夾落選，直接擋下。
+if GAME_VERSION_INT < MIN_REQUIRED_INT:
+    raise SystemExit(f"PZ_GAME_VERSION_INT={GAME_VERSION_INT} 不是 42.23 起的刻度（例 42.23.0＝42023000）")
+
+
+def _parse_int(s: str) -> int:
+    """PZMath.tryParseInt(s, 0)＝Integer.parseInt(s.trim())，解析不了或超出 int 範圍當 0。"""
+    s = s.strip()
+    # Python int() 也吃 "15_1" 這種底線分隔，Integer.parseInt 不吃
+    if not re.fullmatch(r"[+-]?\d+", s):
+        return 0
+    v = int(s)
+    return v if -2**31 <= v < 2**31 else 0
 
 
 def _version_int(name: str) -> int:
-    """版本夾名 → 引擎整數；規則同 getGameVersionIntFromName（第三段丟棄）。"""
+    """版本夾名 → 引擎整數；同 getGameVersionIntFromName（第三段丟棄、minor 夾在 0..999）。"""
     parts = name.split(".")
-    try:
-        if len(parts) == 1:
-            return int(parts[0]) * 1000
-        return int(parts[0]) * 1000 + min(int(parts[1]), 999)
-    except ValueError:
-        return 0
+    if len(parts) == 1:
+        return _parse_int(parts[0]) * 1_000_000
+    return _parse_int(parts[0]) * 1_000_000 + min(max(_parse_int(parts[1]), 0), 999) * 1000
 
 
 def resolve_effective_branches(record_ids) -> dict[str, set[str]]:
@@ -196,9 +212,14 @@ def resolve_effective_branches(record_ids) -> dict[str, set[str]]:
             tags.setdefault(parts[1], set()).add(parts[2])
     out: dict[str, set[str]] = {}
     for sub, ts in tags.items():
-        cands = [t for t in ts
-                 if t != "common" and MIN_REQUIRED_INT <= _version_int(t) <= GAME_VERSION_INT]
-        out[sub] = {"common"} | ({max(cands, key=_version_int)} if cands else set())
+        best = None
+        # 照 getModVersionDirName 走名稱順序（NTFS 的 File.list() 依大寫化名稱排序）、`>=`：同值時後列者勝
+        for t in sorted(ts, key=lambda s: (s.upper(), s)):
+            v = _version_int(t)
+            if t != "common" and MIN_REQUIRED_INT <= v <= GAME_VERSION_INT and (
+                    best is None or v >= _version_int(best)):
+                best = t
+        out[sub] = {"common"} | ({best} if best else set())
     return out
 
 
@@ -3521,10 +3542,26 @@ def cmd_self_test() -> int:
 
     # 情境 13：B42 有效分支解析——2026-08-06 那批 899 鍵有 385 筆補在遊戲不載入的
     # 分支上（43% 白做），其中 2 筆的 EN 還取自已改名的舊分支而直接譯錯。
-    assert _version_int("42") == 42000, "情境13：單段版本"
-    assert _version_int("42.15") == 42015, "情境13：兩段版本"
+    assert _version_int("42") == 42_000_000, "情境13：單段版本"
+    assert _version_int("42.15") == 42_015_000, "情境13：兩段版本"
     assert _version_int("42.20.2") == _version_int("42.20"), "情境13：第三段須丟棄"
     assert _version_int("common") == 0, "情境13：非版本名"
+    # 42.23 引擎：非數字段當 0、minor 夾在 0..999（getGameVersionIntFromName():591）
+    assert _version_int("42.x") == 42_000_000 and _version_int("42.-1") == 42_000_000, "情境13：minor 解析同引擎"
+    assert _version_int("42.1000") == 42_999_000, "情境13：minor 上限 999"
+    assert _version_int("42.15_1") == 42_000_000 and _version_int("4_2") == 0, "情境13：底線不是數字（parseInt）"
+    assert _version_int(" 42 . 15 ") == 42_015_000 and _version_int("42.") == 42_000_000, "情境13：每段先 trim"
+    # NTFS 依大寫排序：'_'（0x5F）排在字母後，同值的 42.x 與 42._ 取 42._
+    us = resolve_effective_branches([
+        "translate_en|mods/U/42.x/media/lua/shared/Translate/EN/UI.json|K",
+        "translate_en|mods/U/42._/media/lua/shared/Translate/EN/UI.json|K"])
+    assert us["U"] == {"common", "42._"}, f"情境13：名稱序照 NTFS 大寫化，實得 {us['U']}"
+    assert _version_int("42.23.0") <= GAME_VERSION_INT < _version_int("42.24"), "情境13：遊戲版本 42.23"
+    # 同值的兩個夾（42.23 與 42.23.0）：引擎依名稱順序走、`>=` 取後者
+    tie = resolve_effective_branches([
+        "translate_en|mods/T/42.23.0/media/lua/shared/Translate/EN/UI.json|K",
+        "translate_en|mods/T/42.23/media/lua/shared/Translate/EN/UI.json|K"])
+    assert tie["T"] == {"common", "42.23.0"}, f"情境13：同值取名稱順序的後者，實得 {tie['T']}"
     ids = [
         "translate_en|mods/M/common/media/lua/shared/Translate/EN/UI.json|K_common",
         "translate_en|mods/M/42.12/media/lua/shared/Translate/EN/UI.json|K_old",

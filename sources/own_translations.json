@@ -41011,9 +41011,9 @@
     "cn": "食物-食材"
    },
    "IGUI_ItemCat_SurBait": {
-    "en": "Survival - Fishing Bait",
-    "ch": "生存-魚餌",
-    "cn": "生存-鱼饵"
+    "en": "Fishing - Bait",
+    "ch": "釣魚-魚餌",
+    "cn": "钓鱼-鱼饵"
    },
    "IGUI_Map_MapSymbolsUIScaleSettings": {
     "en": "UI Scale Settings",
@@ -168851,10 +168851,10 @@
     "_note": "吉他壁掛架 (3410972667)，上游沒英文（DisplayCategory 誤作複數 Instruments）；沿用原版 IGUI_ItemCat_Instrument 譯名。"
    },
    "IGUI_ItemCat_Medical": {
-    "en": "Medical",
+    "en": "Medical - Supplies",
     "ch": "醫療",
     "cn": "医疗",
-    "_note": "支援物資超級模組 (3512993822)／我的空間避難所 (3632195933)／Knox 藥物 (3674663295)／進階醫療 (3776028325) 等 7 個 MOD 共用，上游沒英文；對照各 MOD 醫療藥品器材並沿用既有 IGUI_ItemCat_zreMed 譯為醫療。"
+    "_note": "支援物資超級模組 (3512993822)／我的空間避難所 (3632195933)／Knox 藥物 (3674663295)／進階醫療 (3776028325) 等 7 個 MOD 共用，上游沒英文；對照各 MOD 醫療藥品器材並沿用既有 IGUI_ItemCat_zreMed 譯為醫療。 2026-12-14 42.23.0：BetterContainers 改讀 42.23/ 後成為唯一有英文的來源（Medical - Supplies），「醫療」對它與其他 7 個 MOD 都成立，維持。"
    },
    "IGUI_ItemCat_Normal": {
     "en": "Normal",
@@ -170984,6 +170984,221 @@
     "ch": "泥炭燻鴨佐黑雞油菌 (沼澤奶油油封) (熱) + 辣醬",
     "cn": "泥炭熏鸭配黑鸡油菌 (沼泽黄油油封) (热) + 辣酱",
     "_note": "#1737：MGsMRE_FRH_Core.lua 的 mgsText 查不到此鍵時採用 MGsMRE_FRH_Data.lua 的英文後備值（en 欄）。譯名對齊 MGsMRE.PeatDuckConfitHot。"
+   },
+   "IGUI_DST_Cooking_note_NutritionKnowledge": {
+    "en": "Nutrition details for unpackaged food require Nutritionist knowledge (trait or magazine), independent of Cooking level.",
+    "ch": "未包裝食物的營養詳情需要營養師知識 (特質或雜誌), 與烹飪等級無關.",
+    "cn": "未包装食物的营养详情需要营养学家知识 (特质或杂志), 与烹饪等级无关."
+   },
+   "IGUI_ItemCat_AnimalBone": {
+    "en": "Materials - Animal",
+    "ch": "材料-動物",
+    "cn": "材料-动物"
+   },
+   "IGUI_ItemCat_BeverageSoda": {
+    "en": "Beverage - Soda",
+    "ch": "飲品-汽水",
+    "cn": "饮品-汽水"
+   },
+   "IGUI_ItemCat_BeverageTeaCoffee": {
+    "en": "Beverage - Tea & Coffee",
+    "ch": "飲品-茶與咖啡",
+    "cn": "饮品-茶与咖啡"
+   },
+   "IGUI_ItemCat_CampFire": {
+    "en": "Camping - Fire Starting",
+    "ch": "露營-生火",
+    "cn": "露营-生火"
+   },
+   "IGUI_ItemCat_CampShelter": {
+    "en": "Camping - Shelter",
+    "ch": "露營-庇護所",
+    "cn": "露营-庇护所"
+   },
+   "IGUI_ItemCat_Cloth": {
+    "en": "Clothing - Misc",
+    "ch": "衣物-其他",
+    "cn": "衣物-其他"
+   },
+   "IGUI_ItemCat_ClothA": {
+    "en": "Clothing - Accessory",
+    "ch": "衣物-配飾",
+    "cn": "衣物-配饰"
+   },
+   "IGUI_ItemCat_ClothB": {
+    "en": "Bags - Backpacks",
+    "ch": "包袋-背包",
+    "cn": "包袋-背包"
+   },
+   "IGUI_ItemCat_ClothProtect": {
+    "en": "Clothing - Protective Equipment",
+    "ch": "衣物-防護裝備",
+    "cn": "衣物-防护装备"
+   },
+   "IGUI_ItemCat_CollectToy": {
+    "en": "Household - Toys",
+    "ch": "家居-玩具",
+    "cn": "家居-玩具"
+   },
+   "IGUI_ItemCat_ContLiquid": {
+    "en": "Containers - Liquid",
+    "ch": "容器-液體",
+    "cn": "容器-液体"
+   },
+   "IGUI_ItemCat_CookPreserve": {
+    "en": "Cooking - Preservation",
+    "ch": "烹飪-食物保存",
+    "cn": "烹饪-食物保存"
+   },
+   "IGUI_ItemCat_CookUtensil": {
+    "en": "Cooking - Utensils",
+    "ch": "烹飪-器具",
+    "cn": "烹饪-器具"
+   },
+   "IGUI_ItemCat_CraftAdhesive": {
+    "en": "Materials - Adhesives",
+    "ch": "材料-黏著劑",
+    "cn": "材料-粘合剂"
+   },
+   "IGUI_ItemCat_CraftFastener": {
+    "en": "Materials - Fasteners",
+    "ch": "材料-扣件",
+    "cn": "材料-紧固件"
+   },
+   "IGUI_ItemCat_ElecPower": {
+    "en": "Electronics - Power",
+    "ch": "電子-電源",
+    "cn": "电子-电源"
+   },
+   "IGUI_ItemCat_ElecRadio": {
+    "en": "Electronics - Communication",
+    "ch": "電子-通訊",
+    "cn": "电子-通讯"
+   },
+   "IGUI_ItemCat_FarmAnimal": {
+    "en": "Farming - Animal Care",
+    "ch": "耕作-動物照護",
+    "cn": "农耕-动物护理"
+   },
+   "IGUI_ItemCat_FarmTool": {
+    "en": "Tools - Farming",
+    "ch": "工具-耕作",
+    "cn": "工具-农耕"
+   },
+   "IGUI_ItemCat_FarmTreatment": {
+    "en": "Farming - Treatments",
+    "ch": "耕作-藥劑",
+    "cn": "农耕-药剂"
+   },
+   "IGUI_ItemCat_FluidMixed": {
+    "en": "Fluids - Mixed",
+    "ch": "液體-混合",
+    "cn": "液体-混合"
+   },
+   "IGUI_ItemCat_FluidOther": {
+    "en": "Fluids - Other",
+    "ch": "液體-其他",
+    "cn": "液体-其他"
+   },
+   "IGUI_ItemCat_FluidTaintedWater": {
+    "en": "Fluids - Tainted Water",
+    "ch": "液體-受汙染的水",
+    "cn": "液体-污染水"
+   },
+   "IGUI_ItemCat_FoodS": {
+    "en": "Food - Sweets",
+    "ch": "食物-甜食",
+    "cn": "食物-甜食"
+   },
+   "IGUI_ItemCat_FoodSeasoning": {
+    "en": "Food - Seasoning",
+    "ch": "食物-調味料",
+    "cn": "食物-调味料"
+   },
+   "IGUI_ItemCat_FuelGas": {
+    "en": "Fuel - Gas",
+    "ch": "燃料-氣體",
+    "cn": "燃料-气体"
+   },
+   "IGUI_ItemCat_FuelSolid": {
+    "en": "Fuel - Solid",
+    "ch": "燃料-固體",
+    "cn": "燃料-固体"
+   },
+   "IGUI_ItemCat_FurnAppliance": {
+    "en": "Furniture - Appliances",
+    "ch": "家具-家電",
+    "cn": "家具-家电"
+   },
+   "IGUI_ItemCat_FurnFixture": {
+    "en": "Furniture - Fixtures",
+    "ch": "家具-固定裝置",
+    "cn": "家具-固定装置"
+   },
+   "IGUI_ItemCat_MechConsumable": {
+    "en": "Vehicles - Maintenance Supplies",
+    "ch": "載具-保養用品",
+    "cn": "载具-保养用品"
+   },
+   "IGUI_ItemCat_MechTool": {
+    "en": "Tools - Mechanics",
+    "ch": "工具-技工",
+    "cn": "工具-技工"
+   },
+   "IGUI_ItemCat_MedDisinfect": {
+    "en": "Medical - Disinfectants",
+    "ch": "醫療-消毒用品",
+    "cn": "医疗-消毒用品"
+   },
+   "IGUI_ItemCat_MedDressing": {
+    "en": "Medical - Dressings",
+    "ch": "醫療-敷料",
+    "cn": "医疗-敷料"
+   },
+   "IGUI_ItemCat_MedInstrument": {
+    "en": "Medical - Instruments",
+    "ch": "醫療-器械",
+    "cn": "医疗-器械"
+   },
+   "IGUI_ItemCat_MedMedicine": {
+    "en": "Medical - Medication",
+    "ch": "醫療-藥品",
+    "cn": "医疗-药品"
+   },
+   "IGUI_ItemCat_SurFishTool": {
+    "en": "Fishing - Equipment",
+    "ch": "釣魚-裝備",
+    "cn": "钓鱼-装备"
+   },
+   "IGUI_ItemCat_ToolCarp": {
+    "en": "Tools - Carpentry",
+    "ch": "工具-木工",
+    "cn": "工具-木工"
+   },
+   "IGUI_ItemCat_ToolElec": {
+    "en": "Tools - Electronics",
+    "ch": "工具-電子",
+    "cn": "工具-电子"
+   },
+   "IGUI_ItemCat_ToolMetal": {
+    "en": "Tools - Metalworking",
+    "ch": "工具-金工",
+    "cn": "工具-金工"
+   },
+   "IGUI_ItemCat_ToolTailor": {
+    "en": "Tools - Tailoring",
+    "ch": "工具-縫紉",
+    "cn": "工具-缝纫"
+   },
+   "IGUI_ItemCat_WepAxe": {
+    "en": "Weapon - Melee (Axe)",
+    "ch": "武器-近戰 (斧)",
+    "cn": "武器-近战 (斧)"
+   },
+   "IGUI_ItemCat_WepMag": {
+    "en": "Weapon - Magazine",
+    "ch": "武器-彈匣",
+    "cn": "武器-弹匣"
    }
   },
   "ItemName.json": {
@@ -343463,6 +343678,11 @@
     "en": "Bamboo River Crab and Coconut Mash",
     "ch": "竹蒸河蟹與椰子泥",
     "cn": "竹蒸河蟹与椰子泥"
+   },
+   "ATA2.ATA2TuningPart": {
+    "en": "Tuning part",
+    "ch": "改裝零件",
+    "cn": "改装零件"
    }
   },
   "Print_Media.json": {
@@ -383422,7 +383642,7 @@
     "cn": "决定世界中生成的加油机初始含有多少生物燃料. 玩家建造的加油机总是从空的开始."
    },
    "Sandbox_IDBFS_WorldDoubleBarrelLiquidChance": {
-    "en": "Liquids in Double-Barrel Containers (%)",
+    "en": "Liquids in Double-Barrel Containers (%%)",
     "ch": "雙桶容器中有液體 (%%)",
     "cn": "双桶容器中有液体 (%%)"
    },
@@ -383432,7 +383652,7 @@
     "cn": "世界中找到的双桶容器装有液体的几率. 玩家建造的容器总是从空的开始."
    },
    "Sandbox_IDBFS_WorldIndustrialTankLiquidChance": {
-    "en": "Liquids in Industrial Tanks (%)",
+    "en": "Liquids in Industrial Tanks (%%)",
     "ch": "工業儲槽中有液體 (%%)",
     "cn": "工业储罐中有液体 (%%)"
    },
@@ -383442,7 +383662,7 @@
     "cn": "世界中找到的工业储罐装有乙醇或生物燃料的几率 (New Worlds 版也可能装有汽油). 玩家建造的储罐总是从空的开始."
    },
    "Sandbox_IDBFS_WorldMetalDrumLiquidChance": {
-    "en": "Liquids in Metal Drums (%)",
+    "en": "Liquids in Metal Drums (%%)",
     "ch": "金屬油桶中有液體 (%%)",
     "cn": "金属油桶中有液体 (%%)"
    },
@@ -383452,7 +383672,7 @@
     "cn": "世界中找到的金属油桶装有液体的几率. 包括此模组支持的灰色, 橙色和绿色油桶."
    },
    "Sandbox_IDBFS_WorldWoodenBarrelLiquidChance": {
-    "en": "Liquids in Wooden Barrels (%)",
+    "en": "Liquids in Wooden Barrels (%%)",
     "ch": "木桶中有液體 (%%)",
     "cn": "木桶中有液体 (%%)"
    },
@@ -424007,6 +424227,21 @@
     "en": "When on, the military vehicles and the Dodge Viper spawn ready to start without a key, and their doors open without one. Turn off to make them work like other cars. Only affects vehicles that spawn after the change.",
     "ch": "啟用時, 軍用車輛與飛馳·冥蛇生成時不需鑰匙即可發動, 車門也不需鑰匙即可開啟. 停用後, 它們會和其他車輛一樣運作. 只影響變更後生成的車輛.",
     "cn": "启用时, 军用车辆与飞驰·冥蛇生成时无需钥匙即可启动, 车门也无需钥匙即可打开. 禁用后, 它们会和其他车辆一样运作. 仅影响更改后生成的车辆."
+   },
+   "Sandbox_tsarslib": {
+    "en": "Tsar's Common Library",
+    "ch": "沙皇通用函式庫",
+    "cn": "沙皇通用函数库"
+   },
+   "Sandbox_tsarslib_ProtectionWearScale": {
+    "en": "Tuning protection wear",
+    "ch": "改裝防護件磨損",
+    "cn": "改装防护件磨损"
+   },
+   "Sandbox_tsarslib_ProtectionWearScale_tooltip": {
+    "en": "Multiplies what an armour protection loses each time it repairs the part it protects (1 = normal, 0.5 = protections last twice as long, 2 = half as long).",
+    "ch": "裝甲防護件每次替所保護的零件修復損傷時, 自身損耗量的倍率 (1 = 正常, 0.5 = 防護件耐用時間加倍, 2 = 耐用時間減半).",
+    "cn": "装甲防护件每次为所保护的部件修复损伤时, 自身损耗量的倍率 (1 = 正常, 0.5 = 防护件耐用时间翻倍, 2 = 耐用时间减半)."
    }
   },
   "Tooltip.json": {
@@ -458617,9 +458852,9 @@
     "cn": "双重模式"
    },
    "UI_BetterContainers_Options_enableDualMode_tooltip": {
-    "en": "Shows both Proximity and Corpses Only. Auto-Lock prefers Corpses Only while corpses are nearby. Corpse Only mode takes priority if both modes are enabled.",
-    "ch": "同時顯示鄰近與僅屍體. 附近有屍體時, 自動鎖定會優先選擇僅屍體. 若兩種模式皆啟用, 以僅屍體模式為優先.",
-    "cn": "同时显示邻近和仅尸体. 附近有尸体时, 自动锁定会优先选择仅尸体. 如果两种模式都启用, 以仅尸体模式为优先."
+    "en": "Shows both Proximity and Corpses Only. Corpse Only mode takes priority if both modes are enabled.",
+    "ch": "同時顯示鄰近與僅屍體. 若兩種模式皆啟用, 以僅屍體模式為優先.",
+    "cn": "同时显示邻近和仅尸体. 如果两种模式都启用, 以仅尸体模式为优先."
    },
    "UI_BetterContainers_Options_enableNestedContainers_Loot": {
     "en": "Enable Loot Nested Containers",
@@ -542482,6 +542717,171 @@
     "en": "Mod settings",
     "ch": "模組設定",
     "cn": "模组设置"
+   },
+   "UI_TTF_BCI_Option_ShowEquippedWeapons": {
+    "en": "Show held weapons",
+    "ch": "顯示手持武器",
+    "cn": "显示手持武器"
+   },
+   "UI_mainscreen_applyCollectionMods_tooltip": {
+    "en": "Apply the mod set.",
+    "ch": "套用這組模組.",
+    "cn": "应用这组模组."
+   },
+   "UI_mainscreen_continueMissingMap_tooltip": {
+    "en": "One or more maps used by this save are not installed.",
+    "ch": "此存檔使用的一張或多張地圖未安裝.",
+    "cn": "此存档使用的一张或多张地图未安装."
+   },
+   "UI_mainscreen_disableExtraMods_tooltip": {
+    "en": "Disable extra mods.",
+    "ch": "停用多出來的模組.",
+    "cn": "禁用多余的模组."
+   },
+   "UI_mainscreen_extraModsEnabled_tooltip": {
+    "en": "Mods not in collection are enabled:",
+    "ch": "已啟用不在收藏集中的模組:",
+    "cn": "已启用不在合集中的模组:"
+   },
+   "UI_mainscreen_fixConflicts_tooltip": {
+    "en": "Fix the conflicts.",
+    "ch": "修正衝突.",
+    "cn": "修复冲突."
+   },
+   "UI_mainscreen_fixModOrder_tooltip": {
+    "en": "Fix mod load order.",
+    "ch": "修正模組載入順序.",
+    "cn": "修复模组加载顺序."
+   },
+   "UI_mainscreen_hiddenMissingCount_tooltip": {
+    "en": "%1 more hidden.",
+    "ch": "另有 %1 項已隱藏.",
+    "cn": "另有 %1 项已隐藏."
+   },
+   "UI_mainscreen_modsNotEnabled_tooltip": {
+    "en": "Required collection mods are disabled:",
+    "ch": "收藏集所需的模組已停用:",
+    "cn": "合集所需的模组已禁用:"
+   },
+   "UI_mainscreen_openCollectionPage_tooltip": {
+    "en": "Open the collection page.",
+    "ch": "開啟收藏集頁面.",
+    "cn": "打开合集页面."
+   },
+   "UI_mainscreen_orderMismatch_tooltip": {
+    "en": "Collection mod order is incorrect.",
+    "ch": "收藏集的模組順序不正確.",
+    "cn": "合集的模组顺序不正确."
+   },
+   "UI_mainscreen_updateAvailable_tooltip": {
+    "en": "Collection update available:",
+    "ch": "收藏集有可用更新:",
+    "cn": "合集有可用更新:"
+   },
+   "UI_mods_ActiveModsColumn": {
+    "en": "Active mods",
+    "ch": "已啟用的模組",
+    "cn": "已启用的模组"
+   },
+   "UI_mods_LoadFromSave": {
+    "en": "LOAD FROM SAVE",
+    "ch": "從存檔載入",
+    "cn": "从存档加载"
+   },
+   "UI_mods_SaveModsColumn": {
+    "en": "Saved mods",
+    "ch": "存檔中的模組",
+    "cn": "存档中的模组"
+   },
+   "UI_mods_SaveModsTitle": {
+    "en": "Mod list changed",
+    "ch": "模組清單已變更",
+    "cn": "模组列表已更改"
+   },
+   "UI_mods_SyncAndLoad": {
+    "en": "SYNC & LOAD",
+    "ch": "同步並載入",
+    "cn": "同步并加载"
+   },
+   "UI_mods_SyncAndLoadDisabled": {
+    "en": "The map list cannot be changed in an existing save.",
+    "ch": "無法變更既有存檔的地圖清單.",
+    "cn": "无法更改现有存档的地图列表."
+   },
+   "UI_mods_cleanup_conflicts": {
+    "en": "Resolving mod conflicts...",
+    "ch": "正在解決模組衝突…",
+    "cn": "正在解决模组冲突…"
+   },
+   "UI_mods_preset_reset": {
+    "en": "RESET",
+    "ch": "重設",
+    "cn": "重置"
+   },
+   "UI_mods_preset_reset_tooltip": {
+    "en": "Clear the selected collection.",
+    "ch": "清除所選的收藏集.",
+    "cn": "清除选定的合集."
+   },
+   "UI_mods_preset_sync": {
+    "en": "SYNC",
+    "ch": "同步",
+    "cn": "同步"
+   },
+   "UI_mods_preset_update": {
+    "en": "UPDATE",
+    "ch": "更新",
+    "cn": "更新"
+   },
+   "UI_modselector_errorsDetected": {
+    "en": "Detected errors:",
+    "ch": "偵測到錯誤:",
+    "cn": "检测到错误:"
+   },
+   "UI_modselector_missingCollectionLink": {
+    "en": "collection page",
+    "ch": "收藏集頁面",
+    "cn": "合集页面"
+   },
+   "UI_modselector_missingCollectionMod": {
+    "en": "Subscribe to the mod on the {link}.",
+    "ch": "請在{link}訂閱此模組.",
+    "cn": "请在{link}订阅此模组."
+   },
+   "UI_BT_TRAP_MIN_DISTANCE_FMT": {
+    "en": "%1: at least %2 tiles away",
+    "ch": "%1: 至少相距 %2 格",
+    "cn": "%1: 至少相距 %2 格"
+   },
+   "UI_BetterContainers_Options_enableProximityItemHighlight": {
+    "en": "Highlight hovered item's source",
+    "ch": "醒目提示懸停物品的來源",
+    "cn": "高亮悬停物品的来源"
+   },
+   "UI_BetterContainers_Options_enableProximityItemHighlight_tooltip": {
+    "en": "Hover an item in proximity inventory to highlight its world container or bag. Stacks highlight all their sources.",
+    "ch": "在鄰近物品欄中將滑鼠懸停於物品上, 會醒目提示它所在的世界容器或包袋. 堆疊會醒目提示所有來源.",
+    "cn": "在邻近物品栏中将鼠标悬停在物品上, 会高亮显示它所在的世界容器或包. 堆叠会高亮显示所有来源."
+   },
+   "UI_BetterContainers_Options_preferCorpseContainerWhenNearby": {
+    "en": "Prefer Corpse container when corpses nearby",
+    "ch": "附近有屍體時優先選擇屍體容器",
+    "cn": "附近有尸体时优先选择尸体容器"
+   },
+   "UI_BetterContainers_Options_preferCorpseContainerWhenNearby_tooltip": {
+    "en": "In Dual Mode, manual lock and Auto-Lock prefer Corpses Only while corpses are nearby. When disabled, they prefer Proximity. Disabled by default.",
+    "ch": "雙重模式下, 附近有屍體時, 手動鎖定與自動鎖定會優先選擇僅屍體. 停用時則優先選擇鄰近. 預設停用.",
+    "cn": "双重模式下, 附近有尸体时, 手动锁定和自动锁定会优先选择仅尸体. 禁用时则优先选择邻近. 默认禁用."
+   },
+   "UI_BetterContainers_Options_proximityItemHighlightColor": {
+    "en": "Container hover colour",
+    "ch": "容器懸停顏色",
+    "cn": "容器悬停颜色"
+   },
+   "UI_BetterContainers_Options_proximityItemHighlightColor_tooltip": {
+    "en": "Choose the colour for hovered item sources in proximity inventory and container-button hovers while proximity highlighting is enabled. Outlines retain the normal proximity colour to keep stacked containers seamless.",
+    "ch": "啟用鄰近醒目提示時, 用於鄰近物品欄中懸停物品來源與容器按鈕懸停的顏色. 外框保留一般的鄰近顏色, 讓堆疊的容器看起來連成一片.",
+    "cn": "启用邻近高亮时, 用于邻近物品栏中悬停物品来源和容器按钮悬停的颜色. 轮廓保留常规的邻近颜色, 使堆叠的容器看起来连成一片."
    }
   },
   "MakeUp.json": {

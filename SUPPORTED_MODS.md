@@ -247,7 +247,7 @@
 | [[B41/B42] REVIVAL (Alternate Death Mechanics: Revive Your Friends, Live Again)](https://steamcommunity.com/sharedfiles/filedetails/?id=3338664412) | REVIVAL 復活 | 角色瀕死時改為倒地失能，可由隊友救起，放置過久則自行恢復或死亡並可能損失技能。 | `JaxeRevival` | 62 | — | — |
 | [Use Belt as Weapon [42MP]](https://steamcommunity.com/sharedfiles/filedetails/?id=3339423397) | 皮帶當武器 | 可將皮帶當作近戰武器使用，並可切換開關。 | `UseBeltAsWeapon` | 3 | — | — |
 | [[B42/41] WorldMap Name Symbols](https://steamcommunity.com/sharedfiles/filedetails/?id=3342110208) | — | — | `WorldMapNameSymbols` | ? | ? | — |
-| [Gyde's Trait Magazines [B42MP]](https://steamcommunity.com/sharedfiles/filedetails/?id=3342191739) | Gyde 的特質雜誌 | 新增可閱讀習得特質的雜誌，如速讀、靈巧、營養師等。 | `GydeTraitMags` | 72 | — | — |
+| [Gyde's Trait Magazines [B42MP]](https://steamcommunity.com/sharedfiles/filedetails/?id=3342191739) | Gyde 的特質雜誌 | 新增可閱讀習得特質的雜誌，如速讀、靈巧、營養師等。 | `GydeTraitMags` | 72 | ⚠️ ≥1 | — |
 | ['77 Pontiac Firebird](https://steamcommunity.com/sharedfiles/filedetails/?id=3346905070) | '77 Pontiac Firebird | 新增 1977 年 Pontiac Firebird 跑車，含 Esprit、TransAm 等版本。 | `77firebird` | 33 | — | — |
 | [[B42 Stable] More Workout Supplements](https://steamcommunity.com/sharedfiles/filedetails/?id=3348466117) | — | — | `JunkiezMoreSupplements` | 15 | — | — |
 | [Essential Car Notifications [42.19]](https://steamcommunity.com/sharedfiles/filedetails/?id=3350173580) | 必備車輛通知 | 車輛保險桿、油箱或引擎蓋損壞時顯示提示通知。 | `EssentialCarNotifications` | 9 | — | — |
@@ -607,7 +607,7 @@
 | [Unseasonal Weather](https://steamcommunity.com/sharedfiles/filedetails/?id=3582891045) | 異常天氣 | 新增異常天氣系統，支援電台天氣播報與對講機氣象讀數。 | `UnseasonalWeather` | 242 | — | — |
 | [Daihatsu Hijet S83P/S110P](https://steamcommunity.com/sharedfiles/filedetails/?id=3583266047) | Daihatsu Hijet S83P/S110P | 新增 Daihatsu Hijet 輕型卡車系列車輛及多種外觀配件。 | `Daihatsu Hijet Truck Series` | ? | — | — |
 | [Muldraugh Fire Department [B42]〔原創翻譯〕](https://steamcommunity.com/sharedfiles/filedetails/?id=3585472912) | 馬爾德勞消防局 | 馬爾德勞的消防局據點地圖。 | `beek_muldraugh_firedept` | 1 | — | — |
-| [Better Containers](https://steamcommunity.com/sharedfiles/filedetails/?id=3586216562) | — | — | `EURY_CONTAINERS` | 216 | ⚠️ ≥22 | — |
+| [Better Containers](https://steamcommunity.com/sharedfiles/filedetails/?id=3586216562) | — | — | `EURY_CONTAINERS` | 216 | ⚠️ ≥26 | — |
 | [Agrotsar Farming Company v.1.01 [B42]](https://steamcommunity.com/sharedfiles/filedetails/?id=3587117139) | Agrotsar 農機公司（B42 移植版） | 新增 Oleg Deere 拖拉機與可拖曳的犁、播種機拖車，可放下犁頭翻土與開關播種，犁頭與種子箱等零件可自製。 | `agrotsar42` | 27 | — | — |
 | [Ford Excursion 2005 by Papa_Chad](https://steamcommunity.com/sharedfiles/filedetails/?id=3588624649) | Ford Excursion 2005 by Papa_Chad | 新增 2005 年 Ford Excursion 大型 SUV 車輛。 | `FordExcursion2005PapaChad` | ? | — | — |
 | [SnackTime 89 [B42 SP/MP]](https://steamcommunity.com/sharedfiles/filedetails/?id=3589560764) | SnackTime 89 | 新增大量 80 年代風格零食與飲料，如汽水、餅乾、巧克力棒。 | `SnackTime89` | 450 | — | — |
