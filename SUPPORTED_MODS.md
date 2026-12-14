@@ -10,7 +10,7 @@
 > 「涵蓋範圍」欄若有 ⚠️，代表該 MOD 有部分文字沒有走遊戲的翻譯機制（Lua 寫死、自有文字系統等），本包（以及任何翻譯包）都無法覆蓋，該部分會維持英文。
 > 此欄為**遇到才查證**的登記，並非全庫普查；空白只代表未發現或未查證，不保證完全涵蓋。
 
-共支援 **1525 個 Workshop 模組**（2209 個 mod ID）；另 **18 個已下架**（翻譯保留，見文末）。
+共支援 **1524 個 Workshop 模組**（2208 個 mod ID）；另 **19 個已下架**（翻譯保留，見文末）。
 
 | MOD | 中文名稱 | 摘要 | Mod IDs | 鍵數 | 覆寫本體 | 涵蓋範圍 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -414,7 +414,6 @@
 | [Expanded Professions](https://steamcommunity.com/sharedfiles/filedetails/?id=3440958051) | 擴充職業 | 新增苦行僧、囚犯、郵差、醫護人員等多種職業與特質選擇。 | `obstructedsExpandedProfessions` | 14 | — | — |
 | [[J&G] Trauma Responder Uniform [B42/41]](https://steamcommunity.com/sharedfiles/filedetails/?id=3443982326) | J&G 創傷急救員制服 | 新增創傷急救員系列制服、護具與收納包，醫療與軍事區生成機率可調。 | `[J&G] Trauma Responder Uniform` | 78 | — | — |
 | [Farming Expansion B42](https://steamcommunity.com/sharedfiles/filedetails/?id=3444499190) | 農耕擴充 B42 | 新增蘋果樹、櫻桃樹、葡萄藤等作物與樹苗盒，以及發酵罐、發酵桶、木桶等容器，附專屬製作分類。 | `FE_RTS` | 49 | — | — |
-| [Tow Truck [B42]](https://steamcommunity.com/sharedfiles/filedetails/?id=3446203945) | 拖吊車 | 新增拖吊車輛，可掛鉤牽引車輛並調整牽引高度。 | `STowTruck_B42`, `STowTruck_SVUPatch_B42` | 24 | — | — |
 | [[B42]KillMingLake 落明湖〔原創翻譯〕](https://steamcommunity.com/sharedfiles/filedetails/?id=3446958402) | 落明湖 | 位於肯塔基州的落明湖地圖。 | `KillMingLake` | 2 | — | — |
 | ['66 Pontiac LeMans / GTO](https://steamcommunity.com/sharedfiles/filedetails/?id=3447272250) | '66 Pontiac LeMans / GTO | 新增 1966 年 Pontiac LeMans 與 GTO 車輛，含敞篷版與可拆卸車頂。 | `66pontiacLeMans` | 28 | — | — |
 | [Drink Smart [B42.12 - 42.19]](https://steamcommunity.com/sharedfiles/filedetails/?id=3447775367) | 智慧飲水 | 改善飲水行為，可設定不口渴時也能從選單飲水。 | `Drink_Smart` | 9 | — | — |
@@ -915,7 +914,7 @@
 | [Icons Inventory](https://steamcommunity.com/sharedfiles/filedetails/?id=3718412967) | 圖示物品欄（Icons Inventory） | 以圖示手勢操作物品欄：點擊搜刮、長按多選、滾動切換容器，含新手引導並可在選項中自訂或恢復傳統操作。 | `IconsInventory` | 28 | — | — |
 | [EBFModPack](https://steamcommunity.com/sharedfiles/filedetails/?id=3718616260) | — | — | `ebfadminfix`, `ebfchainsaw`, `ebfchainsawskin`, `ebfdamnlibfix`, `ebfsensofencing` | 561 | — | — |
 | [Military Tents [B42.17+ MP]](https://steamcommunity.com/sharedfiles/filedetails/?id=3718884098) | — | — | `RCMilitaryTentsMod` | 73 | — | — |
-| [[J&G] ODST [B42/41]](https://steamcommunity.com/sharedfiles/filedetails/?id=3719531113) | — | — | `[J&G] ODST` | 43 | — | — |
+| [[J&G] ODST [B42/41]](https://steamcommunity.com/sharedfiles/filedetails/?id=3719531113) | — | — | `JnG_ODST` | 43 | — | — |
 | [[B42] Anomalies](https://steamcommunity.com/sharedfiles/filedetails/?id=3719538235) | — | — | `AnomaliesB42` | 85 | — | — |
 | [AutoOpenDoorsWhileDriving](https://steamcommunity.com/sharedfiles/filedetails/?id=3719603024) | — | — | `AutoOpenDoorsWhileDriving` | 2 | — | — |
 | [The Director](https://steamcommunity.com/sharedfiles/filedetails/?id=3720305815) | — | — | `ZombieTactician` | 59 | — | — |
@@ -1474,7 +1473,7 @@
 | [Cheat Menu 2.0 - Rax's Reborn [B42.21]](https://steamcommunity.com/sharedfiles/filedetails/?id=3815818643) | Cheat Menu 2.0 作弊選單 - Rax 重生版 | 整合作弊、沙盒與管理工具的選單，可治療、開無敵或隱身、調整技能經驗與配方，介面有多種主題樣式。 | `RaxCheatMenu` | 1626 | — | ⚠️ 簡中：MOD 讀介面文字時先查自帶的簡中語系表（RaxLang.lua 的 RaxLang.getText），自帶表有收錄的字串會顯示 MOD 自己的簡中，本包簡中只補它沒收的部分；繁中不受影響。 |
 | [Flesh & Blood: The 1993 Bodies](https://steamcommunity.com/sharedfiles/filedetails/?id=3815950578) | Flesh & Blood：1993 屍體 | 以原版畫風重繪更細緻的殭屍外觀，殭屍會隨時間腐爛，身上帶著其他倖存者與你的武器留下的傷痕。 | `FleshAndBlood1993`, `FleshAndBlood1993Java`, `FleshAndBlood1993NoUnderwear` | 11 | — | — |
 | [Better Bodies](https://steamcommunity.com/sharedfiles/filedetails/?id=3815952291) | Better Bodies 更好的身體 | 重繪角色身體與皮膚材質，增加臉部選擇，身體會反映角色狀態，並新增傷口圖案與永久疤痕。 | `BetterBodies`, `BetterBodiesFaces`, `BetterBodiesGameHands`, `BetterBodiesJava`, `BetterBodiesNoUnderwear` | 38 | — | — |
-| [Sandevistan](https://steamcommunity.com/sharedfiles/filedetails/?id=3816048725) | Sandevistan 斯安威斯坦 | 新增《電馭叛客 2077》風格的脊椎植入物，可讓周圍殭屍進入慢動作、自身行動加速，代價是身體負擔。 | `Sandevistan`, `SandevistanFX`, `SandevistanPsychosis`, `SandevistanViewpoint` | 1192 | — | — |
+| [Sandevistan](https://steamcommunity.com/sharedfiles/filedetails/?id=3816048725) | Sandevistan 斯安威斯坦 | 新增《電馭叛客 2077》風格的脊椎植入物，可讓周圍殭屍進入慢動作、自身行動加速，代價是身體負擔。 | `Sandevistan`, `SandevistanFX`, `SandevistanMind`, `SandevistanPsychosis`, `SandevistanViewpoint` | 1192 | — | — |
 | [Hardship: Inertia〔原創翻譯〕](https://steamcommunity.com/sharedfiles/filedetails/?id=3816083168) | Hardship：慣性 | Hardship 系列的身體動作：可以趴下、四肢著地或仰躺移動，也能靠牆坐下、翻過櫃檯等矮家具；起步、停步與轉向帶有慣性，撞牆會彈開，被身後殭屍抓住會被往後拉。另能趴著或蹲低射擊，並加入手動換彈匣與拉動槍機。 | `HardshipInertia` | 90 | — | — |
 | [True Sleep Everywhere](https://steamcommunity.com/sharedfiles/filedetails/?id=3816309551) | True Sleep Everywhere 真實睡眠動作 | 啟用遊戲內建卻未使用的睡眠動畫，角色會躺上床入睡再起身，也能席地打盹。 | `TrueSleepEverywhere` | 15 | — | — |
 | [My So-Called Fashion](https://steamcommunity.com/sharedfiles/filedetails/?id=3816335149) | My So-Called Fashion 我的時尚 | 新增將上衣綁腰、背包鬆背、眼鏡戴頭上、耳罩掛脖子等穿搭方式與原創服裝。 | `P4MySoCalledFashion` | 24 | — | — |
@@ -1540,12 +1539,13 @@
 | [More Builds (B42)〔原創翻譯〕](https://steamcommunity.com/sharedfiles/filedetails/?id=515555911) | 更多建築 | 新增大量原版風格家具、家電、牆面、門窗、地板與戶外物件的建造介面. | `MoreBuilds` | 1363 | — | — |
 | [US Military Pack [B 41\|42.12\|42.13]](https://steamcommunity.com/sharedfiles/filedetails/?id=612100872) | 美軍裝備包 | 新增 OCP 與 UCP 迷彩的美軍制服與多款軍用背包，殭屍生成機率可調。 | `USMilitaryPack` | 9 | — | — |
 
-## 已下架模組（18 個，翻譯保留）
+## 已下架模組（19 個，翻譯保留）
 
 以下模組已無法於 Workshop 存取（作者隱藏／移除或遭下架）。翻譯內容保留，既有訂閱者與側載玩家仍可使用；若重新上架會自動恢復追蹤並移回上表。
 
 | MOD | 中文名稱 | 摘要 | Mod IDs | 鍵數 | 覆寫本體 | 涵蓋範圍 | 下架偵測 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| [Tow Truck [B42]](https://steamcommunity.com/sharedfiles/filedetails/?id=3446203945) | 拖吊車 | 新增拖吊車輛，可掛鉤牽引車輛並調整牽引高度。 | `STowTruck_B42`, `STowTruck_SVUPatch_B42` | 24 | — | — | 2026-12-14 |
 | [Matheba's Cheat Menu](https://steamcommunity.com/sharedfiles/filedetails/?id=3495695428) | Matheba 的作弊選單 | 透過右鍵選單提供作弊功能，例如添加火焰、添加柴火、學會所有配方等。 | `MathebasInfiniteAmmo` | 230 | — | — | 2026-11-09 |
 | [[Federal Rangers] CHIMERA V11 [B42.13.1+]](https://steamcommunity.com/sharedfiles/filedetails/?id=3564110652) | [Federal Rangers] CHIMERA V11 | 新增大量戰術服裝與裝備，如背包、頭盔耳機與護具。 | `Federal_Rangers_Chimera`, `Federal_Rangers_Chimera_PatchN1` | 110 | — | — | 2026-07-18 |
 | [Todo Caserito [Build 42/42.19 SP/MP]](https://steamcommunity.com/sharedfiles/filedetails/?id=3600616323) | Todo Caserito 家常料理 | 新增拉美風家常料理與配方，如薯條、塔可、玉米餅與布丁等。 | `Todo Caserito` | 410 | — | ⚠️ 有一項配方名稱（代號 MakeTortilla）與草藥師、Abuelita Linda 兩個 MOD 撞名、卻是不同的食物——本 MOD 的是阿根廷豬油餅（tortillas de grasa），那兩邊的同一代號是墨西哥玉米餅。翻譯包只有一份全域文字表、無法依玩家啟用了哪些 MOD 切換，任一譯名都會讓另一批玩家看到錯的內容，故此鍵不出貨、遊戲內顯示該 MOD 自己的英文原文。本 MOD 另有專門表示玉米餅的配方（MakeTortillaCasera），該項不受影響。 | 2026-09-12 |
