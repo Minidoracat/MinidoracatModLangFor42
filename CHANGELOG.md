@@ -4,6 +4,16 @@
 
 格式基於 [Keep a Changelog](https://keepachangelog.com/zh-TW/1.1.0/)，版本號遵循 `{PZ版本}-{Mod主版本}.{次版本}.{修訂}` 格式。
 
+## [Unreleased]
+
+### Added
+
+- Knox Inventory 的「物品欄貪吃蛇」補上 28 項繁簡中文，包含模式說明、操作提示、獎勵與計分。
+
+### Changed
+
+- Knox Inventory 的口袋容量明細將「雙手與腰間」改為「初始格數」，方便區分角色原有的格數與衣物提供的格數。
+
 ## [42.22.2-1.96.0] - 2026-12-14
 
 ### Added
