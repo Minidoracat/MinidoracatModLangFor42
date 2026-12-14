@@ -6904,6 +6904,46 @@
     "en": "Call airstrike",
     "ch": "呼叫空襲",
     "cn": "呼叫空袭"
+   },
+   "ContextMenu_TABAS_AddBubbleBath": {
+    "en": "Add Bubble Bath",
+    "ch": "加入泡泡浴液",
+    "cn": "添加泡泡浴液"
+   },
+   "ContextMenu_TABAS_AddBubbleBath_Tooltip": {
+    "en": "Use one dose to create a bubble bath for 90 in-game minutes. <LINE> Adding more resets the remaining time to 90 minutes. Can be combined with bath salts.",
+    "ch": "加入一份泡泡浴液, 泡泡可維持遊戲內 90 分鐘. <LINE> 再次加入會將剩餘時間重設為 90 分鐘. 可與浴鹽併用.",
+    "cn": "添加一份泡泡浴液, 泡泡可持续游戏内 90 分钟. <LINE> 再次添加会将剩余时间重置为 90 分钟. 可与浴盐一起使用."
+   },
+   "ContextMenu_TABAS_NotEnoughSoap": {
+    "en": "Soap is missing or insufficient.",
+    "ch": "肥皂不足或沒有肥皂.",
+    "cn": "肥皂不足或没有肥皂."
+   },
+   "ContextMenu_TABAS_RevertToWaterBottle": {
+    "en": "Wash Bottle",
+    "ch": "清洗瓶子",
+    "cn": "清洗瓶子"
+   },
+   "ContextMenu_TABAS_RevertToWaterBottle_NotAvailable": {
+    "en": "Clean water is required in your inventory.",
+    "ch": "物品欄中需要有乾淨的水.",
+    "cn": "物品栏中需要有干净的水."
+   },
+   "ContextMenu_TABAS_RevertToWaterBottle_Tooltip": {
+    "en": "Clean the bottle so it can be reused.",
+    "ch": "清洗瓶子以便重複使用.",
+    "cn": "清洗瓶子以便重复使用."
+   },
+   "ContextMenu_TABAS_RinseFoam": {
+    "en": "Rinse Off Foam",
+    "ch": "沖掉泡沫",
+    "cn": "冲掉泡沫"
+   },
+   "ContextMenu_TABAS_UseSoapLabel": {
+    "en": "Use Soap",
+    "ch": "使用肥皂",
+    "cn": "使用肥皂"
    }
   },
   "Fluids.json": {
@@ -15087,9 +15127,9 @@
     "cn": "处理严重状态的进阶治愈法术."
    },
    "IGUI_DeadMagic_SpellDesc_fire_bolt": {
-    "en": "Ranged fire bolt that damages and ignites targets.",
-    "ch": "遠程火焰箭, 傷害並點燃目標.",
-    "cn": "远程火焰箭, 伤害并点燃目标."
+    "en": "Fire a bolt that can ignite its target. Hitting an obstacle or killing a target can start a ground fire.",
+    "ch": "射出火焰箭, 有機會點燃目標. 擊中障礙物或擊殺目標時, 可能引燃地面.",
+    "cn": "射出火焰箭, 有几率点燃目标. 击中障碍物或击杀目标时, 可能引燃地面."
    },
    "IGUI_DeadMagic_SpellDesc_flame_gout": {
     "en": "Forward cone of flame that burns enemies and terrain.",
@@ -170783,6 +170823,167 @@
     "en": "INVENTORY FULL!",
     "ch": "物品欄已滿!",
     "cn": "物品栏已满!"
+   },
+   "IGUI_TABAS_BubbleBath": {
+    "en": "Bubbles",
+    "ch": "泡泡",
+    "cn": "泡泡"
+   },
+   "IGUI_TABAS_BubbleBathDropBox": {
+    "en": "Drop bubble bath solution here, or click to select a nearby bottle.",
+    "ch": "將泡泡浴液拖到這裡, 或點一下從附近的瓶子中選取.",
+    "cn": "将泡泡浴液拖到这里, 或点击选择附近的瓶子."
+   },
+   "IGUI_TABAS_BubbleBathMinutes": {
+    "en": "%1m",
+    "ch": "%1 分鐘",
+    "cn": "%1 分钟"
+   },
+   "IGUI_TABAS_BubbleBathRemaining": {
+    "en": "Bubbles remaining: %1 minutes",
+    "ch": "泡泡剩餘時間: %1 分鐘",
+    "cn": "泡泡剩余时间: %1 分钟"
+   },
+   "IGUI_3DP_Filter_Printable": {
+    "en": "Printable only",
+    "ch": "只顯示可列印的項目",
+    "cn": "仅显示可打印的项目"
+   },
+   "IGUI_3DP_Info_PrintRiskBreakdown": {
+    "en": "Jam %.1f%% / Fail %.1f%% / Extrusion %.1f%%",
+    "ch": "堵塞 %.1f%% / 失敗 %.1f%% / 擠出錯誤 %.1f%%",
+    "cn": "堵塞 %.1f%% / 失败 %.1f%% / 挤出错误 %.1f%%"
+   },
+   "IGUI_3DP_Info_RecycleInputs": {
+    "en": "Inputs available / required: %d / %d",
+    "ch": "可用 / 所需原料: %d / %d",
+    "cn": "可用 / 所需原料: %d / %d"
+   },
+   "IGUI_3DP_Info_RecyclePower": {
+    "en": "Power source",
+    "ch": "電源",
+    "cn": "电源"
+   },
+   "IGUI_3DP_Info_RecyclePowerUnmetered": {
+    "en": "Recycler consumption is not metered",
+    "ch": "回收機不計耗電量",
+    "cn": "回收机不计耗电量"
+   },
+   "IGUI_3DP_Info_RecycleReserved": {
+    "en": "Reserved: %d inputs, %d empty spools",
+    "ch": "已預留: %d 個原料, %d 個空線盤",
+    "cn": "已预留: %d 个原料, %d 个空线盘"
+   },
+   "IGUI_3DP_Info_RecycleResult": {
+    "en": "Recycling result",
+    "ch": "回收結果",
+    "cn": "回收结果"
+   },
+   "IGUI_3DP_Info_RecycleSpools": {
+    "en": "Empty spools available / required: %d / %d",
+    "ch": "可用 / 所需空線盤: %d / %d",
+    "cn": "可用 / 所需空线盘: %d / %d"
+   },
+   "IGUI_3DP_Info_RecycleYield": {
+    "en": "Yield if successful",
+    "ch": "成功時產出",
+    "cn": "成功时产出"
+   },
+   "IGUI_3DP_Reason_NoRecycleInput": {
+    "en": "Not enough recyclable inputs",
+    "ch": "可回收原料不足",
+    "cn": "可回收原料不足"
+   },
+   "IGUI_3DP_Time_InGame": {
+    "en": "in-game",
+    "ch": "遊戲內",
+    "cn": "游戏内"
+   },
+   "IGUI_3DP_Time_Real": {
+    "en": "real",
+    "ch": "現實",
+    "cn": "现实"
+   },
+   "IGUI_3DP_Unit_Spools": {
+    "en": "spools",
+    "ch": "個線盤",
+    "cn": "个线盘"
+   },
+   "IGUI_FR_ModOptions_Title": {
+    "en": "FR Certified Used Cars",
+    "ch": "FR 認證二手車",
+    "cn": "FR 认证二手车"
+   },
+   "IGUI_FR_ModOptions_Warn256": {
+    "en": "Warn about the 256 vehicle texture size",
+    "ch": "車輛紋理尺寸為 256 時發出警告",
+    "cn": "车辆纹理尺寸为 256 时发出警告"
+   },
+   "IGUI_FR_ModOptions_Warn512": {
+    "en": "Warn about the 512 vehicle texture size without the 512 pack",
+    "ch": "車輛紋理尺寸為 512 且未啟用 512 紋理包時發出警告",
+    "cn": "车辆纹理尺寸为 512 且未启用 512 纹理包时发出警告"
+   },
+   "IGUI_FR_ModOptions_WarnPack": {
+    "en": "Warn when the 512 pack is on at 1024 or higher",
+    "ch": "車輛紋理尺寸為 1024 或更高且啟用 512 紋理包時發出警告",
+    "cn": "车辆纹理尺寸为 1024 或更高且启用 512 纹理包时发出警告"
+   },
+   "IGUI_FR_TextureWarning_256": {
+    "en": "FR Certified Used Cars: your Max Vehicle Texture Size is 256. At that size plain paint jobs on FR cars come out grey or black, even with the 512 texture pack. Set it to 1024 in Options > Display (needs a restart), or 512 together with the optional 512 texture pack.",
+    "ch": "FR 認證二手車: 你的最大車輛紋理尺寸為 256. 在此尺寸下, FR 車輛的素色烤漆會顯示為灰色或黑色, 即使使用 512 紋理包也一樣. 請到遊戲選項 > 顯示與效能, 將它設為 1024 (需要重啟), 或設為 512 並搭配選用的 512 紋理包.",
+    "cn": "FR 认证二手车: 你的最大车辆纹理尺寸为 256. 在此尺寸下, FR 车辆的纯色涂装会显示为灰色或黑色, 即使使用 512 纹理包也一样. 请到游戏选项 > 显示, 将其设为 1024 (需要重启), 或设为 512 并搭配可选的 512 纹理包."
+   },
+   "IGUI_FR_TextureWarning_512": {
+    "en": "FR Certified Used Cars: your Max Vehicle Texture Size is 512. At that size the game shrinks FR's textures itself, and plain paint jobs come out grey or black. Set it to 1024 in Options > Display (needs a restart), or enable the optional \"512 Textures\" mod in your mod list. It comes with FR, nothing extra to subscribe to.",
+    "ch": "FR 認證二手車: 你的最大車輛紋理尺寸為 512. 在此尺寸下, 遊戲會自行縮小 FR 的紋理, 素色烤漆會顯示為灰色或黑色. 請到遊戲選項 > 顯示與效能, 將它設為 1024 (需要重啟), 或在模組清單中啟用 FR 隨附的 \"512 Textures\" 模組, 不需額外訂閱.",
+    "cn": "FR 认证二手车: 你的最大车辆纹理尺寸为 512. 在此尺寸下, 游戏会自行缩小 FR 的纹理, 纯色涂装会显示为灰色或黑色. 请到游戏选项 > 显示, 将其设为 1024 (需要重启), 或在模组列表中启用 FR 自带的 \"512 Textures\" 模组, 无需额外订阅."
+   },
+   "IGUI_FR_TextureWarning_DontShow": {
+    "en": "Don't show again",
+    "ch": "不再顯示",
+    "cn": "不再显示"
+   },
+   "IGUI_FR_TextureWarning_PackUnneeded": {
+    "en": "FR Certified Used Cars: the 512 texture pack is enabled, but your Max Vehicle Texture Size is 1024 or higher. You don't need the pack: disable it to get FR's full-detail textures.",
+    "ch": "FR 認證二手車: 已啟用 512 紋理包, 但你的最大車輛紋理尺寸為 1024 或更高. 你不需要這個紋理包: 停用它即可取得 FR 的完整細節紋理.",
+    "cn": "FR 认证二手车: 已启用 512 纹理包, 但你的最大车辆纹理尺寸为 1024 或更高. 你不需要这个纹理包: 禁用它即可获得 FR 的完整细节纹理."
+   },
+   "IGUI_MGsMRE_SmokedPasteHot": {
+    "en": "Hot Smoked River Eel and Bamboo-Shoot Paste",
+    "ch": "煙燻河鰻竹筍糊 (熱)",
+    "cn": "烟熏河鳗竹笋糊 (热)",
+    "_note": "#1737：MGsMRE_FRH_Core.lua 的 mgsText 查不到此鍵時採用 MGsMRE_FRH_Data.lua 的英文後備值（en 欄）。譯名對齊 MGsMRE.SmokedPasteHot。"
+   },
+   "IGUI_MGsMRE_SmokedPasteHotSauce": {
+    "en": "Hot Smoked River Eel and Bamboo-Shoot Paste + Hot Sauce",
+    "ch": "煙燻河鰻竹筍糊 (熱) + 辣醬",
+    "cn": "烟熏河鳗竹笋糊 (热) + 辣酱",
+    "_note": "#1737：MGsMRE_FRH_Core.lua 的 mgsText 查不到此鍵時採用 MGsMRE_FRH_Data.lua 的英文後備值（en 欄）。譯名對齊 MGsMRE.SmokedPasteHot。"
+   },
+   "IGUI_MGsMRE_BambooCrabMashHot": {
+    "en": "Hot Bamboo-Steamed River Crab and Coconut-Turmeric Mash",
+    "ch": "竹蒸河蟹與椰子薑黃泥 (熱)",
+    "cn": "竹蒸河蟹与椰子姜黄泥 (热)",
+    "_note": "#1737：MGsMRE_FRH_Core.lua 的 mgsText 查不到此鍵時採用 MGsMRE_FRH_Data.lua 的英文後備值（en 欄）。譯名對齊 MGsMRE.BambooCrabMashHot。"
+   },
+   "IGUI_MGsMRE_BambooCrabMashHotSauce": {
+    "en": "Hot Bamboo-Steamed River Crab and Coconut-Turmeric Mash + Hot Sauce",
+    "ch": "竹蒸河蟹與椰子薑黃泥 (熱) + 辣醬",
+    "cn": "竹蒸河蟹与椰子姜黄泥 (热) + 辣酱",
+    "_note": "#1737：MGsMRE_FRH_Core.lua 的 mgsText 查不到此鍵時採用 MGsMRE_FRH_Data.lua 的英文後備值（en 欄）。譯名對齊 MGsMRE.BambooCrabMashHot。"
+   },
+   "IGUI_MGsMRE_PeatDuckConfitHot": {
+    "en": "Hot Peat-Smoked Duck and Black Chanterelle Bog-Butter Confit",
+    "ch": "泥炭燻鴨佐黑雞油菌 (沼澤奶油油封) (熱)",
+    "cn": "泥炭熏鸭配黑鸡油菌 (沼泽黄油油封) (热)",
+    "_note": "#1737：MGsMRE_FRH_Core.lua 的 mgsText 查不到此鍵時採用 MGsMRE_FRH_Data.lua 的英文後備值（en 欄）。譯名對齊 MGsMRE.PeatDuckConfitHot。"
+   },
+   "IGUI_MGsMRE_PeatDuckConfitHotSauce": {
+    "en": "Hot Peat-Smoked Duck and Black Chanterelle Bog-Butter Confit + Hot Sauce",
+    "ch": "泥炭燻鴨佐黑雞油菌 (沼澤奶油油封) (熱) + 辣醬",
+    "cn": "泥炭熏鸭配黑鸡油菌 (沼泽黄油油封) (热) + 辣酱",
+    "_note": "#1737：MGsMRE_FRH_Core.lua 的 mgsText 查不到此鍵時採用 MGsMRE_FRH_Data.lua 的英文後備值（en 欄）。譯名對齊 MGsMRE.PeatDuckConfitHot。"
    }
   },
   "ItemName.json": {
@@ -343072,6 +343273,196 @@
     "en": "Kentucky Ranger [Operator] Boonie [Camo D]",
     "ch": "操作員奔尼帽 [S] (肯塔基遊騎兵) [迷彩 D]",
     "cn": "肯塔基游骑兵 [作战] 奔尼帽 [S] [迷彩 D]"
+   },
+   "TABAS.BubbleBathSolution": {
+    "en": "Bubble Bath Solution",
+    "ch": "泡泡浴液",
+    "cn": "泡泡浴液"
+   },
+   "TABAS.BubbleBathSolutionEmpty": {
+    "en": "Bubble Bath Solution (Empty)",
+    "ch": "泡泡浴液 (空)",
+    "cn": "泡泡浴液 (空)"
+   },
+   "TABAS.CraftedBubbleBathSolution": {
+    "en": "Bubble Bath Solution (Plastic Bottle)",
+    "ch": "塑膠瓶 (泡泡浴液)",
+    "cn": "塑料瓶 (泡泡浴液)"
+   },
+   "TABAS.CraftedBubbleBathSolutionEmpty": {
+    "en": "Bubble Bath Solution (Empty)",
+    "ch": "泡泡浴液 (空)",
+    "cn": "泡泡浴液 (空)"
+   },
+   "MGsMRE.LabradorTea": {
+    "en": "Labrador Tea and Crushed Juniper Tonic",
+    "ch": "拉布拉多茶與碎杜松子提神飲",
+    "cn": "拉布拉多茶与碎杜松子提神饮料"
+   },
+   "MGsMRE.SimLobsterThermidor": {
+    "en": "Lobster Thermidor",
+    "ch": "法式焗烤龍蝦",
+    "cn": "法式焗龙虾"
+   },
+   "MGsMRE.BambooCrabMashOpen": {
+    "en": "Bamboo-Steamed River Crab and Coconut-Turmeric Mash",
+    "ch": "竹蒸河蟹與椰子薑黃泥",
+    "cn": "竹蒸河蟹与椰子姜黄泥"
+   },
+   "MGsMRE.SimBirthdayCake": {
+    "en": "Leftover Birthday Slice",
+    "ch": "吃剩的生日蛋糕片",
+    "cn": "吃剩的生日蛋糕片"
+   },
+   "MGsMRE.WoodlandBoreal": {
+    "en": "Boreal Woodland Forager MRE",
+    "ch": "北方林地採集者 MRE",
+    "cn": "北方林地采集者 MRE"
+   },
+   "MGsMRE.SaltGinger": {
+    "en": "Sea-Salt and Dried Ginger Motion Sickness Lozenges",
+    "ch": "海鹽乾薑防暈含片",
+    "cn": "海盐干姜防晕含片"
+   },
+   "MGsMRE.MorelLeekPaste": {
+    "en": "Fermented Morel and Wild Leek Umami Paste",
+    "ch": "發酵羊肚菌野韭鮮味醬",
+    "cn": "发酵羊肚菌野韭鲜味酱"
+   },
+   "MGsMRE.PeatDuckConfit": {
+    "en": "Peat Duck and Chanterelle Bog Confit",
+    "ch": "泥炭燻鴨佐雞油菌 (沼澤奶油油封)",
+    "cn": "泥炭熏鸭配鸡油菌 (沼泽黄油油封)"
+   },
+   "MGsMRE.PeatBog": {
+    "en": "Tundra and Bog Expedition MRE",
+    "ch": "凍原沼澤探險 MRE",
+    "cn": "冻原沼泽探险 MRE"
+   },
+   "MGsMRE.KelpSardine": {
+    "en": "Sun-Dried Kelp and Smoked Sardine Rice Cakes",
+    "ch": "日曬海帶煙燻沙丁魚米糕",
+    "cn": "日晒海带烟熏沙丁鱼米糕"
+   },
+   "MGsMRE.SimStuSurprise": {
+    "en": "Stu Surprise",
+    "ch": "驚喜燉菜",
+    "cn": "惊喜炖菜"
+   },
+   "MGsMRE.CloudLingon": {
+    "en": "Cloudberry and Lingonberry Marrow Squares",
+    "ch": "雲莓越橘骨髓方塊",
+    "cn": "云莓越橘骨髓方块"
+   },
+   "MGsMRE.LemongrassPandanCoco": {
+    "en": "Crushed Lemongrass Pandan and Coconut-Water Concentrate",
+    "ch": "碎香茅香蘭葉椰子水濃縮液",
+    "cn": "碎香茅斑斓叶椰子水浓缩液"
+   },
+   "MGsMRE.EyeChili": {
+    "en": "Fermented Bird's-Eye Chili and Tamarind Paste",
+    "ch": "發酵朝天椒羅望子醬",
+    "cn": "发酵朝天椒罗望子酱"
+   },
+   "MGsMRE.SimPancakes": {
+    "en": "Stack of Pancakes",
+    "ch": "一疊美式鬆餅",
+    "cn": "一叠薄煎饼"
+   },
+   "MGsMRE.PeatDuckConfitHot": {
+    "en": "Hot Peat-Smoked Duck and Black Chanterelle Bog-Butter Confit",
+    "ch": "泥炭燻鴨佐黑雞油菌 (沼澤奶油油封) (熱)",
+    "cn": "泥炭熏鸭配黑鸡油菌 (沼泽黄油油封) (热)"
+   },
+   "MGsMRE.BambooCrabMashHot": {
+    "en": "Hot Bamboo-Steamed River Crab and Coconut-Turmeric Mash",
+    "ch": "竹蒸河蟹與椰子薑黃泥 (熱)",
+    "cn": "竹蒸河蟹与椰子姜黄泥 (热)"
+   },
+   "MGsMRE.AshAcornHazel": {
+    "en": "Ash-Baked Acorn and Hazelnut Bannock",
+    "ch": "炭灰烤橡實榛果班諾克餅",
+    "cn": "炭灰烤橡子榛子班诺克饼"
+   },
+   "MGsMRE.SimGelatin": {
+    "en": "Infinite Gelatin Mold",
+    "ch": "無限模製果凍",
+    "cn": "无限模制果冻"
+   },
+   "MGsMRE.PeatDuckConfitOpen": {
+    "en": "Peat-Smoked Duck and Black Chanterelle Bog-Butter Confit",
+    "ch": "泥炭燻鴨佐黑雞油菌 (沼澤奶油油封)",
+    "cn": "泥炭熏鸭配黑鸡油菌 (沼泽黄油油封)"
+   },
+   "MGsMRE.SimPlumbobFizz": {
+    "en": "Plumbob Fizz",
+    "ch": "綠鑽汽水",
+    "cn": "绿钻汽水"
+   },
+   "MGsMRE.CashewMango": {
+    "en": "Palm-Sugar Roasted Cashew and Dried Mango Block",
+    "ch": "棕櫚糖烤腰果芒果乾塊",
+    "cn": "棕榈糖烤腰果芒果干块"
+   },
+   "MGsMRE.AlderBrick": {
+    "en": "Alder-Smoked Venison and Juniper Pemmican Brick",
+    "ch": "赤楊木煙燻鹿肉杜松子乾肉餅磚",
+    "cn": "赤杨木熏鹿肉杜松子干肉饼砖"
+   },
+   "MGsMRE.SimLifeRation": {
+    "en": "SimLife Field Ration",
+    "ch": "SimLife 野戰口糧",
+    "cn": "SimLife 野战口粮"
+   },
+   "MGsMRE.KelpBamboo": {
+    "en": "Tropical Coast Forager MRE",
+    "ch": "熱帶海岸採集者 MRE",
+    "cn": "热带海岸采集者 MRE"
+   },
+   "MGsMRE.PineCedar": {
+    "en": "Pine-Pitch Tinder and Cedar Salt Chews",
+    "ch": "松脂火絨與雪松鹽嚼塊",
+    "cn": "松脂火绒与雪松盐嚼块"
+   },
+   "MGsMRE.MossHardtack": {
+    "en": "Reindeer-Moss and Rye Hardtack Sourdough",
+    "ch": "馴鹿苔黑麥酸種硬餅乾",
+    "cn": "驯鹿苔黑麦酸种硬饼干"
+   },
+   "MGsMRE.SimAutumnSalad": {
+    "en": "Autumn Salad",
+    "ch": "秋季沙拉",
+    "cn": "秋季沙拉"
+   },
+   "MGsMRE.SimGrilledCheese": {
+    "en": "Aspirational Grilled Cheese",
+    "ch": "抱負烤乳酪三明治",
+    "cn": "抱负烤奶酪三明治"
+   },
+   "MGsMRE.SpruceResinButter": {
+    "en": "Spruce-Tip and Pine-Resin Honey Butter",
+    "ch": "雲杉嫩芽松脂蜂蜜奶油",
+    "cn": "云杉嫩芽松脂蜂蜜黄油"
+   },
+   "MGsMRE.BlackRosehip": {
+    "en": "Wild Blackberry and Rosehip Fruit Leather",
+    "ch": "野生黑莓玫瑰果水果軟片",
+    "cn": "野生黑莓玫瑰果果丹皮"
+   },
+   "MGsMRE.BirchCharcoal": {
+    "en": "Dried Birch-Polypore with Charcoal",
+    "ch": "乾燥樺剝管菌配木炭",
+    "cn": "干燥桦剥管菌配木炭"
+   },
+   "MGsMRE.BirchRootBrew": {
+    "en": "Birch-Chaga and Roasted Dandelion Root Brew Pouch",
+    "ch": "白樺茸烘焙蒲公英根沖泡袋",
+    "cn": "白桦茸烘焙蒲公英根冲泡袋"
+   },
+   "MGsMRE.BambooCrabMash": {
+    "en": "Bamboo River Crab and Coconut Mash",
+    "ch": "竹蒸河蟹與椰子泥",
+    "cn": "竹蒸河蟹与椰子泥"
    }
   },
   "Print_Media.json": {
@@ -361948,12 +362339,6 @@
     "cn": "用无焰加热器加热",
     "_note": "2026-10-26 As1 v3.12.0 只收了 B41 前綴鍵 Recipe_Heatwithaheater_BeefGravyPack（B42 不讀），補 B42 實際查的裸鍵，譯文沿用前綴鍵；上游沒有 script DisplayName，en 取前綴鍵英文"
    },
-   "Heatwithaheater_BurritoBowl": {
-    "en": "Heat with Flameless Heater",
-    "ch": "用無焰加熱器加熱",
-    "cn": "用无焰加热器加热",
-    "_note": "2026-10-26 As1 v3.12.0 只收了 B41 前綴鍵 Recipe_Heatwithaheater_BurritoBowl（B42 不讀），補 B42 實際查的裸鍵，譯文沿用前綴鍵；上游沒有 script DisplayName，en 取前綴鍵英文"
-   },
    "Heatwithaheater_CentrifugedCore": {
     "en": "Heat with Flameless Heater",
     "ch": "用無焰加熱器加熱",
@@ -367123,6 +367508,148 @@
     "en": "Wear As [Scrim] [A8]",
     "ch": "將偽裝網罩在頭盔上 [A8]",
     "cn": "把伪装网罩在头盔上 [A8]"
+   },
+   "MakeBubbleBathSolution": {
+    "en": "Make Bubble Bath Solution",
+    "ch": "調製泡泡浴液",
+    "cn": "调制泡泡浴液"
+   },
+   "MakeBubbleBathSolutionBottle": {
+    "en": "Make Bubble Bath Solution",
+    "ch": "調製泡泡浴液",
+    "cn": "调制泡泡浴液"
+   },
+   "Break Open Tropical MRE": {
+    "en": "Break Open Tropical MRE",
+    "ch": "拆開熱帶海岸採集者 MRE",
+    "cn": "拆开热带海岸采集者 MRE",
+    "_note": "#1737：The MRE Chronicles 沒有對應的 EN 翻譯鍵，en 取 MGsMRE_recipes.txt 的 craftRecipe 原名。"
+   },
+   "Check What is in the Bag": {
+    "en": "Check What is in the Bag",
+    "ch": "看看袋子裡有什麼",
+    "cn": "看看袋子里有什么",
+    "_note": "#1737：The MRE Chronicles 沒有對應的 EN 翻譯鍵，en 取 MGsMRE_recipes.txt 的 craftRecipe 原名。"
+   },
+   "InsertChiliAndTamarindPaste": {
+    "en": "InsertChiliAndTamarindPaste",
+    "ch": "加入發酵朝天椒羅望子醬",
+    "cn": "加入发酵朝天椒罗望子酱",
+    "_note": "#1737：The MRE Chronicles 沒有對應的 EN 翻譯鍵，en 取 MGsMRE_recipes.txt 的 craftRecipe 原名。"
+   },
+   "InsertMorelLeekPaste": {
+    "en": "InsertMorelLeekPaste",
+    "ch": "加入發酵羊肚菌野韭鮮味醬",
+    "cn": "加入发酵羊肚菌野韭鲜味酱",
+    "_note": "#1737：The MRE Chronicles 沒有對應的 EN 翻譯鍵，en 取 MGsMRE_recipes.txt 的 craftRecipe 原名。"
+   },
+   "InsertSpruceAndResinButter": {
+    "en": "InsertSpruceAndResinButter",
+    "ch": "加入雲杉嫩芽松脂蜂蜜奶油",
+    "cn": "加入云杉嫩芽松脂蜂蜜黄油",
+    "_note": "#1737：The MRE Chronicles 沒有對應的 EN 翻譯鍵，en 取 MGsMRE_recipes.txt 的 craftRecipe 原名。"
+   },
+   "Open_BambooCrabMash": {
+    "en": "Open_BambooCrabMash",
+    "ch": "打開竹蒸河蟹與椰子泥",
+    "cn": "打开竹蒸河蟹与椰子泥",
+    "_note": "#1737：The MRE Chronicles 沒有對應的 EN 翻譯鍵，en 取 MGsMRE_recipes.txt 的 craftRecipe 原名。"
+   },
+   "Open_PeatDuckConfit": {
+    "en": "Open_PeatDuckConfit",
+    "ch": "打開泥炭燻鴨佐雞油菌 (沼澤奶油油封)",
+    "cn": "打开泥炭熏鸭配鸡油菌 (沼泽黄油油封)",
+    "_note": "#1737：The MRE Chronicles 沒有對應的 EN 翻譯鍵，en 取 MGsMRE_recipes.txt 的 craftRecipe 原名。"
+   },
+   "Tear Open Bog Expedition MRE": {
+    "en": "Tear Open Bog Expedition MRE",
+    "ch": "撕開凍原沼澤探險 MRE",
+    "cn": "撕开冻原沼泽探险 MRE",
+    "_note": "#1737：The MRE Chronicles 沒有對應的 EN 翻譯鍵，en 取 MGsMRE_recipes.txt 的 craftRecipe 原名。"
+   },
+   "Tear Open Menu 8": {
+    "en": "Tear Open Menu 8",
+    "ch": "撕開 8 號套餐",
+    "cn": "撕开 8 号套餐",
+    "_note": "#1737：The MRE Chronicles 沒有對應的 EN 翻譯鍵，en 取 MGsMRE_recipes.txt 的 craftRecipe 原名。"
+   },
+   "Tear Open Menu 12": {
+    "en": "Tear Open Menu 12",
+    "ch": "撕開 12 號套餐",
+    "cn": "撕开 12 号套餐",
+    "_note": "#1737：The MRE Chronicles 沒有對應的 EN 翻譯鍵，en 取 MGsMRE_recipes.txt 的 craftRecipe 原名。"
+   },
+   "Tear Open Menu 23": {
+    "en": "Tear Open Menu 23",
+    "ch": "撕開 23 號套餐",
+    "cn": "撕开 23 号套餐",
+    "_note": "#1737：The MRE Chronicles 沒有對應的 EN 翻譯鍵，en 取 MGsMRE_recipes.txt 的 craftRecipe 原名。"
+   },
+   "Tear Open Menu 45": {
+    "en": "Tear Open Menu 45",
+    "ch": "撕開 45 號餐",
+    "cn": "撕开 45 号餐",
+    "_note": "#1737：The MRE Chronicles 沒有對應的 EN 翻譯鍵，en 取 MGsMRE_recipes.txt 的 craftRecipe 原名。"
+   },
+   "Tear Open Raider Ration": {
+    "en": "Tear Open Raider Ration",
+    "ch": "撕開拼布掠奪者口糧",
+    "cn": "撕开拼布掠夺者口粮",
+    "_note": "#1737：The MRE Chronicles 沒有對應的 EN 翻譯鍵，en 取 MGsMRE_recipes.txt 的 craftRecipe 原名。"
+   },
+   "Tear Open Salt Flat Ration": {
+    "en": "Tear Open Salt Flat Ration",
+    "ch": "撕開鹽灘潛水員緊急口糧",
+    "cn": "撕开盐滩潜水员应急口粮",
+    "_note": "#1737：The MRE Chronicles 沒有對應的 EN 翻譯鍵，en 取 MGsMRE_recipes.txt 的 craftRecipe 原名。"
+   },
+   "Tear Open SimLife Ration": {
+    "en": "Tear Open SimLife Ration",
+    "ch": "撕開 SimLife 野戰口糧",
+    "cn": "撕开 SimLife 野战口粮",
+    "_note": "#1737：The MRE Chronicles 沒有對應的 EN 翻譯鍵，en 取 MGsMRE_recipes.txt 的 craftRecipe 原名。"
+   },
+   "Tear Open SubLevel Ration": {
+    "en": "Tear Open SubLevel Ration",
+    "ch": "撕開地下4層隨行口糧",
+    "cn": "撕开地下4层随行口粮",
+    "_note": "#1737：The MRE Chronicles 沒有對應的 EN 翻譯鍵，en 取 MGsMRE_recipes.txt 的 craftRecipe 原名。"
+   },
+   "Tear Open Terminal Ration": {
+    "en": "Tear Open Terminal Ration",
+    "ch": "撕開終末口糧",
+    "cn": "撕开终末口粮",
+    "_note": "#1737：The MRE Chronicles 沒有對應的 EN 翻譯鍵，en 取 MGsMRE_recipes.txt 的 craftRecipe 原名。"
+   },
+   "Unpack Woodland Forager MRE": {
+    "en": "Unpack Woodland Forager MRE",
+    "ch": "拆開北方林地採集者 MRE",
+    "cn": "拆开北方林地采集者 MRE",
+    "_note": "#1737：The MRE Chronicles 沒有對應的 EN 翻譯鍵，en 取 MGsMRE_recipes.txt 的 craftRecipe 原名。"
+   },
+   "Unpack the Party Bag": {
+    "en": "Unpack the Party Bag",
+    "ch": "拆開墓園派對綜合零食",
+    "cn": "拆开墓园派对混合零食",
+    "_note": "#1737：The MRE Chronicles 沒有對應的 EN 翻譯鍵，en 取 MGsMRE_recipes.txt 的 craftRecipe 原名。"
+   },
+   "Heatwithaheater_BambooCrabMash": {
+    "en": "Heatwithaheater_BambooCrabMash",
+    "ch": "用無焰加熱器加熱",
+    "cn": "用无焰加热器加热",
+    "_note": "#1737：The MRE Chronicles 沒有對應的 EN 翻譯鍵，en 取 MGsMRE_recipes_FRH.txt 的 craftRecipe 原名。"
+   },
+   "Heatwithaheater_BurritoBowlFRH": {
+    "en": "Heatwithaheater_BurritoBowlFRH",
+    "ch": "用無焰加熱器加熱",
+    "cn": "用无焰加热器加热",
+    "_note": "#1737：The MRE Chronicles 沒有對應的 EN 翻譯鍵，en 取 MGsMRE_recipes_FRH.txt 的 craftRecipe 原名。"
+   },
+   "Heatwithaheater_PeatDuckConfit": {
+    "en": "Heatwithaheater_PeatDuckConfit",
+    "ch": "用無焰加熱器加熱",
+    "cn": "用无焰加热器加热",
+    "_note": "#1737：The MRE Chronicles 沒有對應的 EN 翻譯鍵，en 取 MGsMRE_recipes_FRH.txt 的 craftRecipe 原名。"
    }
   },
   "Sandbox.json": {
@@ -378984,7 +379511,7 @@
     "cn": "催眠气体半径"
    },
    "Sandbox_SleepGasRadius_tooltip": {
-    "en": "Outdoor gas exposure radius in tiles. Indoors and leaving this radius allow recovery. Masks slow fatigue and endurance loss; filters wear 25% faster than the base toxic gas rate, with the same per-event limit.",
+    "en": "Outdoor gas exposure radius in tiles. Indoors and leaving this radius allow recovery. Masks slow fatigue and endurance loss; filters wear 25%% faster than the base toxic gas rate, with the same per-event limit.",
     "ch": "戶外氣體暴露半徑, 單位為格. 待在室內或離開此半徑即可恢復. 面具可減緩疲勞與耐力流失; 濾芯的消耗速度比基礎毒氣速率快 25%%, 每次事件的上限相同.",
     "cn": "户外气体暴露半径, 单位为格. 待在室内或离开此半径即可恢复. 面具可减缓疲劳和耐力流失; 滤芯的消耗速度比基础毒气速率快 25%%, 每次事件的上限相同."
    },
@@ -423440,6 +423967,46 @@
     "en": "Every gun that fits the place has the same chance to turn up wherever guns spawn. Guns of Marz's gun spawners, and the game's own guns it replaces, all draw from one pool of every gun from Guns of Marz, Guns of Tien and the Post-93 add-on. Each gun comes with its own magazines and ammunition. Zombies carry pistols and small submachine guns in holsters, and long guns on their backs; small places (pistol cases, purses, glove boxes, desks, bedside tables, dressers, kitchens, pockets) hold pistols and small submachine guns, and rifle and shotgun cases long guns.\nRare guns such as the RPK, PKM and SVU are found far more often, and common ones such as the Python and M1911 far less often. Guns no longer match the place: a police car can hold an RPD.\nBoxes and cartons of ammunition are drawn the same way, each calibre as often as guns use it: 7.62x39mm, 5.45x39mm, 9x39mm, 7.62x54mmR and slugs turn up loose too, special loads and grenades do not. Calibres few guns use, such as .44 Magnum, .50 AE and .308, get rarer; the amount of ammunition stays the same.\nWhere guns turn up and how many stay the same: Extend Loot Areas and Gun Loot decide that. The game's own guns and ammunition only join while Guns of Marz's vanilla weapon and ammo replacements are on.\nOff = each place has its own kinds of guns. Containers already filled do not change. A change takes effect after a restart.",
     "ch": "在會生成槍械的地方, 適合該處的每款槍都有相同的出現機率. Guns of Marz 的槍械生成點和由它替換的原版槍械都會從同一份清單抽選, 涵蓋 Guns of Marz、Guns of Tien 與 Post-93 擴充的所有槍械. 每把槍都會附上對應的彈匣和彈藥. 殭屍的槍套會出現手槍和小型衝鋒槍, 背上則是長槍. 小空間 (手槍盒、手提包、手套箱、書桌、床頭櫃、五斗櫃、廚房、口袋) 會出現手槍和小型衝鋒槍, 步槍盒與霰彈槍盒則會出現長槍.\nRPK、PKM、SVU 等稀有槍械會變得常見許多, 常見的 Python、M1911 等則少見許多. 槍款不再受地點限制, 例如警車裡也可能出現 RPD.\n盒裝和整箱彈藥也用同樣的方式抽選, 使用某種口徑的槍款越多, 該口徑的彈藥就越常見. 7.62x39mm、5.45x39mm、9x39mm、7.62x54mmR 和獨頭彈也會以散裝出現, 特殊彈藥和榴彈則不會. .44 Magnum、.50 AE、.308 等較少槍款使用的口徑會更稀有, 彈藥總量不變.\n槍械生成的地點與數量不變, 仍由「擴大槍械出現範圍」和「槍械生成倍率」決定. 只有開啟 Guns of Marz 的原版武器與彈藥替換功能時, 才會納入原版槍械與彈藥.\n關閉時, 各地點有各自的槍款. 已生成物資的容器不受影響. 變更後需重新啟動才會生效.",
     "cn": "在会生成枪械的地方, 适合该处的每款枪都有相同的出现概率. Guns of Marz 的枪械生成点和它替换的原版枪械都从同一个生成池抽取, 包含 Guns of Marz、Guns of Tien 及 Post-93 扩展的全部枪械. 每把枪都附带对应的弹匣和弹药. 僵尸的枪套里会出现手枪和小型冲锋枪, 背上则是长枪. 小空间 (手枪盒、手提包、手套箱、书桌、床头柜、抽屉柜、厨房、口袋) 里会出现手枪和小型冲锋枪, 步枪盒和霰弹枪盒里则会出现长枪.\nRPK、PKM、SVU 等稀有枪械会常见得多, 而常见的 Python、M1911 等则会少见得多. 枪械种类不再与地点挂钩, 比如警车里也可能出现 RPD.\n盒装和整箱弹药也按同样的方式抽取, 使用某种口径的枪款越多, 该口径的弹药就越常见. 7.62x39mm、5.45x39mm、9x39mm、7.62x54mmR 和独头弹也会以散装形式出现, 特殊弹药和榴弹则不会. .44 Magnum、.50 AE、.308 等较少枪款使用的口径会变得更稀有, 弹药总量不变.\n枪械的生成地点和数量不变, 仍由“扩大枪械出现范围”和“枪械生成倍率”决定. 只有开启 Guns of Marz 的原版武器和弹药替换功能时, 才会将原版枪械和弹药纳入生成池.\n关闭时, 各地点有各自的枪械种类. 已生成物资的容器不受影响. 更改后需重启才会生效."
+   },
+   "Sandbox_DynamicZ_EnableLeaderMigration": {
+    "en": "Enable Leader Horde Migration",
+    "ch": "啟用領袖屍群遷移",
+    "cn": "启用领袖尸群迁移"
+   },
+   "Sandbox_DynamicZ_EnableLeaderMigration_tooltip": {
+    "en": "Allows leaders to move part of their horde to another area. Requires Leaders and the Migration Layer.",
+    "ch": "允許領袖將部分屍群移往其他區域. 需先啟用領袖與遷移系統.",
+    "cn": "允许领袖将部分尸群移往其他区域. 需先启用领袖与迁移层."
+   },
+   "Sandbox_DynamicZ_EvolutionMonths": {
+    "en": "Evolution Months",
+    "ch": "進化月數",
+    "cn": "进化月数"
+   },
+   "Sandbox_DynamicZ_EvolutionMonths_tooltip": {
+    "en": "Sets the time to reach the base leader threshold. Each month is 30 in-game days from world creation.",
+    "ch": "設定達到領袖進化基本門檻所需的時間. 從世界建立起算, 每個月為遊戲內 30 天.",
+    "cn": "设置达到领袖进化基础阈值所需的时间. 从世界创建起算, 每个月为游戏内 30 天."
+   },
+   "Sandbox_DynamicZ_KillsReduceEvolutionThreshold": {
+    "en": "Kills reduce the evolution threshold",
+    "ch": "擊殺降低進化門檻",
+    "cn": "击杀降低进化阈值"
+   },
+   "Sandbox_DynamicZ_KillsReduceEvolutionThreshold_tooltip": {
+    "en": "Lowers the world evolution required for leaders by up to 20%% based on accumulated zombie kills. Leaders still require at least 30 in-game days.",
+    "ch": "依累計擊殺的殭屍數降低領袖出現所需的世界進化量, 最多降低 20%%. 遊戲內仍須經過至少 30 天才會出現領袖.",
+    "cn": "根据累计击杀的僵尸数降低领袖出现所需的世界进化量, 最多降低 20%%. 游戏内仍需经过至少 30 天才会出现领袖."
+   },
+   "Sandbox_FRKeylessVehicles": {
+    "en": "Military vehicles and the Viper need no key",
+    "ch": "軍用車輛與飛馳·冥蛇不需要鑰匙",
+    "cn": "军用车辆与飞驰·冥蛇不需要钥匙"
+   },
+   "Sandbox_FRKeylessVehicles_tooltip": {
+    "en": "When on, the military vehicles and the Dodge Viper spawn ready to start without a key, and their doors open without one. Turn off to make them work like other cars. Only affects vehicles that spawn after the change.",
+    "ch": "啟用時, 軍用車輛與飛馳·冥蛇生成時不需鑰匙即可發動, 車門也不需鑰匙即可開啟. 停用後, 它們會和其他車輛一樣運作. 只影響變更後生成的車輛.",
+    "cn": "启用时, 军用车辆与飞驰·冥蛇生成时无需钥匙即可启动, 车门也无需钥匙即可打开. 禁用后, 它们会和其他车辆一样运作. 仅影响更改后生成的车辆."
    }
   },
   "Tooltip.json": {
@@ -440615,10 +441182,10 @@
     "cn": "用复装机批量组装12.7x55mm PS-12B子弹 (穿甲)."
    },
    "Tooltip_MGsMRE_InstantOatsBerry": {
-    "en": "Single-serve ration Sachet of quick-cooking rolled Oats\nBlended with sweet Freeze-dried mixed berries",
-    "ch": "單人份快煮壓片燕麥口糧小包\n拌入香甜的冷凍乾燥綜合莓果",
-    "cn": "单人份快煮燕麦片口粮小袋\n拌入香甜的冻干混合浆果",
-    "_note": "上游物品 script（42/media/scripts/MGsMRE_items.txt:35363）宣告的是 `Tooltip_MGsMRE_InstantOatsBerry`，上游 Translate/EN/Tooltip.json 的鍵卻拼成 `Tooltip_MGsMRE_IntantOatsBerry`，引擎查不到。補上正確鍵、沿用拼錯鍵的譯文；拼錯鍵照上游保留。"
+    "en": "Just add cold water. Berries included, optimism not.",
+    "ch": "只要加冷水. 內含莓果, 樂觀請自備.",
+    "cn": "只需加冷水. 内含浆果, 乐观请自备.",
+    "_note": "#1737：上游已補上物品實際使用的 InstantOatsBerry，和另一個拼成 IntantOatsBerry 的鍵各有自己的英文說明。"
    },
    "Tooltip_MGsMRE_InstantOatsMixedBerry": {
     "en": "Reconstituted oatmeal with Freeze-dried berries",
@@ -441954,6 +442521,186 @@
     "en": "Cheek Pad",
     "ch": "貼腮墊",
     "cn": "贴腮垫"
+   },
+   "TABAS_Tooltip_MakeBubbleBathSolution": {
+    "en": "Prepare the bubble bath solution.",
+    "ch": "調製泡泡浴液.",
+    "cn": "调制泡泡浴液."
+   },
+   "Tooltip_TABAS_BubbleBathSolution": {
+    "en": "Add it to your bath and enjoy a bubble bath!",
+    "ch": "加進洗澡水, 享受泡泡浴吧!",
+    "cn": "加进洗澡水, 享受泡泡浴吧!"
+   },
+   "Tooltip_MGsMRE_AlderBrick": {
+    "en": "Shredded wind-dried Venison pounded into rendered Tallow with crushed Juniper berries\nWild garlic and coarse Sea salt -Dense -Chewy -Smoky and impervious to Spoilage",
+    "ch": "將風乾鹿肉絲搗進熬煉過的牛脂, 拌入碾碎的杜松子、\n野蒜與粗海鹽, 紮實, 有嚼勁, 帶煙燻香, 而且不會腐壞",
+    "cn": "将风干鹿肉丝捣进熬炼过的牛羊油, 拌入碾碎的杜松子、\n野蒜和粗海盐, 紧实, 有嚼劲, 带烟熏香, 而且不会腐坏"
+   },
+   "Tooltip_MGsMRE_AshAcornHazel": {
+    "en": "Dark nutty flatbread made from Leached acorn meal -Roasted hazelnut flour\nand Wildflower honey -Baked directly in hearth Embers for a crisp crust and Dense crumb",
+    "ch": "深色的堅果風味扁麵包, 以去澀橡實粉、烘烤榛果粉\n與野花蜂蜜製成, 直接埋進爐床餘燼烘烤, 外皮酥脆, 內裡紮實",
+    "cn": "深色的坚果风味扁面包, 用脱涩橡子粉、烤榛子粉\n和野花蜂蜜制成, 直接埋进炉膛余烬烘烤, 外皮酥脆, 内里紧实"
+   },
+   "Tooltip_MGsMRE_BambooCrabMash": {
+    "en": "Vacuum-sealed pouch of Coastal river Crabmeat -Bamboo shoots\nWild ginger and Coconut-turmeric paste",
+    "ch": "真空密封袋, 內含沿海河蟹肉、竹筍、\n野薑與椰子薑黃醬",
+    "cn": "真空密封袋, 内含沿海河蟹肉、竹笋、\n野姜和椰子姜黄酱"
+   },
+   "Tooltip_MGsMRE_BambooCrabMashHot": {
+    "en": "River crab and coconut-turmeric mash\nServed steaming hot for maximum morale",
+    "ch": "河蟹與椰子薑黃泥\n熱騰騰上桌, 讓士氣提振到最高",
+    "cn": "河蟹与椰子姜黄泥\n热腾腾上桌, 让士气提振到最高"
+   },
+   "Tooltip_MGsMRE_BambooCrabMashOpen": {
+    "en": "Flaked coastal river Crabmeat -Tender young bamboo shoots -Wild ginger\nAnd rich roasted Coconut-turmeric paste -Packed in a vacuum-sealed Ration pouch",
+    "ch": "剝成小片的沿海河蟹肉、鮮嫩的幼竹筍、野薑\n與濃郁的烘烤椰子薑黃醬, 裝在真空密封的口糧袋中",
+    "cn": "拆成小片的沿海河蟹肉、鲜嫩的幼笋、野姜\n和浓郁的烤椰子姜黄酱, 装在真空密封的口粮袋中"
+   },
+   "Tooltip_MGsMRE_BirchCharcoal": {
+    "en": "Compressed puck of dried Birch-polypore and hardwood Charcoal\nThat absorbs stomach Toxins and settles nausea fast",
+    "ch": "以乾燥樺剝管菌與硬木木炭壓製而成的圓餅\n能吸附胃中的毒素, 迅速平息噁心感",
+    "cn": "用干燥桦剥管菌和硬木木炭压制而成的圆饼\n能吸附胃里的毒素, 迅速平息恶心感"
+   },
+   "Tooltip_MGsMRE_BirchRootBrew": {
+    "en": "Dark earthy coffee-like Herbal infusion steeped from Wild\nBirch-chaga mushroom chunks and Roasted dandelion taproot",
+    "ch": "深色、帶土香、風味近似咖啡的草本茶, 以野生\n白樺茸塊與烘焙蒲公英主根浸泡而成",
+    "cn": "深色、带泥土香、风味近似咖啡的草本茶, 用野生\n白桦茸块和烘焙蒲公英主根浸泡而成"
+   },
+   "Tooltip_MGsMRE_BlackRosehip": {
+    "en": "Sun-cured tart-sweet Wild blackberry and Rosehip fruit strip\nRolled in crushed Dried mint leaves for a sharp Vitamin-C morale boost",
+    "ch": "日曬製成、酸甜的野生黑莓與玫瑰果水果條\n裹上碾碎的乾燥薄荷葉, 以維他命 C 強力提振士氣",
+    "cn": "日晒制成、酸甜的野生黑莓与玫瑰果果条\n裹上碾碎的干薄荷叶, 以维生素 C 强力提振士气"
+   },
+   "Tooltip_MGsMRE_CashewMango": {
+    "en": "Dense chewy tropical trail Bar bound with dark caramelized\nPalm sap -Tart green mango strips and toasted Wild cashews",
+    "ch": "紮實耐嚼的熱帶行軍能量棒, 以深色焦糖化的\n棕櫚汁黏合, 內含酸青芒果條與烘烤野生腰果",
+    "cn": "紧实耐嚼的热带行军能量棒, 用深色焦糖化的\n棕榈汁黏合, 内含酸青芒果条和烤野生腰果"
+   },
+   "Tooltip_MGsMRE_CloudLingon": {
+    "en": "Tart arctic cloudberries and Lingonberries reduced with Birch syrup and\nWhipped bone marrow into Firm high-calorie cold-weather Energy chews",
+    "ch": "酸味的北極雲莓與越橘, 加入樺樹糖漿熬煮收汁, 再拌入\n打發的骨髓, 製成紮實的高熱量禦寒能量嚼塊",
+    "cn": "酸味的北极云莓和越橘, 加入桦树糖浆熬煮收汁, 再拌入\n打发的骨髓, 制成紧实的高热量御寒能量嚼块"
+   },
+   "Tooltip_MGsMRE_EyeChili": {
+    "en": "Fiery sour-sweet jungle Condiment of fermented Bird's-eye chilies and\nDark tamarind Pulp wrapped in cured Banana leaf to cut through ration Fatigue and stimulate appetite",
+    "ch": "火辣酸甜的叢林調味醬, 以發酵朝天椒與\n深色羅望子果肉製成, 用處理過的香蕉葉包裹, 能化解吃膩口糧的倦怠感並刺激食慾",
+    "cn": "火辣酸甜的丛林调味酱, 用发酵朝天椒和\n深色罗望子果肉制成, 以处理过的香蕉叶包裹, 能化解吃腻口粮的倦怠感并刺激食欲"
+   },
+   "Tooltip_MGsMRE_KelpBamboo": {
+    "en": "Complete tropical coast Forager kit",
+    "ch": "完整的熱帶海岸採集者套組",
+    "cn": "完整的热带海岸采集者套装"
+   },
+   "Tooltip_MGsMRE_KelpSardine": {
+    "en": "Pressed sticky-rice bricks Studded with crisp salted Sea-kelp\nCrushed peanuts and tiny Hardwood-smoked coastal sardines",
+    "ch": "壓製成磚狀的糯米糕, 嵌滿酥脆的鹽漬海帶、\n碎花生與硬木煙燻的沿海小沙丁魚",
+    "cn": "压制成砖状的糯米糕, 嵌满酥脆的盐渍海带、\n碎花生和硬木烟熏的沿海小沙丁鱼"
+   },
+   "Tooltip_MGsMRE_LabradorTea": {
+    "en": "Fragrant resinous tundra Infusion of wild marsh Rosemary leaves\nCrushed juniper berries and dried Elderflowers that warms the chest and Eases fatigue",
+    "ch": "芳香帶樹脂味的凍原草本茶, 以野生沼澤迷迭香葉、\n碎杜松子與乾燥接骨木花沖泡, 能溫暖胸口並緩解疲勞",
+    "cn": "芳香带树脂味的冻原草本茶, 用野生沼泽迷迭香叶、\n碎杜松子和干接骨木花冲泡, 能温暖胸口并缓解疲劳"
+   },
+   "Tooltip_MGsMRE_LemongrassPandanCoco": {
+    "en": "Bright aromatic tropical Electrolyte drink sealed in a waxed Gourd-skin pouch\nBlending sweet Pandan leaf -Citrusy lemongrass and salted Coconut water",
+    "ch": "清新芳香的熱帶電解質飲料, 密封在上蠟的葫蘆皮袋中\n融合香甜的香蘭葉、帶柑橘香的香茅與加鹽椰子水",
+    "cn": "清新芳香的热带电解质饮料, 密封在涂蜡的葫芦皮袋中\n融合香甜的斑斓叶、带柑橘香的香茅和加盐椰子水"
+   },
+   "Tooltip_MGsMRE_MorelLeekPaste": {
+    "en": "Thick pitch-dark paste of Lacto-fermented Woodland morels -Wild ramps\nAnd smoked Sea salt -Ideal for enriching bland Camp meals or broth",
+    "ch": "濃稠漆黑的醬, 以乳酸發酵的林地羊肚菌、野韭\n與煙燻海鹽製成, 最適合為清淡的營地餐點或湯品增添風味",
+    "cn": "浓稠漆黑的酱, 用乳酸发酵的林地羊肚菌、野韭\n和烟熏海盐制成, 最适合给寡淡的营地饭菜或汤增添风味"
+   },
+   "Tooltip_MGsMRE_MossHardtack": {
+    "en": "Twice-baked stone-hard dark Rye crisp fortified\nWith dried Arctic lichen and Caraway seeds",
+    "ch": "烤過兩次、硬如石頭的深色黑麥脆餅, 加入\n乾燥北極地衣與葛縷子籽強化營養",
+    "cn": "烤过两次、硬如石头的深色黑麦脆饼, 加入\n干燥北极地衣和葛缕子籽强化营养"
+   },
+   "Tooltip_MGsMRE_PeatBog": {
+    "en": "Complete tundra and bog Expedition kit",
+    "ch": "完整的凍原沼澤探險套組",
+    "cn": "完整的冻原沼泽探险套装"
+   },
+   "Tooltip_MGsMRE_PeatDuckConfit": {
+    "en": "Peat-smoked Wildfowl shredded in Herbed bog-butter",
+    "ch": "泥炭煙燻野禽肉絲, 拌入香草沼澤奶油",
+    "cn": "泥炭烟熏野禽肉丝, 拌入香草沼泽黄油"
+   },
+   "Tooltip_MGsMRE_PeatDuckConfitHot": {
+    "en": "Duck and chanterelle Bog-butter confit\nServed steaming hot -Funky and deeply warming",
+    "ch": "以沼澤奶油油封的鴨肉與雞油菌\n熱騰騰上桌, 風味獨特, 暖透全身",
+    "cn": "用沼泽黄油油封的鸭肉和鸡油菌\n热气腾腾地端上桌, 风味独特, 吃完全身暖和"
+   },
+   "Tooltip_MGsMRE_PeatDuckConfitOpen": {
+    "en": "Slow-cooked peat-smoked Wildfowl shredded into aged Herbed bog-butter\nWith dark trumpet Mushrooms -Wild thyme and pickled Crowberries -Rich -Funky and deeply warming",
+    "ch": "慢火烹煮的泥炭煙燻野禽, 撕成絲拌入熟成的香草沼澤奶油\n搭配黑喇叭菌、野生百里香與醃漬岩高蘭, 濃郁, 風味獨特, 暖透全身",
+    "cn": "慢火烹煮的泥炭烟熏野禽, 撕成丝拌入陈化的香草沼泽黄油\n配以黑喇叭菌、野生百里香和腌渍岩高兰, 浓郁, 风味独特, 暖透全身"
+   },
+   "Tooltip_MGsMRE_PineCedar": {
+    "en": "Firm waxy trail chews Crafted from reduced Birch sap and rendered Tallow\nBound with pine resin and Crusted in cedar-smoked Flake salt",
+    "ch": "紮實帶蠟質感的行軍嚼塊, 以熬濃的樺樹汁與熬煉過的牛脂製成\n用松脂黏合, 表面裹上雪松煙燻片鹽",
+    "cn": "紧实带蜡质感的行军嚼块, 用熬浓的桦树汁和熬炼过的牛羊油制成\n以松脂黏合, 表面裹上雪松烟熏片盐"
+   },
+   "Tooltip_MGsMRE_SaltGinger": {
+    "en": "Hard crystallized rock-salt And fiery wild-ginger drops\nThat cut motion sickness and Restore electrolytes",
+    "ch": "堅硬的結晶岩鹽與辛辣的野薑糖\n能緩解暈車暈船並補充電解質",
+    "cn": "坚硬的结晶岩盐和辛辣的野姜糖\n能缓解晕车晕船并补充电解质"
+   },
+   "Tooltip_MGsMRE_SimAutumnSalad": {
+    "en": "Keeps all your bars in the Green.",
+    "ch": "讓你所有的需求條都保持在綠色.",
+    "cn": "让你所有的需求条都保持在绿色."
+   },
+   "Tooltip_MGsMRE_SimBirthdayCake": {
+    "en": "Not even your Birthday.",
+    "ch": "今天甚至不是你的生日.",
+    "cn": "今天甚至不是你的生日."
+   },
+   "Tooltip_MGsMRE_SimGelatin": {
+    "en": "It jiggles. It has always Jiggled.",
+    "ch": "它會抖. 它一直都在抖.",
+    "cn": "它会抖. 它一直都在抖."
+   },
+   "Tooltip_MGsMRE_SimGrilledCheese": {
+    "en": "This sandwich is your Aspiration.",
+    "ch": "這份三明治就是你的抱負.",
+    "cn": "这份三明治就是你的抱负."
+   },
+   "Tooltip_MGsMRE_SimLifeRation": {
+    "en": "Hunger: red. Social: red. Room: on fire.\nThis helps with One of those.",
+    "ch": "飢餓: 紅色. 社交: 紅色. 房間: 著火了.\n這個能解決其中一項.",
+    "cn": "饥饿: 红色. 社交: 红色. 房间: 着火了.\n这个能解决其中一项."
+   },
+   "Tooltip_MGsMRE_SimLobsterThermidor": {
+    "en": "Lobster, from a pouch. A Sim of finer Tastes.",
+    "ch": "龍蝦, 從袋子裡擠出來的. 品味更講究的模擬市民.",
+    "cn": "龙虾, 从袋子里挤出来的. 品味更讲究的模拟市民."
+   },
+   "Tooltip_MGsMRE_SimPancakes": {
+    "en": "Breakfast of digital Champions.",
+    "ch": "數位冠軍的早餐.",
+    "cn": "数字冠军的早餐."
+   },
+   "Tooltip_MGsMRE_SimPlumbobFizz": {
+    "en": "Green. Fizzy. Suspiciously Optimistic.",
+    "ch": "綠色. 冒泡. 樂觀得可疑.",
+    "cn": "绿色. 冒泡. 乐观得可疑."
+   },
+   "Tooltip_MGsMRE_SimStuSurprise": {
+    "en": "What's in it? Surprise.",
+    "ch": "裡面有什麼? 驚喜.",
+    "cn": "里面有什么? 惊喜."
+   },
+   "Tooltip_MGsMRE_SpruceResinButter": {
+    "en": "Whipped salted butter infused with Bright citrusy\nSpring spruce Tips and golden heather Honey",
+    "ch": "打發的含鹽奶油, 融入帶明亮柑橘香的\n春季雲杉嫩芽與金黃色石楠蜂蜜",
+    "cn": "打发的咸黄油, 融入带明亮柑橘香的\n春季云杉嫩芽和金黄色石楠蜂蜜"
+   },
+   "Tooltip_MGsMRE_WoodlandBoreal": {
+    "en": "Complete boreal woodland Forager kit",
+    "ch": "完整的北方林地採集者套組",
+    "cn": "完整的北方林地采集者套装"
    }
   },
   "UI.json": {
