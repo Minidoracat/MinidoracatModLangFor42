@@ -25,7 +25,7 @@
 
 [h2]✨ 主要功能[/h2]
 [list]
-[*] 1540+ 个 Workshop 模组（2200+ 个模组 ID）中文翻译
+[*] 1540+ 个 Workshop 模组（2210+ 个模组 ID）中文翻译
 [*] [b]持续补译[/b]：有效覆盖率约 99.9%，每日追踪各模组更新，新文本由本包直接补译
 [*] [b]繁简双语[/b]：繁体中文（台湾用语）与简体中文
 [*] [b]不乱改本体[/b]：没装的模组不会改到本体文本；改写原版文本的模组，只在启用时显示它的中文版本
@@ -39,6 +39,7 @@ As1 已翻译的文本，简体以原包内容为基础（少数错误另行修�
 
 [h2]🔗 Minidoracat 全系列[/h2]
 其他作品都在[url=https://steamcommunity.com/sharedfiles/filedetails/?id=3809297109]Minidoracat 全系列收藏[/url]，按需自选订阅。
+作者的服务器：[url=https://steamcommunity.com/sharedfiles/filedetails/?id=3855020552]Minidoracat B42 PVE 服务器 MOD 合集[/url]（台湾主机、纯 PVE）。
 
 [h2]💬 反馈与交流[/h2]
 [list]
