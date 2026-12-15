@@ -10,7 +10,7 @@
 > 「涵蓋範圍」欄若有 ⚠️，代表該 MOD 有部分文字沒有走遊戲的翻譯機制（Lua 寫死、自有文字系統等），本包（以及任何翻譯包）都無法覆蓋，該部分會維持英文。
 > 此欄為**遇到才查證**的登記，並非全庫普查；空白只代表未發現或未查證，不保證完全涵蓋。
 
-共支援 **1524 個 Workshop 模組**（2208 個 mod ID）；另 **19 個已下架**（翻譯保留，見文末）。
+共支援 **1529 個 Workshop 模組**（2214 個 mod ID）；另 **19 個已下架**（翻譯保留，見文末）。
 
 | MOD | 中文名稱 | 摘要 | Mod IDs | 鍵數 | 覆寫本體 | 涵蓋範圍 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1395,6 +1395,7 @@
 | [Frockin Splendor! Vol.6](https://steamcommunity.com/sharedfiles/filedetails/?id=3798149669) | Frockin Splendor! 華麗服飾 Vol.6 | 第六輯服飾擴充，新增外套、大衣、裙裝、褲裝、毛衣、腰帶與衣物收納用品。 | `GanydeBielovzki's Frockin Splendor! Vol.6` | 6 | — | — |
 | [[B42.20+] Home Inventory: NeatUI Fork](https://steamcommunity.com/sharedfiles/filedetails/?id=3798520467) | 家中庫存：NeatUI 分支版 | 將基地劃分為具名區域並記錄庫存，外出時也能查詢家中物資，附收集、製作取材等附加模組。 | `home_inventory_cleanui`, `home_inventory_home_quartermaster_cleanui`, `home_inventory_zone_crafting_cleanui`, `home_inventory_zone_inventory_cleanui` | 124 | — | — |
 | [Forest Wildlife Density (B42)](https://steamcommunity.com/sharedfiles/filedetails/?id=3799499804) | 森林野生動物密度 | 定期在玩家周圍森林生成野生動物群，另可選擇生成野化家畜，舊存檔也適用。 | `ForestWildlifeDensity` | 127 | — | — |
+| [Visible Door Damage [B42 MP] - Viewpoint compatible〔原創翻譯〕](https://steamcommunity.com/sharedfiles/filedetails/?id=3799596085) | 看得見的門板損傷 | 門板外觀隨損壞程度改變，支援多人遊戲與 Viewpoint。 | `VisibleDoorDamagebyYurik` | 3 | — | 只翻譯沙盒分頁、測試選單開關和說明。畫質設定、右鍵選單與通知仍為外文。 |
 | [ProjectHoomans WIP](https://steamcommunity.com/sharedfiles/filedetails/?id=3799685526) | — | — | `ProjectHoomans` | 184 | — | — |
 | ['83 GMC G-Series Vans](https://steamcommunity.com/sharedfiles/filedetails/?id=3799732653) | — | — | `83gmcGseriesVans`, `83gmcVanduraATeam` | 22 | — | — |
 | [Snake's ModPack Build 42](https://steamcommunity.com/sharedfiles/filedetails/?id=3800233932) | Snake 模組包 Build 42 | 整合料理、農漁業、彈藥製作、汽車維修、服飾、工具與多張地圖的模組包。 | `SMP_AmmoMaker`, `SMP_AquaFarm`, `SMP_AquaFarmResources`, `SMP_BarcoAbandonado`, `SMP_BatesMetalicos`, `SMP_CustomMapBridge`, `SMP_Factory`, `SMP_LeGourmetUltimate`, `SMP_LootZetaEnhancedEdition`, `SMP_MilitaryComplex`, `SMP_NumarkComplex`, `SMP_ROxygenTank`, `SMP_RPropaneTank`, `SMP_SkillsMag`, `SMP_SnakeMechanicalOverhaul`, `SMP_SnakeUtilsPack`, `SMP_SnakeClothingMod`, `SMP_SnakeMansion`, `SMP_SnakeVille`, `SMP_TableSaw`, `SMP_ZStreamersCars` | 4574 | ⚠️ ≥22 | — |
@@ -1459,6 +1460,7 @@
 | [SMB steps](https://steamcommunity.com/sharedfiles/filedetails/?id=3813489363) | SMB 爬梯 | 可攀爬垂直梯子與消防桿，按住慢跑鍵加速攀爬或滑下；可建造木梯、鋼梯與消防桿，並把梯子一段段往上延伸。 | `SMB_steps` | 52 | — | — |
 | [Gunsmith: The 1993 Arsenal](https://steamcommunity.com/sharedfiles/filedetails/?id=3813655486) | 槍匠：1993 軍火庫 | 將原版槍械與彈藥全換成 1993 年以前的真實槍彈，並可用零件拆裝改造槍枝。 | `Gunsmith1993` | 1 | — | — |
 | [Live to Fight Another Day](https://steamcommunity.com/sharedfiles/filedetails/?id=3813658145) | Live to Fight Another Day 留得青山在 | 角色瀕死時會昏迷，約 30 小時後在陌生房屋醒來，由救援者留下的日記說明經過。 | `LiveToFightAnotherDay` | 201 | ⚠️ ≥1 | — |
+| [BoatCore SP Gold](https://steamcommunity.com/sharedfiles/filedetails/?id=3813791850) | BoatCore SP Gold：單人船艇與拖車整合包 | 整合動力船、划槳船和船用拖車，可分別設定生成機率。限單人新存檔。 | `BoatCoreSPGold` | 5 | — | 翻譯船名、零件、物品與沙盒設定。上下船、部分環形選單與空調面板仍為英文。 |
 | [Fletcher: Archery Overhaul](https://steamcommunity.com/sharedfiles/filedetails/?id=3813857786) | Fletcher 弓箭製作：射箭大改 | 從頭重做射箭系統，新增弓、十字弓、真實飛行的箭矢、射箭技能、動作捕捉動畫與完整製作配方。 | `Fletcher`, `FletcherViewpoint` | 530 | — | — |
 | [Project Viewpoint: True Weathers & Lighting](https://steamcommunity.com/sharedfiles/filedetails/?id=3813908957) | Project Viewpoint：真實天氣與光影 | Viewpoint 附加模組，加入由遠方逼近的暴風雨、積雪、濃霧、雷電與擬真光照，多人伺服器共享同一片天空。 | `ViewpointTrueWeathers`, `ViewpointTrueWeathersGameplay` | 25 | — | — |
 | [Zombie Visibility Fix + Stair-O-Vision](https://steamcommunity.com/sharedfiles/filedetails/?id=3814073243) | 殭屍可見度修正 + 樓梯視野 | 修正視野錐內殭屍卻看不見的問題，並可看見樓梯上方的殭屍。 | `ZombieVisibilityFix` | 16 | — | — |
@@ -1535,7 +1537,10 @@
 | [Living World [NPC] [B42]〔原創翻譯〕](https://steamcommunity.com/sharedfiles/filedetails/?id=3837614147) | — | — | `LivingWorld` | 2656 | — | — |
 | [天地任我行（联机未测试）〔原創翻譯〕](https://steamcommunity.com/sharedfiles/filedetails/?id=3839474970) | — | — | `TianDiRenWoXing` | 363 | — | — |
 | [Kentucky Hottie Z - Collectible Magazines & Addiction System [B42]〔原創翻譯〕](https://steamcommunity.com/sharedfiles/filedetails/?id=3845829372) | Kentucky Hottie Z：雜誌收藏與成癮系統 | 收集四期雜誌與人物日誌，閱讀能改善心情、帶來技能加成，也可能產生依賴與戒斷症狀。 | `KentuckyHottieZ` | 482 | — | 雜誌圖片與閱讀介面內寫死的英文不在翻譯範圍。 |
+| [Container Space - Kits Worth Carrying [B42]〔原創翻譯〕](https://steamcommunity.com/sharedfiles/filedetails/?id=3847330452) | Container Space：小容器減重 | 用急救包、工具箱、便當盒等小容器分類收納，減輕隨身攜帶的重量。 | `ContainerSpace` | 192 | — | — |
+| [Clip Space - Hang Gear on Your Pack [B42]〔原創翻譯〕](https://steamcommunity.com/sharedfiles/filedetails/?id=3849401991) | Clip Space：背包掛載裝備 | 把水壺、急救包和提燈掛在框架背包側邊，或將睡袋、工具捲包與備用鞋綁在底部，不占包內空間。需要 Container Space。 | `ClipSpace` | 79 | — | — |
 | [Project Crossed [Early Beta]〔原創翻譯〕](https://steamcommunity.com/sharedfiles/filedetails/?id=3850167515) | Project Crossed 感染者大改版 [早期測試版] | 以漫畫《Crossed》為靈感的高難度大改版：感染者會持武器、開車、攀爬、循血跡追蹤，並加入多種感染途徑、難度與開局選單。 | `Crossed` | 206 | ⚠️ ≥1020 | — |
+| [Vanilla Expanded: Gas Masks〔原創翻譯〕](https://steamcommunity.com/sharedfiles/filedetails/?id=3850374332) | 原版擴展：防毒面具 | 新增四款防毒面具，裝上或取下濾芯時外觀會改變，可調整物資生成倍率與軍人殭屍佩戴的機率。 | `VanillaExpandedGasMasks`, `VanillaExpandedGasMasks_OpaqueLens` | 19 | — | — |
 | [More Builds (B42)〔原創翻譯〕](https://steamcommunity.com/sharedfiles/filedetails/?id=515555911) | 更多建築 | 新增大量原版風格家具、家電、牆面、門窗、地板與戶外物件的建造介面. | `MoreBuilds` | 1363 | — | — |
 | [US Military Pack [B 41\|42.12\|42.13]](https://steamcommunity.com/sharedfiles/filedetails/?id=612100872) | 美軍裝備包 | 新增 OCP 與 UCP 迷彩的美軍制服與多款軍用背包，殭屍生成機率可調。 | `USMilitaryPack` | 9 | — | — |
 

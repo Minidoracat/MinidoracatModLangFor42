@@ -638,6 +638,21 @@
   "ContextMenu.json|ContextMenu_Take the glue": "Herbalist 熟木膠（Herbalist.WoodglueCooked）CantEat=true 且沒有 OpeningRecipe，原版 ISInventoryPaneContextMenu.lua:172-174 讓 isAllFood 為 false、不讀自訂食用標籤，這個鍵不會顯示；取膠走 craftRecipe MakeWoodglue（另一個配方名鍵）。（上游顯示名：Take the glue）",
   "IG_UI.json|IGUI_ItemCat_Transmog": "Better Dressed - Transmog (3599514194) 所有引用 DisplayCategory = Transmog 的物品 (common/media/scripts/TransmogItems.txt 共 10,001 個 TransmogDE.TransmogItem_*、42.20/42.23/media/scripts/TransmogAltItems.txt 共 196 個等) 全數標記 Hidden = TRUE，為幻化外觀內部替身物品；原版 ISInventoryPane.lua:2103 與同 MOD TransmogListViewer.lua:417 均略過 isHidden() 物品，玩家不會在背包或清單介面看到此類別。",
   "IG_UI.json|IGUI_ItemCat_TransmogHide": "Better Dressed - Transmog (3599514194) 所有引用 DisplayCategory = TransmogHide 的物品 (各版本夾 media/scripts/TransmogUtils.txt 中的 TransmogDE.Hide_Everything 與 TransmogDE.Hidden_Headgear_Hair_Override) 全數標記 Hidden = TRUE，為隱藏原服裝外觀用內部替身物品；原版 ISInventoryPane.lua:2103 與同 MOD TransmogListViewer.lua:417 均略過 isHidden() 物品，玩家不會看到此類別。",
-  "IG_UI.json|IGUI_ItemCat_ZD": "Zombie Dismemberment (3811483602) 所有引用 DisplayCategory = ZD 的物品 (42/media/scripts/ZD_debris.txt 共 220 個 ZD_Drop_* 斷肢掉落視覺件、42/media/scripts/ZD_items.txt 共 7 個視覺殘肢模型) 全數標記 hidden = true；原版 ISInventoryPane.lua:2103 略過 isHidden() 物品，且 ZD_Debris.lua:856-881 封鎖了撿取與搬移，玩家不會在背包或地面容器欄看到此類別。"
+  "IG_UI.json|IGUI_ItemCat_ZD": "Zombie Dismemberment (3811483602) 所有引用 DisplayCategory = ZD 的物品 (42/media/scripts/ZD_debris.txt 共 220 個 ZD_Drop_* 斷肢掉落視覺件、42/media/scripts/ZD_items.txt 共 7 個視覺殘肢模型) 全數標記 hidden = true；原版 ISInventoryPane.lua:2103 略過 isHidden() 物品，且 ZD_Debris.lua:856-881 封鎖了撿取與搬移，玩家不會在背包或地面容器欄看到此類別。",
+  "ItemName.json|VEGM.Hat_GasMask_05": "Vanilla Expanded: Gas Masks（3850374332）預留款式，VEGM_items.txt:256-942 與 VEGM_Distributions.lua:22-33 都已註解；作者實裝此款後再收。",
+  "ItemName.json|VEGM.Hat_GasMask_06": "Vanilla Expanded: Gas Masks（3850374332）預留款式，VEGM_items.txt:256-942 與 VEGM_Distributions.lua:22-33 都已註解；作者實裝此款後再收。",
+  "ItemName.json|VEGM.Hat_GasMask_07": "Vanilla Expanded: Gas Masks（3850374332）預留款式，VEGM_items.txt:256-942 與 VEGM_Distributions.lua:22-33 都已註解；作者實裝此款後再收。",
+  "ItemName.json|VEGM.Hat_GasMask_08": "Vanilla Expanded: Gas Masks（3850374332）預留款式，VEGM_items.txt:256-942 與 VEGM_Distributions.lua:22-33 都已註解；作者實裝此款後再收。",
+  "ItemName.json|VEGM.Hat_GasMask_09": "Vanilla Expanded: Gas Masks（3850374332）預留款式，VEGM_items.txt:256-942 與 VEGM_Distributions.lua:22-33 都已註解；作者實裝此款後再收。",
+  "ItemName.json|VEGM.Hat_GasMask_10": "Vanilla Expanded: Gas Masks（3850374332）預留款式，VEGM_items.txt:256-942 與 VEGM_Distributions.lua:22-33 都已註解；作者實裝此款後再收。",
+  "ItemName.json|VEGM.Hat_GasMask_11": "Vanilla Expanded: Gas Masks（3850374332）預留款式，VEGM_items.txt:256-942 與 VEGM_Distributions.lua:22-33 都已註解；作者實裝此款後再收。",
+  "ItemName.json|VEGM.Hat_GasMask_12": "Vanilla Expanded: Gas Masks（3850374332）預留款式，VEGM_items.txt:256-942 與 VEGM_Distributions.lua:22-33 都已註解；作者實裝此款後再收。",
+  "ItemName.json|VEGM.Hat_GasMask_13": "Vanilla Expanded: Gas Masks（3850374332）預留款式，VEGM_items.txt:256-942 與 VEGM_Distributions.lua:22-33 都已註解；作者實裝此款後再收。",
+  "ItemName.json|VEGM.Hat_GasMask_14": "Vanilla Expanded: Gas Masks（3850374332）預留款式，VEGM_items.txt:256-942 與 VEGM_Distributions.lua:22-33 都已註解；作者實裝此款後再收。",
+  "ItemName.json|VEGM.Hat_GasMask_15": "Vanilla Expanded: Gas Masks（3850374332）預留款式，VEGM_items.txt:256-942 與 VEGM_Distributions.lua:22-33 都已註解；作者實裝此款後再收。",
+  "ItemName.json|VEGM.Hat_GasMask_16": "Vanilla Expanded: Gas Masks（3850374332）預留款式，VEGM_items.txt:256-942 與 VEGM_Distributions.lua:22-33 都已註解；作者實裝此款後再收。",
+  "Sandbox.json|Sandbox_BoatCoreOarBoats": "BoatCore SP Gold（3813791850）整合前的獨立分頁名；42/media/sandbox-options.txt 的 9 個設定現已全改用 BoatCoreSPGold 分頁。恢復獨立分頁或收錄使用此鍵的模組時重審。",
+  "Sandbox.json|Sandbox_TrailerCoreSP": "BoatCore SP Gold（3813791850）整合前的獨立分頁名；42/media/sandbox-options.txt 的 9 個設定現已全改用 BoatCoreSPGold 分頁。恢復獨立分頁或收錄使用此鍵的模組時重審。",
+  "Sandbox.json|Sandbox_WorkingMotorboatB42": "BoatCore SP Gold（3813791850）整合前的獨立分頁名；42/media/sandbox-options.txt 的 9 個設定現已全改用 BoatCoreSPGold 分頁。恢復獨立分頁或收錄使用此鍵的模組時重審。"
  }
 }

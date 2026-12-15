@@ -4,6 +4,23 @@
 
 格式基於 [Keep a Changelog](https://keepachangelog.com/zh-TW/1.1.0/)，版本號遵循 `{PZ版本}-{Mod主版本}.{次版本}.{修訂}` 格式。
 
+## [Unreleased]
+
+### Added
+
+- Clip Space 和前置模組 Container Space 新增 271 項繁簡中文，包含背包掛載、收納減重、物品、配方與沙盒設定。
+- Vanilla Expanded: Gas Masks 新增 19 項繁簡中文，包含四款防毒面具有無濾芯的名稱與生成設定。
+- BoatCore SP Gold 新增 79 項繁簡中文，包含船艇、拖車、零件、物品與沙盒設定。上下船、部分環形選單與空調面板仍為英文。
+- Visible Door Damage 補上沙盒分頁、測試選單開關和說明的繁簡中文。畫質設定、右鍵選單與通知仍為外文。
+- 電臺商人補上地堡任務、賞金與交付提示，Project A-Life 補上俘虜面板等介面文字。生活方式、屍潮之夜、斯安威斯坦和像素打擊指示也補上新選項與提示。
+- Real Room Heat 補上自動冷暖氣、體溫除錯及多人檢視室溫的設定，TheShortcut 補上快捷面板的按鍵設定。
+- 補上槍匠、彈藥轉換器與 Guns of Tien 的物品、配方和提示，以及 Project Zomboid Optimiser 的畫面與效能選項。
+
+### Fixed
+
+- Common Sense 會依啟用的版本顯示採集與撬門說明，不再把舊版的難度範圍套到新版。彈藥轉換器也會依啟用的擴充模組顯示對應的配方名稱。
+- 修正 Guns of Tien 的「舊版」和「預設」選項順序，更新 42.23 的暴擊與最低傷害說明。同步更新鑰匙辨識、屍潮之夜、區域提示和掉落機率說明。
+
 ## [42.23.0-1.97.1] - 2026-12-14
 
 ### Added
