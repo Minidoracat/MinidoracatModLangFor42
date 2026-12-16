@@ -10,7 +10,7 @@
 > 「涵蓋範圍」欄若有 ⚠️，代表該 MOD 有部分文字沒有走遊戲的翻譯機制（Lua 寫死、自有文字系統等），本包（以及任何翻譯包）都無法覆蓋，該部分會維持英文。
 > 此欄為**遇到才查證**的登記，並非全庫普查；空白只代表未發現或未查證，不保證完全涵蓋。
 
-共支援 **1529 個 Workshop 模組**（2214 個 mod ID）；另 **19 個已下架**（翻譯保留，見文末）。
+共支援 **1529 個 Workshop 模組**（2215 個 mod ID）；另 **19 個已下架**（翻譯保留，見文末）。
 
 | MOD | 中文名稱 | 摘要 | Mod IDs | 鍵數 | 覆寫本體 | 涵蓋範圍 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1465,7 +1465,7 @@
 | [Project Viewpoint: True Weathers & Lighting](https://steamcommunity.com/sharedfiles/filedetails/?id=3813908957) | Project Viewpoint：真實天氣與光影 | Viewpoint 附加模組，加入由遠方逼近的暴風雨、積雪、濃霧、雷電與擬真光照，多人伺服器共享同一片天空。 | `ViewpointTrueWeathers`, `ViewpointTrueWeathersGameplay` | 25 | — | — |
 | [Zombie Visibility Fix + Stair-O-Vision](https://steamcommunity.com/sharedfiles/filedetails/?id=3814073243) | 殭屍可見度修正 + 樓梯視野 | 修正視野錐內殭屍卻看不見的問題，並可看見樓梯上方的殭屍。 | `ZombieVisibilityFix` | 16 | — | — |
 | [Crosshair Overhaul](https://steamcommunity.com/sharedfiles/filedetails/?id=3814251221) | 準心大改 | 每把槍都有仿照其實際瞄具的準心，外觀、大小與顏色皆可調整。 | `CompleteCrosshairOverhaul` | 111 | — | — |
-| [Surplus & Thrift: The 1993 Wardrobe](https://steamcommunity.com/sharedfiles/filedetails/?id=3814472954) | Surplus & Thrift：1993 衣櫥 | 新增 1993 年肯塔基可見的軍品店與二手衣服飾，多數衣物可用不同方式穿著。 | `DesertCargo` | 301 | — | — |
+| [Surplus & Thrift: The 1993 Wardrobe](https://steamcommunity.com/sharedfiles/filedetails/?id=3814472954) | Surplus & Thrift：1993 衣櫥 | 新增 1993 年肯塔基可見的軍品店與二手衣服飾，多數衣物可用不同方式穿著。 | `ClothingJava1993`, `DesertCargo` | 301 | — | — |
 | [colinel's Division Gadgets](https://steamcommunity.com/sharedfiles/filedetails/?id=3814484099) | colinel 的全境封鎖裝備 | 新增《全境封鎖 2》的 SHD 特工特質與掃描脈衝、無人機、追蹤地雷等科技裝備。 | `DivisionGadgets` | 47 | — | — |
 | [Hardship: Brawling〔原創翻譯〕](https://steamcommunity.com/sharedfiles/filedetails/?id=3814487652) | Hardship：肉搏 | Hardship 系列的徒手格鬥：空手瞄準就能舉拳出拳，新增徒手技能、好勇鬥狠特質與拳擊手職業，出拳也會讓指節痠痛、刮傷。另有格擋、前踢、奔跑衝撞、踹門與持槍砸擊；玩家互毆多半只會打昏，刀殺動作也變快。 | `HardshipBrawling` | 141 | ⚠️ ≥1 | — |
 | [Lost Province [B42]](https://steamcommunity.com/sharedfiles/filedetails/?id=3815128534) | Lost Province 失落省份 | 完整重現加拿大愛德華王子島的大型獨立地圖，含所有城鎮與鄉村農地。 | `Lost Province` | 1772 | — | — |

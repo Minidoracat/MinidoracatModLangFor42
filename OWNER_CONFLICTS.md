@@ -23,7 +23,7 @@ mod 啟用時生效」這種機制。因此當兩個 MOD 用同一個代號指�
 
 **上游回報責任**：本包負責把可驗證的檔名、鍵名、上游原文與機制原因查清楚並記錄在本檔，但**不代為向 MOD 作者回報，也不代為追蹤上游是否修復**。需要該 MOD 中文化的玩家（實際使用者或翻譯申請者）請自行拿本檔資訊向原作者反映。上游把文字改成標準的 JSON 翻譯機制、或把撞名的代號改開之後，本包就能接手翻譯；在那之前維持現行裁決。「已回報上游」欄僅在有人回報並提供連結時才會填寫。
 
-現況：已裁決 **2214** 個鍵（`unship` 347、`translate` 1867）。這些鍵的 owner 條目共 6218 筆：可載入 `.json` 4287、script 961、死檔 970。另有 **0** 個鍵尚未裁決。
+現況：已裁決 **2214** 個鍵（`unship` 347、`translate` 1867）。這些鍵的 owner 條目共 6218 筆：可載入 `.json` 4287、script 961、死檔 970。另有 **29** 個鍵尚未裁決。
 
 ## 不出貨的鍵（347）
 
@@ -2253,9 +2253,38 @@ mod 啟用時生效」這種機制。因此當兩個 MOD 用同一個代號指�
 | `UI\|UI_trait_tinkererdesc` | `1299328280/More Traits` = You have a habit of tinkering with things. _(json)_<br>`3761145498/RGM` = Faster and better tinkering.&lt;br&gt;+20% chance to not co… _(json)_ | 2026-11-12 全庫補裁決：More Traits 是「習慣東修西弄」的風味句, RGM 是修補更快更好、+20% 機率不耗物品的機制說明. 現值只寫「有東修西弄的習慣」, 沒寫任何一方的數值或機制, 對 RGM 的 Tinkerer 也成立 (本包 RGM 的 Tinkering 一律譯「修補」), 維持現值. | — |
 | `UI\|UI_trait_woodworker` | `2459400130/DynamicTraits` = Carpenter _(json)_<br>`2840805724/SimpleOverhaulTraitsAndOccupations` = Woodworker _(json)_ | 首次裁決, 並更正現值. 2459400130/DynamicTraits 'Carpenter' 與 2840805724/SimpleOverhaulTraitsAndOccupations 'Woodworker' 同指木作／木工技能特質. 現行出貨值『伐木工人／伐木工人』對兩個 owner 都不成立: 伐木工人＝lumberjack／伐木者, 是砍樹的職業, 與 Carpenter (木匠) 和 Woodworker (木工) 都不是同一件事, 且會與本體既有的 Lumberjack 職業在玩家眼中混淆. 佐證: DynamicTraits 本批把自己的舊鍵 UI_trait_amcarpenter (own_translations 既有 en 錨點 'Carpenter', 我方譯『木匠』) 改名成與 SOTO 同名的 UI_trait_woodworker, 可確認兩邊是同一個木作特質. 採『木工』是兩者的中性交集: 它同時涵蓋 Carpenter 的木匠與 Woodworker 的木作, 不偏向任一 owner 的字面; 若改採『木匠』則偏向 DynamicTraits 一方. **落地提醒**: 現值來自 As1 lane, 改值須在 sources/cn_overrides.json 登記 CN 新值 (帶 as1_value 錨點) 並同步 sources/… | — |
 
-## 尚未裁決的衝突（0）
+## 尚未裁決的衝突（29）
 
 這些鍵被多個 MOD 定義成不同的英文，還沒查證出對每個 MOD 都成立的譯名。「目前出貨的繁中」通常是照其中一個 MOD 的英文翻的，不一定符合你裝的那一個。
 
 | 鍵 | owner 與上游英文 | 目前出貨的繁中 |
 |---|---|---|
+| `ContextMenu\|ContextMenu_UB_NoFixturesAvailable` | `3436537035/UsefulBarrels` = No objects to add from _(json)_<br>`3436537035/UsefulBarrelsMP` = No Objects to add from _(json)_ | 沒有可以新增的固定裝置 |
+| `ContextMenu\|ContextMenu_UB_PumpFuel` | `3436537035/UsefulBarrels` = Add from Fuel Pump _(json)_<br>`3436537035/UsefulBarrelsMP` = Fuel Pump _(json)_ | 燃油泵 |
+| `ContextMenu\|ContextMenu_UB_UnscrewPlug` | `3436537035/UsefulBarrels` = Unscrew Plug _(json)_<br>`3436537035/UsefulBarrelsMP` = Unscrew %1 _(json)_ | 旋開 %1 |
+| `Fluids\|Fluid_UB_Show_Info` | `3436537035/UsefulBarrels` = Fuel: %1 _(json)_<br>`3436537035/UsefulBarrelsMP` = Fluid: %1 _(json)_ | 液體: %1 |
+| `Sandbox\|Sandbox_AirDropDefault` | `3633421539/Escape from Kentucky4215` = Airdrop Loot Configuration _(json)_<br>`3780151182/MFS_community_fix` = Airdrop Loot Configuration (Unused for orders) _(json)_ | 空投戰利品設定 |
+| `Sandbox\|Sandbox_AirDropDefaultNum` | `3633421539/Escape from Kentucky4215` = Default Airdrop Item Count _(json)_<br>`3780151182/MFS_community_fix` = Default Airdrop Item Count (Unused for orders) _(json)_ | 預設空投物品數量 |
+| `Sandbox\|Sandbox_AirDropDefaultNum_tooltip` | `3633421539/Escape from Kentucky4215` = Number of items generated per airdrop crate _(json)_<br>`3780151182/MFS_community_fix` = This count has no effect on radio orders. It sets how many … _(json)_ | 每個空投箱生成的物品數量 |
+| `Sandbox\|Sandbox_AirDropDefault_tooltip` | `3633421539/Escape from Kentucky4215` = Separate entries with semicolons, e.g. Base.556Box;Base.Ban… _(json)_<br>`3780151182/MFS_community_fix` = Radio orders include only the items you buy. This list supp… _(json)_ | 以分號分隔各條目, 例如 Base.556Box;Base.Bandage |
+| `Sandbox\|Sandbox_UsefulBarrelsBarrelCapacity` | `3436537035/UsefulBarrels` = Barrel capacity (L) _(json)_<br>`3436537035/UsefulBarrelsMP` = Barrel Capacity _(json)_ | 油桶容量 |
+| `Sandbox\|Sandbox_UsefulBarrelsBarrelCapacity_tooltip` | `3436537035/UsefulBarrels` = 0 = default (200 L).\\nApplies to new barrels and to existi… _(json)_<br>`3436537035/UsefulBarrelsMP` = Maximum barrel capacity.&lt;br&gt;Applied only for new barr… _(json)_ | 汽油桶的最大容量&lt;br&gt;僅作用於新生成的桶, 已使用的桶不受影響. |
+| `Sandbox\|Sandbox_UsefulBarrelsEnableFillBarrelFromVehicles` | `3436537035/UsefulBarrels` = Enable filling barrels from vehicles _(json)_<br>`3436537035/UsefulBarrelsMP` = Enable barrel filling from vehicles _(json)_ | 啟用從車輛灌注汽油桶 |
+| `Sandbox\|Sandbox_UsefulBarrelsEnableGeneratorRefuel` | `3436537035/UsefulBarrels` = Enable generator refuel _(json)_<br>`3436537035/UsefulBarrelsMP` = Enable Generator refuel _(json)_ | 允許為發電機加油 |
+| `Sandbox\|Sandbox_UsefulBarrelsEnableVehicleRefuel` | `3436537035/UsefulBarrels` = Enable vehicle refuel _(json)_<br>`3436537035/UsefulBarrelsMP` = Enable Vehicle refuel _(json)_ | 允許給車輛加油 |
+| `Sandbox\|Sandbox_UsefulBarrelsFillBarrelFromVehiclesRequiresHose` | `3436537035/UsefulBarrels` = Filling from vehicles requires Rubber Hose _(json)_<br>`3436537035/UsefulBarrelsMP` = Filling barrel from vehicles requires a rubber hose _(json)_ | 從車輛給汽油桶加油時需要一根橡膠軟管. |
+| `Sandbox\|Sandbox_UsefulBarrelsFunnelSpeedUpFillModifier` | `3436537035/UsefulBarrels` = Funnel speed bonus _(json)_<br>`3436537035/UsefulBarrelsMP` = Speed up modifier by a Funnel _(json)_ | 使用漏斗來加速 |
+| `Sandbox\|Sandbox_UsefulBarrelsFunnelSpeedUpFillModifier_tooltip` | `3436537035/UsefulBarrels` = Fluid transfers are this many times faster with a Funnel ne… _(json)_<br>`3436537035/UsefulBarrelsMP` = Speed up canisters filling by modifier if there is a Funnel… _(json)_ | 附近有漏斗時, 依此倍率加快油罐的裝填速度.&lt;br&gt;例如: 1.25 表示加成 25%%, 即操作速度為原… |
+| `Sandbox\|Sandbox_UsefulBarrelsInitialFluidPool` | `3436537035/UsefulBarrels` = World barrel fluids _(json)_<br>`3436537035/UsefulBarrelsMP` = Fluid pool _(json)_ | 初始液體清單 |
+| `Sandbox\|Sandbox_UsefulBarrelsInitialFluidPool_tooltip` | `3436537035/UsefulBarrels` = Fluids a barrel found in the world can contain, separated b… _(json)_<br>`3436537035/UsefulBarrelsMP` = Whitespace separated list of fluids that can spawn in barre… _(json)_ | 桶內一開始就存有的液體種類清單, &lt;br&gt;可以在這裡輸入你想要一開始就出現在汽油桶中的液體的名字&lt;b… |
+| `Sandbox\|Sandbox_UsefulBarrelsInitialFluidSpawnChance` | `3436537035/UsefulBarrels` = Chance a world barrel has contents (%%) _(json)_<br>`3436537035/UsefulBarrelsMP` = Spawn chance _(json)_ | 生成機率 |
+| `Sandbox\|Sandbox_UsefulBarrelsInitialFluidSpawnChance_tooltip` | `3436537035/UsefulBarrels` = Chance that a barrel found in the world is not empty. Only … _(json)_<br>`3436537035/UsefulBarrelsMP` = Spawn chance of initial fluid. _(json)_ | 桶在一開始就儲存液體的機率. |
+| `Sandbox\|Sandbox_UsefulBarrelsRequireFunnelForFill` | `3436537035/UsefulBarrels` = Require Funnel to add fluid _(json)_<br>`3436537035/UsefulBarrelsMP` = Require Funnel _(json)_ | 是否需要漏斗 |
+| `Sandbox\|Sandbox_UsefulBarrelsRequireFunnelForFill_tooltip` | `3436537035/UsefulBarrels` = A Funnel (in inventory or nearby) is required to pour fluid… _(json)_<br>`3436537035/UsefulBarrelsMP` = A Funnel is required to add Gas to barrel. _(json)_ | 若勾選, 則需要一個漏斗將汽油灌入汽油桶. |
+| `Sandbox\|Sandbox_UsefulBarrelsRequireHose` | `3436537035/UsefulBarrels` = Require Rubber Hose to take fluid _(json)_<br>`3436537035/UsefulBarrelsMP` = Require Rubber Hose _(json)_ | 是否需要橡膠軟管 |
+| `Sandbox\|Sandbox_UsefulBarrelsRequireHose_tooltip` | `3436537035/UsefulBarrels` = A Rubber Hose (in inventory or nearby) is required to take … _(json)_<br>`3436537035/UsefulBarrelsMP` = A Rubber Hose is required to take Gas from barrel. _(json)_ | 若勾選, 則需要一根橡膠軟管從汽油桶中取出汽油. |
+| `Sandbox\|Sandbox_UsefulBarrelsRequirePipeWrench` | `3436537035/UsefulBarrels` = Require Wrench to unscrew _(json)_<br>`3436537035/UsefulBarrelsMP` = Require Pipe Wrench _(json)_ | 是否使用管鉗 |
+| `Sandbox\|Sandbox_UsefulBarrelsRequirePipeWrench_tooltip` | `3436537035/UsefulBarrels` = A Pipe Wrench or Wrench is required to unscrew a sealed bar… _(json)_<br>`3436537035/UsefulBarrelsMP` = A Pipe Wrench is required for barrel uncapping. _(json)_ | 若勾選, 則需要使用一個管鉗來開啟桶蓋. |
+| `Tooltip\|Tooltip_UB_CantAddFluid` | `3436537035/UsefulBarrels` = Can't add this fluid _(json)_<br>`3436537035/UsefulBarrelsMP` = Can't add fluid from this object _(json)_ | 無法從此物體中倒出液體. |
+| `Tooltip\|Tooltip_UB_FunnelMissing` | `3436537035/UsefulBarrels` = %1 is required. &lt;LINE&gt; Keep it in your inventory or p… _(json)_<br>`3436537035/UsefulBarrelsMP` = %1 is required to add fluid.&lt;br&gt;Place it nearby or pu… _(json)_ | 需要 %1 . &lt;br&gt;需要把漏斗放在身邊, 或者身上. |
+| `Tooltip\|Tooltip_UB_HoseMissing` | `3436537035/UsefulBarrels` = %1 is required. &lt;LINE&gt; Keep it in your inventory or p… _(json)_<br>`3436537035/UsefulBarrelsMP` = %1 is required to take fluid.&lt;br&gt;Place it nearby or p… _(json)_ | 需要 %1 . &lt;br&gt;需要把橡膠軟管放在身邊, 或者身上. |
