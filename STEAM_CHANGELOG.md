@@ -1,22 +1,24 @@
-[h1][B42]繁體簡體模組翻譯 By Minidoracat 如一漢化組 42.23.0-1.99.0[/h1]
-[i]2026-12-16[/i]
+[h1][B42]繁體簡體模組翻譯 By Minidoracat 如一漢化組 42.23.0-1.100.0[/h1]
+[i]2026-12-17[/i]
 
 [b]English summary[/b]
 [list]
-[*] Useful Barrels now shows Chinese instructions that match the single-player or multiplayer version you enabled.
-[*] Safehouse menus now explain how to sort items into marked containers and show the actual dimensions of your selection.
-[*] More Builds now has Chinese names for new gates, windows and wallpaper recipes.
-[*] Mod Manager and DMM now show updated Chinese prompts for applying collections, importing lists and saving profiles.
+[*] Christmas desserts, Korean dishes and drying recipes in HDs Food Recipes now have Traditional and Simplified Chinese translations.
+[*] Guns of Tien now shows Chinese names, crafting options and tooltips for 135 more entries.
+[*] Companion Dogs: Squad now shows guard orders, pet status and boarding tips in Chinese, and lists the path-clearing duration in seconds.
+[*] Dead Man's Dossier and Chopper Drop now show where to find custom settings before and after the move to Build 42.23.
 [/list]
 
 [h3]✨ Added[/h3]
 [list]
-[*] 跟進 21 個模組的繁簡中文翻譯，補上實用油桶的液體轉移與管線設定、安全屋的容器分類與整理、汐汐的家具家電、More Builds 的門窗與壁紙配方，以及模組管理器的收藏集、匯入與儲存提示。
+[*] 補上 HDs Food Recipes 的聖誕甜點、韓式料理與風乾食譜（127 項），以及 Guns of Tien 的物品名稱、製作選單和提示（135 項）。
+[*] 補上 Companion Dogs: Squad 的崗哨、掩護撤退、寵物狀態與搭車提示（42 項），以及 Bianca Boxes 的水壺生成倍率設定（2 項）。
 [/list]
 
 [h3]🔧 Fixed[/h3]
 [list]
-[*] 依啟用的模組區分單人版與多人版油桶的操作說明，以及不同模組的空投設定，避免看到另一個模組的規則。
-[*] 更新柳溪堡壘的技能提示、The Mission 的伏擊與市集訊息、GarageWorks 的貨架容量，以及 Faster Actions 的多人需求與速度例外。
-[*] 修正安全屋範圍提示缺少實際格數、料理選單重複顯示「製作」、部分糖果與箱裝品名稱不一致的問題。
+[*] Companion Dogs: Squad 的「開闢路徑」改以秒數說明持續時間，並更新技能提示和車位不足時的搭乘方式。
+[*] 更新 Dead Man's Dossier 與 Chopper Drop 的自訂獎勵和物資設定檔位置，分別標出遊戲 42.23 前後的路徑。
+[*] Faster Actions 補上多人模式使用噴燈建造所需的 Synapse API；The Only Cure+ 的工作台按鈕也標明能安裝義腿。
+[*] HDs Food Recipes 更新新鮮義大利麵的風乾方式與感冒恢復效果說明，不再標示固定的風乾天數。
 [/list]
