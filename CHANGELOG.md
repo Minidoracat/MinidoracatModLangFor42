@@ -4,6 +4,20 @@
 
 格式基於 [Keep a Changelog](https://keepachangelog.com/zh-TW/1.1.0/)，版本號遵循 `{PZ版本}-{Mod主版本}.{次版本}.{修訂}` 格式。
 
+## [Unreleased]
+
+### Added
+
+- 補上 HDs Food Recipes 的聖誕甜點、韓式料理與風乾食譜（127 項），以及 Guns of Tien 的物品名稱、製作選單和提示（135 項）。
+- 補上 Companion Dogs: Squad 的崗哨、掩護撤退、寵物狀態與搭車提示（42 項），以及 Bianca Boxes 的水壺生成倍率設定（2 項）。
+
+### Fixed
+
+- Companion Dogs: Squad 的「開闢路徑」改以秒數說明持續時間，並更新技能提示和車位不足時的搭乘方式。
+- 更新 Dead Man's Dossier 與 Chopper Drop 的自訂獎勵和物資設定檔位置，分別標出遊戲 42.23 前後的路徑。
+- Faster Actions 補上多人模式使用噴燈建造所需的 Synapse API；The Only Cure+ 的工作台按鈕也標明能安裝義腿。
+- HDs Food Recipes 更新新鮮義大利麵的風乾方式與感冒恢復效果說明，不再標示固定的風乾天數。
+
 ## [42.23.0-1.99.0] - 2026-12-16
 
 ### Added
