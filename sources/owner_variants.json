@@ -71844,6 +71844,644 @@
      "cn": "调整用撬棍撬开物品的难度. <br>倍率越高越难撬开, 越低越容易."
     }
    ]
+  },
+  "ContextMenu|ContextMenu_UB_NoFixturesAvailable": {
+   "kind": "conflict",
+   "signature": "1f4bbc7b901ea3a4",
+   "groups": [
+    {
+     "owners": [
+      "3436537035/UsefulBarrels"
+     ],
+     "en": "No objects to add from",
+     "ch": "沒有可供取液的物件",
+     "cn": "没有可供取液的物体"
+    },
+    {
+     "owners": [
+      "3436537035/UsefulBarrelsMP"
+     ],
+     "en": "No Objects to add from",
+     "ch": "沒有可供取液的物件",
+     "cn": "没有可供取液的物体"
+    }
+   ]
+  },
+  "ContextMenu|ContextMenu_UB_PumpFuel": {
+   "kind": "conflict",
+   "signature": "abb6754ae1e3f6a3",
+   "groups": [
+    {
+     "owners": [
+      "3436537035/UsefulBarrels"
+     ],
+     "en": "Add from Fuel Pump",
+     "ch": "從加油機加油",
+     "cn": "从加油机加油"
+    },
+    {
+     "owners": [
+      "3436537035/UsefulBarrelsMP"
+     ],
+     "en": "Fuel Pump",
+     "ch": "加油機",
+     "cn": "加油机"
+    }
+   ]
+  },
+  "ContextMenu|ContextMenu_UB_UnscrewPlug": {
+   "kind": "conflict",
+   "signature": "11cf1891c356efec",
+   "groups": [
+    {
+     "owners": [
+      "3436537035/UsefulBarrels"
+     ],
+     "en": "Unscrew Plug",
+     "ch": "旋開桶塞",
+     "cn": "拧开桶塞"
+    },
+    {
+     "owners": [
+      "3436537035/UsefulBarrelsMP"
+     ],
+     "en": "Unscrew %1",
+     "ch": "旋開 %1",
+     "cn": "拧开 %1"
+    }
+   ]
+  },
+  "Fluids|Fluid_UB_Show_Info": {
+   "kind": "conflict",
+   "signature": "1a374c06eb66d3f8",
+   "groups": [
+    {
+     "owners": [
+      "3436537035/UsefulBarrels"
+     ],
+     "en": "Fuel: %1",
+     "ch": "燃料: %1",
+     "cn": "燃料: %1"
+    },
+    {
+     "owners": [
+      "3436537035/UsefulBarrelsMP"
+     ],
+     "en": "Fluid: %1",
+     "ch": "液體: %1",
+     "cn": "液体: %1"
+    }
+   ]
+  },
+  "Sandbox|Sandbox_UsefulBarrelsBarrelCapacity": {
+   "kind": "conflict",
+   "signature": "033be99ceb8368d6",
+   "groups": [
+    {
+     "owners": [
+      "3436537035/UsefulBarrels"
+     ],
+     "en": "Barrel capacity (L)",
+     "ch": "油桶容量 (公升)",
+     "cn": "油桶容量 (升)"
+    },
+    {
+     "owners": [
+      "3436537035/UsefulBarrelsMP"
+     ],
+     "en": "Barrel Capacity",
+     "ch": "油桶容量",
+     "cn": "油桶容量"
+    }
+   ]
+  },
+  "Sandbox|Sandbox_UsefulBarrelsBarrelCapacity_tooltip": {
+   "kind": "conflict",
+   "signature": "55097355d37bbe23",
+   "groups": [
+    {
+     "owners": [
+      "3436537035/UsefulBarrels"
+     ],
+     "en": "0 = default (200 L).\\nApplies to new barrels and to existing ones on their next change (unscrew, cut, lid). A barrel never shrinks below what it already holds.",
+     "ch": "0 = 預設值 (200 公升).\n新桶立即套用, 舊桶則在下次變更狀態時套用 (旋開桶塞、切開或開關桶蓋). 容量不會低於桶內現有的液體量.",
+     "cn": "0 = 默认值 (200 升).\n新桶立即生效, 旧桶在下次改变状态时生效 (拧开桶塞、切开或开关桶盖). 容量不会低于桶内已有的液体量."
+    },
+    {
+     "owners": [
+      "3436537035/UsefulBarrelsMP"
+     ],
+     "en": "Maximum barrel capacity.<br>Applied only for new barrels, previously used is unaffected.",
+     "ch": "油桶的最大容量.<br>只套用到新桶, 用過的桶不受影響.",
+     "cn": "油桶的最大容量.<br>只对新桶生效, 用过的桶不受影响."
+    }
+   ]
+  },
+  "Sandbox|Sandbox_UsefulBarrelsEnableFillBarrelFromVehicles": {
+   "kind": "conflict",
+   "signature": "c4b65d999295c9b0",
+   "groups": [
+    {
+     "owners": [
+      "3436537035/UsefulBarrels"
+     ],
+     "en": "Enable filling barrels from vehicles",
+     "ch": "允許從車輛抽油到桶裡",
+     "cn": "允许从车辆抽油到桶里"
+    },
+    {
+     "owners": [
+      "3436537035/UsefulBarrelsMP"
+     ],
+     "en": "Enable barrel filling from vehicles",
+     "ch": "允許從車輛抽油到桶裡",
+     "cn": "允许从车辆抽油到桶里"
+    }
+   ]
+  },
+  "Sandbox|Sandbox_UsefulBarrelsEnableGeneratorRefuel": {
+   "kind": "conflict",
+   "signature": "a00b095f0b9539ee",
+   "groups": [
+    {
+     "owners": [
+      "3436537035/UsefulBarrels"
+     ],
+     "en": "Enable generator refuel",
+     "ch": "允許為發電機加油",
+     "cn": "允许为发电机加油"
+    },
+    {
+     "owners": [
+      "3436537035/UsefulBarrelsMP"
+     ],
+     "en": "Enable Generator refuel",
+     "ch": "允許為發電機加油",
+     "cn": "允许为发电机加油"
+    }
+   ]
+  },
+  "Sandbox|Sandbox_UsefulBarrelsEnableVehicleRefuel": {
+   "kind": "conflict",
+   "signature": "bf59c85010523204",
+   "groups": [
+    {
+     "owners": [
+      "3436537035/UsefulBarrels"
+     ],
+     "en": "Enable vehicle refuel",
+     "ch": "允許給車輛加油",
+     "cn": "允许给车辆加油"
+    },
+    {
+     "owners": [
+      "3436537035/UsefulBarrelsMP"
+     ],
+     "en": "Enable Vehicle refuel",
+     "ch": "允許給車輛加油",
+     "cn": "允许给车辆加油"
+    }
+   ]
+  },
+  "Sandbox|Sandbox_UsefulBarrelsFillBarrelFromVehiclesRequiresHose": {
+   "kind": "conflict",
+   "signature": "ed0c0f5710a56c1c",
+   "groups": [
+    {
+     "owners": [
+      "3436537035/UsefulBarrels"
+     ],
+     "en": "Filling from vehicles requires Rubber Hose",
+     "ch": "從車輛抽油到桶裡需要橡膠軟管",
+     "cn": "从车辆抽油到桶里需要橡胶软管"
+    },
+    {
+     "owners": [
+      "3436537035/UsefulBarrelsMP"
+     ],
+     "en": "Filling barrel from vehicles requires a rubber hose",
+     "ch": "從車輛抽油到桶裡需要橡膠軟管",
+     "cn": "从车辆抽油到桶里需要橡胶软管"
+    }
+   ]
+  },
+  "Sandbox|Sandbox_UsefulBarrelsFunnelSpeedUpFillModifier": {
+   "kind": "conflict",
+   "signature": "1db4258827c7f415",
+   "groups": [
+    {
+     "owners": [
+      "3436537035/UsefulBarrels"
+     ],
+     "en": "Funnel speed bonus",
+     "ch": "漏斗加速倍率",
+     "cn": "漏斗加速倍率"
+    },
+    {
+     "owners": [
+      "3436537035/UsefulBarrelsMP"
+     ],
+     "en": "Speed up modifier by a Funnel",
+     "ch": "漏斗加速倍率",
+     "cn": "漏斗加速倍率"
+    }
+   ]
+  },
+  "Sandbox|Sandbox_UsefulBarrelsFunnelSpeedUpFillModifier_tooltip": {
+   "kind": "conflict",
+   "signature": "125016d8e8769b18",
+   "groups": [
+    {
+     "owners": [
+      "3436537035/UsefulBarrels"
+     ],
+     "en": "Fluid transfers are this many times faster with a Funnel nearby.\\nExample: 1.25 = 25%% faster. Set to 1 to disable.",
+     "ch": "附近有漏斗時, 液體轉移速度會乘上這個倍率.\n例如: 1.25 = 加快 25%%. 設為 1 即可停用.",
+     "cn": "附近有漏斗时, 液体转移速度会乘以此倍率.\n例如: 1.25 = 加快 25%%. 设为 1 即可禁用."
+    },
+    {
+     "owners": [
+      "3436537035/UsefulBarrelsMP"
+     ],
+     "en": "Speed up canisters filling by modifier if there is a Funnel nearby.<br>Example: value 1.25 means 25% bonus or 1.25 times faster operation.<br>Set to 1 to disable speed bonus. <br> Does not work if 'Require Funnel' disabled.",
+     "ch": "附近有漏斗時, 依此倍率加快油罐的灌裝速度.<br>例如: 1.25 表示加快 25%%, 即原速的 1.25 倍.<br>設為 1 即可停用加速.<br>停用「灌入液體需要漏斗」時無效.",
+     "cn": "附近有漏斗时, 按此倍率加快油罐的灌装速度.<br>例如: 1.25 表示加快 25%%, 即原速的 1.25 倍.<br>设为 1 即可禁用加速.<br>禁用“灌入液体需要漏斗”时无效."
+    }
+   ]
+  },
+  "Sandbox|Sandbox_UsefulBarrelsInitialFluidPool": {
+   "kind": "conflict",
+   "signature": "63399b6d84a6778a",
+   "groups": [
+    {
+     "owners": [
+      "3436537035/UsefulBarrels"
+     ],
+     "en": "World barrel fluids",
+     "ch": "世界中的油桶可能裝有的液體",
+     "cn": "世界中的油桶可能装有的液体"
+    },
+    {
+     "owners": [
+      "3436537035/UsefulBarrelsMP"
+     ],
+     "en": "Fluid pool",
+     "ch": "初始液體清單",
+     "cn": "初始液体列表"
+    }
+   ]
+  },
+  "Sandbox|Sandbox_UsefulBarrelsInitialFluidPool_tooltip": {
+   "kind": "conflict",
+   "signature": "05d936dd075f63fd",
+   "groups": [
+    {
+     "owners": [
+      "3436537035/UsefulBarrels"
+     ],
+     "en": "Fluids a barrel found in the world can contain, separated by spaces, e.g. Petrol Petrol Bleach Acid.\\nRepeat a fluid to make it more likely.\\n Initial or only barrels found after the change.",
+     "ch": "世界中找到的油桶可能裝有的液體, 用空格隔開, 例如 Petrol Petrol Bleach Acid.\n重複列出同一種液體可提高出現機率.\n只影響初始生成或變更後才找到的油桶.",
+     "cn": "在世界中找到的油桶可能装有的液体, 用空格分隔, 例如 Petrol Petrol Bleach Acid.\n重复列出同一种液体可提高出现概率.\n只影响初始生成或更改后才找到的油桶."
+    },
+    {
+     "owners": [
+      "3436537035/UsefulBarrelsMP"
+     ],
+     "en": "Whitespace separated list of fluids that can spawn in barrels.",
+     "ch": "油桶內可能出現的液體種類, 請用空格隔開.",
+     "cn": "油桶中可能出现的液体种类, 请用空格分隔."
+    }
+   ]
+  },
+  "Sandbox|Sandbox_UsefulBarrelsInitialFluidSpawnChance": {
+   "kind": "conflict",
+   "signature": "79077d2b739716dc",
+   "groups": [
+    {
+     "owners": [
+      "3436537035/UsefulBarrels"
+     ],
+     "en": "Chance a world barrel has contents (%%)",
+     "ch": "世界中的油桶裝有液體的機率 (%%)",
+     "cn": "世界中的油桶装有液体的概率 (%%)"
+    },
+    {
+     "owners": [
+      "3436537035/UsefulBarrelsMP"
+     ],
+     "en": "Spawn chance",
+     "ch": "桶內有液體的機率",
+     "cn": "桶内有液体的概率"
+    }
+   ]
+  },
+  "Sandbox|Sandbox_UsefulBarrelsInitialFluidSpawnChance_tooltip": {
+   "kind": "conflict",
+   "signature": "7547dfba272c7316",
+   "groups": [
+    {
+     "owners": [
+      "3436537035/UsefulBarrels"
+     ],
+     "en": "Chance that a barrel found in the world is not empty. Only barrels found after the change.",
+     "ch": "在世界中找到油桶時, 桶內已有液體的機率. 只影響變更後才找到的油桶.",
+     "cn": "在世界中找到油桶时, 桶内已有液体的概率. 只影响更改后才找到的油桶."
+    },
+    {
+     "owners": [
+      "3436537035/UsefulBarrelsMP"
+     ],
+     "en": "Spawn chance of initial fluid.",
+     "ch": "找到油桶時, 桶內已有液體的機率.",
+     "cn": "找到油桶时, 桶内已有液体的概率."
+    }
+   ]
+  },
+  "Sandbox|Sandbox_UsefulBarrelsRequireFunnelForFill": {
+   "kind": "conflict",
+   "signature": "a6ce982792f0b617",
+   "groups": [
+    {
+     "owners": [
+      "3436537035/UsefulBarrels"
+     ],
+     "en": "Require Funnel to add fluid",
+     "ch": "灌入液體需要漏斗",
+     "cn": "灌入液体需要漏斗"
+    },
+    {
+     "owners": [
+      "3436537035/UsefulBarrelsMP"
+     ],
+     "en": "Require Funnel",
+     "ch": "灌入液體需要漏斗",
+     "cn": "灌入液体需要漏斗"
+    }
+   ]
+  },
+  "Sandbox|Sandbox_UsefulBarrelsRequireFunnelForFill_tooltip": {
+   "kind": "conflict",
+   "signature": "53594ec34963dc66",
+   "groups": [
+    {
+     "owners": [
+      "3436537035/UsefulBarrels"
+     ],
+     "en": "A Funnel (in inventory or nearby) is required to pour fluid into a barrel.\\nBarrels with an open top don't need one.",
+     "ch": "將液體倒入桶內時, 物品欄內或附近必須有漏斗.\n敞口桶不需要漏斗.",
+     "cn": "将液体倒入桶内时, 物品栏内或附近必须有漏斗.\n敞口桶不需要漏斗."
+    },
+    {
+     "owners": [
+      "3436537035/UsefulBarrelsMP"
+     ],
+     "en": "A Funnel is required to add Gas to barrel.",
+     "ch": "將汽油倒入桶內需要漏斗.",
+     "cn": "将汽油倒入桶内需要漏斗."
+    }
+   ]
+  },
+  "Sandbox|Sandbox_UsefulBarrelsRequireHose": {
+   "kind": "conflict",
+   "signature": "8adfd4d5286e059c",
+   "groups": [
+    {
+     "owners": [
+      "3436537035/UsefulBarrels"
+     ],
+     "en": "Require Rubber Hose to take fluid",
+     "ch": "取出液體需要橡膠軟管",
+     "cn": "取出液体需要橡胶软管"
+    },
+    {
+     "owners": [
+      "3436537035/UsefulBarrelsMP"
+     ],
+     "en": "Require Rubber Hose",
+     "ch": "取出液體需要橡膠軟管",
+     "cn": "取出液体需要橡胶软管"
+    }
+   ]
+  },
+  "Sandbox|Sandbox_UsefulBarrelsRequireHose_tooltip": {
+   "kind": "conflict",
+   "signature": "3be48011d874d67a",
+   "groups": [
+    {
+     "owners": [
+      "3436537035/UsefulBarrels"
+     ],
+     "en": "A Rubber Hose (in inventory or nearby) is required to take fluid from a barrel into a carried item (Fill, Transfer Liquid window).\\nBarrels with an open top don't need one for water.\\nTransfers with objects have their own option.",
+     "ch": "從桶內取出液體裝入隨身容器時 (灌滿、轉移液體視窗), 物品欄內或附近必須有橡膠軟管.\n從敞口桶取水時不需要軟管.\n與其他物件互相轉移液體另有設定.",
+     "cn": "从桶内取出液体装入随身容器时 (装满、转移液体窗口), 物品栏内或附近必须有橡胶软管.\n从敞口桶取水时不需要软管.\n与其他物体互相转移液体另有设置."
+    },
+    {
+     "owners": [
+      "3436537035/UsefulBarrelsMP"
+     ],
+     "en": "A Rubber Hose is required to take Gas from barrel.",
+     "ch": "從桶內抽出汽油需要橡膠軟管.",
+     "cn": "从桶内抽出汽油需要橡胶软管."
+    }
+   ]
+  },
+  "Sandbox|Sandbox_UsefulBarrelsRequirePipeWrench": {
+   "kind": "conflict",
+   "signature": "14087f912fbd17ee",
+   "groups": [
+    {
+     "owners": [
+      "3436537035/UsefulBarrels"
+     ],
+     "en": "Require Wrench to unscrew",
+     "ch": "旋開桶塞需要扳手",
+     "cn": "拧开桶塞需要扳手"
+    },
+    {
+     "owners": [
+      "3436537035/UsefulBarrelsMP"
+     ],
+     "en": "Require Pipe Wrench",
+     "ch": "旋開桶塞需要管鉗",
+     "cn": "拧开桶塞需要管钳"
+    }
+   ]
+  },
+  "Sandbox|Sandbox_UsefulBarrelsRequirePipeWrench_tooltip": {
+   "kind": "conflict",
+   "signature": "f7b51ca95c5a3d7b",
+   "groups": [
+    {
+     "owners": [
+      "3436537035/UsefulBarrels"
+     ],
+     "en": "A Pipe Wrench or Wrench is required to unscrew a sealed barrel's plug.",
+     "ch": "旋開密封桶的桶塞時需要管鉗或扳手.",
+     "cn": "拧开密封桶的桶塞时需要管钳或扳手."
+    },
+    {
+     "owners": [
+      "3436537035/UsefulBarrelsMP"
+     ],
+     "en": "A Pipe Wrench is required for barrel uncapping.",
+     "ch": "開啟油桶需要管鉗.",
+     "cn": "打开油桶需要管钳."
+    }
+   ]
+  },
+  "Tooltip|Tooltip_UB_CantAddFluid": {
+   "kind": "conflict",
+   "signature": "df6d1a47da19a390",
+   "groups": [
+    {
+     "owners": [
+      "3436537035/UsefulBarrels"
+     ],
+     "en": "Can't add this fluid",
+     "ch": "無法加入這種液體",
+     "cn": "无法添加这种液体"
+    },
+    {
+     "owners": [
+      "3436537035/UsefulBarrelsMP"
+     ],
+     "en": "Can't add fluid from this object",
+     "ch": "無法從此物件加入液體",
+     "cn": "无法从此物体添加液体"
+    }
+   ]
+  },
+  "Tooltip|Tooltip_UB_FunnelMissing": {
+   "kind": "conflict",
+   "signature": "037a5355d939606f",
+   "groups": [
+    {
+     "owners": [
+      "3436537035/UsefulBarrels"
+     ],
+     "en": "%1 is required. <LINE> Keep it in your inventory or place it nearby.",
+     "ch": "需要 %1. <LINE> 請放在物品欄內或附近.",
+     "cn": "需要 %1. <LINE> 请放在物品栏内或附近."
+    },
+    {
+     "owners": [
+      "3436537035/UsefulBarrelsMP"
+     ],
+     "en": "%1 is required to add fluid.<br>Place it nearby or put it in your inventory",
+     "ch": "加入液體需要 %1.<br>請放在附近或物品欄內.",
+     "cn": "添加液体需要 %1.<br>请放在附近或物品栏内."
+    }
+   ]
+  },
+  "Tooltip|Tooltip_UB_HoseMissing": {
+   "kind": "conflict",
+   "signature": "2087518ecf000b8f",
+   "groups": [
+    {
+     "owners": [
+      "3436537035/UsefulBarrels"
+     ],
+     "en": "%1 is required. <LINE> Keep it in your inventory or place it nearby.",
+     "ch": "需要 %1. <LINE> 請放在物品欄內或附近.",
+     "cn": "需要 %1. <LINE> 请放在物品栏内或附近."
+    },
+    {
+     "owners": [
+      "3436537035/UsefulBarrelsMP"
+     ],
+     "en": "%1 is required to take fluid.<br>Place it nearby or put it in your inventory",
+     "ch": "取出液體需要 %1.<br>請放在附近或物品欄內.",
+     "cn": "取出液体需要 %1.<br>请放在附近或物品栏内."
+    }
+   ]
+  },
+  "Sandbox|Sandbox_AirDropDefault": {
+   "kind": "conflict",
+   "signature": "a4c9ba860256622a",
+   "groups": [
+    {
+     "owners": [
+      "3633421539/Escape from Kentucky4215"
+     ],
+     "en": "Airdrop Loot Configuration",
+     "ch": "空投戰利品設定",
+     "cn": "空投战利品配置"
+    },
+    {
+     "owners": [
+      "3780151182/MFS_community_fix"
+     ],
+     "en": "Airdrop Loot Configuration (Unused for orders)",
+     "ch": "空投戰利品設定 (不適用於訂單)",
+     "cn": "空投战利品配置 (不适用于订单)"
+    }
+   ]
+  },
+  "Sandbox|Sandbox_AirDropDefaultNum": {
+   "kind": "conflict",
+   "signature": "9b919137f8cccd8f",
+   "groups": [
+    {
+     "owners": [
+      "3633421539/Escape from Kentucky4215"
+     ],
+     "en": "Default Airdrop Item Count",
+     "ch": "預設空投物品數量",
+     "cn": "默认空投物品数量"
+    },
+    {
+     "owners": [
+      "3780151182/MFS_community_fix"
+     ],
+     "en": "Default Airdrop Item Count (Unused for orders)",
+     "ch": "預設空投物品數量 (不適用於訂單)",
+     "cn": "默认空投物品数量 (不适用于订单)"
+    }
+   ]
+  },
+  "Sandbox|Sandbox_AirDropDefaultNum_tooltip": {
+   "kind": "conflict",
+   "signature": "de4f2e8b80b4224b",
+   "groups": [
+    {
+     "owners": [
+      "3633421539/Escape from Kentucky4215"
+     ],
+     "en": "Number of items generated per airdrop crate",
+     "ch": "每個空投箱生成的物品數量",
+     "cn": "每个空投箱生成的物品数量"
+    },
+    {
+     "owners": [
+      "3780151182/MFS_community_fix"
+     ],
+     "en": "This count has no effect on radio orders. It sets how many random items a crate without an order contains.",
+     "ch": "此數量不影響無線電訂單, 只決定沒有訂單的空投箱內有幾件隨機物品.",
+     "cn": "此数量不影响无线电订单, 只决定没有订单的空投箱内有几件随机物品."
+    }
+   ]
+  },
+  "Sandbox|Sandbox_AirDropDefault_tooltip": {
+   "kind": "conflict",
+   "signature": "b0b3bc7f808398bb",
+   "groups": [
+    {
+     "owners": [
+      "3633421539/Escape from Kentucky4215"
+     ],
+     "en": "Separate entries with semicolons, e.g. Base.556Box;Base.Bandage",
+     "ch": "以分號分隔各條目, 例如 Base.556Box;Base.Bandage",
+     "cn": "以分号分隔各条目, 例如 Base.556Box;Base.Bandage"
+    },
+    {
+     "owners": [
+      "3780151182/MFS_community_fix"
+     ],
+     "en": "Radio orders include only the items you buy. This list supplies random loot for crates without an order. Separate item IDs with semicolons.",
+     "ch": "無線電訂單只包含你購買的物品. 沒有訂單的空投箱會從這份清單隨機挑選物品. 請用分號隔開物品 ID.",
+     "cn": "无线电订单只包含你购买的物品. 没有订单的空投箱会从此列表中随机选取物品. 请用分号分隔物品 ID."
+    }
+   ]
   }
  }
 }

@@ -460,7 +460,7 @@
 | [Auto Forage](https://steamcommunity.com/sharedfiles/filedetails/?id=3478924012) | — | — | `GUNS_AutoForage` | 24 | — | — |
 | [[B41/B42] Hephas Stalker PDA](https://steamcommunity.com/sharedfiles/filedetails/?id=3479108127) | — | — | `HephasStalkerPDA`, `HephasStalkerPDA_PersonalLog` | 32 | — | — |
 | [JM3 propane](https://steamcommunity.com/sharedfiles/filedetails/?id=3479641945) | JM3 丙烷系統 | 新增丙烷相關機制，可查看容量、剩餘燃料並填充丙烷罐。 | `JM3_propane` | 6 | — | — |
-| [Willowbrook Bastion!〔原創翻譯〕](https://steamcommunity.com/sharedfiles/filedetails/?id=3479667649) | 柳溪堡壘 | 位於馬爾德勞西側的 2x2 堡壘地圖（另附 2026 版），內含中式冷兵器、21 式戰術裝備、消音器與鍛造配方。 | `Willowbrook Bastion!`, `Willowbrook Bastion! 2` | 463 | — | — |
+| [Willowbrook Bastion!〔原創翻譯〕](https://steamcommunity.com/sharedfiles/filedetails/?id=3479667649) | 柳溪堡壘 | 位於馬爾德勞西側的 2x2 堡壘地圖（另附 2026 版），內含中式冷兵器、21 式戰術裝備、消音器與鍛造配方。 | `Willowbrook Bastion!`, `Willowbrook Bastion! 2` | 478 | — | — |
 | [The Division Equipment [B42]](https://steamcommunity.com/sharedfiles/filedetails/?id=3479867929) | 全境封鎖裝備 | 新增《全境封鎖》主題裝備，含背包、臂章與戰術面罩等。 | `SHDEquipment` | 92 | — | — |
 | [Quality of Life Modpack](https://steamcommunity.com/sharedfiles/filedetails/?id=3480305875) | 生活品質模組包 | 多項便利功能合集，含防毒面具濾芯更換與每日擊殺統計等。 | `twistresting` | 214 | — | — |
 | [Constown (B42)〔原創翻譯〕](https://steamcommunity.com/sharedfiles/filedetails/?id=3480990544) | 康斯鎮 | 肯塔基州諾克斯縣的小鎮地圖，四線道公路貫穿鎮中心，有汽車旅館、修車廠與歇業店舖。 | `Constown42` | 142 | ⚠️ ≥2 | — |
@@ -807,7 +807,7 @@
 | [PH's Self Care](https://steamcommunity.com/sharedfiles/filedetails/?id=3684225110) | — | — | `PHSelfCare` | 15 | — | — |
 | ['84 Chevrolet Corvette](https://steamcommunity.com/sharedfiles/filedetails/?id=3684254299) | — | — | `84corvette` | 26 | — | — |
 | [[RE9] Hatchet](https://steamcommunity.com/sharedfiles/filedetails/?id=3685136499) | — | — | `RE9Hatchet` | 2 | — | — |
-| [[B42]Xixi's Serene Cottage〔原創翻譯〕](https://steamcommunity.com/sharedfiles/filedetails/?id=3685508479) | 汐汐的靜謐小屋 | 肯塔基州的靜謐小屋據點地圖，附汐汐的背包、腰包、急救套件、能量藥劑與冰箱、床、槍架等家具。 | `Xixi's Serene Cottage` | 90 | — | — |
+| [[B42]Xixi's Serene Cottage〔原創翻譯〕](https://steamcommunity.com/sharedfiles/filedetails/?id=3685508479) | 汐汐的靜謐小屋 | 肯塔基州的靜謐小屋據點地圖，附汐汐的背包、腰包、急救套件、能量藥劑與冰箱、床、槍架等家具。 | `Xixi's Serene Cottage` | 139 | — | — |
 | [Hybrid Combat Overhaul [B42]](https://steamcommunity.com/sharedfiles/filedetails/?id=3686046560) | — | — | `HybridCombatOverhaul` | 25 | — | — |
 | [True Dualwield Z \| Traits + Melee Expansion (B42+ ~ BETA)](https://steamcommunity.com/sharedfiles/filedetails/?id=3686068158) | — | — | `TrueDualWieldZ` | 28 | — | — |
 | [Oxygen Refill](https://steamcommunity.com/sharedfiles/filedetails/?id=3686093952) | — | — | `OxyRefill` | 20 | — | — |
@@ -1541,7 +1541,7 @@
 | [Clip Space - Hang Gear on Your Pack [B42]〔原創翻譯〕](https://steamcommunity.com/sharedfiles/filedetails/?id=3849401991) | Clip Space：背包掛載裝備 | 把水壺、急救包和提燈掛在框架背包側邊，或將睡袋、工具捲包與備用鞋綁在底部，不占包內空間。需要 Container Space。 | `ClipSpace` | 79 | — | — |
 | [Project Crossed [Early Beta]〔原創翻譯〕](https://steamcommunity.com/sharedfiles/filedetails/?id=3850167515) | Project Crossed 感染者大改版 [早期測試版] | 以漫畫《Crossed》為靈感的高難度大改版：感染者會持武器、開車、攀爬、循血跡追蹤，並加入多種感染途徑、難度與開局選單。 | `Crossed` | 206 | ⚠️ ≥1020 | — |
 | [Vanilla Expanded: Gas Masks〔原創翻譯〕](https://steamcommunity.com/sharedfiles/filedetails/?id=3850374332) | 原版擴展：防毒面具 | 新增四款防毒面具，裝上或取下濾芯時外觀會改變，可調整物資生成倍率與軍人殭屍佩戴的機率。 | `VanillaExpandedGasMasks`, `VanillaExpandedGasMasks_OpaqueLens` | 19 | — | — |
-| [More Builds (B42)〔原創翻譯〕](https://steamcommunity.com/sharedfiles/filedetails/?id=515555911) | 更多建築 | 新增大量原版風格家具、家電、牆面、門窗、地板與戶外物件的建造介面. | `MoreBuilds` | 1363 | — | — |
+| [More Builds (B42)〔原創翻譯〕](https://steamcommunity.com/sharedfiles/filedetails/?id=515555911) | 更多建築 | 新增大量原版風格家具、家電、牆面、門窗、地板與戶外物件的建造介面. | `MoreBuilds` | 1403 | — | — |
 | [US Military Pack [B 41\|42.12\|42.13]](https://steamcommunity.com/sharedfiles/filedetails/?id=612100872) | 美軍裝備包 | 新增 OCP 與 UCP 迷彩的美軍制服與多款軍用背包，殭屍生成機率可調。 | `USMilitaryPack` | 9 | — | — |
 
 ## 已下架模組（19 個，翻譯保留）

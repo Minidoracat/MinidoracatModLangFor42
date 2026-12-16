@@ -7179,6 +7179,46 @@
     "en": "Body Temperature Rework Debug",
     "ch": "體溫重製除錯",
     "cn": "体温重构调试"
+   },
+   "ContextMenu_UB_BarrelUncutAction": {
+    "en": "Cutting Barrel Lid",
+    "ch": "正在切開桶蓋",
+    "cn": "正在切开桶盖"
+   },
+   "ContextMenu_UB_CloseLid": {
+    "en": "Close Lid",
+    "ch": "蓋上桶蓋",
+    "cn": "盖上桶盖"
+   },
+   "ContextMenu_UB_Handler": {
+    "en": "Useful Barrels",
+    "ch": "實用油桶",
+    "cn": "有用的油桶"
+   },
+   "ContextMenu_UB_OpenLid": {
+    "en": "Open Lid",
+    "ch": "打開桶蓋",
+    "cn": "打开桶盖"
+   },
+   "ContextMenu_UB_PourIntoFixture": {
+    "en": "Pour into Object",
+    "ch": "倒入物件",
+    "cn": "倒入物体"
+   },
+   "ContextMenu_UB_UncutLid": {
+    "en": "Cut Lid",
+    "ch": "切開桶蓋",
+    "cn": "切开桶盖"
+   },
+   "ContextMenu_UB_UnscrewAction": {
+    "en": "Unscrewing Barrel Plug",
+    "ch": "正在旋開桶塞",
+    "cn": "正在拧开桶塞"
+   },
+   "ContextMenu_UB_UsefulBarrel": {
+    "en": "Barrel",
+    "ch": "油桶",
+    "cn": "油桶"
    }
   },
   "Fluids.json": {
@@ -9669,6 +9709,16 @@
     "en": "Sting Energy Drink",
     "ch": "Sting能量飲料",
     "cn": "Sting能量饮料"
+   },
+   "Fluid_Container_MixingBowl": {
+    "en": "Mixing Bowl",
+    "ch": "攪拌碗",
+    "cn": "搅拌碗"
+   },
+   "Fluid_Container_MetalDrum": {
+    "en": "Metal Drum",
+    "ch": "金屬桶",
+    "cn": "金属桶"
    }
   },
   "IG_UI.json": {
@@ -43321,14 +43371,14 @@
     "cn": "该区域尚未加载完成"
    },
    "IGUI_CSZ_ClaimReason_MultipleBuildings": {
-    "en": "The selection cannot cover more than one residence",
-    "ch": "選取範圍不能涵蓋超過一棟住宅",
-    "cn": "选择范围不能覆盖超过一栋住宅"
+    "en": "The selection covers too many buildings: the maximum is %1 per safehouse.",
+    "ch": "選取範圍涵蓋太多建築物: 每個安全屋最多 %1 棟.",
+    "cn": "选择范围覆盖了太多建筑物: 每个安全屋最多 %1 栋."
    },
    "IGUI_CSZ_ClaimReason_MustCoverBuilding": {
-    "en": "The selection must fully cover the residence",
-    "ch": "選取範圍必須完整涵蓋住宅",
-    "cn": "选择范围必须完整覆盖住宅"
+    "en": "The selection cuts through a building. Cover the whole building or leave all of it out.",
+    "ch": "選取範圍切過了一棟建築物. 請涵蓋整棟建築物, 或將其完全排除在外.",
+    "cn": "选择范围切过了一栋建筑物. 请覆盖整栋建筑物, 或将其完全排除在外."
    },
    "IGUI_CSZ_ClaimReason_NoResidential": {
     "en": "The selection must contain a valid residential building",
@@ -43351,9 +43401,9 @@
     "cn": "建筑物内的地块没有指定房间"
    },
    "IGUI_CSZ_ClaimReason_StreetBuffer": {
-    "en": "Street tiles are farther than %1 tiles from the residence",
-    "ch": "街道地塊距離住宅超過 %1 格",
-    "cn": "街道地块距离住宅超过 %1 格"
+    "en": "The selection includes a street or highway %2 tiles from the house; the limit is %1. Shrink the selection on that side.",
+    "ch": "選取範圍包含距離住宅 %2 格的街道或公路; 上限為 %1 格. 請縮小該側的選取範圍.",
+    "cn": "选择范围包含距离住宅 %2 格的街道或公路; 上限为 %1 格. 请缩小该侧的选择范围."
    },
    "IGUI_CSZ_ClaimReason_VanillaBlocked": {
     "en": "Blocked by the current server/game safehouse rules",
@@ -78711,9 +78761,9 @@
     "cn": "安全连接"
    },
    "IGUI_CSZ_ClaimReason_SpawnPoint": {
-    "en": "Spawn location for new characters. Cannot be claimed.",
-    "ch": "新角色的出生地點. 無法劃定為安全屋.",
-    "cn": "新角色的出生点. 无法划定为安全屋."
+    "en": "This house is a spawn location: new players appear in it. It cannot be claimed.",
+    "ch": "這棟住宅是出生地點: 新玩家會出現在其中. 無法劃定為安全屋.",
+    "cn": "这栋住宅是出生点: 新玩家会出现在其中. 无法划定为安全屋."
    },
    "IGUI_Sandevistan_Anchor_company": {
     "en": "COMPANY: pressure drops",
@@ -83976,14 +84026,14 @@
     "cn": "这栋建筑没有卧室或客厅."
    },
    "IGUI_CSZ_ClaimReason_NotHouseRooms": {
-    "en": "Rooms that are not residential: %1.",
-    "ch": "非住宅用途的房間: %1.",
-    "cn": "非住宅用途的房间: %1."
+    "en": "Rooms not allowed in this building: %1.",
+    "ch": "此建築中不允許的房間: %1.",
+    "cn": "此建筑中不允许的房间: %1."
    },
    "IGUI_CSZ_ClaimReason_UrbanArea": {
-    "en": "Street, sidewalk or paving more than %1 tiles from a house in the claim. Open ground (grass, dirt, sand, forest) is free.",
-    "ch": "劃定範圍內有距離住宅超過 %1 格的街道、人行道或鋪面. 空地 (草地、泥土、沙地、森林) 不受限制.",
-    "cn": "划定范围内有距离住宅超过 %1 格的街道、人行道或铺装路面. 空地 (草地、泥土、沙地、森林) 不受限制."
+    "en": "The selection includes sidewalk, parking or paving %2 tiles from the house; the limit is %1. Shrink the selection on that side.",
+    "ch": "選取範圍包含距離住宅 %2 格的人行道、停車場或鋪面; 上限為 %1 格. 請縮小該側的選取範圍.",
+    "cn": "选择范围包含距离住宅 %2 格的人行道、停车场或铺装路面; 上限为 %1 格. 请缩小该侧的选择范围."
    },
    "IGUI_RNPC_00577e3a": {
     "en": "We drilled on weekends long before this. Folks laughed at us back then.",
@@ -134350,9 +134400,9 @@
     "cn": "生成前倒计时 (秒)"
    },
    "IGUI_TM42_Admin_Field_AmbushOutfit": {
-    "en": "Zombie outfit (optional)",
-    "ch": "殭屍服裝 (選填)",
-    "cn": "僵尸服装 (可选)"
+    "en": "Outfit of the other zombies (optional)",
+    "ch": "其他殭屍的服裝 (選填)",
+    "cn": "其他僵尸的服装 (可选)"
    },
    "IGUI_TM42_Admin_Field_AmbushRadius": {
     "en": "Spawn radius (tiles)",
@@ -169575,7 +169625,7 @@
     "cn": "搜索过的容器无需再搜第二次"
    },
    "IGUI_KnoxFR_SAList3": {
-    "en": "Search time is set from 25 to 400%",
+    "en": "Search time is set from 25 to 400%%",
     "ch": "搜尋時間可在 25 到 400%% 之間調整",
     "cn": "搜索时间可在 25 到 400%% 之间调整"
    },
@@ -169815,7 +169865,7 @@
     "cn": "面板按键在 Knox 设置中指定"
    },
    "IGUI_KnoxFR_VAList3": {
-    "en": "Its size is set from 60 to 160%",
+    "en": "Its size is set from 60 to 160%%",
     "ch": "面板大小可在 60 到 160%% 之間調整",
     "cn": "面板大小可在 60 到 160%% 之间调整"
    },
@@ -170465,7 +170515,7 @@
     "cn": "界面"
    },
    "IGUI_KnoxSC_Sounds_Desc": {
-    "en": "Search adjusts the volume of rummaging and the sounds items make when you find them. Interface controls the sounds of picking up, rotating, and placing items. Set either slider to 0% to mute those sounds.",
+    "en": "Search adjusts the volume of rummaging and the sounds items make when you find them. Interface controls the sounds of picking up, rotating, and placing items. Set either slider to 0%% to mute those sounds.",
     "ch": "「搜尋」調整翻找容器與找到物品時的音效音量. 「介面」控制拿起、旋轉與放置物品的音效. 將任一滑桿調至 0%% 即可將該類音效靜音.",
     "cn": "“搜索”调节翻找容器和发现物品时的音效音量. “界面”控制拿起、旋转和放置物品的音效. 将任一滑块设为0%%即可将对应音效静音."
    },
@@ -171854,6 +171904,456 @@
     "en": "Food",
     "ch": "食物",
     "cn": "食物"
+   },
+   "IGUI_TM42_Admin_Ambush_OutfitEmpty": {
+    "en": "No types yet. Click an outfit in the list to add it.",
+    "ch": "尚未加入類型. 點選清單中的服裝即可加入.",
+    "cn": "还没有类型. 点击列表中的服装即可添加."
+   },
+   "IGUI_TM42_Admin_Ambush_OutfitHint": {
+    "en": "Click an outfit to add it; use + and - for the amount (Shift = 10). The sum becomes the zombie total if it is larger.",
+    "ch": "點選服裝即可加入; 用 + 和 - 調整數量 (按住 Shift 每次調整 10 隻). 各類數量合計若超過殭屍總數, 總數會跟著調高.",
+    "cn": "点击服装即可添加; 用 + 和 - 调整数量 (按住 Shift 每次调整 10 只). 各类数量之和若超过僵尸总数, 总数也会随之提高."
+   },
+   "IGUI_TM42_Admin_Ambush_OutfitList": {
+    "en": "Game outfits",
+    "ch": "遊戲服裝",
+    "cn": "游戏服装"
+   },
+   "IGUI_TM42_Admin_Ambush_OutfitSearch": {
+    "en": "Search outfit (e.g. Doctor, Fireman, Police)",
+    "ch": "搜尋服裝 (例如 Doctor, Fireman, Police)",
+    "cn": "搜索服装 (例如 Doctor, Fireman, Police)"
+   },
+   "IGUI_TM42_Admin_Ambush_RunnersHint": {
+    "en": "Runners are picked at random among the ambush zombies (0 = none). In groups the amount grows with the total.",
+    "ch": "從伏擊的殭屍中隨機選出跑屍 (0 = 無). 附近玩家越多, 殭屍總數和跑屍數量也會跟著增加.",
+    "cn": "从伏击的僵尸中随机选出跑尸 (0 = 无). 附近玩家越多, 僵尸总数和跑尸数量也会随之增加."
+   },
+   "IGUI_TM42_Admin_Ambush_TypesNone": {
+    "en": "Types: none (zombies spawn with the outfit above or a random one).",
+    "ch": "類型: 無 (殭屍會以上方服裝或隨機服裝生成).",
+    "cn": "类型: 无 (僵尸会以上方服装或随机服装生成)."
+   },
+   "IGUI_TM42_Admin_Ambush_TypesSummary": {
+    "en": "Types: %1. The remaining zombies spawn with the outfit above or a random one.",
+    "ch": "類型: %1. 其餘殭屍會以上方服裝或隨機服裝生成.",
+    "cn": "类型: %1. 其余僵尸会以上方服装或随机服装生成."
+   },
+   "IGUI_TM42_Admin_Ambush_TypesTitle": {
+    "en": "Ambush zombie types",
+    "ch": "伏擊殭屍類型",
+    "cn": "伏击僵尸类型"
+   },
+   "IGUI_TM42_Admin_Btn_AmbushTypes": {
+    "en": "Zombie types (outfits)...",
+    "ch": "殭屍類型 (服裝)…",
+    "cn": "僵尸类型 (服装)…"
+   },
+   "IGUI_TM42_Admin_Field_AmbushRunners": {
+    "en": "Runners (how many of the zombies)",
+    "ch": "跑屍數量 (包含在殭屍總數內)",
+    "cn": "跑尸数量 (计入僵尸总数)"
+   },
+   "IGUI_TM42_UI_Market_MergeNote": {
+    "en": "Will be added to your current listing (%1 for sale).",
+    "ch": "將會加入你目前的上架商品 (%1 件出售中).",
+    "cn": "将添加到你当前的上架商品 (%1 件出售中)."
+   },
+   "IGUI_TM42_UI_Market_Ok_order_cancel_none": {
+    "en": "Request closed. Nothing to refund: it was all sold (collect the items in My offers).",
+    "ch": "求購單已關閉. 無款項可退: 已全部售出 (請到「我的掛單」領取物品).",
+    "cn": "求购单已关闭. 无款项可退: 已全部售出 (请到“我的挂单”领取物品)."
+   },
+   "IGUI_TM42_UI_Market_Ok_order_cancel_refund": {
+    "en": "Request cancelled. %1 coins returned to your balance.",
+    "ch": "求購單已取消. %1 金幣已退還至你的餘額.",
+    "cn": "求购单已取消. %1 金币已退还至你的余额."
+   },
+   "IGUI_TM42_UI_Market_Ok_post_merged": {
+    "en": "Items added to your listing!",
+    "ch": "物品已加入你的上架商品!",
+    "cn": "物品已添加到你的上架商品!"
+   },
+   "IGUI_CSZ_BasesMenu": {
+    "en": "My bases",
+    "ch": "我的基地",
+    "cn": "我的基地"
+   },
+   "IGUI_CSZ_BasesPanel": {
+    "en": "Bases",
+    "ch": "基地",
+    "cn": "基地"
+   },
+   "IGUI_CSZ_ClaimReason_CreateFailed": {
+    "en": "The game could not create the safehouse. Try again and tell an admin if it persists.",
+    "ch": "遊戲無法建立安全屋. 請重試, 若問題持續存在, 請通知管理員.",
+    "cn": "游戏无法创建安全屋. 请重试, 如果问题持续存在, 请告知管理员."
+   },
+   "IGUI_CSZ_ClaimReason_Overlap": {
+    "en": "The selection covers part of safehouse '%1', owned by %2.",
+    "ch": "選取範圍涵蓋了安全屋「%1」的部分區域, 該安全屋由 %2 擁有.",
+    "cn": "选择范围覆盖了安全屋“%1”的部分区域, 该安全屋归 %2 所有."
+   },
+   "IGUI_CSZ_ClaimReason_SpawnNear": {
+    "en": "A spawn house (where new players appear) is right next to the selection. Leave at least %1 free tiles around it.",
+    "ch": "選取範圍緊鄰出生點住宅 (新玩家出現的住宅). 請在其周圍至少空出 %1 格.",
+    "cn": "选择范围紧邻出生点住宅 (新玩家出现的住宅). 请在其周围至少空出 %1 格."
+   },
+   "IGUI_CSZ_ClaimReason_UrbanNoBuilding": {
+    "en": "The selection includes street, sidewalk or paving with no house inside it. Include the whole house or leave the paving out.",
+    "ch": "選取範圍包含街道、人行道或鋪面, 但內部沒有住宅. 請納入整棟住宅, 或將鋪面排除在外.",
+    "cn": "选择范围包含街道、人行道或铺装路面, 但内部没有住宅. 请包含整栋住宅, 或将铺装路面排除在外."
+   },
+   "IGUI_CSZ_OrganizeBoxes": {
+    "en": "Organize the base containers",
+    "ch": "整理基地容器",
+    "cn": "整理基地容器"
+   },
+   "IGUI_CSZ_OrganizeBusy": {
+    "en": "The previous organizing hasn't finished yet",
+    "ch": "上一次整理尚未完成",
+    "cn": "上一次整理尚未完成"
+   },
+   "IGUI_CSZ_OrganizeCarried": {
+    "en": "Organize containers and inventory",
+    "ch": "整理容器與物品欄",
+    "cn": "整理容器和物品栏"
+   },
+   "IGUI_CSZ_OrganizeFailed": {
+    "en": "Organizing stopped before finishing. Try again",
+    "ch": "整理在完成前中斷. 請重試",
+    "cn": "整理在完成前中断. 请重试"
+   },
+   "IGUI_CSZ_OrganizeFull": {
+    "en": "%1 item(s) without room: %2",
+    "ch": "%1 件物品沒有存放空間: %2",
+    "cn": "%1 件物品没有存放空间: %2"
+   },
+   "IGUI_CSZ_OrganizeNoMarked": {
+    "en": "No marked container in this safehouse. Right-click a container and pick what it should hold in 'Store in this container'.",
+    "ch": "此安全屋中沒有已標記的容器. 請對容器按右鍵, 並在「存放於此容器」中選擇要存放的物品.",
+    "cn": "此安全屋中没有已标记的容器. 请右键点击容器, 并在“存放到此容器”中选择要存放的物品."
+   },
+   "IGUI_CSZ_OrganizeNothing": {
+    "en": "No item had to be moved",
+    "ch": "沒有需要移動的物品",
+    "cn": "没有需要移动的物品"
+   },
+   "IGUI_CSZ_OrganizeStarted": {
+    "en": "Moving and organizing items, please wait...",
+    "ch": "正在移動並整理物品, 請稍候…",
+    "cn": "正在移动并整理物品, 请稍候…"
+   },
+   "IGUI_CSZ_OrganizeUnmarked": {
+    "en": "%1 item(s) with no container for their category",
+    "ch": "%1 件物品沒有對應分類的容器",
+    "cn": "%1 件物品没有对应分类的容器"
+   },
+   "IGUI_CSZ_SeeYellow": {
+    "en": "(Shown in yellow on the ground.)",
+    "ch": "(在地面上以黃色顯示.)",
+    "cn": "(在地面上以黄色显示.)"
+   },
+   "IGUI_CSZ_StoreClear": {
+    "en": "Remove mark",
+    "ch": "移除標記",
+    "cn": "移除标记"
+   },
+   "IGUI_CSZ_StoreCleared": {
+    "en": "Mark removed",
+    "ch": "已移除標記",
+    "cn": "已移除标记"
+   },
+   "IGUI_CSZ_StoreFailed": {
+    "en": "This container can't be marked",
+    "ch": "此容器無法標記",
+    "cn": "此容器无法标记"
+   },
+   "IGUI_CSZ_StoreMenu": {
+    "en": "Store in this container",
+    "ch": "存放於此容器",
+    "cn": "存放到此容器"
+   },
+   "IGUI_CSZ_StoreTag_ammo": {
+    "en": "Ammo",
+    "ch": "彈藥",
+    "cn": "弹药"
+   },
+   "IGUI_CSZ_StoreTag_animal": {
+    "en": "Anim",
+    "ch": "動物",
+    "cn": "动物"
+   },
+   "IGUI_CSZ_StoreTag_armor": {
+    "en": "Armor",
+    "ch": "防具",
+    "cn": "防具"
+   },
+   "IGUI_CSZ_StoreTag_bags": {
+    "en": "Bags",
+    "ch": "背包",
+    "cn": "背包"
+   },
+   "IGUI_CSZ_StoreTag_books": {
+    "en": "Books",
+    "ch": "書籍",
+    "cn": "书籍"
+   },
+   "IGUI_CSZ_StoreTag_clothing": {
+    "en": "Cloth",
+    "ch": "服裝",
+    "cn": "服装"
+   },
+   "IGUI_CSZ_StoreTag_cooking": {
+    "en": "Cook",
+    "ch": "烹飪",
+    "cn": "烹饪"
+   },
+   "IGUI_CSZ_StoreTag_electronics": {
+    "en": "Elec",
+    "ch": "電子",
+    "cn": "电子"
+   },
+   "IGUI_CSZ_StoreTag_explosives": {
+    "en": "Expl",
+    "ch": "炸藥",
+    "cn": "炸药"
+   },
+   "IGUI_CSZ_StoreTag_food": {
+    "en": "Food",
+    "ch": "食物",
+    "cn": "食物"
+   },
+   "IGUI_CSZ_StoreTag_foodFresh": {
+    "en": "Fresh",
+    "ch": "生鮮",
+    "cn": "生鲜"
+   },
+   "IGUI_CSZ_StoreTag_garden": {
+    "en": "Farm",
+    "ch": "園藝",
+    "cn": "园艺"
+   },
+   "IGUI_CSZ_StoreTag_household": {
+    "en": "Home",
+    "ch": "家居",
+    "cn": "家居"
+   },
+   "IGUI_CSZ_StoreTag_junk": {
+    "en": "Junk",
+    "ch": "雜物",
+    "cn": "杂物"
+   },
+   "IGUI_CSZ_StoreTag_leisure": {
+    "en": "Fun",
+    "ch": "娛樂",
+    "cn": "娱乐"
+   },
+   "IGUI_CSZ_StoreTag_materials": {
+    "en": "Mat",
+    "ch": "材料",
+    "cn": "材料"
+   },
+   "IGUI_CSZ_StoreTag_medical": {
+    "en": "Med",
+    "ch": "急救",
+    "cn": "急救"
+   },
+   "IGUI_CSZ_StoreTag_melee": {
+    "en": "Melee",
+    "ch": "近戰",
+    "cn": "近战"
+   },
+   "IGUI_CSZ_StoreTag_other": {
+    "en": "Rest",
+    "ch": "其他",
+    "cn": "其他"
+   },
+   "IGUI_CSZ_StoreTag_ranged": {
+    "en": "Guns",
+    "ch": "槍械",
+    "cn": "枪械"
+   },
+   "IGUI_CSZ_StoreTag_survival": {
+    "en": "Camp",
+    "ch": "露營",
+    "cn": "露营"
+   },
+   "IGUI_CSZ_StoreTag_tools": {
+    "en": "Tools",
+    "ch": "工具",
+    "cn": "工具"
+   },
+   "IGUI_CSZ_StoreTag_vehicle": {
+    "en": "Car",
+    "ch": "車輛",
+    "cn": "车辆"
+   },
+   "IGUI_CSZ_StoreTag_water": {
+    "en": "Water",
+    "ch": "水",
+    "cn": "水"
+   },
+   "IGUI_CSZ_StoreTooltip": {
+    "en": "Stores: %1",
+    "ch": "存放: %1",
+    "cn": "存放: %1"
+   },
+   "IGUI_CSZ_Store_ammo": {
+    "en": "Ammo",
+    "ch": "彈藥",
+    "cn": "弹药"
+   },
+   "IGUI_CSZ_Store_animal": {
+    "en": "Animal parts",
+    "ch": "動物部位",
+    "cn": "动物部位"
+   },
+   "IGUI_CSZ_Store_armor": {
+    "en": "Protective gear",
+    "ch": "防護裝備",
+    "cn": "防护装备"
+   },
+   "IGUI_CSZ_Store_bags": {
+    "en": "Bags and containers",
+    "ch": "背包與容器",
+    "cn": "背包和容器"
+   },
+   "IGUI_CSZ_Store_books": {
+    "en": "Books, magazines and maps",
+    "ch": "書籍、雜誌與地圖",
+    "cn": "书籍、杂志和地图"
+   },
+   "IGUI_CSZ_Store_clothing": {
+    "en": "Clothing and accessories",
+    "ch": "服裝與配飾",
+    "cn": "服装和配饰"
+   },
+   "IGUI_CSZ_Store_cooking": {
+    "en": "Cooking",
+    "ch": "烹飪",
+    "cn": "烹饪"
+   },
+   "IGUI_CSZ_Store_electronics": {
+    "en": "Electronics and lights",
+    "ch": "電子與照明",
+    "cn": "电子与照明"
+   },
+   "IGUI_CSZ_Store_explosives": {
+    "en": "Explosives",
+    "ch": "炸藥",
+    "cn": "炸药"
+   },
+   "IGUI_CSZ_Store_food": {
+    "en": "Food",
+    "ch": "食物",
+    "cn": "食物"
+   },
+   "IGUI_CSZ_Store_foodFresh": {
+    "en": "Perishable food",
+    "ch": "易腐食物",
+    "cn": "易腐食物"
+   },
+   "IGUI_CSZ_Store_garden": {
+    "en": "Gardening",
+    "ch": "園藝",
+    "cn": "园艺"
+   },
+   "IGUI_CSZ_Store_household": {
+    "en": "Household and furniture",
+    "ch": "家用與家具",
+    "cn": "家用和家具"
+   },
+   "IGUI_CSZ_Store_junk": {
+    "en": "Junk",
+    "ch": "雜物",
+    "cn": "杂物"
+   },
+   "IGUI_CSZ_Store_leisure": {
+    "en": "Sports, music and mementos",
+    "ch": "運動、音樂與紀念品",
+    "cn": "运动、音乐和纪念品"
+   },
+   "IGUI_CSZ_Store_materials": {
+    "en": "Materials",
+    "ch": "材料",
+    "cn": "材料"
+   },
+   "IGUI_CSZ_Store_medical": {
+    "en": "First aid",
+    "ch": "急救",
+    "cn": "急救"
+   },
+   "IGUI_CSZ_Store_melee": {
+    "en": "Melee weapons",
+    "ch": "近戰武器",
+    "cn": "近战武器"
+   },
+   "IGUI_CSZ_Store_other": {
+    "en": "Everything else",
+    "ch": "其他物品",
+    "cn": "其他物品"
+   },
+   "IGUI_CSZ_Store_ranged": {
+    "en": "Ranged weapons",
+    "ch": "遠程武器",
+    "cn": "远程武器"
+   },
+   "IGUI_CSZ_Store_survival": {
+    "en": "Camping, fishing and trapping",
+    "ch": "露營、釣魚與誘捕",
+    "cn": "露营、钓鱼和诱捕"
+   },
+   "IGUI_CSZ_Store_tools": {
+    "en": "Tools",
+    "ch": "工具",
+    "cn": "工具"
+   },
+   "IGUI_CSZ_Store_vehicle": {
+    "en": "Vehicle parts",
+    "ch": "車輛零件",
+    "cn": "车辆零件"
+   },
+   "IGUI_CSZ_Store_water": {
+    "en": "Water and bottles",
+    "ch": "水與水瓶",
+    "cn": "水和水瓶"
+   },
+   "IGUI_KnoxEd_ProfileFailed": {
+    "en": "Could not save preset. Your edits are still open.",
+    "ch": "無法儲存預設集. 編輯視窗仍開啟, 你可以繼續修改.",
+    "cn": "无法保存预设. 编辑窗口仍然打开, 你可以继续修改."
+   },
+   "IGUI_PJCK_ReturnToNamedContainer": {
+    "en": "Return to %1",
+    "ch": "放回 %1",
+    "cn": "放回%1"
+   },
+   "IGUI_PJCK_ReturnToOriginalContainer": {
+    "en": "Return to original container",
+    "ch": "放回原容器",
+    "cn": "放回原容器"
+   },
+   "IGUI_PJCK_ReturnToOriginalPlace": {
+    "en": "Return to Original Place",
+    "ch": "放回原位",
+    "cn": "放回原位"
+   },
+   "IGUI_UB_PlumbingBlocked": {
+    "en": "The barrel feeding this plumbing can't be used",
+    "ch": "無法使用供應此管線的油桶",
+    "cn": "无法使用为此管道供液的油桶"
+   },
+   "IGUI_UB_RequiresFunnel": {
+    "en": "Requires a Funnel",
+    "ch": "需要漏斗",
+    "cn": "需要漏斗"
+   },
+   "IGUI_UB_RequiresHose": {
+    "en": "Requires a Rubber Hose",
+    "ch": "需要橡膠軟管",
+    "cn": "需要橡胶软管"
    }
   },
   "ItemName.json": {
@@ -332482,7 +332982,7 @@
     "cn": "面筋"
    },
    "VFX.BagCranberries": {
-    "en": "Bag of Cranberries",
+    "en": "Bagged Cranberries",
     "ch": "袋裝蔓越莓",
     "cn": "蔓越莓袋"
    },
@@ -369400,6 +369900,41 @@
     "en": "Produce 6.8x51mm Hybrid",
     "ch": "生產6.8x51mm混合彈殼子彈",
     "cn": "生产6.8x51mm混合弹壳子弹"
+   },
+   "VFX_GrindChiliFlakes": {
+    "en": "Grind Chili Flakes",
+    "ch": "研磨辣椒碎",
+    "cn": "研磨辣椒碎"
+   },
+   "VFX_GrindChiliFlakesMortarPestle": {
+    "en": "Grind Chili Flakes with a Mortar and Pestle",
+    "ch": "用研缽和研杵研磨辣椒碎",
+    "cn": "用研钵和研杵研磨辣椒碎"
+   },
+   "VFX_GrindChiliPowder": {
+    "en": "Grind Chili Powder",
+    "ch": "研磨辣椒粉",
+    "cn": "研磨辣椒粉"
+   },
+   "VFX_GrindChiliPowderMortarPestle": {
+    "en": "Grind Chili Powder with a Mortar and Pestle",
+    "ch": "用研缽和研杵研磨辣椒粉",
+    "cn": "用研钵和研杵研磨辣椒粉"
+   },
+   "VFX_MillChiliFlakes": {
+    "en": "Mill Chili Flakes",
+    "ch": "磨製辣椒碎",
+    "cn": "磨制辣椒碎"
+   },
+   "VFX_MillChiliPowder": {
+    "en": "Mill Chili Powder",
+    "ch": "磨製辣椒粉",
+    "cn": "磨制辣椒粉"
+   },
+   "VFE_Convert223To556": {
+    "en": "Convert .223 to 5.56",
+    "ch": "轉換 .223 為 5.56",
+    "cn": "将 .223 转换为 5.56"
    }
   },
   "Sandbox.json": {
@@ -422349,9 +422884,9 @@
     "cn": "设置每个决斗回合的时间限制 (秒)."
    },
    "Sandbox_MartialArts_DuelRounds_tooltip": {
-    "en": "Sets the number of rounds in a best-of duel.",
-    "ch": "設定多勝制決鬥的回合數.",
-    "cn": "设置多胜制决斗的回合数."
+    "en": "Maximum number of scored rounds. Tied rounds are replayed. Equal scores at the limit end the duel in a draw.",
+    "ch": "計分回合數上限. 平手的回合會重打. 達到上限時若雙方同分, 決鬥以平手結束.",
+    "cn": "计分回合数上限. 平局的回合将重赛. 达到上限时若比分相同, 决斗以平局结束."
    },
    "Sandbox_MartialArts_EnableBloodSpray": {
     "en": "Extra blood spray and trails",
@@ -425335,13 +425870,15 @@
    },
    "Sandbox_AirDropDefaultNum_tooltip": {
     "en": "Number of items generated per airdrop crate",
-    "ch": "每個空投箱生成的物品數量",
-    "cn": "每个空投箱生成的物品数量"
+    "ch": "每個空投箱隨機生成的物品數量",
+    "cn": "每个空投箱随机生成的物品数量",
+    "_note": "2026-12-16 #1773：兩個模組皆設定隨機空投，無線電訂單例外只適用於 MFS 社群版。"
    },
    "Sandbox_AirDropDefault_tooltip": {
     "en": "Separate entries with semicolons, e.g. Base.556Box;Base.Bandage",
-    "ch": "以分號分隔各條目, 例如 Base.556Box;Base.Bandage",
-    "cn": "以分号分隔各条目, 例如 Base.556Box;Base.Bandage"
+    "ch": "空投箱的隨機物品清單. 請用分號隔開物品 ID.",
+    "cn": "空投箱的随机物品列表. 请用分号分隔物品 ID.",
+    "_note": "2026-12-16 #1773：兩個模組皆設定隨機空投，無線電訂單例外只適用於 MFS 社群版。"
    },
    "Sandbox_AirDropDelaySeconds": {
     "en": "Airdrop delay (seconds)",
@@ -426362,6 +426899,216 @@
     "en": "While someone has the Sandevistan on, players near them move slower, like zombies. Off, dilation only slows zombies: turning it on never slows other players down. In singleplayer nothing changes.",
     "ch": "當有人啟動斯安威斯坦時, 他們附近的玩家會像殭屍一樣移動變慢. 關閉時, 時間膨脹只會減速殭屍: 啟動它絕不會讓其他玩家變慢. 在單人遊戲中沒有任何變化.",
     "cn": "当有人开启斯安威斯坦时, 其附近的玩家会像僵尸一样移动变慢. 关闭时, 时间膨胀只会减速僵尸: 开启它绝不会让其他玩家变慢. 在单人游戏中没有任何变化."
+   },
+   "Sandbox_CSZ_Option_SpawnProtectionTiles": {
+    "en": "Free tiles required around spawn houses",
+    "ch": "出生點住宅周圍須空出的地塊數",
+    "cn": "出生点住宅周围需空出的地块数"
+   },
+   "Sandbox_IconsInventory_enabledByDefault": {
+    "en": "Icons Inventory by default",
+    "ch": "預設啟用 Icons Inventory",
+    "cn": "默认启用图标背包"
+   },
+   "Sandbox_IconsInventory_enabledByDefault_tooltip": {
+    "en": "Server owners may want to uncheck this to let players use vanilla inventory by default",
+    "ch": "伺服器擁有者可取消勾選此項, 讓玩家預設使用原版物品欄",
+    "cn": "服务器所有者可取消勾选此项, 让玩家默认使用原版物品栏"
+   },
+   "Sandbox_inventoryUI": {
+    "en": "Inventory window",
+    "ch": "物品欄視窗",
+    "cn": "物品栏窗口"
+   },
+   "Sandbox_UsefulBarrelsBarrelHealth": {
+    "en": "Barrel health",
+    "ch": "油桶耐久度",
+    "cn": "油桶耐久度"
+   },
+   "Sandbox_UsefulBarrelsBarrelHealth_tooltip": {
+    "en": "0 = default (300). Values below 100 count as 100.\\nApplies to new barrels and to existing ones on their next change; damage is kept as a percentage.",
+    "ch": "0 = 預設值 (300). 低於 100 一律視為 100.\n新桶立即套用, 舊桶在下次變更狀態時套用, 並保留原本的損壞比例.",
+    "cn": "0 = 默认值 (300). 低于 100 按 100 计算.\n新桶立即生效, 旧桶在下次改变状态时生效, 并保留原有的损坏比例."
+   },
+   "Sandbox_UsefulBarrelsBlowTorchUsesPerCut": {
+    "en": "Blowtorch uses per cut",
+    "ch": "每次切割消耗的丙烷噴燈使用次數",
+    "cn": "每次切割消耗的丙烷喷灯使用次数"
+   },
+   "Sandbox_UsefulBarrelsBlowTorchUsesPerCut_tooltip": {
+    "en": "Blowtorch fuel used to cut a barrel's lid open.",
+    "ch": "切開桶蓋時丙烷噴燈消耗的燃料量.",
+    "cn": "切开桶盖时丙烷喷灯消耗的燃料量."
+   },
+   "Sandbox_UsefulBarrelsEnableFillBarrelFromVehicles_tooltip": {
+    "en": "Allows siphoning fuel from a vehicle's gas tank into a nearby barrel.",
+    "ch": "允許從車輛油箱抽取燃料, 注入附近的油桶.",
+    "cn": "允许从车辆油箱抽取燃料, 注入附近的油桶."
+   },
+   "Sandbox_UsefulBarrelsEnableFillFromGasPump": {
+    "en": "Enable filling barrels from fuel pumps",
+    "ch": "允許從加油機為油桶加油",
+    "cn": "允许从加油机给油桶加油"
+   },
+   "Sandbox_UsefulBarrelsEnableFillFromGasPump_tooltip": {
+    "en": "Allows filling a barrel from a nearby powered fuel pump.",
+    "ch": "允許從附近有電的加油機將燃料注入油桶.",
+    "cn": "允许从附近通电的加油机向油桶注入燃料."
+   },
+   "Sandbox_UsefulBarrelsEnableGeneratorRefuel_tooltip": {
+    "en": "Allows refuelling generators from nearby barrels with petrol.",
+    "ch": "允許用附近油桶裡的汽油為發電機加油.",
+    "cn": "允许用附近油桶中的汽油给发电机加油."
+   },
+   "Sandbox_UsefulBarrelsEnableInteractWithMapObjects": {
+    "en": "Enable transfers with objects",
+    "ch": "允許與物件互相轉移液體",
+    "cn": "允许与物体互相转移液体"
+   },
+   "Sandbox_UsefulBarrelsEnableInteractWithMapObjects_tooltip": {
+    "en": "Adds Add from Object and Pour into Object to barrels: move fluid between a barrel and nearby sinks, wells, troughs, rain collectors and other barrels.",
+    "ch": "為油桶新增「從物件取液」和「倒入物件」選項, 可在油桶與附近的水槽、水井、牲畜飲水槽、集雨桶及其他油桶之間轉移液體.",
+    "cn": "为油桶添加“从物体取液”和“倒入物体”选项, 可以在油桶与附近的水槽、水井、饮水槽、集雨桶及其他油桶之间转移液体."
+   },
+   "Sandbox_UsefulBarrelsEnableVehicleRefuel_tooltip": {
+    "en": "Allows refuelling vehicles from nearby barrels with petrol.",
+    "ch": "允許用附近油桶裡的汽油為車輛加油.",
+    "cn": "允许用附近油桶中的汽油给车辆加油."
+   },
+   "Sandbox_UsefulBarrelsFillBarrelFromGasPumpRequiresHose": {
+    "en": "Filling from fuel pumps requires Rubber Hose",
+    "ch": "從加油機加油需要橡膠軟管",
+    "cn": "从加油机加油需要橡胶软管"
+   },
+   "Sandbox_UsefulBarrelsForceEquipTools": {
+    "en": "Equip tools for actions",
+    "ch": "操作時裝備工具",
+    "cn": "操作时装备工具"
+   },
+   "Sandbox_UsefulBarrelsForceEquipTools_tooltip": {
+    "en": "Tools are equipped in hand for the action and put back afterwards.\\nWhen disabled, having the tool in inventory is enough.",
+    "ch": "操作時會把工具拿在手上, 完成後再放回原處.\n停用後, 工具只要放在物品欄內即可.",
+    "cn": "操作时会把工具拿在手上, 完成后再放回原处.\n禁用后, 工具只要放在物品栏内即可."
+   },
+   "Sandbox_UsefulBarrelsFunnelIsGlobal": {
+    "en": "Funnel bonus for all containers",
+    "ch": "所有容器都能享有漏斗加速效果",
+    "cn": "漏斗加速对所有容器生效"
+   },
+   "Sandbox_UsefulBarrelsFunnelIsGlobal_tooltip": {
+    "en": "When enabled, the Funnel speed bonus applies to every fluid transfer, not only into barrels.",
+    "ch": "啟用後, 每次轉移液體都能享有漏斗加速效果, 不限於倒入油桶時.",
+    "cn": "启用后, 漏斗加速适用于所有液体转移操作, 不限于向油桶内灌装."
+   },
+   "Sandbox_UsefulBarrelsHideUnavailableOptions": {
+    "en": "Hide unavailable options",
+    "ch": "隱藏無法使用的選項",
+    "cn": "隐藏不可用的选项"
+   },
+   "Sandbox_UsefulBarrelsHideUnavailableOptions_tooltip": {
+    "en": "Barrel options you can't use right now (missing tool, too far, nothing nearby) are hidden instead of shown in red with a reason.",
+    "ch": "隱藏目前無法使用的油桶選項 (缺少工具、距離太遠、附近沒有可用物件), 不再以紅字顯示選項和原因.",
+    "cn": "隐藏当前不可用的油桶选项 (缺少工具、距离太远、附近没有可用物体), 不再以红字显示选项和原因."
+   },
+   "Sandbox_UsefulBarrelsHoseLength": {
+    "en": "Hose length (squares)",
+    "ch": "軟管長度 (格)",
+    "cn": "软管长度 (格)"
+   },
+   "Sandbox_UsefulBarrelsHoseLength_tooltip": {
+    "en": "How far a barrel can be from a vehicle, generator, fuel pump or water source to transfer fluid with it.",
+    "ch": "油桶與車輛、發電機、加油機或水源之間可轉移液體的最遠距離.",
+    "cn": "油桶与车辆、发电机、加油机或水源之间可转移液体的最大距离."
+   },
+   "Sandbox_UsefulBarrelsInitialFluidMaxPercent": {
+    "en": "World barrel maximum fill (%%)",
+    "ch": "世界中油桶的初始裝填比例上限 (%%)",
+    "cn": "世界中油桶的初始装填比例上限 (%%)"
+   },
+   "Sandbox_UsefulBarrelsInitialFluidMaxPercent_tooltip": {
+    "en": "Initial or only barrels found after the change.",
+    "ch": "只影響初始生成或變更後才找到的油桶.",
+    "cn": "只影响初始生成或更改后才找到的油桶."
+   },
+   "Sandbox_UsefulBarrelsInitialFluidMinPercent": {
+    "en": "World barrel minimum fill (%%)",
+    "ch": "世界中油桶的初始裝填比例下限 (%%)",
+    "cn": "世界中油桶的初始装填比例下限 (%%)"
+   },
+   "Sandbox_UsefulBarrelsInitialFluidMinPercent_tooltip": {
+    "en": "Initial or only barrels found after the change.",
+    "ch": "只影響初始生成或變更後才找到的油桶.",
+    "cn": "只影响初始生成或更改后才找到的油桶."
+   },
+   "Sandbox_UsefulBarrelsInteractBarrelWithMapObjectsRequiresHose": {
+    "en": "Transfers with objects require Rubber Hose",
+    "ch": "與物件互相轉移液體需要橡膠軟管",
+    "cn": "与物体互相转移液体需要橡胶软管"
+   },
+   "Sandbox_UsefulBarrelsInteractBarrelWithMapObjectsRequiresHose_tooltip": {
+    "en": "A Rubber Hose (in inventory or nearby) is required for Add from Object and Pour into Object, in both directions, barrel to barrel included. No Funnel is needed for these.",
+    "ch": "「從物件取液」和「倒入物件」都需要物品欄內或附近有橡膠軟管, 在油桶之間轉移也一樣. 這些操作不需要漏斗.",
+    "cn": "“从物体取液”和“倒入物体”都需要物品栏内或附近有橡胶软管, 在油桶之间转移也一样. 这些操作不需要漏斗."
+   },
+   "Sandbox_UsefulBarrelsOpenBarrelRainFactor": {
+    "en": "Rain collection of open barrels",
+    "ch": "敞口桶集雨速度",
+    "cn": "敞口桶集雨速度"
+   },
+   "Sandbox_UsefulBarrelsOpenBarrelRainFactor_tooltip": {
+    "en": "How fast a barrel with a cut-open lid fills with rain. 0 = default (0.4).\\nApplies to barrels cut or opened after the change.",
+    "ch": "切開桶蓋後收集雨水的速度. 0 = 預設值 (0.4).\n只影響變更後才切開或打開桶蓋的油桶.",
+    "cn": "切开桶盖后收集雨水的速度. 0 = 默认值 (0.4).\n只影响更改后才切开或打开桶盖的油桶."
+   },
+   "Sandbox_UsefulBarrelsPlumbingAllowNonWater": {
+    "en": "Plumbing delivers any fluid",
+    "ch": "管線可輸送任何液體",
+    "cn": "管道可输送任意液体"
+   },
+   "Sandbox_UsefulBarrelsPlumbingAllowNonWater_tooltip": {
+    "en": "A plumbed sink, bath or shower below an open barrel gives whatever the barrel holds (Fill only: petrol, bleach...).\\nWhen disabled, it only works while the barrel holds nothing but water.\\nSealed barrels never feed plumbing.",
+    "ch": "接到敞口桶下方的水槽、浴缸或淋浴設備可供應桶內的液體 (僅限灌滿操作, 例如汽油、漂白水等).\n停用時, 桶內只有水才能供水.\n密封桶無法供應管線.",
+    "cn": "接在敞口桶下方的水槽、浴缸或淋浴器可供应桶内的液体 (仅限装满操作, 例如汽油、漂白剂等).\n禁用时, 桶内只有水才能供水.\n密封桶无法向管道供液."
+   },
+   "Sandbox_UsefulBarrelsRequireWeldingTorch": {
+    "en": "Require Blowtorch to cut lid",
+    "ch": "切開桶蓋需要丙烷噴燈",
+    "cn": "切开桶盖需要丙烷喷灯"
+   },
+   "Sandbox_UsefulBarrelsRequireWeldingTorch_tooltip": {
+    "en": "A Blowtorch and a Welding Mask are required to cut a barrel's lid open.",
+    "ch": "切開桶蓋需要丙烷噴燈和焊工面罩.",
+    "cn": "切开桶盖需要丙烷喷灯和焊工面罩."
+   },
+   "Sandbox_UsefulBarrelsToolSearchDistance": {
+    "en": "Tool search distance (squares)",
+    "ch": "工具搜尋距離 (格)",
+    "cn": "工具搜索距离 (格)"
+   },
+   "Sandbox_UsefulBarrelsToolSearchDistance_tooltip": {
+    "en": "How far around the player a Funnel or Rubber Hose lying on the ground still counts.\\n0 = inventory only.",
+    "ch": "地上的漏斗或橡膠軟管在距離玩家幾格內才算可用.\n0 = 只計算物品欄內的工具.",
+    "cn": "地上的漏斗或橡胶软管在距离玩家多少格内才算可用.\n0 = 只计算物品栏内的工具."
+   },
+   "Sandbox_UsefulBarrelsTransferTimePerLitre": {
+    "en": "Barrel transfer time per litre",
+    "ch": "油桶每公升液體的轉移時間",
+    "cn": "油桶每升液体的转移时间"
+   },
+   "Sandbox_UsefulBarrelsTransferTimePerLitre_tooltip": {
+    "en": "Action time for each litre moved into or out of a barrel, on every route: pouring by menu or the Transfer Liquid window, Fill, and hose transfers (vehicles, fuel pumps, generators, water sources).\\n40 = the vanilla Transfer Liquid window (about 8 seconds for 10 L at normal game speed). Lower is faster. The Funnel bonus divides it.",
+    "ch": "每公升液體進出油桶的動作時間, 包括用選單或轉移液體視窗傾倒、灌滿及使用軟管轉移 (車輛、加油機、發電機、水源).\n40 = 原版轉移液體視窗的速度 (正常遊戲速度下, 10 公升約需 8 秒). 數值越小越快. 使用漏斗時會除以漏斗加速倍率.",
+    "cn": "每升液体进出油桶的操作时间, 包括通过菜单或转移液体窗口倾倒、装满及使用软管转移 (车辆、加油机、发电机、水源).\n40 = 原版转移液体窗口的速度 (正常游戏速度下, 10 升约需 8 秒). 数值越小越快. 使用漏斗时会除以漏斗加速倍率."
+   },
+   "Sandbox_VFE_RandomGunCondition": {
+    "en": "Random firearm condition",
+    "ch": "隨機槍械耐久度",
+    "cn": "枪械耐久度随机化"
+   },
+   "Sandbox_VFE_RandomGunCondition_tooltip": {
+    "en": "It's been a while since anyone cleaned these guns. Every firearm that would have spawned pristine now rolls between 20% and 100% condition.",
+    "ch": "這些槍已經很久沒人清理了. 原本會以全新狀態生成的槍械, 現在生成時的耐久度會隨機落在 20%% 到 100%% 之間.",
+    "cn": "这些枪已经很久没人清理了. 原本会以全新状态生成的枪械, 现在生成时的耐久度会在 20%% 到 100%% 之间随机决定."
    }
   },
   "Tooltip.json": {
@@ -445196,6 +445943,61 @@
     "en": "Assemble 6.8x51mm Hybrid rounds with reloading press.",
     "ch": "子彈壓床配方: 6.8x51mm混合彈殼子彈.",
     "cn": "复装机配方: 6.8x51mm混合弹壳子弹."
+   },
+   "Tooltip_UB_BarrelEmpty": {
+    "en": "Barrel is empty",
+    "ch": "油桶已空",
+    "cn": "油桶已空"
+   },
+   "Tooltip_UB_BarrelFull": {
+    "en": "Barrel is full",
+    "ch": "油桶已滿",
+    "cn": "油桶已满"
+   },
+   "Tooltip_UB_DropHeavyItem": {
+    "en": "Drop the heavy item first.",
+    "ch": "請先放下重物.",
+    "cn": "请先放下重物."
+   },
+   "Tooltip_UB_FillRequiresFunnel": {
+    "en": "Funnel required",
+    "ch": "需要漏斗",
+    "cn": "需要漏斗"
+   },
+   "Tooltip_UB_InVehicle": {
+    "en": "Can't do this inside a vehicle.",
+    "ch": "無法在車內進行此操作.",
+    "cn": "无法在车内进行此操作."
+   },
+   "Tooltip_UB_ObjectTooFar": {
+    "en": "Object is too far away.",
+    "ch": "物件太遠了.",
+    "cn": "物体太远了."
+   },
+   "Tooltip_UB_ObjectUnreachable": {
+    "en": "Object is unreachable.",
+    "ch": "無法接近此物件.",
+    "cn": "无法靠近此物体."
+   },
+   "Tooltip_UB_PlumbingNotWater": {
+    "en": "The barrel feeding this plumbing holds something other than water.",
+    "ch": "供應此管線的油桶內含有水以外的液體.",
+    "cn": "为此管道供液的油桶中含有水以外的液体."
+   },
+   "Tooltip_UB_PlumbingSealed": {
+    "en": "The barrel feeding this plumbing is sealed. <LINE> Unscrew its plug or cut its lid first.",
+    "ch": "供應此管線的油桶仍是密封的. <LINE> 請先旋開桶塞或切開桶蓋.",
+    "cn": "为此管道供液的油桶仍处于密封状态. <LINE> 请先拧开桶塞或切开桶盖."
+   },
+   "Tooltip_UB_TakeRequiresHose": {
+    "en": "Rubber Hose required",
+    "ch": "需要橡膠軟管",
+    "cn": "需要橡胶软管"
+   },
+   "Tooltip_weapon_Recoilpad": {
+    "en": "Recoil pad",
+    "ch": "緩衝墊",
+    "cn": "缓震垫"
    }
   },
   "UI.json": {
@@ -474484,9 +475286,9 @@
     "cn": "已启用"
    },
    "UI_UO_StatusActiveTip": {
-    "en": "Shared text measurements are being reused. Click to refresh the status.",
-    "ch": "正在重複使用共用的文字測量結果. 點選以重新整理狀態.",
-    "cn": "正在复用共享的文本测量结果. 点击以刷新状态."
+    "en": "Menu text widths are being reused.",
+    "ch": "正在重複使用選單文字寬度.",
+    "cn": "正在复用菜单文本宽度."
    },
    "UI_UO_StatusApi": {
     "en": "Menu API unavailable",
@@ -474504,9 +475306,9 @@
     "cn": "已暂停"
    },
    "UI_UO_StatusBlockedTip": {
-    "en": "Click to refresh and save a session report for details.",
-    "ch": "點選以重新整理, 並儲存工作階段報告以檢視詳細資訊.",
-    "cn": "点击以刷新, 并保存会话报告以查看详细信息."
+    "en": "Save a session report for details.",
+    "ch": "儲存工作階段報告以檢視詳細資訊.",
+    "cn": "保存会话报告以查看详细信息."
    },
    "UI_UO_StatusBuild": {
     "en": "Unverified game build",
@@ -474514,9 +475316,9 @@
     "cn": "未验证的游戏版本"
    },
    "UI_UO_StatusBuildTip": {
-    "en": "The default mode requires the reviewed 42.21.0 revision. Experimental mode adds checks on other B42 builds.",
-    "ch": "預設模式需要已審查的 42.21.0 版本. 實驗模式會在其他 B42 版本上加入檢查.",
-    "cn": "默认模式需要已审查的 42.21.0 版本. 实验模式会在其他 B42 版本上添加检查."
+    "en": "The normal cache supports the reviewed revisions of 42.21.0, 42.22.2 and 42.23.0. Other Build 42 revisions require experimental mode, which compares every eligible calculation with the original.",
+    "ch": "一般快取支援已審查的 42.21.0、42.22.2 與 42.23.0 版本. 其他 Build 42 版本需要啟用實驗模式, 該模式會將每次符合條件的計算與原始計算比對.",
+    "cn": "常规缓存支持已审查的 42.21.0、42.22.2 和 42.23.0 版本. 其他 Build 42 版本需要启用实验模式, 该模式会将每次符合条件的计算与原始计算比对."
    },
    "UI_UO_StatusDisabled": {
     "en": "UO disabled",
@@ -474529,9 +475331,9 @@
     "cn": "启用 UO 并按下“应用”."
    },
    "UI_UO_StatusExperimental": {
-    "en": "Experimental checks",
-    "ch": "實驗性檢查",
-    "cn": "实验性检查"
+    "en": "Test mode",
+    "ch": "測試模式",
+    "cn": "测试模式"
    },
    "UI_UO_StatusExperimentalTip": {
     "en": "Every nonempty calculation is compared with the original on this unverified build.",
@@ -474564,9 +475366,9 @@
     "cn": "在多人游戏中禁用"
    },
    "UI_UO_StatusMPOptimizer": {
-    "en": "MPOptimizer compatibility guard",
-    "ch": "MPOptimizer 相容性防護",
-    "cn": "MPOptimizer 兼容性防护"
+    "en": "Paused for MPOptimizer",
+    "ch": "因 MPOptimizer 而暫停",
+    "cn": "因 MPOptimizer 而暂停"
    },
    "UI_UO_StatusMPOptimizerTip": {
     "en": "This overlapping integration has not been validated. UO keeps its menu cache suspended.",
@@ -474614,9 +475416,9 @@
     "cn": "菜单缓存"
    },
    "UI_UO_StatusResponsiveUI": {
-    "en": "ResponsiveUI compatibility guard",
-    "ch": "ResponsiveUI 相容性防護",
-    "cn": "ResponsiveUI 兼容性防护"
+    "en": "Paused for ResponsiveUI",
+    "ch": "因 ResponsiveUI 而暫停",
+    "cn": "因 ResponsiveUI 而暂停"
    },
    "UI_UO_StatusResponsiveUITip": {
     "en": "This overlapping integration has not been validated. UO keeps its menu cache suspended.",
@@ -474654,9 +475456,9 @@
     "cn": "请开始世界会话. 若问题持续, 请替换整个模组文件夹并重新启动."
    },
    "UI_UO_allowUnverifiedBuilds": {
-    "en": "Experimental: allow unverified B42 builds",
-    "ch": "實驗性: 允許未驗證的 B42 版本",
-    "cn": "实验性: 允许未验证的 B42 版本"
+    "en": "Allow unverified B42 builds",
+    "ch": "允許未驗證的 B42 版本",
+    "cn": "允许未验证的 B42 版本"
    },
    "UI_UO_allowUnverifiedBuildsTip": {
     "en": "Off by default. On unverified B42 builds, compare every nonempty calculation with the original. Extra checks add work and do not establish full compatibility. Known mod guards remain active.",
@@ -474664,7 +475466,7 @@
     "cn": "默认关闭. 在未验证的 B42 版本上, 将每次非空的计算与原始计算比对. 额外检查会增加开销, 且无法确保完全兼容. 已知模组的防护仍会生效."
    },
    "UI_UO_menuTiming": {
-    "en": "Measure menu calculation times",
+    "en": "Time menu calculations",
     "ch": "測量選單計算時間",
     "cn": "测量菜单计算时间"
    },
@@ -474674,9 +475476,9 @@
     "cn": "可选的毫秒计时, 用于缓存和原始计算. 若要进行 OFF 测试, 请禁用缓存但保持计时启用. 测得 0 毫秒的样本可能代表不到 1 毫秒的调用. 遇到已知的重叠优化模组时会暂停."
    },
    "UI_UO_periodicReports": {
-    "en": "Periodic session reports",
-    "ch": "定期工作階段報告",
-    "cn": "定期会话报告"
+    "en": "Also save during play",
+    "ch": "遊玩期間也儲存",
+    "cn": "游玩期间也保存"
    },
    "UI_UO_periodicReportsTip": {
     "en": "Also write during play at the selected interval. Requires automatic start/end reports. Off by default to reduce disk activity.",
@@ -474684,9 +475486,9 @@
     "cn": "游玩期间也按所选间隔写入报告. 需要启用“自动会话报告”. 默认关闭以减少磁盘活动."
    },
    "UI_UO_reportIntervalSeconds": {
-    "en": "Report interval (seconds)",
-    "ch": "報告間隔 (秒)",
-    "cn": "报告间隔 (秒)"
+    "en": "Interval (seconds)",
+    "ch": "間隔 (秒)",
+    "cn": "间隔 (秒)"
    },
    "UI_UO_reportIntervalSecondsTip": {
     "en": "60 to 900 real seconds. Used only when periodic reports are enabled.",
@@ -544958,11 +545760,6 @@
     "ch": "套用這組模組.",
     "cn": "应用这组模组."
    },
-   "UI_mainscreen_continueMissingMap_tooltip": {
-    "en": "One or more maps used by this save are not installed.",
-    "ch": "此存檔使用的一張或多張地圖未安裝.",
-    "cn": "此存档使用的一张或多张地图未安装."
-   },
    "UI_mainscreen_disableExtraMods_tooltip": {
     "en": "Disable extra mods.",
     "ch": "停用多出來的模組.",
@@ -545592,6 +546389,246 @@
     "en": "Changed: Homestead no longer has runners.",
     "ch": "變更: 農莊不再有跑腿.",
     "cn": "变更: 农庄不再有跑腿."
+   },
+   "UI_IconsInventory_options_enable": {
+    "en": "Enable Icons Inventory",
+    "ch": "啟用 Icons Inventory",
+    "cn": "启用图标背包"
+   },
+   "UI_IconsInventory_options_enable_hint": {
+    "en": "Useful online: not every player has to use it",
+    "ch": "多人連線時很實用: 不必每位玩家都使用",
+    "cn": "联机时很实用: 无需每名玩家都使用"
+   },
+   "UI_LoadGameScreen_MissingMap_tooltip": {
+    "en": "One or more maps used by this save are not installed.",
+    "ch": "此存檔使用的一張或多張地圖未安裝.",
+    "cn": "此存档使用的一张或多张地图未安装."
+   },
+   "UI_ServerSettings_UnlinkedMod_tooltip": {
+    "en": "This mod will not be downloaded on the client side.\n\nReason: Workshop ID not linked.",
+    "ch": "此模組不會在客戶端下載.\n\n原因: 未連結創意工坊 ID.",
+    "cn": "此模组不会在客户端下载.\n\n原因: 未关联创意工坊 ID."
+   },
+   "UI_ServerSettings_btn_link": {
+    "en": "LINK",
+    "ch": "連結",
+    "cn": "关联"
+   },
+   "UI_ServerSettings_btn_unlink": {
+    "en": "UNLINK",
+    "ch": "取消連結",
+    "cn": "取消关联"
+   },
+   "UI_mainscreen_collectionApply_overlay": {
+    "en": "Applying collection...",
+    "ch": "正在套用收藏集…",
+    "cn": "正在应用合集…"
+   },
+   "UI_mainscreen_collectionDetected_dialog": {
+    "en": "New collection detected!\n%1 (%2)\n\nApply it now (%3 %4 %5)?",
+    "ch": "偵測到新的收藏集!\n%1 (%2)\n\n要立即套用嗎 (%3 %4 %5)?",
+    "cn": "检测到新的合集!\n%1 (%2)\n\n现在应用吗 (%3 %4 %5)?"
+   },
+   "UI_mainscreen_collectionModsCount_many": {
+    "en": "%1 mods",
+    "ch": "%1 個模組",
+    "cn": "%1 个模组"
+   },
+   "UI_mainscreen_collectionModsCount_one": {
+    "en": "%1 mod",
+    "ch": "%1 個模組",
+    "cn": "%1 个模组"
+   },
+   "UI_mods_ShowChangedMods": {
+    "en": "Show changed mods",
+    "ch": "顯示已變更模組",
+    "cn": "显示已更改模组"
+   },
+   "UI_modselector_disableExtraMods_tooltip": {
+    "en": "Disable extra mods:",
+    "ch": "停用多出來的模組:",
+    "cn": "禁用多余的模组:"
+   },
+   "UI_modselector_modNotInstalled": {
+    "en": "This mod is not installed.",
+    "ch": "此模組未安裝.",
+    "cn": "此模组未安装."
+   },
+   "UI_modselector_restoreCollectionOrder_tooltip": {
+    "en": "Press \"%1\" to restore the mod order defined by the collection.",
+    "ch": "按下「%1」以還原收藏集定義的模組順序.",
+    "cn": "按下“%1”以恢复合集定义的模组顺序."
+   },
+   "UI_modselector_sortLocked_tooltip": {
+    "en": "This collection does not support changing the mod load order.",
+    "ch": "此收藏集不支援變更模組載入順序.",
+    "cn": "此合集不支持更改模组加载顺序."
+   },
+   "UI_UO_Reports": {
+    "en": "Session reports",
+    "ch": "工作階段報告",
+    "cn": "会话报告"
+   },
+   "UI_UO_SectionDiagnostics": {
+    "en": "Diagnostics and testing",
+    "ch": "診斷與測試",
+    "cn": "诊断与测试"
+   },
+   "UI_UO_StatusCalibrating": {
+    "en": "Checking menu widths",
+    "ch": "正在檢查選單寬度",
+    "cn": "正在检查菜单宽度"
+   },
+   "UI_UO_StatusCalibratingTip": {
+    "en": "This build compares two distinct menu widths above the minimum with the original before reducing the check frequency.",
+    "ch": "此版本會先將兩個高於最小值的不同選單寬度與原始計算比對, 之後再降低檢查頻率.",
+    "cn": "此版本会先将两个高于最小值的不同菜单宽度与原始计算比对, 然后再降低检查频率."
+   },
+   "UI_UO_StatusEntries": {
+    "en": "Cached widths",
+    "ch": "已快取寬度",
+    "cn": "已缓存宽度"
+   },
+   "UI_UO_StatusHits": {
+    "en": "Cache hits / lookups",
+    "ch": "快取命中 / 查詢",
+    "cn": "缓存命中 / 查找"
+   },
+   "UI_UO_StatusRefresh": {
+    "en": "Click to refresh.",
+    "ch": "點選以重新整理.",
+    "cn": "点击以刷新."
+   },
+   "UI_MD_confirm_missing": {
+    "en": "Apply and remove %1 IDs",
+    "ch": "套用並移除 %1 個 ID",
+    "cn": "应用并移除 %1 个 ID"
+   },
+   "UI_MD_debug_clipboard_failed_storage": {
+    "en": "Report saved. Clipboard unavailable. Find the file in Zomboid/mod_storage/definitivemodmanager.",
+    "ch": "報告已儲存. 剪貼簿無法使用. 請在 Zomboid/mod_storage/definitivemodmanager 中尋找該檔案.",
+    "cn": "报告已保存. 剪贴板不可用. 请在 Zomboid/mod_storage/definitivemodmanager 中查找该文件."
+   },
+   "UI_MD_debug_step_export_storage": {
+    "en": "Choose Save and copy to update the report.",
+    "ch": "選擇「儲存並複製」以更新報告.",
+    "cn": "选择“保存并复制”以更新报告."
+   },
+   "UI_MD_game_preset_saved_name": {
+    "en": "Game preset saved · %1",
+    "ch": "遊戲預設已儲存 · %1",
+    "cn": "游戏预设已保存 · %1"
+   },
+   "UI_MD_guide_tools_body_storage": {
+    "en": "Change themes, replay the tutorial, prepare mod lists and check warnings. To diagnose a problem, enable Debug, reproduce the issue and choose Debug report in Tools. Click outside to close the menu.",
+    "ch": "可更換主題、重新進行教學、準備模組清單與檢視警告. 要診斷問題時, 請啟用「除錯」, 重現問題後在「工具」中選擇「除錯報告」. 點選外部即可關閉選單.",
+    "cn": "可更换主题、重看教程、准备模组列表并查看警告. 要诊断问题, 请启用“调试”, 复现问题后在“工具”中选择“调试报告”. 点击外部即可关闭菜单."
+   },
+   "UI_MD_mf_done_pending": {
+    "en": "DMM asked the game to disable ModFolders. Restart to verify the change. If this screen reappears, check the selection before continuing.",
+    "ch": "DMM 已要求遊戲停用 ModFolders. 請重新啟動以驗證變更. 如果此畫面再次出現, 繼續前請先檢查選取內容.",
+    "cn": "DMM 已请求游戏禁用 ModFolders. 请重启以验证更改. 如果此界面再次出现, 继续前请先检查所选内容."
+   },
+   "UI_MD_missing_id": {
+    "en": "Mod ID not installed",
+    "ch": "模組 ID 未安裝",
+    "cn": "模组 ID 未安装"
+   },
+   "UI_MD_missing_remove": {
+    "en": "Not installed. Confirming will remove this ID from the list.",
+    "ch": "未安裝. 確認後將從清單中移除此 ID.",
+    "cn": "未安装. 确认后将从列表中移除此 ID."
+   },
+   "UI_MD_missing_required_by": {
+    "en": "Missing mod required by %1",
+    "ch": "缺少 %1 所需的模組",
+    "cn": "缺少 %1 所需的模组"
+   },
+   "UI_MD_modpack_name_taken": {
+    "en": "A DMM modpack already has this name. Load it to update it or choose another name.",
+    "ch": "已有 DMM 模組包使用此名稱. 請載入它以進行更新, 或改用其他名稱.",
+    "cn": "已有 DMM 整合包使用此名称. 请加载它以进行更新, 或改用其他名称."
+   },
+   "UI_MD_modpack_saved_name": {
+    "en": "DMM modpack saved · %1",
+    "ch": "DMM 模組包已儲存 · %1",
+    "cn": "DMM 整合包已保存 · %1"
+   },
+   "UI_MD_preview_action_repair": {
+    "en": "Update ID",
+    "ch": "更新 ID",
+    "cn": "更新 ID"
+   },
+   "UI_MD_preview_action_skipped": {
+    "en": "Skipped",
+    "ch": "已略過",
+    "cn": "已跳过"
+   },
+   "UI_MD_preview_ids": {
+    "en": "%1 IDs to update",
+    "ch": "%1 個待更新的 ID",
+    "cn": "%1 个待更新 ID"
+   },
+   "UI_MD_repairs_staged": {
+    "en": "%1 ID changes staged. Apply to save.",
+    "ch": "已暫存 %1 項 ID 變更. 請套用以儲存.",
+    "cn": "已暂存 %1 项 ID 更改. 请应用以保存."
+   },
+   "UI_MD_save_game_preset": {
+    "en": "Save game preset",
+    "ch": "儲存遊戲預設",
+    "cn": "保存游戏预设"
+   },
+   "UI_MD_server_txt_needs_missing": {
+    "en": "Missing required mod · %1",
+    "ch": "缺少所需模組 · %1",
+    "cn": "缺少所需模组 · %1"
+   },
+   "UI_MD_server_txt_no_remaining": {
+    "en": "No mods would remain after skipping missing requirements. Your selection is unchanged.",
+    "ch": "略過缺少的依賴後將不剩任何模組. 你的選取維持不變.",
+    "cn": "跳过缺失的依赖后将不剩任何模组. 你的选择保持不变."
+   },
+   "UI_MD_server_txt_partial": {
+    "en": "Review import · Skipped mods (%1)",
+    "ch": "檢視匯入 · 已略過模組 (%1)",
+    "cn": "审查导入 · 已跳过模组 (%1)"
+   },
+   "UI_MD_server_txt_partial_workshop": {
+    "en": "Only Workshop IDs required by retained mods are added. Existing standalone IDs are kept.",
+    "ch": "僅會加入保留模組所需的創意工坊 ID. 現有的獨立 ID 會保留.",
+    "cn": "仅添加保留模组所需的创意工坊 ID. 现有的独立 ID 会保留."
+   },
+   "UI_MD_server_txt_restore": {
+    "en": "Restore full list",
+    "ch": "還原完整清單",
+    "cn": "恢复完整列表"
+   },
+   "UI_MD_server_txt_restore_hint": {
+    "en": "Review the original import again, including missing mods.",
+    "ch": "再次檢視原始匯入內容, 包含缺少的模組.",
+    "cn": "再次审查原始导入内容, 包括缺失的模组."
+   },
+   "UI_MD_server_txt_skip": {
+    "en": "Skip missing mods",
+    "ch": "略過缺少的模組",
+    "cn": "跳过缺失的模组"
+   },
+   "UI_MD_server_txt_skip_hint": {
+    "en": "Skip missing mods and any mods that require them. Review the updated list before confirming.",
+    "ch": "略過缺少的模組以及任何依賴它們的模組. 確認前請先檢視更新後的清單.",
+    "cn": "跳过缺失的模组以及任何依赖它们的模组. 确认前请先审查更新后的列表."
+   },
+   "UI_EatSmart_ReturnToOriginalPlace": {
+    "en": "Return to Original Place",
+    "ch": "放回原位",
+    "cn": "放回原位"
+   },
+   "UI_SMA_DuelTie": {
+    "en": "Duel drawn.",
+    "ch": "決鬥平手.",
+    "cn": "决斗平局."
    }
   },
   "MakeUp.json": {
@@ -552407,6 +553444,16 @@
     "en": "Old Metal Chest",
     "ch": "舊金屬箱",
     "cn": "旧金属箱"
+   },
+   "Metal_ChevalDeFrise": {
+    "en": "Metal cheval de frise",
+    "ch": "鐵製拒馬",
+    "cn": "铁制拒马"
+   },
+   "Wooden_ChevalDeFrise": {
+    "en": "Wooden cheval de frise",
+    "ch": "木製拒馬",
+    "cn": "木制拒马"
    }
   },
   "SurvivalGuide.json": {
@@ -552601,6 +553648,26 @@
     "en": "Water Purifier (Electric)",
     "ch": "淨水器 (電動)",
     "cn": "净水器 (电动)"
+   },
+   "EC_UB_DarkGreenBarrel": {
+    "en": "Dark Green Barrel",
+    "ch": "深綠色桶",
+    "cn": "桶 (深绿)"
+   },
+   "EC_UB_LightGreenBarrel": {
+    "en": "Light Green Barrel",
+    "ch": "淺綠色桶",
+    "cn": "桶 (浅绿)"
+   },
+   "EC_UB_MetalDrum": {
+    "en": "Metal Drum",
+    "ch": "金屬桶",
+    "cn": "金属桶"
+   },
+   "EC_UB_OrangeBarrel": {
+    "en": "Orange Barrel",
+    "ch": "橙色桶",
+    "cn": "桶 (橙)"
    }
   },
   "Tikitown.json": {

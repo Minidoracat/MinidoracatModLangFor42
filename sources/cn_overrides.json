@@ -15171,13 +15171,13 @@
   },
   "Sandbox.json|Sandbox_UsefulBarrelsFunnelSpeedUpFillModifier_tooltip": {
     "as1_value": "如果你的身边或者身上有漏斗, 将加速抽取汽油的过程<br>例如: 1.25 意味着速度将提升为原先的1.25倍<br>设置为 1 则取消加速 <br> 无论是否启用了'是否需要漏斗' 这一选项",
-    "reason": "舊譯末句「無論是否啟用了'是否需要漏斗'」與上游 Does not work if 'Require Funnel' disabled 語意相反",
-    "value": "附近有漏斗时, 按此倍率加快油罐的装填速度.<br>例如: 1.25 表示加成 25%%, 即操作速度为原先的 1.25 倍.<br>设置为 1 则取消加速加成. <br> 若禁用'是否需要漏斗' 则此项无效."
+    "value": "附近有漏斗时的灌装速度倍率. 设为 1 即可禁用加速.",
+    "reason": "2026-12-16 #1760：UsefulBarrels 與 UsefulBarrelsMP 都調整漏斗的加速倍率，適用範圍與停用條件分版說明。"
   },
   "Sandbox.json|Sandbox_UsefulBarrelsRequireHose_tooltip": {
     "as1_value": "若勾选, 则需要需要一根橡胶软管从汽油桶中取出汽油.",
-    "reason": "As1 上游疊字誤植（需要×2 → 需要）；CH 側早已由 ch_overrides 修正",
-    "value": "若勾选, 则需要一根橡胶软管从汽油桶中取出汽油."
+    "value": "设置从桶内取出液体时是否需要橡胶软管.",
+    "reason": "2026-12-16 #1760：UsefulBarrels 與 UsefulBarrelsMP 兩版都設定取液所需的軟管，適用範圍依版本說明。"
   },
   "Sandbox.json|Sandbox_VanillaBoxDropRate_tooltip": {
     "as1_value": "以百分比表示, 对每种整盒弹药,\n在你杀死的每只僵尸身上分别判定.\n\n你保留启用的每种类型都会独立判定,\n而且大多数僵尸会对整个列表判定两次.\n9 种全开的话,\n每具尸体就是 18 次判定.\n\n<RGB:0.100,0.800,1.000>所以 0.5 并不代表 0.5%% 的僵尸.\n它大约每 12 具尸体\n掉落一个整盒.\n\n<RGB:0.800,1.000,0.000>一盒装有 20 到 50 发子弹,\n所以很小的数值也能带来可观收益.\n\n<RGB:1,1,1>设为 0 可关闭该掉落.",
@@ -24662,13 +24662,13 @@
   },
   "ContextMenu.json|ContextMenu_UB_RefuelFromBarrel": {
     "as1_value": "抽出液体",
-    "reason": "姊妹鍵 ContextMenu_UB_RefuelFromVehicle「Add from Gas Tank」→「從油箱抽取液體」有標明來源，本鍵「抽出液體」沒有，兩項同列選單時玩家看不出來源。本 MOD 為通用流體系統（AddFluid→灌入液體、TransferFluid→轉移液體），故維持「液體」用詞而不改寫成「燃料」。",
-    "value": "从汽油桶抽取液体"
+    "value": "从油桶加油",
+    "reason": "2026-12-16 #1760：對齊油桶兩版本的液體轉移方向與加油需求。"
   },
   "ContextMenu.json|ContextMenu_UB_UnscrewPlug": {
     "as1_value": "打开盖子 %1",
-    "reason": "EN「Unscrew %1」的動詞是旋開，CH 弱化為「開啟」；且 CH 自行寫死「蓋子」，鍵名卻是 UnscrewPlug（塞），與 %1 傳入的部件名可能重複，「開啟蓋子 %1」語序也不成句。保留 %1 原位，不再寫死部件名。",
-    "value": "旋开 %1"
+    "value": "拧开桶塞",
+    "reason": "2026-12-16 #1760：UsefulBarrels 與 UsefulBarrelsMP 新版不代入名稱，MP 用 %1 帶入物件名；退路直接指明桶塞，避免缺參數。"
   },
   "EvolvedRecipeName.json|VFX.CannedBroccoliCheddarSoupOpen": {
     "as1_value": "西兰花切达奶酪汤罐头 (开封)",
@@ -59736,14 +59736,14 @@
     "as1_value": "清除缓存的文本测量数据. 设置和计数器将保留. 故障的缓存将保持禁用状态, 直到新会话开始."
   },
   "UI.json|UI_UO_Description": {
-    "value": "带有兼容性检查的持久化菜单文本缓存. 库存更新仍会立即生效. 按下“应用”后更改才会生效.",
-    "reason": "2026-10-18 As1 v3.11.0 新收此鍵，簡中依上游英文修正：As1 譯的是舊版英文: 說設定優先於 UndyingOptimizer.cfg, 漏了「按套用才生效」。",
-    "as1_value": "带有兼容性保护的菜单文本测量缓存. 库存立即刷新. 这些设置优先于UndyingOptimizer.cfg中的匹配项."
+    "as1_value": "带有兼容性保护的菜单文本测量缓存. 库存立即刷新. 这些设置优先于UndyingOptimizer.cfg中的匹配项.",
+    "value": "右键菜单",
+    "reason": "2026-12-16 #1772：依本版英文同步快取、診斷、報告操作及狀態回饋。"
   },
   "UI.json|UI_UO_menuCacheTip": {
-    "value": "在多次打开菜单之间共享有上限的文本测量结果. 结果不一致时会清除缓存并重试一次; 若持续不一致则暂停缓存.",
-    "reason": "2026-10-18 As1 v3.11.0 新收此鍵，簡中依上游英文修正：As1 譯的是另一段文字 (針對 42.21.0、讓位給 Tempo 等), 與 en 完全不同。",
-    "as1_value": "针对构建版本42.21.0. 自动让位于Tempo、ResponsiveUI和MPOptimizer, 以及更改后的菜单方法."
+    "as1_value": "针对构建版本42.21.0. 自动让位于Tempo、ResponsiveUI和MPOptimizer, 以及更改后的菜单方法.",
+    "value": "缓存文本宽度, 当菜单标签、顺序、字体和行高匹配时复用总宽度. 如果重新检查后仍与游戏结果不一致, 本次会话将停止缓存.",
+    "reason": "2026-12-16 #1772：依本版英文同步快取、診斷、報告操作及狀態回饋。"
   },
   "UI.json|UI_UO_sessionReportTip": {
     "value": "在世界会话开始时, 以及断开连接或返回主菜单时写入报告. 手动保存可独立运行.",
@@ -66182,8 +66182,8 @@
   },
   "IG_UI.json|IGUI_CSZ_OrganizeDone": {
     "as1_value": "管理物品移动",
-    "value": "整理完成! 已移动 %1 件物品.",
-    "reason": "2026-10-30 追蹤器 #1159–#1171 舊譯複查（對照 MOD 現行英文）：漏了 %1 移動件數, 照現行英文重寫"
+    "value": "物品已成功整理",
+    "reason": "2026-12-16 #1768：依安全屋新版整理項目、邊長上下限及實際格數更新提示與佔位符。"
   },
   "IG_UI.json|IGUI_CSZ_Overlap": {
     "as1_value": "重置当前安全屋",
@@ -92102,8 +92102,8 @@
   },
   "UI.json|UI_MD_guide_native_profiles_body": {
     "as1_value": "原版预设提供 保存, 删除 与 新建. 新建 会从暂存的选择创建预设; 保存 则更新所选预设. 它们与DMM整合包相互独立. 加载时会审查变更; 只有 应用更改 才会提交游戏配置.",
-    "value": "这些是游戏原版预设, 与 DMM 模组包相互独立. 保存 会更新选中的预设; 新增 会以已准备的选择创建一个预设. 绿灯表示选择与基准一致, 红灯表示有差异, 灰灯表示没有基准. 鼠标悬停可查看其状态. 保存配置不能代替 应用更改.",
-    "reason": "2026-12-04 As1 v3.15.0：As1 新收此鍵，As1 照旧版翻译, 漏掉绿/红/灰指示灯含义与悬停查看状态的整段说明"
+    "value": "游戏预设与 DMM 整合包相互独立. “新建”会以当前选择创建一个游戏预设. “保存”会更新已加载的配置, 若未加载任何配置则会创建一个游戏预设. 绿色表示一致, 红色表示有变更, 灰色表示未加载配置.",
+    "reason": "2026-12-16 #1778：依新版分開設定檔、DMM 模組包與遊戲預設，教學與按鈕文字一致。"
   },
   "UI.json|UI_MD_guide_new_body": {
     "as1_value": "新增 显示最近新添加的五个模组, 不替换它们的真实分类. 点击名称可定位模组, 用下拉框改派分类, 用开关启用它. 历史 最多记录50个新增模组, 有自己的 紧凑/标准/宽松 选择器; 宽松 可改分类, 但没有启用开关. 折叠/展开 与 置顶 悬浮在列表右上角.",
@@ -94124,5 +94124,420 @@
     "as1_value": "<RGB:1,1,1>燃烧的僵尸会显示橙色数字, 表示火焰造成的伤害.\n玩家可以由此判断火焰是否有效, 还是仅仅在照明.\n\n<RGB:0.100,0.800,1.000>游戏在火焰伤害僵尸时不发送消息, 因此模组监控附近僵尸的生命值.\n仅覆盖距离足够近以显示血条的僵尸, 且仅在它们燃烧时显示.\n\n<RGB:1.000,0.700,0.200>关闭此项后, 玩家只能通过肉眼判断火焰效果.",
     "value": "<RGB:1,1,1>允许定期显示燃烧中的僵尸受到的伤害数字. 玩家默认关闭此功能, 可自行调整显示间隔.\n\n<RGB:0.100,0.800,1.000>使用自定义信息预设时生效. 其他预设会决定此项权限. 玩家可在模组选项中选择显示较少信息.",
     "reason": "2026-12-15 #1750：依現行沙盒英文更新自訂資訊預設、個人顯示權限與效果說明。"
+  },
+  "ContextMenu.json|ContextMenu_UB_NoFixturesAvailable": {
+    "as1_value": "没有可以添加的固定装置",
+    "value": "没有可供取液的物体",
+    "reason": "2026-12-16 #1760：UsefulBarrels 與 UsefulBarrelsMP 共用相同操作或設定，通用譯文只取共通語意，兩版分別依原文顯示。"
+  },
+  "ContextMenu.json|ContextMenu_UB_PumpFuel": {
+    "as1_value": "燃油泵",
+    "value": "加油机",
+    "reason": "2026-12-16 #1760：UsefulBarrels 與 UsefulBarrelsMP 共用相同操作或設定，通用譯文只取共通語意，兩版分別依原文顯示。"
+  },
+  "Sandbox.json|Sandbox_UsefulBarrelsBarrelCapacity_tooltip": {
+    "as1_value": "汽油桶的最大容量<br>仅作用于新生成的桶, 已使用的桶不受影响.",
+    "value": "油桶能容纳的液体上限.",
+    "reason": "2026-12-16 #1760：UsefulBarrels 與 UsefulBarrelsMP 兩版皆設定容量上限，但套用到舊桶的規則相反，依版本顯示。"
+  },
+  "Sandbox.json|Sandbox_UsefulBarrelsEnableFillBarrelFromVehicles": {
+    "as1_value": "启用从车辆灌注汽油桶",
+    "value": "允许从车辆抽油到桶里",
+    "reason": "2026-12-16 #1760：UsefulBarrels 與 UsefulBarrelsMP 共用相同操作或設定，通用譯文只取共通語意，兩版分別依原文顯示。"
+  },
+  "Sandbox.json|Sandbox_UsefulBarrelsFillBarrelFromVehiclesRequiresHose": {
+    "as1_value": "从车辆给汽油桶加油时需要一根橡胶软管.",
+    "value": "从车辆抽油到桶里需要橡胶软管",
+    "reason": "2026-12-16 #1760：UsefulBarrels 與 UsefulBarrelsMP 共用相同操作或設定，通用譯文只取共通語意，兩版分別依原文顯示。"
+  },
+  "Sandbox.json|Sandbox_UsefulBarrelsFunnelSpeedUpFillModifier": {
+    "as1_value": "使用漏斗来加速",
+    "value": "漏斗加速倍率",
+    "reason": "2026-12-16 #1760：UsefulBarrels 與 UsefulBarrelsMP 共用相同操作或設定，通用譯文只取共通語意，兩版分別依原文顯示。"
+  },
+  "Sandbox.json|Sandbox_UsefulBarrelsInitialFluidPool_tooltip": {
+    "as1_value": "桶内一开始就存有的液体种类列表, <br>可以在这里输入你想要一开始就出现在汽油桶中的液体的名字<br>必须是游戏中Base.后边的那个, 每个名字用空格分开.",
+    "value": "油桶中可能出现的液体种类, 请用空格分隔.",
+    "reason": "2026-12-16 #1760：UsefulBarrels 與 UsefulBarrelsMP 兩版用空格分隔初始液體，重複加權規則只列在新版。"
+  },
+  "Sandbox.json|Sandbox_UsefulBarrelsInitialFluidSpawnChance": {
+    "as1_value": "生成概率",
+    "value": "桶内有液体的概率",
+    "reason": "2026-12-16 #1760：UsefulBarrels 與 UsefulBarrelsMP 共用相同操作或設定，通用譯文只取共通語意，兩版分別依原文顯示。"
+  },
+  "Sandbox.json|Sandbox_UsefulBarrelsInitialFluidSpawnChance_tooltip": {
+    "as1_value": "桶在一开始就存储液体的概率.",
+    "value": "找到油桶时, 桶内已有液体的概率.",
+    "reason": "2026-12-16 #1760：UsefulBarrels 與 UsefulBarrelsMP 共用相同操作或設定，通用譯文只取共通語意，兩版分別依原文顯示。"
+  },
+  "Sandbox.json|Sandbox_UsefulBarrelsRequireFunnelForFill": {
+    "as1_value": "是否需要漏斗",
+    "value": "灌入液体需要漏斗",
+    "reason": "2026-12-16 #1760：UsefulBarrels 與 UsefulBarrelsMP 共用相同操作或設定，通用譯文只取共通語意，兩版分別依原文顯示。"
+  },
+  "Sandbox.json|Sandbox_UsefulBarrelsRequireFunnelForFill_tooltip": {
+    "as1_value": "若勾选, 则需要一个漏斗将汽油灌入汽油桶.",
+    "value": "设置将液体倒入桶内时是否需要漏斗.",
+    "reason": "2026-12-16 #1760：UsefulBarrels 與 UsefulBarrelsMP 兩版都設定漏斗需求，敞口桶例外僅在新版說明。"
+  },
+  "Sandbox.json|Sandbox_UsefulBarrelsRequireHose": {
+    "as1_value": "是否需要橡胶软管",
+    "value": "取出液体需要橡胶软管",
+    "reason": "2026-12-16 #1760：UsefulBarrels 與 UsefulBarrelsMP 共用相同操作或設定，通用譯文只取共通語意，兩版分別依原文顯示。"
+  },
+  "Sandbox.json|Sandbox_UsefulBarrelsRequirePipeWrench": {
+    "as1_value": "是否使用管钳",
+    "value": "拧开桶塞需要工具",
+    "reason": "2026-12-16 #1760：UsefulBarrels 與 UsefulBarrelsMP 兩版開桶需要的工具不同，通用名稱不指定種類。"
+  },
+  "Sandbox.json|Sandbox_UsefulBarrelsRequirePipeWrench_tooltip": {
+    "as1_value": "若勾选, 则需要使用一个管钳来打开桶盖.",
+    "value": "设置拧开桶塞时是否需要工具.",
+    "reason": "2026-12-16 #1760：UsefulBarrels 與 UsefulBarrelsMP MP 限管鉗，新版也接受扳手，通用說明只寫是否需要工具。"
+  },
+  "Tooltip.json|Tooltip_UB_CantAddFluid": {
+    "as1_value": "无法从此物体中倒出液体.",
+    "value": "无法添加液体",
+    "reason": "2026-12-16 #1760：UsefulBarrels 與 UsefulBarrelsMP 共用相同操作或設定，通用譯文只取共通語意，兩版分別依原文顯示。"
+  },
+  "Tooltip.json|Tooltip_UB_FunnelMissing": {
+    "as1_value": "需要 %1 . <br>需要把漏斗放在身边, 或者身上.",
+    "value": "需要 %1. <br>请放在物品栏内或附近.",
+    "reason": "2026-12-16 #1760：UsefulBarrels 與 UsefulBarrelsMP 共用相同操作或設定，通用譯文只取共通語意，兩版分別依原文顯示。"
+  },
+  "Tooltip.json|Tooltip_UB_HoseMissing": {
+    "as1_value": "需要 %1 . <br>需要把橡胶软管放在身边, 或者身上.",
+    "value": "需要 %1. <br>请放在物品栏内或附近.",
+    "reason": "2026-12-16 #1760：UsefulBarrels 與 UsefulBarrelsMP 共用相同操作或設定，通用譯文只取共通語意，兩版分別依原文顯示。"
+  },
+  "ContextMenu.json|ContextMenu_UB_AddFromFixture": {
+    "as1_value": "从固定装置中添加一个",
+    "value": "从物体取液",
+    "reason": "2026-12-16 #1760：對齊油桶兩版本的液體轉移方向與加油需求。"
+  },
+  "ContextMenu.json|ContextMenu_UB_RefuelFromVehicle": {
+    "as1_value": "从汽油箱中添加",
+    "value": "从油箱抽油",
+    "reason": "2026-12-16 #1760：對齊油桶兩版本的液體轉移方向與加油需求。"
+  },
+  "Sandbox.json|Sandbox_UsefulBarrelsGeneratorRefuelRequiresHose": {
+    "as1_value": "需要使用橡胶软管连接发电机",
+    "value": "为发电机加油需要橡胶软管",
+    "reason": "2026-12-16 #1760：對齊油桶兩版本的液體轉移方向與加油需求。"
+  },
+  "IG_UI.json|IGUI_CSZ_OrganizeSafehouse": {
+    "as1_value": "管理安全屋",
+    "value": "整理物品",
+    "reason": "2026-12-16 #1768：依安全屋新版整理項目、邊長上下限及實際格數更新提示與佔位符。"
+  },
+  "IG_UI.json|IGUI_CSZ_TooSmall": {
+    "as1_value": "最小尺寸: %1",
+    "value": "选择范围太小: 最短边为 %2 格, 最小为 %1 格.",
+    "reason": "2026-12-16 #1768：依安全屋新版整理項目、邊長上下限及實際格數更新提示與佔位符。"
+  },
+  "IG_UI.json|IGUI_CSZ_TooLarge": {
+    "as1_value": "最大尺寸: %1",
+    "value": "选择范围太大: 最长边为 %2 格, 最大为 %1 格.",
+    "reason": "2026-12-16 #1768：依安全屋新版整理項目、邊長上下限及實際格數更新提示與佔位符。"
+  },
+  "UI.json|UI_UO_ClearCache": {
+    "as1_value": "清除菜单缓存",
+    "value": "清除缓存",
+    "reason": "2026-12-16 #1772：依本版英文同步快取、診斷、報告操作及狀態回饋。"
+  },
+  "UI.json|UI_UO_Cleared": {
+    "as1_value": "缓存已清除",
+    "value": "已清除",
+    "reason": "2026-12-16 #1772：依本版英文同步快取、診斷、報告操作及狀態回饋。"
+  },
+  "UI.json|UI_UO_attribution": {
+    "as1_value": "收集间隔上下文",
+    "value": "记录长 tick 前后的活动",
+    "reason": "2026-12-16 #1772：依本版英文同步快取、診斷、報告操作及狀態回饋。"
+  },
+  "UI.json|UI_UO_sessionReport": {
+    "as1_value": "自动会话报告",
+    "value": "进入和退出世界时",
+    "reason": "2026-12-16 #1772：依本版英文同步快取、診斷、報告操作及狀態回饋。"
+  },
+  "UI.json|UI_UO_ReportSavedTip": {
+    "as1_value": "报告已保存: Zomboid/Lua/UndyingOptimizer_report.txt",
+    "value": "报告已保存",
+    "reason": "2026-12-16 #1772：依本版英文同步快取、診斷、報告操作及狀態回饋。"
+  },
+  "UI.json|UI_UO_diagnostics": {
+    "as1_value": "诊断控制台消息",
+    "value": "写入 console.txt",
+    "reason": "2026-12-16 #1772：依本版英文同步快取、診斷、報告操作及狀態回饋。"
+  },
+  "UI.json|UI_UO_ReportTip": {
+    "as1_value": "保存当前或上一个世界会话的报告, 即使自动报告已禁用. 必须已启动世界会话.",
+    "value": "保存当前或上一次会话的报告, 即使自动报告已关闭也可以. 请先加载一个世界.",
+    "reason": "2026-12-16 #1772：依本版英文同步快取、診斷、報告操作及狀態回饋。"
+  },
+  "UI.json|UI_UO_Saved": {
+    "as1_value": "报告已保存",
+    "value": "已保存",
+    "reason": "2026-12-16 #1772：依本版英文同步快取、診斷、報告操作及狀態回饋。"
+  },
+  "UI.json|UI_UO_ReportUnavailable": {
+    "as1_value": "报告不可用",
+    "value": "不可用",
+    "reason": "2026-12-16 #1772：依本版英文同步快取、診斷、報告操作及狀態回饋。"
+  },
+  "UI.json|UI_UO_attributionTip": {
+    "as1_value": "收集长OnTick间隔周围的移动、菜单和方块加载上下文. 上下文并不能确定停滞的原因.",
+    "value": "记录游戏 tick 长时间间隔前后的移动、菜单和图块加载. 报告仅显示前后发生的情况, 并不代表原因.",
+    "reason": "2026-12-16 #1772：依本版英文同步快取、診斷、報告操作及狀態回饋。"
+  },
+  "UI.json|UI_UO_enabledTip": {
+    "as1_value": "为已加载的世界启用客户端功能.",
+    "value": "仅限客户端. 按下“应用”以保存更改. 物品栏更新绝不会延迟.",
+    "reason": "2026-12-16 #1772：依本版英文同步快取、診斷、報告操作及狀態回饋。"
+  },
+  "UI.json|UI_UO_SaveReport": {
+    "as1_value": "保存会话报告",
+    "value": "保存报告",
+    "reason": "2026-12-16 #1772：依本版英文同步快取、診斷、報告操作及狀態回饋。"
+  },
+  "UI.json|UI_UO_menuCache": {
+    "as1_value": "缓存菜单文本宽度",
+    "value": "复用文本宽度",
+    "reason": "2026-12-16 #1772：依本版英文同步快取、診斷、報告操作及狀態回饋。"
+  },
+  "IG_UI.json|IGUI_KnoxEd_SavedFile": {
+    "as1_value": "已保存: Zomboid/Lua/knox_presets/%1",
+    "value": "已保存: %1",
+    "reason": "2026-12-16 #1777：上游改由參數傳入預設集名稱與檔案路徑。"
+  },
+  "IG_UI.json|IGUI_KnoxEd_ImportSub": {
+    "as1_value": "从剪贴板粘贴代码行, 或从Zomboid/Lua/knox_presets加载文件",
+    "value": "从剪贴板粘贴代码行, 或从 %1 加载文件",
+    "reason": "2026-12-16 #1777：上游改由參數傳入預設集名稱與檔案路徑。"
+  },
+  "UI.json|UI_MD_order_profile_hint": {
+    "as1_value": "把选择与顺序保存进整合包. 不会对游戏应用更改, 也不会重载Lua.",
+    "value": "保存已加载的整合包或游戏预设. 若未加载配置, 则会创建一个 DMM 整合包.",
+    "reason": "2026-12-16 #1778：依新版分開設定檔、DMM 模組包與遊戲預設，教學與按鈕文字一致。"
+  },
+  "UI.json|UI_MD_guide_save_profile_body": {
+    "as1_value": "保存整合包 会把准备好的选择与顺序存入一个整合包, 或更新当前选中的那个. 之后你可以继续整理. 此保存不会提交游戏配置, 也不会重载Lua. 整合包没有变化时, 无需重复确认保存.",
+    "value": "两个“保存”按钮都会更新已加载的 DMM 整合包或游戏预设. 请在确认窗口中核对名称. 若未加载配置, “保存配置”会创建一个新的 DMM 整合包. 请使用“应用更改”来更新游戏.",
+    "reason": "2026-12-16 #1778：依新版分開設定檔、DMM 模組包與遊戲預設，教學與按鈕文字一致。"
+  },
+  "UI.json|UI_MD_selector_modified": {
+    "as1_value": "✓%1: 已加载且有变更 (*) 的整合包. 用加载顺序面板中的 保存整合包 保存.",
+    "value": "✓ %1 有变更. 请使用加载顺序面板中的“保存整合包”来保留变更.",
+    "reason": "2026-12-16 #1778：依新版分開設定檔、DMM 模組包與遊戲預設，教學與按鈕文字一致。"
+  },
+  "Tooltip.json|Tooltip_GW_craft_propaneCage": {
+    "as1_value": "占用两格空间的丙烷罐铁丝网存放笼, 配有双门: 每格可放18个罐子 (3层, 每层2排, 每排3个). 罐子放在笼内重量减轻. 顶部可摆放物品.",
+    "value": "占用两格空间的丙烷罐铁丝网存放笼, 配有双门: 每格可放18个罐子 (3层, 每层2排, 每排3个). 丙烷气瓶也能放入: 4瓶占1罐的空间. 丙烷罐放在笼内重量大幅减轻, 气瓶重量保持不变. 顶部可摆放物品.",
+    "reason": "2026-12-16 #1779：依英文同步貨架可收納的氣瓶、油桶規格及重量規則。"
+  },
+  "Tooltip.json|Tooltip_GW_craft_fuelCanRack": {
+    "as1_value": "油桶专用金属架: 底层可放4个20L及以上的油桶, 上方两层各可放4个小油桶. 油桶本身重量减轻, 但燃料重量保持不变. 顶部可摆放物品.",
+    "value": "油桶专用金属架, 每层一个容器: 底层可放4个20至30L的油桶, 上方两层各可放4个5至不足20L的油桶 (例如15L军用油桶). 油桶本身重量减轻, 燃料重量保持不变: 底层只能放3个装满的30L油桶. 顶部可摆放物品.",
+    "reason": "2026-12-16 #1779：依英文同步貨架可收納的氣瓶、油桶規格及重量規則。"
+  },
+  "Sandbox.json|Sandbox_EatSmart_NeedNutritionist_tooltip": {
+    "as1_value": "启用后, 若未具备营养学家特质, 将隐藏热量和蛋白质选项.",
+    "value": "启用后, 热量和蛋白质选项仅供具备营养知识的角色使用.",
+    "reason": "2026-12-16 #1761：上游從營養師特質放寬為營養知識。"
+  },
+  "Sandbox.json|Sandbox_EatSmart_NeedNutritionist": {
+    "as1_value": "需营养学家特质",
+    "value": "需要营养知识",
+    "reason": "2026-12-16 #1761：上游從營養師特質放寬為營養知識。"
+  },
+  "ContextMenu.json|ContextMenu_EvolvedRecipe_VFX_BriocheSandwich": {
+    "as1_value": "制作三明治",
+    "value": "三明治",
+    "reason": "2026-12-16 #1765：依本版英文同步料理與物品名稱，選單由遊戲加上製作動詞。"
+  },
+  "ContextMenu.json|ContextMenu_EvolvedRecipe_VFX_BarleySourdoughSandwich": {
+    "as1_value": "制作三明治",
+    "value": "三明治",
+    "reason": "2026-12-16 #1765：依本版英文同步料理與物品名稱，選單由遊戲加上製作動詞。"
+  },
+  "ItemName.json|VFX.ChocolateCaramelDuds": {
+    "as1_value": "焦糖糖块 (整盒)",
+    "value": "焦糖糖块",
+    "reason": "2026-12-16 #1765：依本版英文同步料理與物品名稱，選單由遊戲加上製作動詞。"
+  },
+  "ContextMenu.json|ContextMenu_EvolvedRecipe_VFX_MilkBreadSandwich": {
+    "as1_value": "制作三明治",
+    "value": "三明治",
+    "reason": "2026-12-16 #1765：依本版英文同步料理與物品名稱，選單由遊戲加上製作動詞。"
+  },
+  "ContextMenu.json|ContextMenu_EvolvedRecipe_VFX_HomemadeJam": {
+    "as1_value": "制作自制果酱",
+    "value": "果酱",
+    "reason": "2026-12-16 #1765：依本版英文同步料理與物品名稱，選單由遊戲加上製作動詞。"
+  },
+  "ItemName.json|VFX.ChocolateSeniorMints": {
+    "as1_value": "资深薄荷糖 (整盒)",
+    "value": "资深薄荷糖",
+    "reason": "2026-12-16 #1765：依本版英文同步料理與物品名稱，選單由遊戲加上製作動詞。"
+  },
+  "ContextMenu.json|ContextMenu_EvolvedRecipe_VFX_SourdoughSandwich": {
+    "as1_value": "制作三明治",
+    "value": "三明治",
+    "reason": "2026-12-16 #1765：依本版英文同步料理與物品名稱，選單由遊戲加上製作動詞。"
+  },
+  "ContextMenu.json|ContextMenu_EvolvedRecipe_VFX_FocacciaBreadSandwich": {
+    "as1_value": "制作三明治",
+    "value": "三明治",
+    "reason": "2026-12-16 #1765：依本版英文同步料理與物品名稱，選單由遊戲加上製作動詞。"
+  },
+  "ContextMenu.json|ContextMenu_EvolvedRecipe_VFX_RyeBreadSandwich": {
+    "as1_value": "制作三明治",
+    "value": "三明治",
+    "reason": "2026-12-16 #1765：依本版英文同步料理與物品名稱，選單由遊戲加上製作動詞。"
+  },
+  "ContextMenu.json|ContextMenu_EvolvedRecipe_VFX_BeerBreadSandwich": {
+    "as1_value": "制作三明治",
+    "value": "三明治",
+    "reason": "2026-12-16 #1765：依本版英文同步料理與物品名稱，選單由遊戲加上製作動詞。"
+  },
+  "ContextMenu.json|ContextMenu_EvolvedRecipe_VFX_RyeSourdoughSandwich": {
+    "as1_value": "制作三明治",
+    "value": "三明治",
+    "reason": "2026-12-16 #1765：依本版英文同步料理與物品名稱，選單由遊戲加上製作動詞。"
+  },
+  "ItemName.json|VFX.ChocolateMaltBalls": {
+    "as1_value": "麦芽糖球 (整盒)",
+    "value": "麦芽糖球",
+    "reason": "2026-12-16 #1765：依本版英文同步料理與物品名稱，選單由遊戲加上製作動詞。"
+  },
+  "ItemName.json|VFX.ChocolateAlmonds": {
+    "as1_value": "巧克力杏仁 (整袋)",
+    "value": "巧克力杏仁",
+    "reason": "2026-12-16 #1765：依本版英文同步料理與物品名稱，選單由遊戲加上製作動詞。"
+  },
+  "ContextMenu.json|ContextMenu_EvolvedRecipe_VFX_PumpernickelSandwich": {
+    "as1_value": "制作三明治",
+    "value": "三明治",
+    "reason": "2026-12-16 #1765：依本版英文同步料理與物品名稱，選單由遊戲加上製作動詞。"
+  },
+  "ItemName.json|VFX.ChocolateKisses": {
+    "as1_value": "巧克力之吻 (整袋)",
+    "value": "巧克力之吻",
+    "reason": "2026-12-16 #1765：依本版英文同步料理與物品名稱，選單由遊戲加上製作動詞。"
+  },
+  "ContextMenu.json|ContextMenu_EvolvedRecipe_VFX_BarleyBreadSandwich": {
+    "as1_value": "制作三明治",
+    "value": "三明治",
+    "reason": "2026-12-16 #1765：依本版英文同步料理與物品名稱，選單由遊戲加上製作動詞。"
+  },
+  "Sandbox.json|Sandbox_BloodlustO_Control_AttackNPCs_tooltip": {
+    "as1_value": "失控事件是否允许攻击NPC.\n\n注意, 这也意味着瞄准攻击范围内的NPC可能触发攻击爆发.\n\n若关闭前往NPC, 则只有NPC恰好进入攻击范围时才可能攻击.",
+    "value": "失控事件是否允许攻击NPC.\n\n注意, 这也意味着瞄准攻击范围内的NPC可能触发攻击爆发.\n\n若关闭前往NPC, 则只有NPC恰好进入攻击范围时才可能攻击.\n\n例外: 《余烬计划》(Project Remnants) 与《与我同行》(Stay With Me) 的NPC绝不会被攻击.\n",
+    "reason": "2026-12-16 #1774：補上不會被選為目標的兩個 NPC 模組例外。"
+  },
+  "Sandbox.json|Sandbox_BloodlustO_Control_GoToNPCs_tooltip": {
+    "as1_value": "失控事件是否允许走向NPC.\n\n开启后会强制打开攻击NPC, 否则失控时你会抱着NPC卡住不动.\n",
+    "value": "失控事件是否允许走向NPC.\n\n开启后会强制打开攻击NPC, 否则失控时你会抱着NPC卡住不动.\n\n例外: 《余烬计划》(Project Remnants) 与《与我同行》(Stay With Me) 的NPC绝不会被设为目标.\n",
+    "reason": "2026-12-16 #1774：補上不會被選為目標的兩個 NPC 模組例外。"
+  },
+  "Sandbox.json|Sandbox_FasterActions_Debug_tooltip": {
+    "as1_value": "除非你在排查快速动作模组的问题, 否则不要开启. 它会写入详尽模组执行日志.",
+    "value": "记录动作速度和耗时以供排查问题.",
+    "reason": "2026-12-16 #1775：依英文更新動作範圍、安全屋獨立設定、多人相依與速度例外。"
+  },
+  "Sandbox.json|Sandbox_FasterActions_InventoryMultiplier_tooltip": {
+    "as1_value": "定时物品栏, 转移, 拾取和容器操作动作的倍率. 设为-1即为瞬间完成.",
+    "value": "拾取、转移和存放物品的速度倍率. 设为-1即为瞬间完成. 多人模式需要Synapse API.",
+    "reason": "2026-12-16 #1775：依英文更新動作範圍、安全屋獨立設定、多人相依與速度例外。"
+  },
+  "Sandbox.json|Sandbox_FasterActions_SafehouseBuildingMultiplier_tooltip": {
+    "as1_value": "安全屋内定时建造与拆除动作的倍率. 设为-1即为瞬间完成.",
+    "value": "安全屋内定时建造与拆除动作的倍率. 设为-1即为瞬间完成. 多人模式需要Synapse API.",
+    "reason": "2026-12-16 #1775：依英文更新動作範圍、安全屋獨立設定、多人相依與速度例外。"
+  },
+  "Sandbox.json|Sandbox_FasterActions_CorpseDraggingSpeedMultiplier": {
+    "as1_value": "拖拽尸体速度",
+    "value": "搬运尸体速度",
+    "reason": "2026-12-16 #1775：依英文更新動作範圍、安全屋獨立設定、多人相依與速度例外。"
+  },
+  "Sandbox.json|Sandbox_FasterActions_SafehouseEnabled": {
+    "as1_value": "启用安全屋设置",
+    "value": "使用独立的安全屋速度",
+    "reason": "2026-12-16 #1775：依英文更新動作範圍、安全屋獨立設定、多人相依與速度例外。"
+  },
+  "Sandbox.json|Sandbox_FasterActions_SafehouseInventoryMultiplier_tooltip": {
+    "as1_value": "安全屋内定时物品栏, 转移, 拾取和容器操作动作的倍率. 设为-1即为瞬间完成.",
+    "value": "安全屋内拾取、转移和存放物品的速度倍率. 设为-1即为瞬间完成. 多人模式需要Synapse API.",
+    "reason": "2026-12-16 #1775：依英文更新動作範圍、安全屋獨立設定、多人相依與速度例外。"
+  },
+  "Sandbox.json|Sandbox_FasterActions_SafehouseEnabled_tooltip": {
+    "as1_value": "在安全屋内使用安全屋速度设置.",
+    "value": "在安全屋内使用下方的速度设置, 取代常规设置.",
+    "reason": "2026-12-16 #1775：依英文更新動作範圍、安全屋獨立設定、多人相依與速度例外。"
+  },
+  "Sandbox.json|Sandbox_FasterActions_OtherMultiplier_tooltip": {
+    "as1_value": "未归入其他类别的定时动作的倍率. 设为-1即为瞬间完成.",
+    "value": "未归入其他类别的定时动作的倍率. 阅读速度保持不变. 设为-1时, 支持的动作会瞬间完成.",
+    "reason": "2026-12-16 #1775：依英文更新動作範圍、安全屋獨立設定、多人相依與速度例外。"
+  },
+  "Sandbox.json|Sandbox_FasterActions_SafehouseEquipMultiplier_tooltip": {
+    "as1_value": "安全屋内定时装备, 穿戴, 挂载和卸下动作的倍率. 设为-1即为瞬间完成.",
+    "value": "安全屋内定时装备, 穿戴, 挂载和卸下动作的倍率. 设为-1即为瞬间完成. 多人模式需要Synapse API.",
+    "reason": "2026-12-16 #1775：依英文更新動作範圍、安全屋獨立設定、多人相依與速度例外。"
+  },
+  "Sandbox.json|Sandbox_FasterActions_BuildingMultiplier_tooltip": {
+    "as1_value": "定时建造与拆除动作的倍率. 设为-1即为瞬间完成.",
+    "value": "定时建造与拆除动作的倍率. 设为-1即为瞬间完成. 多人模式需要Synapse API.",
+    "reason": "2026-12-16 #1775：依英文更新動作範圍、安全屋獨立設定、多人相依與速度例外。"
+  },
+  "Sandbox.json|Sandbox_FasterActions_SafehouseCleaningMultiplier_tooltip": {
+    "as1_value": "安全屋内定时清洁, 清洗, 拧干和晾干动作的倍率. 设为-1即为瞬间完成.",
+    "value": "安全屋内定时清洁, 清洗, 拧干和晾干动作的倍率. 设为-1即为瞬间完成. 部分操作仍以10倍速执行.",
+    "reason": "2026-12-16 #1775：依英文更新動作範圍、安全屋獨立設定、多人相依與速度例外。"
+  },
+  "Sandbox.json|Sandbox_FasterActions_CleaningMultiplier_tooltip": {
+    "as1_value": "定时清洁, 清洗, 拧干和晾干动作的倍率. 设为-1即为瞬间完成.",
+    "value": "定时清洁, 清洗, 拧干和晾干动作的倍率. 设为-1即为瞬间完成. 部分操作仍以10倍速执行.",
+    "reason": "2026-12-16 #1775：依英文更新動作範圍、安全屋獨立設定、多人相依與速度例外。"
+  },
+  "Sandbox.json|Sandbox_FasterActions_SafehouseMechanicMultiplier": {
+    "as1_value": "汽修速度",
+    "value": "载具维修速度",
+    "reason": "2026-12-16 #1775：依英文更新動作範圍、安全屋獨立設定、多人相依與速度例外。"
+  },
+  "Sandbox.json|Sandbox_FasterActions_SafehouseOtherMultiplier_tooltip": {
+    "as1_value": "安全屋内未归入其他类别的定时动作的倍率. 设为-1即为瞬间完成.",
+    "value": "安全屋内未归入其他类别的定时动作的倍率. 阅读速度保持不变. 设为-1时, 支持的动作会瞬间完成.",
+    "reason": "2026-12-16 #1775：依英文更新動作範圍、安全屋獨立設定、多人相依與速度例外。"
+  },
+  "Sandbox.json|Sandbox_FasterActions_MechanicMultiplier": {
+    "as1_value": "汽修速度",
+    "value": "载具维修速度",
+    "reason": "2026-12-16 #1775：依英文更新動作範圍、安全屋獨立設定、多人相依與速度例外。"
+  },
+  "Sandbox.json|Sandbox_FasterActions_EquipMultiplier_tooltip": {
+    "as1_value": "定时装备, 穿戴, 挂载和卸下动作的倍率. 设为-1即为瞬间完成.",
+    "value": "定时装备, 穿戴, 挂载和卸下动作的倍率. 设为-1即为瞬间完成. 多人模式需要Synapse API.",
+    "reason": "2026-12-16 #1775：依英文更新動作範圍、安全屋獨立設定、多人相依與速度例外。"
+  },
+  "UI.json|UI_MD_order_profile": {
+    "as1_value": "保存整合包",
+    "value": "保存配置",
+    "reason": "2026-12-16 #1778：依新版分開設定檔、DMM 模組包與遊戲預設，教學與按鈕文字一致。"
+  },
+  "ItemName.json|BundleUp.VFX_ChocolateSeniorMintsCarton": {
+    "as1_value": "薄荷糖 (Senior Mints, 纸箱)",
+    "value": "资深薄荷糖 (纸箱)",
+    "reason": "2026-12-16 #1765：Bundle Up 箱名依英文與 VFX 新物品名稱對齊，保留外箱類別。"
+  },
+  "ItemName.json|BundleUp.VFX_ChocolateSeniorMintsCase": {
+    "as1_value": "薄荷糖 (Senior Mints, 整箱)",
+    "value": "资深薄荷糖 (整箱)",
+    "reason": "2026-12-16 #1765：Bundle Up 箱名依英文與 VFX 新物品名稱對齊，保留外箱類別。"
+  },
+  "ItemName.json|BundleUp.VFX_ChocolateSeniorMintsCrate": {
+    "as1_value": "薄荷糖 (Senior Mints, 木箱)",
+    "value": "资深薄荷糖 (木箱)",
+    "reason": "2026-12-16 #1765：Bundle Up 箱名依英文與 VFX 新物品名稱對齊，保留外箱類別。"
   }
 }

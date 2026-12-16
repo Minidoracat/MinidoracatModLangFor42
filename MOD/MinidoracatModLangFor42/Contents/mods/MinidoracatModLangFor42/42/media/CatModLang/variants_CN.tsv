@@ -195,6 +195,12 @@ c	ContextMenu	ContextMenu_TuckOut	2847911733	ClothesBOX	扯出裤腿
 c	ContextMenu	ContextMenu_TuckOut	3739427877	Undead Survivor	扯出裤腿
 c	ContextMenu	ContextMenu_TurnOff	2853974107	Fridges Off!	拔掉插头
 c	ContextMenu	ContextMenu_TurnOff	3753045346	FanHeater	关闭
+c	ContextMenu	ContextMenu_UB_NoFixturesAvailable	3436537035	UsefulBarrels	没有可供取液的物体
+c	ContextMenu	ContextMenu_UB_NoFixturesAvailable	3436537035	UsefulBarrelsMP	没有可供取液的物体
+c	ContextMenu	ContextMenu_UB_PumpFuel	3436537035	UsefulBarrels	从加油机加油
+c	ContextMenu	ContextMenu_UB_PumpFuel	3436537035	UsefulBarrelsMP	加油机
+c	ContextMenu	ContextMenu_UB_UnscrewPlug	3436537035	UsefulBarrels	拧开桶塞
+c	ContextMenu	ContextMenu_UB_UnscrewPlug	3436537035	UsefulBarrelsMP	拧开 %1$s
 c	ContextMenu	ContextMenu_VehicleGetKeySkill	2930762705	KeyBlank	你需要 <br>技工等级 %1$s 和<br>金工等级 %2$s<br>才能制作这把钥匙
 c	ContextMenu	ContextMenu_VehicleGetKeySkill	3391549481	harder_hotwire	你需要 <br>电工等级 10 和<br>技工等级 10 和<br>金工等级 8<br>才能制作车钥匙
 c	ContextMenu	ContextMenu_VehicleGetKeySkill	3640448510	Fluffy's Key Blank	你需要一把钥匙坯<br>或更高的技能等级<br>才能制作这把车钥匙
@@ -224,6 +230,8 @@ c	ContextMenu	ContextMenu_WearRight	2335368829	Authentic Z - Lite	右侧佩戴
 c	ContextMenu	ContextMenu_WearRight	3541678579	REMOD	右侧
 c	Fluids	Fluid_Container_Thermos	3409143790	SapphCookingB42	保温杯
 c	Fluids	Fluid_Container_Thermos	3740865682	Last Cup Coffee	便携保温杯
+c	Fluids	Fluid_UB_Show_Info	3436537035	UsefulBarrels	燃料: %1$s
+c	Fluids	Fluid_UB_Show_Info	3436537035	UsefulBarrelsMP	液体: %1$s
 c	IG_UI	IGUI_Active	3399660368	WarThunderVehicleLibrary	激活
 c	IG_UI	IGUI_Active	3597471949	GeneratorPlus2	激活
 c	IG_UI	IGUI_Bandits_Speech_BWOARadioCall_Female_21_6	3707475814	BanditsWeekOneTheArk	戴夫, 鲍比醒了, 重复一遍, 鲍比醒了. 完毕.
@@ -4906,6 +4914,14 @@ c	Sandbox	Sandbox_ADWWF	3780151182	MFS_community_fix	高级枪械
 c	Sandbox	Sandbox_ActionTimeMultiplier_tooltip	3551139118	MyCustomFirearm	调整拆解/修理/升级操作所需时间的倍率.
 c	Sandbox	Sandbox_ActionTimeMultiplier_tooltip	3555558732	OgrimMachineUtils	调整使用机器执行操作所需时间的倍率.
 c	Sandbox	Sandbox_ActionTimeMultiplier_tooltip	3555558732	OgrimMachineUtils-Legacy	调整使用机器执行操作所需时间的倍率.
+c	Sandbox	Sandbox_AirDropDefault	3633421539	Escape from Kentucky4215	空投战利品配置
+c	Sandbox	Sandbox_AirDropDefault	3780151182	MFS_community_fix	空投战利品配置 (不适用于订单)
+c	Sandbox	Sandbox_AirDropDefaultNum	3633421539	Escape from Kentucky4215	默认空投物品数量
+c	Sandbox	Sandbox_AirDropDefaultNum	3780151182	MFS_community_fix	默认空投物品数量 (不适用于订单)
+c	Sandbox	Sandbox_AirDropDefaultNum_tooltip	3633421539	Escape from Kentucky4215	每个空投箱生成的物品数量
+c	Sandbox	Sandbox_AirDropDefaultNum_tooltip	3780151182	MFS_community_fix	此数量不影响无线电订单, 只决定没有订单的空投箱内有几件随机物品.
+c	Sandbox	Sandbox_AirDropDefault_tooltip	3633421539	Escape from Kentucky4215	以分号分隔各条目, 例如 Base.556Box;Base.Bandage
+c	Sandbox	Sandbox_AirDropDefault_tooltip	3780151182	MFS_community_fix	无线电订单只包含你购买的物品. 没有订单的空投箱会从此列表中随机选取物品. 请用分号分隔物品 ID.
 c	Sandbox	Sandbox_Anomaliesb42_GravSpawnChance_option2	3719538235	Anomalies	2%%
 c	Sandbox	Sandbox_Anomaliesb42_GravSpawnChance_option2	3767344996	AnomaliesMP	2%%
 c	Sandbox	Sandbox_Anomaliesb42_GravSpawnChance_option3	3719538235	Anomalies	5%%
@@ -5328,6 +5344,42 @@ c	Sandbox	Sandbox_TheBestLockpicking_LockpickingMode_Values_option2	3440867775	T
 c	Sandbox	Sandbox_TheBestLockpicking_LockpickingMode_Values_option2	3745815281	TheBestLockpickingB4219	新版 (可能存在错误)
 c	Sandbox	Sandbox_TheBestLockpicking_LockpickingMode_tooltip	3440867775	TheBestLockpicking	要使用哪种发夹开锁小游戏. 新版 = 弹子锁芯 (推荐). 旧版 = 原本的简易界面.
 c	Sandbox	Sandbox_TheBestLockpicking_LockpickingMode_tooltip	3745815281	TheBestLockpickingB4219	选择开锁系统: 旧版 (简易) 或新版 (含弹子).
+c	Sandbox	Sandbox_UsefulBarrelsBarrelCapacity	3436537035	UsefulBarrels	油桶容量 (升)
+c	Sandbox	Sandbox_UsefulBarrelsBarrelCapacity	3436537035	UsefulBarrelsMP	油桶容量
+c	Sandbox	Sandbox_UsefulBarrelsBarrelCapacity_tooltip	3436537035	UsefulBarrels	0 = 默认值 (200 升).\n新桶立即生效, 旧桶在下次改变状态时生效 (拧开桶塞、切开或开关桶盖). 容量不会低于桶内已有的液体量.
+c	Sandbox	Sandbox_UsefulBarrelsBarrelCapacity_tooltip	3436537035	UsefulBarrelsMP	油桶的最大容量.<br>只对新桶生效, 用过的桶不受影响.
+c	Sandbox	Sandbox_UsefulBarrelsEnableFillBarrelFromVehicles	3436537035	UsefulBarrels	允许从车辆抽油到桶里
+c	Sandbox	Sandbox_UsefulBarrelsEnableFillBarrelFromVehicles	3436537035	UsefulBarrelsMP	允许从车辆抽油到桶里
+c	Sandbox	Sandbox_UsefulBarrelsEnableGeneratorRefuel	3436537035	UsefulBarrels	允许为发电机加油
+c	Sandbox	Sandbox_UsefulBarrelsEnableGeneratorRefuel	3436537035	UsefulBarrelsMP	允许为发电机加油
+c	Sandbox	Sandbox_UsefulBarrelsEnableVehicleRefuel	3436537035	UsefulBarrels	允许给车辆加油
+c	Sandbox	Sandbox_UsefulBarrelsEnableVehicleRefuel	3436537035	UsefulBarrelsMP	允许给车辆加油
+c	Sandbox	Sandbox_UsefulBarrelsFillBarrelFromVehiclesRequiresHose	3436537035	UsefulBarrels	从车辆抽油到桶里需要橡胶软管
+c	Sandbox	Sandbox_UsefulBarrelsFillBarrelFromVehiclesRequiresHose	3436537035	UsefulBarrelsMP	从车辆抽油到桶里需要橡胶软管
+c	Sandbox	Sandbox_UsefulBarrelsFunnelSpeedUpFillModifier	3436537035	UsefulBarrels	漏斗加速倍率
+c	Sandbox	Sandbox_UsefulBarrelsFunnelSpeedUpFillModifier	3436537035	UsefulBarrelsMP	漏斗加速倍率
+c	Sandbox	Sandbox_UsefulBarrelsFunnelSpeedUpFillModifier_tooltip	3436537035	UsefulBarrels	附近有漏斗时, 液体转移速度会乘以此倍率.\n例如: 1.25 = 加快 25%%. 设为 1 即可禁用.
+c	Sandbox	Sandbox_UsefulBarrelsFunnelSpeedUpFillModifier_tooltip	3436537035	UsefulBarrelsMP	附近有漏斗时, 按此倍率加快油罐的灌装速度.<br>例如: 1.25 表示加快 25%%, 即原速的 1.25 倍.<br>设为 1 即可禁用加速.<br>禁用「灌入液体需要漏斗」时无效.
+c	Sandbox	Sandbox_UsefulBarrelsInitialFluidPool	3436537035	UsefulBarrels	世界中的油桶可能装有的液体
+c	Sandbox	Sandbox_UsefulBarrelsInitialFluidPool	3436537035	UsefulBarrelsMP	初始液体列表
+c	Sandbox	Sandbox_UsefulBarrelsInitialFluidPool_tooltip	3436537035	UsefulBarrels	在世界中找到的油桶可能装有的液体, 用空格分隔, 例如 Petrol Petrol Bleach Acid.\n重复列出同一种液体可提高出现概率.\n只影响初始生成或更改后才找到的油桶.
+c	Sandbox	Sandbox_UsefulBarrelsInitialFluidPool_tooltip	3436537035	UsefulBarrelsMP	油桶中可能出现的液体种类, 请用空格分隔.
+c	Sandbox	Sandbox_UsefulBarrelsInitialFluidSpawnChance	3436537035	UsefulBarrels	世界中的油桶装有液体的概率 (%%)
+c	Sandbox	Sandbox_UsefulBarrelsInitialFluidSpawnChance	3436537035	UsefulBarrelsMP	桶内有液体的概率
+c	Sandbox	Sandbox_UsefulBarrelsInitialFluidSpawnChance_tooltip	3436537035	UsefulBarrels	在世界中找到油桶时, 桶内已有液体的概率. 只影响更改后才找到的油桶.
+c	Sandbox	Sandbox_UsefulBarrelsInitialFluidSpawnChance_tooltip	3436537035	UsefulBarrelsMP	找到油桶时, 桶内已有液体的概率.
+c	Sandbox	Sandbox_UsefulBarrelsRequireFunnelForFill	3436537035	UsefulBarrels	灌入液体需要漏斗
+c	Sandbox	Sandbox_UsefulBarrelsRequireFunnelForFill	3436537035	UsefulBarrelsMP	灌入液体需要漏斗
+c	Sandbox	Sandbox_UsefulBarrelsRequireFunnelForFill_tooltip	3436537035	UsefulBarrels	将液体倒入桶内时, 物品栏内或附近必须有漏斗.\n敞口桶不需要漏斗.
+c	Sandbox	Sandbox_UsefulBarrelsRequireFunnelForFill_tooltip	3436537035	UsefulBarrelsMP	将汽油倒入桶内需要漏斗.
+c	Sandbox	Sandbox_UsefulBarrelsRequireHose	3436537035	UsefulBarrels	取出液体需要橡胶软管
+c	Sandbox	Sandbox_UsefulBarrelsRequireHose	3436537035	UsefulBarrelsMP	取出液体需要橡胶软管
+c	Sandbox	Sandbox_UsefulBarrelsRequireHose_tooltip	3436537035	UsefulBarrels	从桶内取出液体装入随身容器时 (装满、转移液体窗口), 物品栏内或附近必须有橡胶软管.\n从敞口桶取水时不需要软管.\n与其他物体互相转移液体另有设置.
+c	Sandbox	Sandbox_UsefulBarrelsRequireHose_tooltip	3436537035	UsefulBarrelsMP	从桶内抽出汽油需要橡胶软管.
+c	Sandbox	Sandbox_UsefulBarrelsRequirePipeWrench	3436537035	UsefulBarrels	拧开桶塞需要扳手
+c	Sandbox	Sandbox_UsefulBarrelsRequirePipeWrench	3436537035	UsefulBarrelsMP	拧开桶塞需要管钳
+c	Sandbox	Sandbox_UsefulBarrelsRequirePipeWrench_tooltip	3436537035	UsefulBarrels	拧开密封桶的桶塞时需要管钳或扳手.
+c	Sandbox	Sandbox_UsefulBarrelsRequirePipeWrench_tooltip	3436537035	UsefulBarrelsMP	打开油桶需要管钳.
 c	Sandbox	Sandbox_VVisibleSpeedReload	3789891801	VVisibleSpeedReload	V'isible快速换弹 - 硬核模式
 c	Sandbox	Sandbox_VVisibleSpeedReload	3789891801	VVisibleSpeedReload_Vanilla	V'isible快速换弹 - 原版核心
 c	Sandbox	Sandbox_VanillaDropRate	3389050623	AmmoLootDropB42	弹药掉落率
@@ -5770,6 +5822,12 @@ c	Tooltip	Tooltip_TriggerGroup_Select	3777433827	BritaCombinedB42	旧版GunFight
 c	Tooltip	Tooltip_TriggerGroup_Select	3801670664	BritaGunworksLocal	选射扳机组.
 c	Tooltip	Tooltip_TriggerGroup_Target	3777433827	BritaCombinedB42	旧版GunFighter功能. 该功能在当前B42移植版中已禁用.
 c	Tooltip	Tooltip_TriggerGroup_Target	3801670664	BritaGunworksLocal	精准扳机组.
+c	Tooltip	Tooltip_UB_CantAddFluid	3436537035	UsefulBarrels	无法添加这种液体
+c	Tooltip	Tooltip_UB_CantAddFluid	3436537035	UsefulBarrelsMP	无法从此物体添加液体
+c	Tooltip	Tooltip_UB_FunnelMissing	3436537035	UsefulBarrels	需要 %1$s. <LINE> 请放在物品栏内或附近.
+c	Tooltip	Tooltip_UB_FunnelMissing	3436537035	UsefulBarrelsMP	添加液体需要 %1$s.<br>请放在附近或物品栏内.
+c	Tooltip	Tooltip_UB_HoseMissing	3436537035	UsefulBarrels	需要 %1$s. <LINE> 请放在物品栏内或附近.
+c	Tooltip	Tooltip_UB_HoseMissing	3436537035	UsefulBarrelsMP	取出液体需要 %1$s.<br>请放在附近或物品栏内.
 c	Tooltip	Tooltip_UniqueSpecialDoor	3800233932	CustomMapBridge	这扇门似乎能设法打开.
 c	Tooltip	Tooltip_UniqueSpecialDoor	3800233932	Snake Utils Pack	尝试打开这扇暗门.
 c	Tooltip	Tooltip_VLUpgradeFitnessSerum1	3620552991	storylinesfw	体能+1, 但效果取决于你的身体条件上限. <br>直接注射到上臂以永久增强体能. <br>需要一个空注射器来使用.
