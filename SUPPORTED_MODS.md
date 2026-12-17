@@ -10,7 +10,7 @@
 > 「涵蓋範圍」欄若有 ⚠️，代表該 MOD 有部分文字沒有走遊戲的翻譯機制（Lua 寫死、自有文字系統等），本包（以及任何翻譯包）都無法覆蓋，該部分會維持英文。
 > 此欄為**遇到才查證**的登記，並非全庫普查；空白只代表未發現或未查證，不保證完全涵蓋。
 
-共支援 **1529 個 Workshop 模組**（2215 個 mod ID）；另 **19 個已下架**（翻譯保留，見文末）。
+共支援 **1529 個 Workshop 模組**（2218 個 mod ID）；另 **19 個已下架**（翻譯保留，見文末）。
 
 | MOD | 中文名稱 | 摘要 | Mod IDs | 鍵數 | 覆寫本體 | 涵蓋範圍 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -268,7 +268,7 @@
 | [[B42] Sandbox Options](https://steamcommunity.com/sharedfiles/filedetails/?id=3386906181) | 沙盒選項 | 可在遊戲中透過右鍵選單或快捷鍵開啟並調整沙盒設定。 | `SandboxSettings` | 5 | — | — |
 | [Functional Clipboard [B41/B42]](https://steamcommunity.com/sharedfiles/filedetails/?id=3387382165) | 功能性剪貼簿 | 新增可命名、加紙、勾選與分享待辦清單的剪貼簿，也能掛在牆上。 | `FunctionalClipboard` | 44 | — | — |
 | [AutoMechanics](https://steamcommunity.com/sharedfiles/filedetails/?id=3387539308) | 自動練技工 | 自動重複拆裝車輛零件練習技工技能，可設定損耗閾值與重試選項。 | `AutoMechanics` | 15 | — | — |
-| [[B42.18] Detailed Descriptions for Occupations and Traits](https://steamcommunity.com/sharedfiles/filedetails/?id=3387957272) | 職業與特質詳細描述 | 為職業與特質補充詳細說明，列出搜刮加成與專屬知識配方。 | `DetailedDescriptionsForOccupationsAndTraits` | 17 | ⚠️ ≥104 | — |
+| [[B42.18] Detailed Descriptions for Occupations and Traits](https://steamcommunity.com/sharedfiles/filedetails/?id=3387957272) | 職業與特質詳細描述 | 為職業與特質補充詳細說明，列出搜刮加成與專屬知識配方。 | `DetailedDescriptionsForOccupationsAndTraits` | 17 | ⚠️ ≥103 | — |
 | [[B42] Noir's Rifle Slings](https://steamcommunity.com/sharedfiles/filedetails/?id=3388107363) | Noir 的步槍背帶 | 新增武器背帶，可將槍械揹在右肩、左肩、頸部或背部。 | `noirrsling`, `noirrslingMutiple`, `noirrsling_HideSling` | 8 | — | — |
 | [Auto Tailoring](https://steamcommunity.com/sharedfiles/filedetails/?id=3388183573) | 自動縫紉 | 透過右鍵選單自動練習縫紉，並提示衣物破洞狀態。 | `AutoTailoring` | 39 | — | — |
 | [RaccoonCityB42](https://steamcommunity.com/sharedfiles/filedetails/?id=3388468313) | RaccoonCityB42 | 以《惡靈古堡》拉昆市為主題的地圖模組，重現拉昆市街區場景。 | `RaccoonCityB42` | 2 | — | — |
@@ -1401,7 +1401,7 @@
 | [Snake's ModPack Build 42](https://steamcommunity.com/sharedfiles/filedetails/?id=3800233932) | Snake 模組包 Build 42 | 整合料理、農漁業、彈藥製作、汽車維修、服飾、工具與多張地圖的模組包。 | `SMP_AmmoMaker`, `SMP_AquaFarm`, `SMP_AquaFarmResources`, `SMP_BarcoAbandonado`, `SMP_BatesMetalicos`, `SMP_CustomMapBridge`, `SMP_Factory`, `SMP_LeGourmetUltimate`, `SMP_LootZetaEnhancedEdition`, `SMP_MilitaryComplex`, `SMP_NumarkComplex`, `SMP_ROxygenTank`, `SMP_RPropaneTank`, `SMP_SkillsMag`, `SMP_SnakeMechanicalOverhaul`, `SMP_SnakeUtilsPack`, `SMP_SnakeClothingMod`, `SMP_SnakeMansion`, `SMP_SnakeVille`, `SMP_TableSaw`, `SMP_ZStreamersCars` | 4574 | ⚠️ ≥22 | — |
 | [RPG Inventory - NeatUI [SP/MP]](https://steamcommunity.com/sharedfiles/filedetails/?id=3800660445) | — | — | `RPGInventory` | 364 | — | — |
 | [ShadowZ](https://steamcommunity.com/sharedfiles/filedetails/?id=3800671550) | — | — | `ShadowZ` | 43 | — | — |
-| [Stay With Me - Companion NPC [B42]](https://steamcommunity.com/sharedfiles/filedetails/?id=3800989007) | — | — | `Bridge`, `BridgeFlashlightBeam`, `BridgeViewpointFix` | 3665 | — | — |
+| [Stay With Me - Companion NPC [B42]](https://steamcommunity.com/sharedfiles/filedetails/?id=3800989007) | — | — | `Bridge`, `BridgeFlashlightBeam`, `BridgeSleepFix`, `BridgeUserLines`, `BridgeViewpointFix`, `StayWithMeLLMSupport` | 3665 | — | — |
 | [Brita's Weapon Pack B42 Unofficial Port](https://steamcommunity.com/sharedfiles/filedetails/?id=3801670664) | Brita 武器包 B42 非官方移植版 | 以 Gunworks 框架將 Brita 武器包的槍械、彈匣、彈藥與配件移植到 B42。 | `BritaGunworksArmorCompat`, `BritaGunworksHotBrassViewpoint`, `BritaGunworksLegacyMagazines`, `BritaGunworksLocal`, `BritaGunworksViewpointCompatibility` | 915 | ⚠️ ≥16 | — |
 | [[42.20.4MP] Gunworks Heavy Ordnance](https://steamcommunity.com/sharedfiles/filedetails/?id=3802070967) | — | — | `HeavyOrdnance` | 7 | — | — |
 | [True Swimming](https://steamcommunity.com/sharedfiles/filedetails/?id=3802372726) | — | — | `TrueSwimming` | 27 | — | — |
