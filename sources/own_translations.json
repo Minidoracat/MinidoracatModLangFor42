@@ -7234,6 +7234,11 @@
     "en": "Soondae Guk",
     "ch": "韓式血腸湯",
     "cn": "韩式血肠汤"
+   },
+   "ContextMenu_CDF_Unimpale": {
+    "en": "Unimpale zombie",
+    "ch": "取下刺穿的殭屍",
+    "cn": "取下刺穿的僵尸"
    }
   },
   "Fluids.json": {
@@ -173879,6 +173884,101 @@
     "en": "Reply behavior",
     "ch": "回覆行為",
     "cn": "回复行为"
+   },
+   "IGUI_PDSQ_FacAllow": {
+    "en": "Faction can care for this pet",
+    "ch": "陣營成員可照料這隻寵物",
+    "cn": "阵营成员可照料这只宠物"
+   },
+   "IGUI_PDSQ_FacAllowTip": {
+    "en": "Members of your faction can feed, water and treat this pet. It still obeys only you.",
+    "ch": "你的陣營成員可以餵食、餵水及治療這隻寵物. 牠依然只聽從你的命令.",
+    "cn": "你的阵营成员可以喂食、喂水及治疗这只宠物. 它依然只听从你的命令."
+   },
+   "IGUI_PDSQ_FacCare": {
+    "en": "Care for %1 (%2's pet)",
+    "ch": "照料 %1 (%2 的寵物)",
+    "cn": "照料 %1 (%2 的宠物)"
+   },
+   "IGUI_PDSQ_FacCareTip": {
+    "en": "The owner lets the faction care for this pet. You spend your own items.",
+    "ch": "主人允許陣營成員照料這隻寵物. 操作時會消耗你自己的物品.",
+    "cn": "主人允许阵营成员照料这只宠物. 操作时会消耗你自己的物品."
+   },
+   "IGUI_PDSQ_FacDid_feed": {
+    "en": "%1 fed %2.",
+    "ch": "%1 餵食了 %2.",
+    "cn": "%1 喂食了 %2."
+   },
+   "IGUI_PDSQ_FacDid_treat": {
+    "en": "%1 treated %2.",
+    "ch": "%1 治療了 %2.",
+    "cn": "%1 治疗了 %2."
+   },
+   "IGUI_PDSQ_FacDid_water": {
+    "en": "%1 gave water to %2.",
+    "ch": "%1 給 %2 餵了水.",
+    "cn": "%1 给 %2 喂了水."
+   },
+   "IGUI_PDSQ_FacHurt": {
+    "en": "Wounded",
+    "ch": "已受傷",
+    "cn": "已受伤"
+   },
+   "IGUI_PDSQ_FacNeeds": {
+    "en": "Hunger %1 - Thirst %2",
+    "ch": "飢餓 %1 - 口渴 %2",
+    "cn": "饥饿 %1 - 口渴 %2"
+   },
+   "IGUI_PDSQ_FacNo_bad": {
+    "en": "That would harm the pet.",
+    "ch": "那樣會傷害寵物.",
+    "cn": "那样会伤害宠物."
+   },
+   "IGUI_PDSQ_FacNo_far": {
+    "en": "Too far from the pet.",
+    "ch": "距離寵物太遠了.",
+    "cn": "距离宠物太远了."
+   },
+   "IGUI_PDSQ_FormNeedsTwo": {
+    "en": "Formations need 2 or more dogs. With just one, it simply follows you.",
+    "ch": "編隊需要 2 隻以上的狗. 只有一隻時, 牠只會單純跟隨你.",
+    "cn": "编队需要 2 只以上的狗. 只有一只时, 它只会单纯跟随你."
+   },
+   "IGUI_PDSQ_FormSoloPick": {
+    "en": "With one dog, pick a shape: Line keeps it beside you, Ring ahead of you.",
+    "ch": "只有一隻狗時, 請選擇陣型: 橫隊會讓牠待在你身旁, 環形會讓牠走在你前方.",
+    "cn": "只有一只狗时, 请选择阵型: 横队会让它待在你身旁, 环形会让它走在你前方."
+   },
+   "IGUI_RRH2_DryingCalculating": {
+    "en": "Calculating drying progress...",
+    "ch": "正在計算晾乾進度…",
+    "cn": "正在计算晾晒进度…"
+   },
+   "IGUI_RRH2_DryingReplay": {
+    "en": "Loading history %1",
+    "ch": "正在載入歷史紀錄 %1",
+    "cn": "正在加载历史记录 %1"
+   },
+   "IGUI_RRH2_DryingReplayDone": {
+    "en": "History loaded (100%%)",
+    "ch": "歷史紀錄已載入 (100%%)",
+    "cn": "历史记录已加载 (100%%)"
+   },
+   "IGUI_RRH2_DryingReplayEta": {
+    "en": "%1 (~%2s left)",
+    "ch": "%1 (約剩 %2 秒)",
+    "cn": "%1 (约剩 %2 秒)"
+   },
+   "IGUI_RRH2_DryingScanWait": {
+    "en": "Waiting for room scan... (%1s elapsed)",
+    "ch": "正在等待房間掃描… (已過 %1 秒)",
+    "cn": "正在等待房间扫描… (已过 %1 秒)"
+   },
+   "IGUI_RRH2_DryingWaitElapsed": {
+    "en": "Waiting for rack status (%1s)",
+    "ch": "等待晾曬架狀態 (%1 秒)",
+    "cn": "正在等待晾晒架状态 (%1 秒)"
    }
   },
   "ItemName.json": {
@@ -336012,24 +336112,24 @@
     "cn": "7.62x51mm M61子弹 (整板条箱, 穿甲)"
    },
    "GunsOfTien.762x54_Box_B32": {
-    "en": "7.62x54mmR B-32 Box (Incendiary)",
-    "ch": "7.62x54mmR B-32子彈 (整盒, 燃燒)",
-    "cn": "7.62x54mmR B-32子弹 (整盒, 燃烧)"
+    "en": "7.62x54mm B-32 Box (Incendiary)",
+    "ch": "7.62x54mm B-32子彈 (整盒, 燃燒)",
+    "cn": "7.62x54mm B-32子弹 (整盒, 燃烧)"
    },
    "GunsOfTien.762x54_Bullet_B32": {
-    "en": "7.62x54mmR B-32 Round (Incendiary)",
-    "ch": "7.62x54mmR B-32子彈 (燃燒)",
-    "cn": "7.62x54mmR B-32子弹 (燃烧)"
+    "en": "7.62x54mm B-32 Round (Incendiary)",
+    "ch": "7.62x54mm B-32子彈 (燃燒)",
+    "cn": "7.62x54mm B-32子弹 (燃烧)"
    },
    "GunsOfTien.762x54_Carton_B32": {
-    "en": "Carton of 7.62x54mmR B-32 Boxes (Incendiary)",
-    "ch": "7.62x54mmR B-32子彈 (整箱, 燃燒)",
-    "cn": "7.62x54mmR B-32子弹 (整箱, 燃烧)"
+    "en": "Carton of 7.62x54mm B-32 Boxes (Incendiary)",
+    "ch": "7.62x54mm B-32子彈 (整箱, 燃燒)",
+    "cn": "7.62x54mm B-32子弹 (整箱, 燃烧)"
    },
    "GunsOfTien.762x54_Crate_B32": {
-    "en": "Crate of 7.62x54mmR B-32 Boxes (Incendiary)",
-    "ch": "7.62x54mmR B-32子彈 (整件, 燃燒)",
-    "cn": "7.62x54mmR B-32子弹 (整板条箱, 燃烧)"
+    "en": "Crate of 7.62x54mm B-32 Boxes (Incendiary)",
+    "ch": "7.62x54mm B-32子彈 (整件, 燃燒)",
+    "cn": "7.62x54mm B-32子弹 (整板条箱, 燃烧)"
    },
    "GunsOfTien.9x18Magazine12_SKORPION": {
     "en": "Skorpion 12Rds 9x18mm Magazine",
@@ -336292,44 +336392,44 @@
     "cn": "SV-98 20发7.62x54mm弹匣"
    },
    "GunsOfTienPost93.762x54_Box_7N13": {
-    "en": "7.62x54mmR 7N13 Box (Armor Piercing)",
-    "ch": "7.62x54mmR 7N13子彈 (整盒, 穿甲)",
-    "cn": "7.62x54mmR 7N13子弹 (整盒, 穿甲)"
+    "en": "7.62x54mm 7N13 Box (Armor Piercing)",
+    "ch": "7.62x54mm 7N13子彈 (整盒, 穿甲)",
+    "cn": "7.62x54mm 7N13子弹 (整盒, 穿甲)"
    },
    "GunsOfTienPost93.762x54_Box_SP": {
-    "en": "7.62x54mmR Soft Point Box",
-    "ch": "7.62x54mmR軟尖彈 (整盒)",
-    "cn": "7.62x54mmR软尖弹 (整盒)"
+    "en": "7.62x54mm Soft Point Box",
+    "ch": "7.62x54mm軟尖彈 (整盒)",
+    "cn": "7.62x54mm软尖弹 (整盒)"
    },
    "GunsOfTienPost93.762x54_Bullet_7N13": {
-    "en": "7.62x54mmR 7N13 Round (Armor Piercing)",
-    "ch": "7.62x54mmR 7N13子彈 (穿甲)",
-    "cn": "7.62x54mmR 7N13子弹 (穿甲)"
+    "en": "7.62x54mm 7N13 Round (Armor Piercing)",
+    "ch": "7.62x54mm 7N13子彈 (穿甲)",
+    "cn": "7.62x54mm 7N13子弹 (穿甲)"
    },
    "GunsOfTienPost93.762x54_Bullet_SP": {
-    "en": "7.62x54mmR Soft Point Round",
-    "ch": "7.62x54mmR軟尖彈",
-    "cn": "7.62x54mmR软尖弹"
+    "en": "7.62x54mm Soft Point Round",
+    "ch": "7.62x54mm軟尖彈",
+    "cn": "7.62x54mm软尖弹"
    },
    "GunsOfTienPost93.762x54_Carton_7N13": {
-    "en": "Carton of 7.62x54mmR 7N13 Boxes (Armor Piercing)",
-    "ch": "7.62x54mmR 7N13子彈 (整箱, 穿甲)",
-    "cn": "7.62x54mmR 7N13子弹 (整箱, 穿甲)"
+    "en": "Carton of 7.62x54mm 7N13 Boxes (Armor Piercing)",
+    "ch": "7.62x54mm 7N13子彈 (整箱, 穿甲)",
+    "cn": "7.62x54mm 7N13子弹 (整箱, 穿甲)"
    },
    "GunsOfTienPost93.762x54_Carton_SP": {
-    "en": "Carton of 7.62x54mmR Soft Point Boxes",
-    "ch": "7.62x54mmR軟尖彈 (整箱)",
-    "cn": "7.62x54mmR软尖弹 (整箱)"
+    "en": "Carton of 7.62x54mm Soft Point Boxes",
+    "ch": "7.62x54mm軟尖彈 (整箱)",
+    "cn": "7.62x54mm软尖弹 (整箱)"
    },
    "GunsOfTienPost93.762x54_Crate_7N13": {
-    "en": "Crate of 7.62x54mmR 7N13 Boxes (Armor Piercing)",
-    "ch": "7.62x54mmR 7N13子彈 (整件, 穿甲)",
-    "cn": "7.62x54mmR 7N13子弹 (整板条箱, 穿甲)"
+    "en": "Crate of 7.62x54mm 7N13 Boxes (Armor Piercing)",
+    "ch": "7.62x54mm 7N13子彈 (整件, 穿甲)",
+    "cn": "7.62x54mm 7N13子弹 (整板条箱, 穿甲)"
    },
    "GunsOfTienPost93.762x54_Crate_SP": {
-    "en": "Crate of 7.62x54mmR Soft Point Boxes",
-    "ch": "7.62x54mmR軟尖彈 (整件)",
-    "cn": "7.62x54mmR软尖弹 (整板条箱)"
+    "en": "Crate of 7.62x54mm Soft Point Boxes",
+    "ch": "7.62x54mm軟尖彈 (整件)",
+    "cn": "7.62x54mm软尖弹 (整板条箱)"
    },
    "GunsOfTienPost93.9A91": {
     "en": "9A-91 Assault Rifle",
@@ -338127,9 +338227,9 @@
     "cn": "7.62x25mm枪族枪口安装座"
    },
    "GunsOfTien.762x54R_Muzzle_Mount_Device": {
-    "en": "7.62x54mmR Family Muzzle Mounting Device",
-    "ch": "7.62x54mmR系列槍口安裝裝置",
-    "cn": "7.62x54mmR枪族枪口安装座"
+    "en": "7.62x54mm Family Muzzle Mounting Device",
+    "ch": "7.62x54mm系列槍口安裝裝置",
+    "cn": "7.62x54mm枪族枪口安装座"
    },
    "GunsOfTien.9x18_Muzzle_Mount_Device": {
     "en": "9x18mm Family Muzzle Mounting Device",
@@ -339475,9 +339575,9 @@
     "cn": "Galil 50发5.56x45mm弹匣"
    },
    "GunsOfTien.762x54Box100_PKM": {
-    "en": "PKM 100Rds 7.62x54mmR Belt Box",
-    "ch": "PKM 7.62x54mmR 100發彈鏈箱",
-    "cn": "PKM 100发7.62x54mmR弹链箱"
+    "en": "PKM 100Rds 7.62x54mm Belt Box",
+    "ch": "PKM 7.62x54mm 100發彈鏈箱",
+    "cn": "PKM 100发7.62x54mm弹链箱"
    },
    "GunsOfTien.9x18Magazine20_KIPARIS": {
     "en": "Kiparis 20Rds 9x18mm Magazine",
@@ -372272,9 +372372,9 @@
     "cn": "拆解7.62x51mm M61子弹 (穿甲)"
    },
    "GunsOfTien_HBAC_Disassemble_762x54_Bullet_B32": {
-    "en": "Disassemble 7.62x54mmR B-32 Round (Incendiary)",
-    "ch": "拆解7.62x54mmR B-32子彈 (燃燒)",
-    "cn": "拆解7.62x54mmR B-32子弹 (燃烧)"
+    "en": "Disassemble 7.62x54mm B-32 Round (Incendiary)",
+    "ch": "拆解7.62x54mm B-32子彈 (燃燒)",
+    "cn": "拆解7.62x54mm B-32子弹 (燃烧)"
    },
    "GunsOfTien_HBAC_Disassemble_9x18_Bullet": {
     "en": "Disassemble 9x18mm Makarov Round",
@@ -372367,9 +372467,9 @@
     "cn": "组装7.62x51mm M61子弹 (穿甲)"
    },
    "GunsOfTien_HBAC_Make_762x54_Bullet_B32": {
-    "en": "Assemble 7.62x54mmR B-32 Round (Incendiary)",
-    "ch": "組裝7.62x54mmR B-32子彈 (燃燒)",
-    "cn": "组装7.62x54mmR B-32子弹 (燃烧)"
+    "en": "Assemble 7.62x54mm B-32 Round (Incendiary)",
+    "ch": "組裝7.62x54mm B-32子彈 (燃燒)",
+    "cn": "组装7.62x54mm B-32子弹 (燃烧)"
    },
    "GunsOfTien_HBAC_Make_9x18_Bullet": {
     "en": "Assemble 9x18mm Makarov Round",
@@ -372472,14 +372572,14 @@
     "cn": "拆解7.62x39mm空尖弹"
    },
    "GunsOfTienPost93_HBAC_Disassemble_762x54_Bullet_7N13": {
-    "en": "Disassemble 7.62x54mmR 7N13 Round (Armor Piercing)",
-    "ch": "拆解7.62x54mmR 7N13子彈 (穿甲)",
-    "cn": "拆解7.62x54mmR 7N13子弹 (穿甲)"
+    "en": "Disassemble 7.62x54mm 7N13 Round (Armor Piercing)",
+    "ch": "拆解7.62x54mm 7N13子彈 (穿甲)",
+    "cn": "拆解7.62x54mm 7N13子弹 (穿甲)"
    },
    "GunsOfTienPost93_HBAC_Disassemble_762x54_Bullet_SP": {
-    "en": "Disassemble 7.62x54mmR Soft Point Round",
-    "ch": "拆解7.62x54mmR軟尖彈",
-    "cn": "拆解7.62x54mmR软尖弹"
+    "en": "Disassemble 7.62x54mm Soft Point Round",
+    "ch": "拆解7.62x54mm軟尖彈",
+    "cn": "拆解7.62x54mm软尖弹"
    },
    "GunsOfTienPost93_HBAC_Disassemble_9x18_Bullet_PMM": {
     "en": "Disassemble 9x18mm Makarov PMM Round",
@@ -372597,14 +372697,14 @@
     "cn": "组装7.62x39mm空尖弹"
    },
    "GunsOfTienPost93_HBAC_Make_762x54_Bullet_7N13": {
-    "en": "Assemble 7.62x54mmR 7N13 Round (Armor Piercing)",
-    "ch": "組裝7.62x54mmR 7N13子彈 (穿甲)",
-    "cn": "组装7.62x54mmR 7N13子弹 (穿甲)"
+    "en": "Assemble 7.62x54mm 7N13 Round (Armor Piercing)",
+    "ch": "組裝7.62x54mm 7N13子彈 (穿甲)",
+    "cn": "组装7.62x54mm 7N13子弹 (穿甲)"
    },
    "GunsOfTienPost93_HBAC_Make_762x54_Bullet_SP": {
-    "en": "Assemble 7.62x54mmR Soft Point Round",
-    "ch": "組裝7.62x54mmR軟尖彈",
-    "cn": "组装7.62x54mmR软尖弹"
+    "en": "Assemble 7.62x54mm Soft Point Round",
+    "ch": "組裝7.62x54mm軟尖彈",
+    "cn": "组装7.62x54mm软尖弹"
    },
    "GunsOfTienPost93_HBAC_Make_9x18_Bullet_PMM": {
     "en": "Assemble 9x18mm Makarov PMM Round",
@@ -430094,6 +430194,106 @@
     "en": "Maximum friendship lost per day from typed LLM chat. Default 5.",
     "ch": "每天與語言模型打字聊天最多會損失多少友誼值. 預設為 5.",
     "cn": "每天与大语言模型打字聊天最多会损失多少友谊值. 默认 5."
+   },
+   "Sandbox_ChevalDeFrise_ImpaleEnabled": {
+    "en": "Impaled zombies",
+    "ch": "刺穿殭屍",
+    "cn": "刺穿僵尸"
+   },
+   "Sandbox_ChevalDeFrise_ImpaleEnabled_tooltip": {
+    "en": "When on, a cheval de frise that kills many zombies keeps some stuck on its spikes (it deals less damage until someone unimpales them).\nWhen off, it works as normal.",
+    "ch": "開啟時, 擊殺大量殭屍的拒馬會將部分殭屍刺穿並卡在尖刺上 (在有人取下牠們之前, 拒馬造成的傷害會降低).\n關閉時, 拒馬照常運作.",
+    "cn": "开启时, 击杀大量僵尸的拒马会将部分僵尸刺穿并卡在尖刺上 (在有人取下它们之前, 拒马造成的伤害会降低).\n关闭时, 拒马照常运作."
+   },
+   "Sandbox_ChevalDeFrise_ImpaleKills1": {
+    "en": "Zombie kills for the 1st impaled zombie",
+    "ch": "刺穿第 1 隻殭屍所需擊殺數",
+    "cn": "刺穿第 1 只僵尸所需击杀数"
+   },
+   "Sandbox_ChevalDeFrise_ImpaleKills1_tooltip": {
+    "en": "How many zombies a cheval de frise has to kill before one stays stuck on its spikes.\n0 = disabled.",
+    "ch": "拒馬需要擊殺多少隻殭屍, 才會有第 1 隻卡在尖刺上.\n0 = 停用.",
+    "cn": "拒马需要击杀多少只僵尸, 才会有第 1 只卡在尖刺上.\n0 = 禁用."
+   },
+   "Sandbox_ChevalDeFrise_ImpaleKills2": {
+    "en": "Zombie kills for the 2nd impaled zombie",
+    "ch": "刺穿第 2 隻殭屍所需擊殺數",
+    "cn": "刺穿第 2 只僵尸所需击杀数"
+   },
+   "Sandbox_ChevalDeFrise_ImpaleKills2_tooltip": {
+    "en": "How many zombies it has to kill before a second one stays stuck.\n0 = disabled.",
+    "ch": "拒馬需要擊殺多少隻殭屍, 才會有第 2 隻卡在尖刺上.\n0 = 停用.",
+    "cn": "拒马需要击杀多少只僵尸, 才会有第 2 只卡在尖刺上.\n0 = 禁用."
+   },
+   "Sandbox_ChevalDeFrise_ImpalePenalty": {
+    "en": "Damage lost per impaled zombie (%%)",
+    "ch": "每隻刺穿的殭屍降低的傷害 (%%)",
+    "cn": "每只刺穿的僵尸降低的伤害 (%%)"
+   },
+   "Sandbox_ChevalDeFrise_ImpalePenalty_tooltip": {
+    "en": "Each stuck zombie covers the spikes: the cheval de frise deals this %% less damage for each one.\nRight click > Unimpale zombie to restore it.",
+    "ch": "每隻卡在上面的殭屍都會遮住尖刺: 每卡住一隻, 拒馬造成的傷害就會降低此數值 (%%).\n按右鍵 > 取下刺穿的殭屍 即可恢復.",
+    "cn": "每只卡在上面的僵尸都会遮住尖刺: 每卡住一只, 拒马造成的伤害就会降低此数值 (%%).\n右键 > 取下刺穿的僵尸 即可恢复."
+   },
+   "Sandbox_ChevalDeFrise_PlayerInjury": {
+    "en": "Player injuries",
+    "ch": "玩家受傷",
+    "cn": "玩家受伤"
+   },
+   "Sandbox_ChevalDeFrise_PlayerInjury_tooltip": {
+    "en": "When on, a player who bumps into a cheval de frise gets hurt once per touch: scratch (60%%), laceration (30%%) or deep wound (10%%) on the hands, forearms or legs.\nClothing protects as in vanilla. When off, it never hurts players.",
+    "ch": "開啟時, 玩家撞到拒馬時每次碰觸會受傷一次: 手部、前臂或腿部可能受到刮傷 (60%%)、撕裂傷 (30%%) 或深傷口 (10%%).\n衣物的防護效果與原版相同. 關閉時, 拒馬絕不會傷及玩家.",
+    "cn": "开启时, 玩家撞到拒马时每次碰触会受伤一次: 手部、前臂或腿部可能受到刮伤 (60%%)、撕裂伤 (30%%) 或深伤口 (10%%).\n衣物的防护效果与原版相同. 关闭时, 拒马绝不会伤及玩家."
+   },
+   "Sandbox_CommonSense_BreakVehicleLock": {
+    "en": "Break vehicle lock",
+    "ch": "損壞車門鎖",
+    "cn": "损坏车门锁"
+   },
+   "Sandbox_CommonSense_BreakVehicleLock_tooltip": {
+    "en": "Breaks the vehicle door lock when failing a pry attempt. It's logical.",
+    "ch": "撬開失敗時會損壞車門鎖. 這很合常理.",
+    "cn": "撬开失败时会损坏车门锁. 这很合常理."
+   },
+   "Sandbox_CommonSense_BuildingWindowShatterChance": {
+    "en": "Building Window Shatter Chance",
+    "ch": "建築窗戶破裂機率",
+    "cn": "建筑窗户破碎概率"
+   },
+   "Sandbox_CommonSense_BuildingWindowShatterChance_tooltip": {
+    "en": "Determines the probability of breaking building windows when a Player fails a pry attempt.",
+    "ch": "決定玩家撬窗失敗時, 建築窗戶破裂的機率.",
+    "cn": "决定玩家撬窗失败时建筑窗户破碎的概率."
+   },
+   "Sandbox_CompanionDogsSquad_FactionCare": {
+    "en": "Faction members can care for pets",
+    "ch": "陣營成員可照料寵物",
+    "cn": "阵营成员可照料宠物"
+   },
+   "Sandbox_CompanionDogsSquad_FactionCare_tooltip": {
+    "en": "Lets players feed, water and treat pets of their own faction. Each owner still has to allow it pet by pet. Servers only.",
+    "ch": "允許玩家餵食、餵水及治療所屬陣營的寵物. 每位主人仍須為每隻寵物逐一開啟允許. 僅限伺服器.",
+    "cn": "允许玩家喂食、喂水及治疗所属阵营的宠物. 每位主人仍需为每只宠物逐一开启允许. 仅限服务器."
+   },
+   "Sandbox_CompanionDogsSquad_SoloFormation": {
+    "en": "Formations with a single dog",
+    "ch": "單隻狗使用編隊",
+    "cn": "单只狗使用编队"
+   },
+   "Sandbox_CompanionDogsSquad_SoloFormation_tooltip": {
+    "en": "With only one dog in the squad, it keeps the shape you pick: beside you in Line, ahead of you in Ring. In Auto and No formation it follows you like in the base mod.",
+    "ch": "小隊裡只有一隻狗時, 牠會保持你選擇的陣型: 橫隊時待在你身旁, 環形時走在你前方. 選擇自動或無編隊時, 牠會像基礎模組那樣跟隨你.",
+    "cn": "小队里只有一只狗时, 它会保持你选择的阵型: 横队时待在你身旁, 环形时走在你前方. 选择自动或无编队时, 它会像基础模组那样跟随你."
+   },
+   "Sandbox_RegionManager_LoadedZombieCap": {
+    "en": "Global loaded zombie cap",
+    "ch": "全域已載入殭屍上限",
+    "cn": "全局已加载僵尸上限"
+   },
+   "Sandbox_RegionManager_LoadedZombieCap_tooltip": {
+    "en": "Defaults to 3,000. Set to 0 to disable global pruning. A positive limit enables gradual server-wide despawning of eligible loaded zombies and pauses Regioes population additions at the limit. Zombies near living players, zombies with a target, reanimated players, and zombies with a registered module outfit are protected.",
+    "ch": "預設為 3,000. 設為 0 可停用全域清理. 設為正數上限時, 會啟用全伺服器逐步移除符合條件的已載入殭屍, 並在達到上限時暫停 Regioes 的殭屍數量新增. 活著的玩家附近的殭屍、已鎖定目標的殭屍、屍變玩家, 以及穿著已註冊模組服裝的殭屍都會受到保護.",
+    "cn": "默认为 3,000. 设为 0 可禁用全局清理. 设为正数上限时, 会启用全服务器逐步移除符合条件的已加载僵尸, 并在达到上限时暂停 Regioes 的僵尸数量新增. 存活玩家附近的僵尸、已锁定目标的僵尸、尸变玩家, 以及穿着已注册模组服装的僵尸都会受到保护."
    }
   },
   "Tooltip.json": {
@@ -449043,6 +449243,11 @@
     "en": "Assemble 12.7x55mm STs-130VPS rounds with reloading press.",
     "ch": "子彈壓床組裝: 12.7x55mm STs-130VPS子彈.",
     "cn": "复装机批量组装: 12.7x55mm STs-130VPS子弹."
+   },
+   "Tooltip_BII_VHSXP": {
+    "en": "VHS XP",
+    "ch": "VHS 經驗",
+    "cn": "VHS 经验"
    }
   },
   "UI.json": {
@@ -551889,6 +552094,36 @@
     "en": "This zone is too big for the editor (%1 tiles, at most %2). Edit it on the map.",
     "ch": "此區域對編輯器來說太大了 (%1 格, 上限 %2 格). 請在地圖上編輯.",
     "cn": "该区域对编辑器来说过大 (%1 格, 上限 %2 格). 请在地图上进行编辑."
+   },
+   "UI_AegisChat_BackToAegis": {
+    "en": "Switch to the Aegis chat",
+    "ch": "切換至 Aegis 聊天",
+    "cn": "切换到 Aegis 聊天"
+   },
+   "UI_AegisChat_Close": {
+    "en": "Close (the chat key opens it again)",
+    "ch": "關閉 (按聊天鍵可再次開啟)",
+    "cn": "关闭 (按聊天键可再次打开)"
+   },
+   "UI_AegisChat_OptFont": {
+    "en": "Text size: %1",
+    "ch": "文字大小: %1",
+    "cn": "文字大小: %1"
+   },
+   "UI_AegisChat_OptVanilla": {
+    "en": "Use the game chat instead",
+    "ch": "改用原版遊戲聊天",
+    "cn": "改用原版游戏聊天"
+   },
+   "UI_BII_ShowVHSInfo": {
+    "en": "Show VHS XP",
+    "ch": "顯示 VHS 經驗",
+    "cn": "显示 VHS 经验"
+   },
+   "UI_BII_ShowVHSInfo_tooltip": {
+    "en": "Show which skills a VHS tape can teach.",
+    "ch": "顯示 VHS 錄影帶可以教導哪些技能.",
+    "cn": "显示 VHS 录像带可以教导哪些技能."
    }
   },
   "MakeUp.json": {

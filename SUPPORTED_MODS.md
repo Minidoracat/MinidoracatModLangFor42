@@ -448,7 +448,7 @@
 | [Cerberus Pack [B41/B42MP]](https://steamcommunity.com/sharedfiles/filedetails/?id=3470478700) | Cerberus 裝備包 | 新增地獄犬系列防彈背心、胸掛、背包等戰術裝備服飾。 | `CerberusPack` | 176 | — | — |
 | [Lynx Pack [B41/B42MP]](https://steamcommunity.com/sharedfiles/filedetails/?id=3470485566) | Lynx 裝備包 | 新增戰術服飾裝備，支援兜帽、護目鏡、袖口等穿著調整。 | `LynxPack` | 23 | — | — |
 | [Night Vision Googles [B41/B42MP]](https://steamcommunity.com/sharedfiles/filedetails/?id=3470491629) | 夜視鏡 | 新增可穿戴的夜視鏡，並可設定軍警物資點的生成機率。 | `PNV` | 10 | — | — |
-| [TheShortcut〔原創翻譯〕](https://steamcommunity.com/sharedfiles/filedetails/?id=3470659758) | TheShortcut 快捷面板 | 新增可自訂欄列、大小、透明度與快捷鍵的快速操作面板。 | `TheShortcut` | 8 | — | — |
+| [TheShortcut〔原創翻譯〕](https://steamcommunity.com/sharedfiles/filedetails/?id=3470659758) | TheShortcut 快捷面板 | 新增可自訂欄列、大小、透明度與快捷鍵的快速操作面板。 | `TheShortcut` | 16 | — | — |
 | [[B42/41] Improved Farming Info Window](https://steamcommunity.com/sharedfiles/filedetails/?id=3470852353) | 改良農耕資訊視窗 | 以色塊標示作物病害、健康、水分與可收成狀態。 | `ImprovedFarmingInfoWindow` | 12 | — | — |
 | [[B42] Farming Wiki](https://steamcommunity.com/sharedfiles/filedetails/?id=3473886171) | 農耕百科 | 遊戲內農業百科介面，可查詢各月份作物與收成資訊。 | `FarmingWiki` | 49 | — | — |
 | [[B42MP] Frockin Splendor! Vol.4](https://steamcommunity.com/sharedfiles/filedetails/?id=3475347500) | 華麗服飾！第四彈 | 新增華麗風格服飾，含漁網、尼龍系列，並提供多種穿搭調整選項。 | `GanydeBielovzki's Frockin Splendor! Vol.4` | 119 | — | — |
@@ -1430,7 +1430,7 @@
 | [Project JoJo (MP/SP)](https://steamcommunity.com/sharedfiles/filedetails/?id=3807750510) | Project JoJo | 新增《JoJo》風格的替身系統，以箭覺醒替身並使用時停等能力對抗殭屍。 | `JoJoStandSystem0183Standalone` | 23 | — | — |
 | [HydeCo. Squirrels! 42.21.0](https://steamcommunity.com/sharedfiles/filedetails/?id=3808150913) | HydeCo. 松鼠！ | 新增棲息在樹上巢穴的活體松鼠，會覓食與逃竄，砍倒巢樹可捕捉並取得儲藏的橡實。 | `HydeCoSquirrels` | 29 | — | — |
 | [[B42] Dynamic Gear Rattling](https://steamcommunity.com/sharedfiles/filedetails/?id=3808152720) | 動態裝備碰撞聲 | 衣物、背包與身上掛載的物品會依移動方式發出聲響，可選擇讓殭屍也聽得到。 | `DynamicGearRattling` | 5 | — | — |
-| [Smart Animal Waste [B42+]〔原創翻譯〕](https://steamcommunity.com/sharedfiles/filedetails/?id=3808507911) | 智慧動物糞便處理 | 把木箱改造成回收箱，自動收集畜牧區的糞便、餵給附近堆肥箱、用空麻袋裝好堆肥並送到指定的儲物容器；羽毛也能轉成堆肥。 | `SmartAnimalWaste` | 891 | — | — |
+| [Smart Animal Waste [B42+]〔原創翻譯〕](https://steamcommunity.com/sharedfiles/filedetails/?id=3808507911) | 智慧動物糞便處理 | 把木箱改造成回收箱，自動收集畜牧區的糞便、餵給附近堆肥箱、用空麻袋裝好堆肥並送到指定的儲物容器；羽毛也能轉成堆肥。 | `SmartAnimalWaste` | 942 | — | — |
 | [Over the Shoulder](https://steamcommunity.com/sharedfiles/filedetails/?id=3808805481) | 回頭望 | 可用滑鼠中鍵或手把右搖桿控制角色轉頭，回頭察看身後追兵。 | `OverTheShoulder`, `OverTheShoulderAZFix`, `OverTheShoulderFHFix`, `OverTheShoulderLimpFix`, `OverTheShoulderSauce`, `OverTheShoulderSauceWalkRun` | 17 | — | — |
 | [Survivor Briefing](https://steamcommunity.com/sharedfiles/filedetails/?id=3808944882) | 倖存者簡報 | 每段生存章節開始時顯示日期、時間、角色、地點、天氣與擊殺數簡報，提供 16 種樣式。 | `SurvivorBriefing` | 136 | — | — |
 | [Bunnies](https://steamcommunity.com/sharedfiles/filedetails/?id=3809817126) | 兔子品種 | 新增 28 種兔子品種，會在農場與野外生成，可用誘捕技能捕捉。 | `Bunnies` | 38 | — | — |
@@ -1452,7 +1452,7 @@
 | [Senators Martial Arts Core](https://steamcommunity.com/sharedfiles/filedetails/?id=3812456765) | Senator 武術核心 | 新增徒手格鬥與拳擊、泰拳、空手道、綜合格鬥、跆拳道五種武術及武術技能。 | `SenatorMartialArtsCore` | 1582 | — | — |
 | [Viewpoint - Interface](https://steamcommunity.com/sharedfiles/filedetails/?id=3812616893) | Viewpoint - 介面 | 為 Viewpoint 第一人稱模組提供完整介面，用準心選取互動、搜刮、製作與駕駛。 | `ViewpointUI` | 7 | — | — |
 | [Better Building Plus [B42 MP]](https://steamcommunity.com/sharedfiles/filedetails/?id=3812970899) | Better Building Plus 建築改良 | 用藍圖規劃並建造新建築，完工後會成為與原版房屋相同、可接水電的正式建築。 | `BetterBuildingPlus` | 1029 | — | — |
-| [Smart Crop Care [B42+]〔原創翻譯〕](https://steamcommunity.com/sharedfiles/filedetails/?id=3813011157) | 智慧作物照料 | 把木箱改造成作物箱，自動替周圍作物澆水、施肥、治療病蟲害並收成，收成物送到指定的冰箱或儲物容器。 | `SmartCropCare` | 1613 | — | — |
+| [Smart Crop Care [B42+]〔原創翻譯〕](https://steamcommunity.com/sharedfiles/filedetails/?id=3813011157) | 智慧作物照料 | 把木箱改造成作物箱，自動替周圍作物澆水、施肥、治療病蟲害並收成，收成物送到指定的冰箱或儲物容器。 | `SmartCropCare` | 1647 | — | — |
 | [HydeCo. Job Fair! 42.21.0](https://steamcommunity.com/sharedfiles/filedetails/?id=3813029846) | HydeCo. 就業博覽會！ | 新增 276 種職業與 28 種特質，開局即在工作地點並持有工具、鑰匙與工作服。 | `HydeCoJobFair` | 673 | — | — |
 | [Useful Pallets](https://steamcommunity.com/sharedfiles/filedetails/?id=3813053718) | 實用棧板 | 可將木板、原木、磚塊等材料堆放在棧板上儲存，製作時可直接取用。 | `UsefulPallets` | 182 | ⚠️ ≥2 | — |
 | [They Knew Continued](https://steamcommunity.com/sharedfiles/filedetails/?id=3813362974) | They Knew Continued 他們早就知道（續） | 新增治癒、延緩與預防諾克斯感染的多種藥物，為 They Knew 的延續版。 | `TheyKnewContinued`, `TheyKnewContinued_AZ`, `TheyKnewContinued_AZBP`, `TheyKnewContinued_ZVV` | 163 | — | — |
@@ -1521,7 +1521,7 @@
 | [Loose Ends: Scenario Editor, Game Master & Story Framework〔原創翻譯〕](https://steamcommunity.com/sharedfiles/filedetails/?id=3824292323) | Loose Ends：劇本編輯器、遊戲主持與故事框架 | 依你的玩法在遊戲空檔提供目標：遠征、故事線索、技能挑戰、防守、救援、家園建設與解謎等劇本，附筆記、地圖線索與隨難度調整的獎勵；另有劇本編輯器與遊戲主持面板，支援單人與多人。 | `LooseEnds` | 1978 | — | — |
 | [Build Your Own Kayak [B42]](https://steamcommunity.com/sharedfiles/filedetails/?id=3824459820) | 自製獨木舟 | 從零打造單人獨木舟：用樹苗彎肋材、木板做縱桁、油布或皮革蒙皮，之後就能在河湖上划船、釣魚或射擊。 | `BuildYourOwnKayak` | 78 | — | — |
 | [Escape From Zomboid Firearms](https://steamcommunity.com/sharedfiles/filedetails/?id=3824755284) | Escape From Zomboid 槍械 | 加入《逃離塔科夫》的 149 把槍械、相容零件、各口徑彈藥與戰術裝置。 | `EscapeFromZomboidFirearms`, `EscapeFromZomboidFirearmsServer` | 8513 | ⚠️ ≥1 | — |
-| [Smart Animal Care [B42+]〔原創翻譯〕](https://steamcommunity.com/sharedfiles/filedetails/?id=3825737928) | 智慧牲畜照料 | 把木箱改造成牲畜箱，自動補滿飼料槽與水槽、清理畜欄，並擠奶、剪羊毛、撿蛋。 | `SmartAnimalCare` | 2219 | — | — |
+| [Smart Animal Care [B42+]〔原創翻譯〕](https://steamcommunity.com/sharedfiles/filedetails/?id=3825737928) | 智慧牲畜照料 | 把木箱改造成牲畜箱，自動補滿飼料槽與水槽、清理畜欄，並擠奶、剪羊毛、撿蛋。 | `SmartAnimalCare` | 2234 | — | — |
 | [KI5 Engine Sounds](https://steamcommunity.com/sharedfiles/filedetails/?id=3826650541) | KI5 引擎聲 | 讓每輛 KI5 車輛都有符合真實引擎的聲音，共 24 種引擎類型。 | `KI5EngineSounds` | 11 | — | — |
 | [GarageWorks [B42]](https://steamcommunity.com/sharedfiles/filedetails/?id=3827271522) | GarageWorks 車庫收納 | 新增可焊接建造的車庫貨架，輪胎、電池、消聲器、油桶與丙烷罐放在上面大幅減重。 | `GarageWorks`, `GarageWorksSafeRemoval` | 50 | — | — |
 | [It's Quiet, Too quiet.](https://steamcommunity.com/sharedfiles/filedetails/?id=3827348913) | It's Quiet, Too quiet. 晝靜夜湧 | 白天街道空無一人，入夜後殭屍湧上街頭聚集成屍潮；殭屍視力差、聽覺敏銳。 | `QuietDark` | ? | — | — |
