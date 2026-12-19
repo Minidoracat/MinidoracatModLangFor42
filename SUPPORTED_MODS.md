@@ -10,7 +10,7 @@
 > 「涵蓋範圍」欄若有 ⚠️，代表該 MOD 有部分文字沒有走遊戲的翻譯機制（Lua 寫死、自有文字系統等），本包（以及任何翻譯包）都無法覆蓋，該部分會維持英文。
 > 此欄為**遇到才查證**的登記，並非全庫普查；空白只代表未發現或未查證，不保證完全涵蓋。
 
-共支援 **1529 個 Workshop 模組**（2218 個 mod ID）；另 **19 個已下架**（翻譯保留，見文末）。
+共支援 **1529 個 Workshop 模組**（2219 個 mod ID）；另 **19 個已下架**（翻譯保留，見文末）。
 
 | MOD | 中文名稱 | 摘要 | Mod IDs | 鍵數 | 覆寫本體 | 涵蓋範圍 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1224,7 +1224,7 @@
 | [LG Connect To Water Supply](https://steamcommunity.com/sharedfiles/filedetails/?id=3779251515) | — | — | `LGMainsWater` | 2 | — | — |
 | ['87 Toyota Corolla AE92](https://steamcommunity.com/sharedfiles/filedetails/?id=3779315249) | — | — | `87toyotaCorolla` | 28 | — | — |
 | [CD: Labrador](https://steamcommunity.com/sharedfiles/filedetails/?id=3779327129) | — | — | `CompanionDogsLabrador` | 9 | — | — |
-| [Nested Health Info](https://steamcommunity.com/sharedfiles/filedetails/?id=3779405481) | 巢狀健康資訊 | 在健康介面顯示傷勢是否痊癒等巢狀狀態資訊。 | — | 3 | — | — |
+| [Nested Health Info](https://steamcommunity.com/sharedfiles/filedetails/?id=3779405481) | 巢狀健康資訊 | 在健康介面顯示傷勢是否痊癒等巢狀狀態資訊。 | `NestedHealthInfo` | 3 | — | — |
 | [Totally's Long (Fire)Arm of the Law - Guns of Kentucky and Police](https://steamcommunity.com/sharedfiles/filedetails/?id=3779417912) | — | — | `TCAR` | 70 | — | — |
 | [[B42.20] Lockpicking Skill](https://steamcommunity.com/sharedfiles/filedetails/?id=3779480850) | — | — | `Lockpicking` | 71 | — | — |
 | [Ammo Loot Drop · Guns of Marz B42 · Zombies Drop Ammo](https://steamcommunity.com/sharedfiles/filedetails/?id=3779551393) | — | — | `AmmoLootDropGunsOfMarzB42`, `AmmoLootDropGunsOfMarzB42Box`, `AmmoLootDropGunsOfMarzB42Carton`, `AmmoLootDropGunsOfMarzB42Crate`, `AmmoLootDropGunsOfMarzB42Magazine`, `AmmoLootDropGunsOfMarzB42Weapon` | 185 | — | — |
