@@ -32,6 +32,7 @@
   "translate_en|mods/VanillaTrackingFix/42/media/lua/shared/Translate/EN/IG_UI.json|IGUI_VTF_EncounterDeerHerdMoving": "You found a herd moving through the trees.",
   "translate_en|mods/VanillaTrackingFix/42/media/lua/shared/Translate/EN/IG_UI.json|IGUI_VTF_EncounterDeerHerdResting": "You found a herd of deer resting nearby.",
   "translate_en|mods/VanillaTrackingFix/42/media/lua/shared/Translate/EN/IG_UI.json|IGUI_VTF_EncounterDeerResting": "You found a deer resting nearby.",
+  "translate_en|mods/VanillaTrackingFix/42/media/lua/shared/Translate/EN/IG_UI.json|IGUI_VTF_EncounterPredator": "Watch out! A predator is nearby.",
   "translate_en|mods/VanillaTrackingFix/42/media/lua/shared/Translate/EN/IG_UI.json|IGUI_VTF_EncounterRabbit": "You found a rabbit nearby.",
   "translate_en|mods/VanillaTrackingFix/42/media/lua/shared/Translate/EN/IG_UI.json|IGUI_VTF_EncounterRabbitEating": "You found a rabbit feeding nearby.",
   "translate_en|mods/VanillaTrackingFix/42/media/lua/shared/Translate/EN/IG_UI.json|IGUI_VTF_EncounterRabbitPair": "You found two rabbits nearby.",
@@ -50,6 +51,7 @@
   "translate_en|mods/VanillaTrackingFix/42/media/lua/shared/Translate/EN/IG_UI.json|IGUI_VTF_Freshness": "Freshness",
   "translate_en|mods/VanillaTrackingFix/42/media/lua/shared/Translate/EN/IG_UI.json|IGUI_VTF_LargeAnimal": "Large animal",
   "translate_en|mods/VanillaTrackingFix/42/media/lua/shared/Translate/EN/IG_UI.json|IGUI_VTF_Old": "Old",
+  "translate_en|mods/VanillaTrackingFix/42/media/lua/shared/Translate/EN/IG_UI.json|IGUI_VTF_Predator": "Predator",
   "translate_en|mods/VanillaTrackingFix/42/media/lua/shared/Translate/EN/IG_UI.json|IGUI_VTF_Progress": "Trail",
   "translate_en|mods/VanillaTrackingFix/42/media/lua/shared/Translate/EN/IG_UI.json|IGUI_VTF_Quality": "Quality",
   "translate_en|mods/VanillaTrackingFix/42/media/lua/shared/Translate/EN/IG_UI.json|IGUI_VTF_QualityExcellent": "Excellent Track",
@@ -102,7 +104,7 @@
   "translate_en|mods/VanillaTrackingFix/42/media/lua/shared/Translate/EN/Sandbox.json|Sandbox_VanillaTrackingFix_EnableTrackingMinigame": "Enable tracking minigame",
   "translate_en|mods/VanillaTrackingFix/42/media/lua/shared/Translate/EN/Sandbox.json|Sandbox_VanillaTrackingFix_EnableTrackingMinigame_tooltip": "Vanilla animal tracks start a persistent trail with generated follow-up clues.",
   "translate_en|mods/VanillaTrackingFix/42/media/lua/shared/Translate/EN/Sandbox.json|Sandbox_VanillaTrackingFix_LiveAnimalEncounter": "Spawn live animals",
-  "translate_en|mods/VanillaTrackingFix/42/media/lua/shared/Translate/EN/Sandbox.json|Sandbox_VanillaTrackingFix_LiveAnimalEncounter_tooltip": "Successful trails reveal living vanilla animals instead of only ending the trail.",
+  "translate_en|mods/VanillaTrackingFix/42/media/lua/shared/Translate/EN/Sandbox.json|Sandbox_VanillaTrackingFix_LiveAnimalEncounter_tooltip": "Successful trails can reveal live animals, including predators when Wild Predators is active.",
   "translate_en|mods/VanillaTrackingFix/42/media/lua/shared/Translate/EN/Sandbox.json|Sandbox_VanillaTrackingFix_RainDamagesTracks": "Rain damages tracks",
   "translate_en|mods/VanillaTrackingFix/42/media/lua/shared/Translate/EN/Sandbox.json|Sandbox_VanillaTrackingFix_RainDamagesTracks_tooltip": "Rain can lower generated track quality and eventually wash tracks away.",
   "translate_en|mods/VanillaTrackingFix/42/media/lua/shared/Translate/EN/Sandbox.json|Sandbox_VanillaTrackingFix_ReduceDeerDetection": "Reduce deer detection",
@@ -112,5 +114,7 @@
   "translate_en|mods/VanillaTrackingFix/42/media/lua/shared/Translate/EN/Sandbox.json|Sandbox_VanillaTrackingFix_TrackingXPPerClue": "Tracking XP per clue",
   "translate_en|mods/VanillaTrackingFix/42/media/lua/shared/Translate/EN/Sandbox.json|Sandbox_VanillaTrackingFix_TrackingXPPerClue_tooltip": "Tracking XP granted when a clue is investigated.",
   "translate_en|mods/VanillaTrackingFix/42/media/lua/shared/Translate/EN/Sandbox.json|Sandbox_VanillaTrackingFix_UseModTrackChance": "Use mod track chance",
-  "translate_en|mods/VanillaTrackingFix/42/media/lua/shared/Translate/EN/Sandbox.json|Sandbox_VanillaTrackingFix_UseModTrackChance_tooltip": "Enabled: the mod can generate initial tracks using its internal chance. Disabled: only the vanilla Animal Tracks Chance setting is used."
+  "translate_en|mods/VanillaTrackingFix/42/media/lua/shared/Translate/EN/Sandbox.json|Sandbox_VanillaTrackingFix_UseModTrackChance_tooltip": "Enabled: the mod can generate initial tracks using its internal chance. Disabled: only the vanilla Animal Tracks Chance setting is used.",
+  "translate_en|mods/VanillaTrackingFix/42/media/lua/shared/Translate/EN/Sandbox.json|Sandbox_VanillaTrackingFix_WildPredatorsTrailChance": "Wild Predators trails (%%)",
+  "translate_en|mods/VanillaTrackingFix/42/media/lua/shared/Translate/EN/Sandbox.json|Sandbox_VanillaTrackingFix_WildPredatorsTrailChance_tooltip": "Percentage of new mod-generated trails that lead to predators. Requires an active Wild Predators mod. Species density determines relative frequency. Set to 0 to disable the integration."
 }
