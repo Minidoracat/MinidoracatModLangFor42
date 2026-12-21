@@ -7239,6 +7239,26 @@
     "en": "Unimpale zombie",
     "ch": "取下刺穿的殭屍",
     "cn": "取下刺穿的僵尸"
+   },
+   "ContextMenu_BPE_DismantleCache": {
+    "en": "Dismantle empty nest crate",
+    "ch": "拆除空的巢穴補給箱",
+    "cn": "拆除空的巢穴补给箱"
+   },
+   "ContextMenu_LanternFix_Extinguish": {
+    "en": "Extinguish",
+    "ch": "熄滅",
+    "cn": "熄灭"
+   },
+   "ContextMenu_LanternFix_Light": {
+    "en": "Light",
+    "ch": "點燃",
+    "cn": "点燃"
+   },
+   "ContextMenu_LanternFix_PlaceUpright": {
+    "en": "Place Upright",
+    "ch": "直立放置",
+    "cn": "竖直放置"
    }
   },
   "Fluids.json": {
@@ -86726,9 +86746,9 @@
     "cn": "这一格已经安装了其他东西."
    },
    "IGUI_RRH2_HydronicBuild_rack_station": {
-    "en": "The station below must be off and idle, without a rack.",
-    "ch": "下方的暖氣站必須關閉且閒置, 並且沒有罐架.",
-    "cn": "下方的供暖站必须关闭且处于闲置状态, 并且没有罐架."
+    "en": "Match the station's tile and direction. Only one rack fits.",
+    "ch": "必須與暖氣站在同一格且朝向相同. 只能裝一個罐架.",
+    "cn": "必须与供暖站在同一格且朝向相同. 只能装一个罐架."
    },
    "IGUI_RRH2_HydronicBuild_station_exists": {
     "en": "This building already has a central heating station.",
@@ -173979,6 +173999,211 @@
     "en": "Waiting for rack status (%1s)",
     "ch": "等待晾曬架狀態 (%1 秒)",
     "cn": "正在等待晾晒架状态 (%1 秒)"
+   },
+   "IGUI_MFSTrade_CartLimit": {
+    "en": "Airdrop order limit: %1 items. Refund some items first.",
+    "ch": "空投訂單上限: %1 件物品. 請先退掉部分物品.",
+    "cn": "空投订单上限: %1 件物品. 请先退掉部分物品."
+   },
+   "IGUI_CSZ_HideButtons": {
+    "en": "Hide buttons",
+    "ch": "隱藏按鈕",
+    "cn": "隐藏按钮"
+   },
+   "IGUI_CSZ_OrganizeLog": {
+    "en": "Organize history",
+    "ch": "整理紀錄",
+    "cn": "整理记录"
+   },
+   "IGUI_CSZ_OrganizeLogEmpty": {
+    "en": "No organizing recorded yet.",
+    "ch": "目前還沒有整理紀錄.",
+    "cn": "目前还没有整理记录."
+   },
+   "IGUI_CSZ_OrganizeLogMark": {
+    "en": "Mark container (60s)",
+    "ch": "標記容器 (60 秒)",
+    "cn": "标记容器 (60 秒)"
+   },
+   "IGUI_CSZ_OrganizeLogMarked": {
+    "en": "Marked: yellow = from, green = to (60s)",
+    "ch": "已標記: 黃色 = 來源, 綠色 = 目的地 (60 秒)",
+    "cn": "已标记: 黄色 = 来源, 绿色 = 目的地 (60 秒)"
+   },
+   "IGUI_CSZ_OrganizeLogPick": {
+    "en": "Select a line first",
+    "ch": "請先選擇一列",
+    "cn": "请先选择一行"
+   },
+   "IGUI_CSZ_OrganizeLogTitle": {
+    "en": "Organize history (from > to)",
+    "ch": "整理紀錄 (來源 > 目的地)",
+    "cn": "整理记录 (来源 > 目的地)"
+   },
+   "IGUI_CSZ_OrganizerFlag": {
+    "en": "Can organize",
+    "ch": "可整理",
+    "cn": "可整理"
+   },
+   "IGUI_CSZ_ReportClose": {
+    "en": "Close",
+    "ch": "關閉",
+    "cn": "关闭"
+   },
+   "IGUI_CSZ_ReportFull": {
+    "en": "Not stored: container full (%1)",
+    "ch": "未存放: 容器已滿 (%1)",
+    "cn": "未存放: 容器已满 (%1)"
+   },
+   "IGUI_CSZ_ReportFullHint": {
+    "en": "The containers marked for the category (on the right) have no room.",
+    "ch": "為該分類 (右側) 標記的容器已經沒有空間.",
+    "cn": "为该分类 (右侧) 标记的容器已经没有空间."
+   },
+   "IGUI_CSZ_ReportMore": {
+    "en": "... and %1 more item type(s)",
+    "ch": "…還有 %1 種物品",
+    "cn": "…还有 %1 种物品"
+   },
+   "IGUI_CSZ_ReportMoved": {
+    "en": "Stored (%1)",
+    "ch": "已存放 (%1)",
+    "cn": "已存放 (%1)"
+   },
+   "IGUI_CSZ_ReportNone": {
+    "en": "Not stored: no container set (%1)",
+    "ch": "未存放: 未設定容器 (%1)",
+    "cn": "未存放: 未设置容器 (%1)"
+   },
+   "IGUI_CSZ_ReportNoneHint": {
+    "en": "No container is marked for the item's category (on the right). Right-click a container > Store in this container > pick the category.",
+    "ch": "沒有容器標記為該物品的分類 (右側). 對容器按右鍵 > 存放於此容器 > 選擇分類.",
+    "cn": "没有容器标记为该物品的分类 (右侧). 右键点击容器 > 存放到此容器 > 选择分类."
+   },
+   "IGUI_CSZ_ReportTitle": {
+    "en": "Base organizing",
+    "ch": "基地整理",
+    "cn": "基地整理"
+   },
+   "IGUI_CSZ_RouteInventory": {
+    "en": "inventory",
+    "ch": "物品欄",
+    "cn": "物品栏"
+   },
+   "IGUI_CSZ_Skip": {
+    "en": "Do not organize this container",
+    "ch": "不整理此容器",
+    "cn": "不整理此容器"
+   },
+   "IGUI_CSZ_SkipOff": {
+    "en": "This container is organized again",
+    "ch": "此容器恢復整理",
+    "cn": "此容器恢复整理"
+   },
+   "IGUI_CSZ_SkipOn": {
+    "en": "This container will not be organized",
+    "ch": "此容器將不會被整理",
+    "cn": "此容器将不会被整理"
+   },
+   "IGUI_CSZ_SkipTag": {
+    "en": "No organize",
+    "ch": "不整理",
+    "cn": "不整理"
+   },
+   "IGUI_CSZ_SkipTooltip": {
+    "en": "Organize base leaves this container alone: nothing goes in or out",
+    "ch": "整理基地時不會動這個容器: 物品不會放進也不會取出",
+    "cn": "整理基地时不会动这个容器: 物品不会放入也不会取出"
+   },
+   "IGUI_CSZ_SubMenu": {
+    "en": "Item types that go in this container",
+    "ch": "放進此容器的物品類型",
+    "cn": "放入此容器的物品类型"
+   },
+   "IGUI_CleanHotBar_AmmoCount": {
+    "en": "Ammo Count",
+    "ch": "彈藥數量",
+    "cn": "弹药数量"
+   },
+   "IGUI_CleanHotBar_EnableInterface": {
+    "en": "Enable Clean Hot Bar (game restart required)",
+    "ch": "啟用簡潔快捷欄 (需要重新啟動遊戲)",
+    "cn": "启用简洁快捷栏 (需要重启游戏)"
+   },
+   "IGUI_CleanHotBar_HotbarScale": {
+    "en": "Scale",
+    "ch": "縮放比例",
+    "cn": "缩放比例"
+   },
+   "IGUI_CleanHotBar_ItemCondition": {
+    "en": "Condition",
+    "ch": "狀態",
+    "cn": "状态"
+   },
+   "IGUI_CleanHotBar_Tooltips": {
+    "en": "Tooltips",
+    "ch": "工具提示",
+    "cn": "工具提示"
+   },
+   "IGUI_CleanHotBar_WeaponHeadCondition": {
+    "en": "Head Condition",
+    "ch": "頭部狀況",
+    "cn": "头部状况"
+   },
+   "IGUI_CleanHotBar_WeaponSharpness": {
+    "en": "Sharpness",
+    "ch": "鋒利度",
+    "cn": "锋利度"
+   },
+   "IGUI_CleanHotBar_WorldDropAction": {
+    "en": "On Release over Game World",
+    "ch": "拖放到遊戲世界時",
+    "cn": "拖放到游戏世界时"
+   },
+   "IGUI_CleanHotBar_WorldDrop_Drop": {
+    "en": "Drop on ground",
+    "ch": "丟到地上",
+    "cn": "丢到地上"
+   },
+   "IGUI_CleanHotBar_WorldDrop_None": {
+    "en": "Do nothing",
+    "ch": "不做任何事",
+    "cn": "不执行任何操作"
+   },
+   "IGUI_CleanHotBar_WorldDrop_Unequip": {
+    "en": "Unequip / remove from hotbar",
+    "ch": "解除裝備 / 從快捷欄移除",
+    "cn": "解除装备 / 从快捷栏移除"
+   },
+   "IGUI_DeadMagic_Repair_Count": {
+    "en": "Items repaired: %1",
+    "ch": "已修理物品: %1",
+    "cn": "已修理物品: %1"
+   },
+   "IGUI_RRH2_HydronicBuild_rack_busy": {
+    "en": "Wait for work on the station to finish.",
+    "ch": "請等暖氣站上的作業完成.",
+    "cn": "请等待供暖站上的作业完成."
+   },
+   "IGUI_RRH2_HydronicBuild_rack_fault": {
+    "en": "Check the station fault before installing a rack.",
+    "ch": "安裝罐架前請先檢查暖氣站的故障.",
+    "cn": "安装罐架前请先检查供暖站的故障."
+   },
+   "IGUI_RRH2_HydronicBuild_rack_running": {
+    "en": "Switch off the burner and pump before installing a rack.",
+    "ch": "安裝罐架前請先關閉燃燒器與循環泵.",
+    "cn": "安装罐架前请先关闭燃烧器和循环泵."
+   },
+   "IGUI_VTF_EncounterPredator": {
+    "en": "Watch out! A predator is nearby.",
+    "ch": "小心! 附近有掠食者.",
+    "cn": "小心! 附近有掠食者."
+   },
+   "IGUI_VTF_Predator": {
+    "en": "Predator",
+    "ch": "掠食者",
+    "cn": "掠食者"
    }
   },
   "ItemName.json": {
@@ -336716,26 +336941,6 @@
     "ch": "步槍消音器 (迷彩)",
     "cn": "步枪消音器 (迷彩)"
    },
-   "Base.GS2355_Clip": {
-    "en": "GS-2355 Magazine",
-    "ch": "GS-2355 彈匣",
-    "cn": "GS-2355 弹匣"
-   },
-   "Base.GS2355_Pistol": {
-    "en": "GS-2355 Pistol",
-    "ch": "GS-2355 手槍",
-    "cn": "GS-2355 手枪"
-   },
-   "Base.GS2450_Clip": {
-    "en": "GS-2450 Magazine",
-    "ch": "GS-2450 彈匣",
-    "cn": "GS-2450 弹匣"
-   },
-   "Base.GS2450_Pistol": {
-    "en": "GS-2450 Pistol",
-    "ch": "GS-2450 手槍",
-    "cn": "GS-2450 手枪"
-   },
    "Base.HiTechShop": {
     "en": "Flier",
     "ch": "傳單",
@@ -347258,6 +347463,1161 @@
     "en": "VKS Suppressor (VKS)",
     "ch": "VKS消音器 (VKS)",
     "cn": "VKS消音器 (VKS)"
+   },
+   "DesertCargo.Belt_DutyBelt93": {
+    "en": "Police Duty Belt",
+    "ch": "警用勤務腰帶",
+    "cn": "警用勤务腰带"
+   },
+   "DesertCargo.Belt_StudBelt93_Black": {
+    "en": "Studded Belt",
+    "ch": "鉚釘腰帶",
+    "cn": "铆钉腰带"
+   },
+   "DesertCargo.Belt_ToolBelt93_Leather": {
+    "en": "Leather Tool Belt",
+    "ch": "皮革工具腰帶",
+    "cn": "皮革工具腰带"
+   },
+   "DesertCargo.Bodysuit_Bodysuit93_Black": {
+    "en": "Women's Bodysuit (Black)",
+    "ch": "女用連身緊身衣 (黑)",
+    "cn": "女式连体紧身衣 (黑)"
+   },
+   "DesertCargo.Bodysuit_Bodysuit93_Burgundy": {
+    "en": "Women's Bodysuit (Burgundy)",
+    "ch": "女用連身緊身衣 (酒紅)",
+    "cn": "女式连体紧身衣 (酒红)"
+   },
+   "DesertCargo.Boilersuit_WorkCoveralls93_Brown": {
+    "en": "Insulated Work Coveralls (Brown)",
+    "ch": "保暖連身工作服 (棕)",
+    "cn": "保暖连体工作服 (棕)"
+   },
+   "DesertCargo.Boilersuit_WorkCoveralls93_Navy": {
+    "en": "Insulated Work Coveralls (Navy)",
+    "ch": "保暖連身工作服 (海軍藍)",
+    "cn": "保暖连体工作服 (海军蓝)"
+   },
+   "DesertCargo.Dress_DenimDress93_Blue": {
+    "en": "Denim Overall Dress",
+    "ch": "牛仔吊帶裙",
+    "cn": "牛仔背带裙"
+   },
+   "DesertCargo.Dress_FloralDress93_Burgundy": {
+    "en": "Short Floral Button-Front Dress (Burgundy)",
+    "ch": "前排扣碎花短洋裝 (酒紅)",
+    "cn": "前排扣碎花短连衣裙 (酒红)"
+   },
+   "DesertCargo.Dress_FloralDress93_Navy": {
+    "en": "Long Floral Button-Front Dress (Navy)",
+    "ch": "前排扣碎花長洋裝 (海軍藍)",
+    "cn": "前排扣碎花长连衣裙 (海军蓝)"
+   },
+   "DesertCargo.Dress_VelvetDress93_Black": {
+    "en": "Long Velvet Dress",
+    "ch": "天鵝絨長洋裝",
+    "cn": "天鹅绒长连衣裙"
+   },
+   "DesertCargo.Dungarees_Killfiger93": {
+    "en": "Tommy Killfiger Denim Overalls",
+    "ch": "Tommy Killfiger 牛仔吊帶褲",
+    "cn": "Tommy Killfiger 牛仔背带裤"
+   },
+   "DesertCargo.Dungarees_SkiBib93_Black": {
+    "en": "Ski Bibs (Black)",
+    "ch": "滑雪吊帶褲 (黑)",
+    "cn": "滑雪背带裤 (黑)"
+   },
+   "DesertCargo.Dungarees_SkiBib93_Purple": {
+    "en": "Ski Bibs (Purple)",
+    "ch": "滑雪吊帶褲 (紫)",
+    "cn": "滑雪背带裤 (紫)"
+   },
+   "DesertCargo.Dungarees_Waders93_Green": {
+    "en": "Chest Waders",
+    "ch": "及胸涉水褲",
+    "cn": "齐胸涉水裤"
+   },
+   "DesertCargo.Glasses_DustGoggles93_Clear": {
+    "en": "Sun, Wind and Dust Goggles (Clear Lens)",
+    "ch": "防風沙護目鏡 (透明鏡片)",
+    "cn": "防风沙护目镜 (透明镜片)"
+   },
+   "DesertCargo.Glasses_DustGoggles93_Smoke": {
+    "en": "Sun, Wind and Dust Goggles (Smoke Lens)",
+    "ch": "防風沙護目鏡 (煙灰鏡片)",
+    "cn": "防风沙护目镜 (烟灰镜片)"
+   },
+   "DesertCargo.Gloves_Mittens93_Grey": {
+    "en": "Wool Mittens (Grey)",
+    "ch": "羊毛連指手套 (灰)",
+    "cn": "羊毛连指手套 (灰)"
+   },
+   "DesertCargo.Gloves_Mittens93_Red": {
+    "en": "Wool Mittens (Red)",
+    "ch": "羊毛連指手套 (紅)",
+    "cn": "羊毛连指手套 (红)"
+   },
+   "DesertCargo.Gloves_SkiGlove93_Black": {
+    "en": "Ski Gloves (Black)",
+    "ch": "滑雪手套 (黑)",
+    "cn": "滑雪手套 (黑)"
+   },
+   "DesertCargo.Gloves_SkiGlove93_Purple": {
+    "en": "Ski Gloves (Purple)",
+    "ch": "滑雪手套 (紫)",
+    "cn": "滑雪手套 (紫)"
+   },
+   "DesertCargo.Gloves_WorkGlove93_Leather": {
+    "en": "Leather-Palm Work Gloves",
+    "ch": "皮掌工作手套",
+    "cn": "皮掌工作手套"
+   },
+   "DesertCargo.Hat_AssaultHelmet93_Black": {
+    "en": "Pre-Tec Helmet (Black)",
+    "ch": "Pre-Tec 頭盔 (黑)",
+    "cn": "Pre-Tec 头盔 (黑)"
+   },
+   "DesertCargo.Hat_AssaultHelmet93_Olive": {
+    "en": "Pre-Tec Helmet (Olive Drab)",
+    "ch": "Pre-Tec 頭盔 (軍綠)",
+    "cn": "Pre-Tec 头盔 (军绿)"
+   },
+   "DesertCargo.Hat_AssaultHelmet93_Tan": {
+    "en": "Pre-Tec Helmet (Desert Tan)",
+    "ch": "Pre-Tec 頭盔 (沙漠棕褐)",
+    "cn": "Pre-Tec 头盔 (沙漠棕)"
+   },
+   "DesertCargo.Hat_Balaclava3Hole_Black": {
+    "en": "Three-Hole Ski Mask (Black)",
+    "ch": "三孔滑雪面罩 (黑)",
+    "cn": "三孔滑雪面罩 (黑)"
+   },
+   "DesertCargo.Hat_Balaclava3Hole_Navy": {
+    "en": "Three-Hole Ski Mask (Navy)",
+    "ch": "三孔滑雪面罩 (海軍藍)",
+    "cn": "三孔滑雪面罩 (海军蓝)"
+   },
+   "DesertCargo.Hat_Balaclava3Hole_Orange": {
+    "en": "Three-Hole Ski Mask (Orange)",
+    "ch": "三孔滑雪面罩 (橘)",
+    "cn": "三孔滑雪面罩 (橙)"
+   },
+   "DesertCargo.Hat_BalaclavaCamo_Bark": {
+    "en": "Hunting Camo Face Mask",
+    "ch": "狩獵迷彩面罩",
+    "cn": "狩猎迷彩面罩"
+   },
+   "DesertCargo.Hat_BalaclavaFleece_Burgundy": {
+    "en": "Fleece Balaclava (Burgundy)",
+    "ch": "刷毛蒙面頭套 (酒紅)",
+    "cn": "抓绒蒙面头套 (酒红)"
+   },
+   "DesertCargo.Hat_BalaclavaFleece_Charcoal": {
+    "en": "Fleece Balaclava (Charcoal)",
+    "ch": "刷毛蒙面頭套 (炭灰)",
+    "cn": "抓绒蒙面头套 (炭灰)"
+   },
+   "DesertCargo.Hat_BalaclavaLiner_Black": {
+    "en": "Thin Balaclava Liner (Black)",
+    "ch": "薄款內襯蒙面頭套 (黑)",
+    "cn": "薄款内衬蒙面头套 (黑)"
+   },
+   "DesertCargo.Hat_BalaclavaLiner_Navy": {
+    "en": "Thin Balaclava Liner (Navy)",
+    "ch": "薄款內襯蒙面頭套 (海軍藍)",
+    "cn": "薄款内衬蒙面头套 (海军蓝)"
+   },
+   "DesertCargo.Hat_BalaclavaNomex_Black": {
+    "en": "Fire-Resistant Hood (Black)",
+    "ch": "防火頭套 (黑)",
+    "cn": "阻燃头套 (黑)"
+   },
+   "DesertCargo.Hat_BalaclavaNomex_Sage": {
+    "en": "Fire-Resistant Hood (Sage Green)",
+    "ch": "防火頭套 (鼠尾草綠)",
+    "cn": "阻燃头套 (鼠尾草绿)"
+   },
+   "DesertCargo.Hat_CapKillfiger93": {
+    "en": "Tommy Killfiger Cap",
+    "ch": "Tommy Killfiger 棒球帽",
+    "cn": "Tommy Killfiger 棒球帽"
+   },
+   "DesertCargo.Hat_CapKillfiger93_Reverse": {
+    "en": "Tommy Killfiger Cap",
+    "ch": "Tommy Killfiger 棒球帽",
+    "cn": "Tommy Killfiger 棒球帽"
+   },
+   "DesertCargo.Hat_HalfMask93_Black": {
+    "en": "Neoprene Half Mask (Black)",
+    "ch": "氯丁橡膠半臉面罩 (黑)",
+    "cn": "氯丁橡胶半脸面罩 (黑)"
+   },
+   "DesertCargo.Hat_HalfMask93_Teal": {
+    "en": "Neoprene Half Mask (Teal)",
+    "ch": "氯丁橡膠半臉面罩 (藍綠)",
+    "cn": "氯丁橡胶半脸面罩 (蓝绿)"
+   },
+   "DesertCargo.Hat_PomToque93_Green": {
+    "en": "Striped Pom-Pom Toque (Green)",
+    "ch": "條紋毛球針織帽 (綠)",
+    "cn": "条纹毛球针织帽 (绿)"
+   },
+   "DesertCargo.Hat_PomToque93_Purple": {
+    "en": "Striped Pom-Pom Toque (Purple)",
+    "ch": "條紋毛球針織帽 (紫)",
+    "cn": "条纹毛球针织帽 (紫)"
+   },
+   "DesertCargo.Hat_PomToque93_Red": {
+    "en": "Striped Pom-Pom Toque (Red)",
+    "ch": "條紋毛球針織帽 (紅)",
+    "cn": "条纹毛球针织帽 (红)"
+   },
+   "DesertCargo.Hoodie_Baja93_Blue": {
+    "en": "Striped Baja Hoodie (Blue)",
+    "ch": "條紋墨西哥連帽衫 (藍)",
+    "cn": "条纹墨西哥连帽衫 (蓝)"
+   },
+   "DesertCargo.Hoodie_Baja93_Earth": {
+    "en": "Striped Baja Hoodie (Earth Tones)",
+    "ch": "條紋墨西哥連帽衫 (大地色)",
+    "cn": "条纹墨西哥连帽衫 (大地色)"
+   },
+   "DesertCargo.Jacket_BarnCoat93_Olive": {
+    "en": "Blanket-Lined Barn Coat (Olive)",
+    "ch": "毛毯內裡穀倉外套 (橄欖綠)",
+    "cn": "毛毯衬里谷仓外套 (橄榄绿)"
+   },
+   "DesertCargo.Jacket_BarnCoat93_Tan": {
+    "en": "Blanket-Lined Barn Coat (Tan)",
+    "ch": "毛毯內裡穀倉外套 (棕褐)",
+    "cn": "毛毯衬里谷仓外套 (棕褐)"
+   },
+   "DesertCargo.Jacket_Duster93_Brown": {
+    "en": "Oilskin Duster",
+    "ch": "油布長風衣",
+    "cn": "油布长风衣"
+   },
+   "DesertCargo.Jacket_FlightJacket93_Sage": {
+    "en": "Nylon Flight Jacket",
+    "ch": "尼龍飛行夾克",
+    "cn": "尼龙飞行夹克"
+   },
+   "DesertCargo.Jacket_GasJacket93_Grey": {
+    "en": "Gas Station Work Jacket (Grey)",
+    "ch": "加油站工作夾克 (灰)",
+    "cn": "加油站工作夹克 (灰)"
+   },
+   "DesertCargo.Jacket_GasJacket93_Navy": {
+    "en": "Gas Station Work Jacket (Navy)",
+    "ch": "加油站工作夾克 (海軍藍)",
+    "cn": "加油站工作夹克 (海军蓝)"
+   },
+   "DesertCargo.Jacket_JeanAcidWash": {
+    "en": "Jean Jacket (Acid Wash)",
+    "ch": "牛仔夾克 (雪花洗)",
+    "cn": "牛仔夹克 (酸洗)"
+   },
+   "DesertCargo.Jacket_JeanAcidWashOpen": {
+    "en": "Jean Jacket (Acid Wash, Open)",
+    "ch": "牛仔夾克 (雪花洗, 敞開)",
+    "cn": "牛仔夹克 (酸洗, 敞开)"
+   },
+   "DesertCargo.Jacket_JeanBlack": {
+    "en": "Jean Jacket (Black)",
+    "ch": "牛仔夾克 (黑)",
+    "cn": "牛仔夹克 (黑)"
+   },
+   "DesertCargo.Jacket_JeanBlackOpen": {
+    "en": "Jean Jacket (Black, Open)",
+    "ch": "牛仔夾克 (黑, 敞開)",
+    "cn": "牛仔夹克 (黑, 敞开)"
+   },
+   "DesertCargo.Jacket_JeanDark": {
+    "en": "Jean Jacket (Dark Rinse)",
+    "ch": "牛仔夾克 (深色水洗)",
+    "cn": "牛仔夹克 (深色水洗)"
+   },
+   "DesertCargo.Jacket_JeanDarkOpen": {
+    "en": "Jean Jacket (Dark Rinse, Open)",
+    "ch": "牛仔夾克 (深色水洗, 敞開)",
+    "cn": "牛仔夹克 (深色水洗, 敞开)"
+   },
+   "DesertCargo.Jacket_JeanLight": {
+    "en": "Jean Jacket (Light Wash)",
+    "ch": "牛仔夾克 (淺色水洗)",
+    "cn": "牛仔夹克 (浅色水洗)"
+   },
+   "DesertCargo.Jacket_JeanLightOpen": {
+    "en": "Jean Jacket (Light Wash, Open)",
+    "ch": "牛仔夾克 (淺色水洗, 敞開)",
+    "cn": "牛仔夹克 (浅色水洗, 敞开)"
+   },
+   "DesertCargo.Jacket_JeanMid": {
+    "en": "Jean Jacket (Mid Wash)",
+    "ch": "牛仔夾克 (中度水洗)",
+    "cn": "牛仔夹克 (中色水洗)"
+   },
+   "DesertCargo.Jacket_JeanMidOpen": {
+    "en": "Jean Jacket (Mid Wash, Open)",
+    "ch": "牛仔夾克 (中度水洗, 敞開)",
+    "cn": "牛仔夹克 (中色水洗, 敞开)"
+   },
+   "DesertCargo.Jacket_PeaCoat93_Navy": {
+    "en": "Wool Pea Coat",
+    "ch": "羊毛海軍大衣",
+    "cn": "羊毛海军大衣"
+   },
+   "DesertCargo.Jacket_PuffTeam93_Blue": {
+    "en": "Puffy Pullover Team Jacket (Blue)",
+    "ch": "鋪棉套頭球隊夾克 (藍)",
+    "cn": "加厚套头球队夹克 (蓝)"
+   },
+   "DesertCargo.Jacket_PuffTeam93_Red": {
+    "en": "Puffy Pullover Team Jacket (Red)",
+    "ch": "鋪棉套頭球隊夾克 (紅)",
+    "cn": "加厚套头球队夹克 (红)"
+   },
+   "DesertCargo.Jacket_SatinJacket93_Black": {
+    "en": "Satin Team Jacket (Black)",
+    "ch": "緞面球隊夾克 (黑)",
+    "cn": "缎面球队夹克 (黑)"
+   },
+   "DesertCargo.Jacket_SatinJacket93_Navy": {
+    "en": "Satin Team Jacket (Navy)",
+    "ch": "緞面球隊夾克 (海軍藍)",
+    "cn": "缎面球队夹克 (海军蓝)"
+   },
+   "DesertCargo.Jacket_SatinJacket93_Red": {
+    "en": "Satin Team Jacket (Red)",
+    "ch": "緞面球隊夾克 (紅)",
+    "cn": "缎面球队夹克 (红)"
+   },
+   "DesertCargo.Jacket_SkiShell93_TealPink": {
+    "en": "Color-Block Ski Shell",
+    "ch": "拼色滑雪防風外套",
+    "cn": "拼色滑雪防风外套"
+   },
+   "DesertCargo.Jacket_VelvetJacket93_Black": {
+    "en": "Crushed Velvet Jacket (Black)",
+    "ch": "壓皺天鵝絨夾克 (黑)",
+    "cn": "压皱天鹅绒夹克 (黑)"
+   },
+   "DesertCargo.Jacket_VelvetJacket93_Purple": {
+    "en": "Crushed Velvet Jacket (Purple)",
+    "ch": "壓皺天鵝絨夾克 (紫)",
+    "cn": "压皱天鹅绒夹克 (紫)"
+   },
+   "DesertCargo.Jacket_WoolCoat93_Black": {
+    "en": "Long Wool Overcoat",
+    "ch": "羊毛長大衣",
+    "cn": "羊毛长大衣"
+   },
+   "DesertCargo.Jumper_ArmySweater93_Black": {
+    "en": "Army Patch Sweater (Black)",
+    "ch": "軍用貼布毛衣 (黑)",
+    "cn": "军用贴布毛衣 (黑)"
+   },
+   "DesertCargo.Jumper_ArmySweater93_Olive": {
+    "en": "Army Patch Sweater (Olive)",
+    "ch": "軍用貼布毛衣 (橄欖綠)",
+    "cn": "军用贴布毛衣 (橄榄绿)"
+   },
+   "DesertCargo.Jumper_FleeceHalfZip93_Black": {
+    "en": "Fleece Half-Zip (Black)",
+    "ch": "半拉鍊刷毛衫 (黑)",
+    "cn": "半拉链抓绒衫 (黑)"
+   },
+   "DesertCargo.Jumper_FleeceHalfZip93_Burgundy": {
+    "en": "Fleece Half-Zip (Burgundy)",
+    "ch": "半拉鍊刷毛衫 (酒紅)",
+    "cn": "半拉链抓绒衫 (酒红)"
+   },
+   "DesertCargo.Jumper_FleeceHalfZip93_Green": {
+    "en": "Fleece Half-Zip (Green)",
+    "ch": "半拉鍊刷毛衫 (綠)",
+    "cn": "半拉链抓绒衫 (绿)"
+   },
+   "DesertCargo.Jumper_FleeceHalfZip93_Grey": {
+    "en": "Fleece Half-Zip (Grey)",
+    "ch": "半拉鍊刷毛衫 (灰)",
+    "cn": "半拉链抓绒衫 (灰)"
+   },
+   "DesertCargo.Jumper_FleeceHalfZip93_Navy": {
+    "en": "Fleece Half-Zip (Navy)",
+    "ch": "半拉鍊刷毛衫 (海軍藍)",
+    "cn": "半拉链抓绒衫 (海军蓝)"
+   },
+   "DesertCargo.Jumper_FleeceHalfZip93_Tan": {
+    "en": "Fleece Half-Zip (Tan)",
+    "ch": "半拉鍊刷毛衫 (棕褐)",
+    "cn": "半拉链抓绒衫 (棕褐)"
+   },
+   "DesertCargo.Necklace_Ankh93": {
+    "en": "Ankh Necklace",
+    "ch": "安卡十字項鍊",
+    "cn": "安卡十字项链"
+   },
+   "DesertCargo.Necklace_SpikeCollar93": {
+    "en": "Spiked Dog Collar",
+    "ch": "尖刺狗項圈",
+    "cn": "尖刺狗项圈"
+   },
+   "DesertCargo.Shirt_FishnetCrop93_Black": {
+    "en": "Fishnet Crop Top (Black)",
+    "ch": "漁網露臍衫 (黑)",
+    "cn": "渔网露脐衫 (黑)"
+   },
+   "DesertCargo.Shirt_FishnetCrop93_Green": {
+    "en": "Fishnet Crop Top (Green)",
+    "ch": "漁網露臍衫 (綠)",
+    "cn": "渔网露脐衫 (绿)"
+   },
+   "DesertCargo.Shirt_FishnetCrop93_Pink": {
+    "en": "Fishnet Crop Top (Pink)",
+    "ch": "漁網露臍衫 (粉紅)",
+    "cn": "渔网露脐衫 (粉红)"
+   },
+   "DesertCargo.Shirt_FishnetCrop93_White": {
+    "en": "Fishnet Crop Top (White)",
+    "ch": "漁網露臍衫 (白)",
+    "cn": "渔网露脐衫 (白)"
+   },
+   "DesertCargo.Shirt_FlannelCPONavy": {
+    "en": "Navy Wool CPO Shirt (Buttoned)",
+    "ch": "CPO 羊毛襯衫 (海軍藍, 扣上)",
+    "cn": "CPO 羊毛衬衫 (海军蓝, 扣上)"
+   },
+   "DesertCargo.Shirt_FlannelCPONavy_Open": {
+    "en": "Navy Wool CPO Shirt (Open)",
+    "ch": "CPO 羊毛襯衫 (海軍藍, 敞開)",
+    "cn": "CPO 羊毛衬衫 (海军蓝, 敞开)"
+   },
+   "DesertCargo.Shirt_FlannelCPONavy_Open_Rolled": {
+    "en": "Navy Wool CPO Shirt (Open, Sleeves Rolled)",
+    "ch": "CPO 羊毛襯衫 (海軍藍, 敞開, 捲袖)",
+    "cn": "CPO 羊毛衬衫 (海军蓝, 敞开, 卷袖)"
+   },
+   "DesertCargo.Shirt_FlannelCPONavy_Open_RolledElbow": {
+    "en": "Navy Wool CPO Shirt (Open, Sleeves to Elbow)",
+    "ch": "CPO 羊毛襯衫 (海軍藍, 敞開, 袖子捲至手肘)",
+    "cn": "CPO 羊毛衬衫 (海军蓝, 敞开, 卷至肘部)"
+   },
+   "DesertCargo.Shirt_FlannelCPONavy_Rolled": {
+    "en": "Navy Wool CPO Shirt (Buttoned, Sleeves Rolled)",
+    "ch": "CPO 羊毛襯衫 (海軍藍, 扣上, 捲袖)",
+    "cn": "CPO 羊毛衬衫 (海军蓝, 扣上, 卷袖)"
+   },
+   "DesertCargo.Shirt_FlannelCPONavy_RolledElbow": {
+    "en": "Navy Wool CPO Shirt (Buttoned, Sleeves to Elbow)",
+    "ch": "CPO 羊毛襯衫 (海軍藍, 扣上, 袖子捲至手肘)",
+    "cn": "CPO 羊毛衬衫 (海军蓝, 扣上, 卷至肘部)"
+   },
+   "DesertCargo.Shirt_FlannelCPONavy_Third": {
+    "en": "Navy Wool CPO Shirt (Open Collar)",
+    "ch": "CPO 羊毛襯衫 (海軍藍, 解開領口)",
+    "cn": "CPO 羊毛衬衫 (海军蓝, 解开领口)"
+   },
+   "DesertCargo.Shirt_FlannelCPONavy_Third_Rolled": {
+    "en": "Navy Wool CPO Shirt (Open Collar, Sleeves Rolled)",
+    "ch": "CPO 羊毛襯衫 (海軍藍, 解開領口, 捲袖)",
+    "cn": "CPO 羊毛衬衫 (海军蓝, 解开领口, 卷袖)"
+   },
+   "DesertCargo.Shirt_FlannelCPONavy_Third_RolledElbow": {
+    "en": "Navy Wool CPO Shirt (Open Collar, Sleeves to Elbow)",
+    "ch": "CPO 羊毛襯衫 (海軍藍, 解開領口, 袖子捲至手肘)",
+    "cn": "CPO 羊毛衬衫 (海军蓝, 解开领口, 卷至肘部)"
+   },
+   "DesertCargo.Shirt_HenleyWaffle93_Burgundy": {
+    "en": "Waffle Henley (Burgundy)",
+    "ch": "鬆餅格亨利衫 (酒紅)",
+    "cn": "华夫格亨利衫 (酒红)"
+   },
+   "DesertCargo.Shirt_HenleyWaffle93_Forest": {
+    "en": "Waffle Henley (Forest Green)",
+    "ch": "鬆餅格亨利衫 (森林綠)",
+    "cn": "华夫格亨利衫 (森林绿)"
+   },
+   "DesertCargo.Shirt_HenleyWaffle93_Natural": {
+    "en": "Waffle Henley (Natural)",
+    "ch": "鬆餅格亨利衫 (原色)",
+    "cn": "华夫格亨利衫 (原色)"
+   },
+   "DesertCargo.Shirt_LaceTop93_Black": {
+    "en": "Lace Top",
+    "ch": "蕾絲上衣",
+    "cn": "蕾丝上衣"
+   },
+   "DesertCargo.Shirt_MeshTank93": {
+    "en": "Mesh Basketball Tank Top",
+    "ch": "網眼籃球背心",
+    "cn": "网眼篮球背心"
+   },
+   "DesertCargo.Shirt_PoetShirt93_Black": {
+    "en": "Ruffled Poet Shirt (Black)",
+    "ch": "荷葉邊詩人襯衫 (黑)",
+    "cn": "荷叶边诗人衬衫 (黑)"
+   },
+   "DesertCargo.Shirt_PoetShirt93_White": {
+    "en": "Ruffled Poet Shirt (White)",
+    "ch": "荷葉邊詩人襯衫 (白)",
+    "cn": "荷叶边诗人衬衫 (白)"
+   },
+   "DesertCargo.Shirt_Rugby93_GreenWhite": {
+    "en": "Striped Rugby Shirt (Green and White)",
+    "ch": "條紋橄欖球衫 (綠白)",
+    "cn": "条纹橄榄球衫 (绿白)"
+   },
+   "DesertCargo.Shirt_Rugby93_NavyGold": {
+    "en": "Striped Rugby Shirt (Navy and Gold)",
+    "ch": "條紋橄欖球衫 (海軍藍配金)",
+    "cn": "条纹橄榄球衫 (海军蓝配金)"
+   },
+   "DesertCargo.Shirt_TubeTopKillfiger93": {
+    "en": "Tommy Killfiger Tube Top",
+    "ch": "Tommy Killfiger 平口上衣",
+    "cn": "Tommy Killfiger 抹胸上衣"
+   },
+   "DesertCargo.Shoes_BuckleBoot93_Black": {
+    "en": "Pointed Side-Buckle Boots",
+    "ch": "尖頭側扣靴",
+    "cn": "尖头侧扣靴"
+   },
+   "DesertCargo.Shoes_CanvasLowTop93": {
+    "en": "Canvas Low-Tops",
+    "ch": "帆布低筒鞋",
+    "cn": "帆布低帮鞋"
+   },
+   "DesertCargo.Shoes_DuckBoot93_Brown": {
+    "en": "Rubber-Bottom Duck Boots",
+    "ch": "橡膠底鴨子靴",
+    "cn": "橡胶底鸭子靴"
+   },
+   "DesertCargo.Shoes_HarnessBoot93_Black": {
+    "en": "Harness Boots",
+    "ch": "馬具靴",
+    "cn": "马具靴"
+   },
+   "DesertCargo.Shoes_JungleBoot93_Olive": {
+    "en": "Canvas Jungle Boots",
+    "ch": "帆布叢林靴",
+    "cn": "帆布丛林靴"
+   },
+   "DesertCargo.Shoes_LaceBoot93_Black": {
+    "en": "Tall Lace-Up Boots",
+    "ch": "高筒綁帶靴",
+    "cn": "高筒系带靴"
+   },
+   "DesertCargo.Shoes_MoonBoot93_Black": {
+    "en": "Moon Boots (Black)",
+    "ch": "月球靴 (黑)",
+    "cn": "月球靴 (黑)"
+   },
+   "DesertCargo.Shoes_MoonBoot93_Navy": {
+    "en": "Moon Boots (Navy)",
+    "ch": "月球靴 (海軍藍)",
+    "cn": "月球靴 (海军蓝)"
+   },
+   "DesertCargo.Shoes_MoonBoot93_Red": {
+    "en": "Moon Boots (Red)",
+    "ch": "月球靴 (紅)",
+    "cn": "月球靴 (红)"
+   },
+   "DesertCargo.Shoes_PennyLoafer93_Black": {
+    "en": "Penny Loafers (Black)",
+    "ch": "便士樂福鞋 (黑)",
+    "cn": "便士乐福鞋 (黑)"
+   },
+   "DesertCargo.Shoes_PennyLoafer93_Oxblood": {
+    "en": "Penny Loafers (Oxblood)",
+    "ch": "便士樂福鞋 (牛血紅)",
+    "cn": "便士乐福鞋 (牛血红)"
+   },
+   "DesertCargo.Shoes_RiverSandal93_Purple": {
+    "en": "Strap River Sandals (Purple)",
+    "ch": "綁帶溯溪涼鞋 (紫)",
+    "cn": "绑带溯溪凉鞋 (紫)"
+   },
+   "DesertCargo.Shoes_RiverSandal93_Teal": {
+    "en": "Strap River Sandals (Teal)",
+    "ch": "綁帶溯溪涼鞋 (藍綠)",
+    "cn": "绑带溯溪凉鞋 (蓝绿)"
+   },
+   "DesertCargo.Shoes_SnowBoot93_Tan": {
+    "en": "Felt-Lined Snow Boots",
+    "ch": "毛氈內襯雪靴",
+    "cn": "毛毡内衬雪地靴"
+   },
+   "DesertCargo.Shorts_BikeShorts93_Black": {
+    "en": "Spandex Bike Shorts (Black)",
+    "ch": "彈性纖維腳踏車短褲 (黑)",
+    "cn": "氨纶骑行短裤 (黑)"
+   },
+   "DesertCargo.Shorts_BikeShorts93_Pink": {
+    "en": "Spandex Bike Shorts (Black and Pink)",
+    "ch": "彈性纖維腳踏車短褲 (黑配粉紅)",
+    "cn": "氨纶骑行短裤 (黑配粉红)"
+   },
+   "DesertCargo.Shorts_BikeShorts93_Teal": {
+    "en": "Spandex Bike Shorts (Black and Teal)",
+    "ch": "彈性纖維腳踏車短褲 (黑配藍綠)",
+    "cn": "氨纶骑行短裤 (黑配蓝绿)"
+   },
+   "DesertCargo.Shorts_Cargo93_Beige": {
+    "en": "Cargo Shorts (Beige)",
+    "ch": "工裝短褲 (米色)",
+    "cn": "工装短裤 (米色)"
+   },
+   "DesertCargo.Shorts_Cargo93_Black": {
+    "en": "Cargo Shorts (Black)",
+    "ch": "工裝短褲 (黑)",
+    "cn": "工装短裤 (黑)"
+   },
+   "DesertCargo.Shorts_Cargo93_Blue": {
+    "en": "Cargo Shorts (Navy Blue)",
+    "ch": "工裝短褲 (海軍藍)",
+    "cn": "工装短裤 (海军蓝)"
+   },
+   "DesertCargo.Shorts_Cargo93_Brown": {
+    "en": "Cargo Shorts (Brown)",
+    "ch": "工裝短褲 (棕)",
+    "cn": "工装短裤 (棕)"
+   },
+   "DesertCargo.Skirt_LaceSkirt93_Black": {
+    "en": "Long Lace Skirt",
+    "ch": "蕾絲長裙",
+    "cn": "蕾丝长裙"
+   },
+   "DesertCargo.Skirt_VelvetSkirt93_Black": {
+    "en": "Long Velvet Skirt",
+    "ch": "天鵝絨長裙",
+    "cn": "天鹅绒长裙"
+   },
+   "DesertCargo.Sleeves_Fishnet93_Black": {
+    "en": "Torn Fishnet Sleeves",
+    "ch": "破洞漁網袖套",
+    "cn": "破洞渔网袖套"
+   },
+   "DesertCargo.Suspenders_Suspenders93_Navy": {
+    "en": "Suspenders (Navy)",
+    "ch": "吊帶 (海軍藍)",
+    "cn": "背带 (海军蓝)"
+   },
+   "DesertCargo.Suspenders_Suspenders93_Red": {
+    "en": "Suspenders (Red)",
+    "ch": "吊帶 (紅)",
+    "cn": "背带 (红)"
+   },
+   "DesertCargo.Tie_BoloTie93": {
+    "en": "Bolo Tie",
+    "ch": "波洛領帶",
+    "cn": "波洛领带"
+   },
+   "DesertCargo.Trousers_GymPants93_BlackWhite": {
+    "en": "Zebra-Stripe Gym Pants (Black and White)",
+    "ch": "斑馬紋運動褲 (黑白)",
+    "cn": "斑马纹运动裤 (黑白)"
+   },
+   "DesertCargo.Trousers_GymPants93_RedBlack": {
+    "en": "Zebra-Stripe Gym Pants (Red and Black)",
+    "ch": "斑馬紋運動褲 (紅黑)",
+    "cn": "斑马纹运动裤 (红黑)"
+   },
+   "DesertCargo.Trousers_GymPants93_TealPurple": {
+    "en": "Zebra-Stripe Gym Pants (Teal and Purple)",
+    "ch": "斑馬紋運動褲 (藍綠配紫)",
+    "cn": "斑马纹运动裤 (蓝绿配紫)"
+   },
+   "DesertCargo.Trousers_StirrupLeggings93_Black": {
+    "en": "Stirrup Leggings (Black)",
+    "ch": "踩腳內搭褲 (黑)",
+    "cn": "踩脚打底裤 (黑)"
+   },
+   "DesertCargo.Trousers_StirrupLeggings93_Burgundy": {
+    "en": "Stirrup Leggings (Burgundy)",
+    "ch": "踩腳內搭褲 (酒紅)",
+    "cn": "踩脚打底裤 (酒红)"
+   },
+   "DesertCargo.Trousers_StirrupLeggings93_Navy": {
+    "en": "Stirrup Leggings (Navy)",
+    "ch": "踩腳內搭褲 (海軍藍)",
+    "cn": "踩脚打底裤 (海军蓝)"
+   },
+   "DesertCargo.Trousers_StrapPants93_Black": {
+    "en": "Strap-and-Zipper Pants",
+    "ch": "綁帶拉鍊褲",
+    "cn": "绑带拉链裤"
+   },
+   "DesertCargo.Tshirt_CaveHillWidows93": {
+    "en": "Cave Hill Widows Band T-Shirt",
+    "ch": "Cave Hill Widows 樂團T恤",
+    "cn": "Cave Hill Widows乐队T恤"
+   },
+   "DesertCargo.Tshirt_Killfiger93": {
+    "en": "Tommy Killfiger T-Shirt",
+    "ch": "Tommy Killfiger T恤",
+    "cn": "Tommy Killfiger T恤"
+   },
+   "DesertCargo.Vest_DownVest93Open_Black": {
+    "en": "Down Vest (Black, Open)",
+    "ch": "羽絨背心 (黑, 敞開)",
+    "cn": "羽绒背心 (黑, 敞开)"
+   },
+   "DesertCargo.Vest_DownVest93Open_Navy": {
+    "en": "Down Vest (Navy, Open)",
+    "ch": "羽絨背心 (海軍藍, 敞開)",
+    "cn": "羽绒背心 (海军蓝, 敞开)"
+   },
+   "DesertCargo.Vest_DownVest93Open_Red": {
+    "en": "Down Vest (Red, Open)",
+    "ch": "羽絨背心 (紅, 敞開)",
+    "cn": "羽绒背心 (红, 敞开)"
+   },
+   "DesertCargo.Vest_DownVest93Open_Tan": {
+    "en": "Down Vest (Tan, Open)",
+    "ch": "羽絨背心 (棕褐, 敞開)",
+    "cn": "羽绒背心 (棕褐, 敞开)"
+   },
+   "DesertCargo.Vest_DownVest93_Black": {
+    "en": "Down Vest (Black)",
+    "ch": "羽絨背心 (黑)",
+    "cn": "羽绒背心 (黑)"
+   },
+   "DesertCargo.Vest_DownVest93_Navy": {
+    "en": "Down Vest (Navy)",
+    "ch": "羽絨背心 (海軍藍)",
+    "cn": "羽绒背心 (海军蓝)"
+   },
+   "DesertCargo.Vest_DownVest93_Red": {
+    "en": "Down Vest (Red)",
+    "ch": "羽絨背心 (紅)",
+    "cn": "羽绒背心 (红)"
+   },
+   "DesertCargo.Vest_DownVest93_Tan": {
+    "en": "Down Vest (Tan)",
+    "ch": "羽絨背心 (棕褐)",
+    "cn": "羽绒背心 (棕褐)"
+   },
+   "DesertCargo.Vest_VelvetVest93_Black": {
+    "en": "Velvet Vest (Black)",
+    "ch": "天鵝絨背心 (黑)",
+    "cn": "天鹅绒背心 (黑)"
+   },
+   "DesertCargo.Vest_VelvetVest93_Burgundy": {
+    "en": "Velvet Vest (Burgundy)",
+    "ch": "天鵝絨背心 (酒紅)",
+    "cn": "天鹅绒背心 (酒红)"
+   },
+   "DesertCargo.WalletChain93": {
+    "en": "Wallet Chain",
+    "ch": "錢包鍊",
+    "cn": "钱包链"
+   },
+   "DesertCargo.Wristbands_SpikeCuff93": {
+    "en": "Spiked Wrist Cuff",
+    "ch": "尖刺護腕",
+    "cn": "尖刺护腕"
+   },
+   "Base.Bag_ProtectiveCaseSmall_Mags_CAK762": {
+    "en": "Small Protective Case",
+    "ch": "小型防護箱",
+    "cn": "小型防护箱"
+   },
+   "Base.Bag_ProtectiveCaseSmall_Mags_JS14": {
+    "en": "Small Protective Case",
+    "ch": "小型防護箱",
+    "cn": "小型防护箱"
+   },
+   "Base.Bag_ProtectiveCaseSmall_Mags_M1911": {
+    "en": "Small Protective Case",
+    "ch": "小型防護箱",
+    "cn": "小型防护箱"
+   },
+   "Base.Bag_ProtectiveCaseSmall_Mags_M9": {
+    "en": "Small Protective Case",
+    "ch": "小型防護箱",
+    "cn": "小型防护箱"
+   },
+   "Base.Bag_ProtectiveCaseSmall_Mags_MSR3030": {
+    "en": "Small Protective Case",
+    "ch": "小型防護箱",
+    "cn": "小型防护箱"
+   },
+   "Base.Bag_ProtectiveCaseSmall_Mags_MSR788": {
+    "en": "Small Protective Case",
+    "ch": "小型防護箱",
+    "cn": "小型防护箱"
+   },
+   "Base.Bag_ProtectiveCaseSmall_Mags_RGR1022": {
+    "en": "Small Protective Case",
+    "ch": "小型防護箱",
+    "cn": "小型防护箱"
+   },
+   "Base.Bag_ProtectiveCaseSmall_Mags_RGR30": {
+    "en": "Small Protective Case",
+    "ch": "小型防護箱",
+    "cn": "小型防护箱"
+   },
+   "Base.Bag_ProtectiveCaseSmall_Mags_SG2450": {
+    "en": "Small Protective Case",
+    "ch": "小型防護箱",
+    "cn": "小型防护箱"
+   },
+   "Base.Bag_ProtectiveCaseSmall_Mags_SN5906": {
+    "en": "Small Protective Case",
+    "ch": "小型防護箱",
+    "cn": "小型防护箱"
+   },
+   "Base.Bag_ProtectiveCase_Mags_Army": {
+    "en": "Protective Case - Military",
+    "ch": "軍用防護箱",
+    "cn": "军用防护箱"
+   },
+   "Base.Bag_ProtectiveCase_Mags_Mixed": {
+    "en": "Protective Case",
+    "ch": "防護箱",
+    "cn": "防护箱"
+   },
+   "Base.Bag_ProtectiveCase_Mags_Police": {
+    "en": "Protective Case",
+    "ch": "防護箱",
+    "cn": "防护箱"
+   },
+   "Base.Bag_ProtectiveCase_Mags_SWAT": {
+    "en": "Protective Case",
+    "ch": "防護箱",
+    "cn": "防护箱"
+   },
+   "Base.FL53_Clip": {
+    "en": "FL-53 Magazine",
+    "ch": "FL-53 彈匣",
+    "cn": "FL-53 弹匣"
+   },
+   "Base.FL53_Rifle": {
+    "en": "FL-53 Rifle",
+    "ch": "FL-53 步槍",
+    "cn": "FL-53 步枪"
+   },
+   "Base.MFS_M320": {
+    "en": "MFS M320 Grenade Launcher Mode",
+    "ch": "MFS M320榴彈發射器模式",
+    "cn": "MFS M320榴弹发射器模式"
+   },
+   "Base.SG2355_Clip": {
+    "en": "SG-2355 Magazine",
+    "ch": "SG-2355 彈匣",
+    "cn": "SG-2355 弹匣"
+   },
+   "Base.SG2355_Pistol": {
+    "en": "SG-2355 Pistol",
+    "ch": "SG-2355 手槍",
+    "cn": "SG-2355 手枪"
+   },
+   "Base.SG2450_Clip": {
+    "en": "SG-2450 Magazine",
+    "ch": "SG-2450 彈匣",
+    "cn": "SG-2450 弹匣"
+   },
+   "Base.SG2450_Pistol": {
+    "en": "SG-2450 Pistol",
+    "ch": "SG-2450 手槍",
+    "cn": "SG-2450 手枪"
+   },
+   "GSmith.CaliberPartsLargeCarton": {
+    "en": "Carton of Large Caliber Parts",
+    "ch": "箱裝大口徑零件",
+    "cn": "箱装大口径零件"
+   },
+   "GSmith.CaliberPartsMediumCarton": {
+    "en": "Carton of Medium Caliber Parts",
+    "ch": "箱裝中口徑零件",
+    "cn": "箱装中口径零件"
+   },
+   "GSmith.CaliberPartsSmallCarton": {
+    "en": "Carton of Small Caliber Parts",
+    "ch": "箱裝小口徑零件",
+    "cn": "箱装小口径零件"
+   },
+   "GSmith.CaliberPartsSpecialCarton": {
+    "en": "Carton of Special Caliber Parts",
+    "ch": "箱裝特殊口徑零件",
+    "cn": "箱装特殊口径零件"
+   },
+   "Gunpart.M320_cat": {
+    "en": "M320 Grenade Launcher",
+    "ch": "M320 榴彈發射器",
+    "cn": "M320 榴弹发射器"
+   },
+   "Gunpart.MFS_M320": {
+    "en": "MFS M320 Grenade Launcher (New)",
+    "ch": "MFS M320榴彈發射器 (新版)",
+    "cn": "MFS M320榴弹发射器 (新版)"
+   },
+   "Gunpart.chainsaw1_cat": {
+    "en": "Underbarrel Chainsaw",
+    "ch": "下掛式電鋸",
+    "cn": "下挂式电锯"
+   },
+   "GunsOfTien.762x25_Casing": {
+    "en": "7.62x25mm Tokarev Casing",
+    "ch": "7.62x25mm托卡列夫彈殼",
+    "cn": "7.62x25mm托卡列夫弹壳"
+   },
+   "GunsOfTien.9x18_Casing": {
+    "en": "9x18mm Makarov Casing",
+    "ch": "9x18mm馬卡洛夫彈殼",
+    "cn": "9x18mm马卡洛夫弹壳"
+   },
+   "GunsOfTien.FixedBayonet_F2000": {
+    "en": "F2000 Assault Rifle (Bayonet Fixed)",
+    "ch": "F2000自動步槍 (已上刺刀)",
+    "cn": "F2000突击步枪 (已上刺刀)"
+   },
+   "GunsOfTien.FixedBayonet_F2000TAC": {
+    "en": "F2000 Tactical Assault Rifle (Bayonet Fixed)",
+    "ch": "F2000戰術型自動步槍 (已上刺刀)",
+    "cn": "F2000战术型突击步枪 (已上刺刀)"
+   },
+   "GunsOfTienPost93.127x55_Casing": {
+    "en": "12.7x55mm Casing",
+    "ch": "12.7x55mm彈殼",
+    "cn": "12.7x55mm弹壳"
+   },
+   "GunsOfTienPost93.57x28Magazine55_FIVESEVEN": {
+    "en": "Five-SeveN 55Rds 5.7x28mm Drum Magazine",
+    "ch": "赫斯塔爾57 5.7x28mm 55發彈鼓",
+    "cn": "Five-SeveN 55发5.7x28mm弹鼓"
+   },
+   "GunsOfTienPost93.68x51_Casing": {
+    "en": "6.8x51mm Casing",
+    "ch": "6.8x51mm彈殼",
+    "cn": "6.8x51mm弹壳"
+   },
+   "GunsOfTienPost93.9x19Magazine17_M17": {
+    "en": "M17 17Rds 9x19mm Magazine",
+    "ch": "M17 9x19mm 17發彈匣",
+    "cn": "M17 17发9x19mm弹匣"
+   },
+   "GunsOfTienPost93.9x19Magazine21_M17": {
+    "en": "M17 21Rds 9x19mm Extended Magazine",
+    "ch": "M17 9x19mm 21發加長彈匣",
+    "cn": "M17 21发9x19mm加长弹匣"
+   },
+   "GunsOfTienPost93.9x19Magazine23_M17": {
+    "en": "M17 23Rds 9x19mm Extended Magazine",
+    "ch": "M17 9x19mm 23發加長彈匣",
+    "cn": "M17 23发9x19mm加长弹匣"
+   },
+   "GunsOfTienPost93.AR57": {
+    "en": "AR-57 PDW",
+    "ch": "AR-57 PDW",
+    "cn": "AR-57 PDW"
+   },
+   "GunsOfTienPost93.AR57ULTC": {
+    "en": "AR-57 ULT Carbine",
+    "ch": "AR-57 ULT卡賓槍",
+    "cn": "AR-57 ULT卡宾枪"
+   },
+   "GunsOfTienPost93.AR57ULTC_Integrated_Rail_Down": {
+    "en": "AR-57 ULT Carbine Integrated Rail (Down)",
+    "ch": "AR-57 ULT卡賓槍整合導軌 (下)",
+    "cn": "AR-57 ULT卡宾枪一体式导轨 (下)"
+   },
+   "GunsOfTienPost93.AR57ULTC_Integrated_Rail_Left": {
+    "en": "AR-57 ULT Carbine Integrated Rail (Left)",
+    "ch": "AR-57 ULT卡賓槍整合導軌 (左)",
+    "cn": "AR-57 ULT卡宾枪一体式导轨 (左)"
+   },
+   "GunsOfTienPost93.AR57ULTC_Integrated_Rail_Right": {
+    "en": "AR-57 ULT Carbine Integrated Rail (Right)",
+    "ch": "AR-57 ULT卡賓槍整合導軌 (右)",
+    "cn": "AR-57 ULT卡宾枪一体式导轨 (右)"
+   },
+   "GunsOfTienPost93.AR57ULTC_Integrated_Rail_Up": {
+    "en": "AR-57 ULT Carbine Integrated Rail (Up)",
+    "ch": "AR-57 ULT卡賓槍整合導軌 (上)",
+    "cn": "AR-57 ULT卡宾枪一体式导轨 (上)"
+   },
+   "GunsOfTienPost93.AR57ULTC_Integrated_Stock_Deployed": {
+    "en": "AR-57 ULT Carbine Integrated Stock (Extended)",
+    "ch": "AR-57 ULT卡賓槍整合槍托 (伸長)",
+    "cn": "AR-57 ULT卡宾枪一体式枪托 (伸长)"
+   },
+   "GunsOfTienPost93.AR57ULTC_Integrated_Stock_Folded": {
+    "en": "AR-57 ULT Carbine Integrated Stock (Collapsed)",
+    "ch": "AR-57 ULT卡賓槍整合槍托 (收縮)",
+    "cn": "AR-57 ULT卡宾枪一体式枪托 (收缩)"
+   },
+   "GunsOfTienPost93.AR57_Integrated_Rail_Down": {
+    "en": "AR-57 PDW Integrated Rail (Down)",
+    "ch": "AR-57 PDW整合導軌 (下)",
+    "cn": "AR-57 PDW一体式导轨 (下)"
+   },
+   "GunsOfTienPost93.AR57_Integrated_Rail_Left": {
+    "en": "AR-57 PDW Integrated Rail (Left)",
+    "ch": "AR-57 PDW整合導軌 (左)",
+    "cn": "AR-57 PDW一体式导轨 (左)"
+   },
+   "GunsOfTienPost93.AR57_Integrated_Rail_Right": {
+    "en": "AR-57 PDW Integrated Rail (Right)",
+    "ch": "AR-57 PDW整合導軌 (右)",
+    "cn": "AR-57 PDW一体式导轨 (右)"
+   },
+   "GunsOfTienPost93.AR57_Integrated_Rail_Up": {
+    "en": "AR-57 PDW Integrated Rail (Up)",
+    "ch": "AR-57 PDW整合導軌 (上)",
+    "cn": "AR-57 PDW一体式导轨 (上)"
+   },
+   "GunsOfTienPost93.AR57_Integrated_Stock_Deployed": {
+    "en": "AR-57 PDW Integrated Stock (Extended)",
+    "ch": "AR-57 PDW整合槍托 (伸長)",
+    "cn": "AR-57 PDW一体式枪托 (伸长)"
+   },
+   "GunsOfTienPost93.AR57_Integrated_Stock_Folded": {
+    "en": "AR-57 PDW Integrated Stock (Collapsed)",
+    "ch": "AR-57 PDW整合槍托 (收縮)",
+    "cn": "AR-57 PDW一体式枪托 (收缩)"
+   },
+   "GunsOfTienPost93.BANSHEE5": {
+    "en": "Banshee Mk57 5in",
+    "ch": "Banshee Mk57 5吋",
+    "cn": "Banshee Mk57 5英寸"
+   },
+   "GunsOfTienPost93.BANSHEE5_Integrated_Rail_Down": {
+    "en": "Banshee Mk57 5in Integrated Rail (Down)",
+    "ch": "Banshee Mk57 5吋整合導軌 (下)",
+    "cn": "Banshee Mk57 5英寸一体式导轨 (下)"
+   },
+   "GunsOfTienPost93.BANSHEE5_Integrated_Rail_Left": {
+    "en": "Banshee Mk57 5in Integrated Rail (Left)",
+    "ch": "Banshee Mk57 5吋整合導軌 (左)",
+    "cn": "Banshee Mk57 5英寸一体式导轨 (左)"
+   },
+   "GunsOfTienPost93.BANSHEE5_Integrated_Rail_Right": {
+    "en": "Banshee Mk57 5in Integrated Rail (Right)",
+    "ch": "Banshee Mk57 5吋整合導軌 (右)",
+    "cn": "Banshee Mk57 5英寸一体式导轨 (右)"
+   },
+   "GunsOfTienPost93.BANSHEE5_Integrated_Rail_Up": {
+    "en": "Banshee Mk57 5in Integrated Rail (Up)",
+    "ch": "Banshee Mk57 5吋整合導軌 (上)",
+    "cn": "Banshee Mk57 5英寸一体式导轨 (上)"
+   },
+   "GunsOfTienPost93.BANSHEE5_Integrated_Stock_Deployed": {
+    "en": "Banshee Mk57 5in Integrated Stock (Deployed)",
+    "ch": "Banshee Mk57 5吋整合槍托 (展開)",
+    "cn": "Banshee Mk57 5英寸一体式枪托 (展开)"
+   },
+   "GunsOfTienPost93.BANSHEE5_Integrated_Stock_Folded": {
+    "en": "Banshee Mk57 5in Integrated Stock (Folded)",
+    "ch": "Banshee Mk57 5吋整合槍托 (摺疊)",
+    "cn": "Banshee Mk57 5英寸一体式枪托 (折叠)"
+   },
+   "GunsOfTienPost93.BANSHEE8": {
+    "en": "Banshee Mk57 8in",
+    "ch": "Banshee Mk57 8吋",
+    "cn": "Banshee Mk57 8英寸"
+   },
+   "GunsOfTienPost93.BANSHEE8_Integrated_Rail_Down": {
+    "en": "Banshee Mk57 8in Integrated Rail (Down)",
+    "ch": "Banshee Mk57 8吋整合導軌 (下)",
+    "cn": "Banshee Mk57 8英寸一体式导轨 (下)"
+   },
+   "GunsOfTienPost93.BANSHEE8_Integrated_Rail_Left": {
+    "en": "Banshee Mk57 8in Integrated Rail (Left)",
+    "ch": "Banshee Mk57 8吋整合導軌 (左)",
+    "cn": "Banshee Mk57 8英寸一体式导轨 (左)"
+   },
+   "GunsOfTienPost93.BANSHEE8_Integrated_Rail_Right": {
+    "en": "Banshee Mk57 8in Integrated Rail (Right)",
+    "ch": "Banshee Mk57 8吋整合導軌 (右)",
+    "cn": "Banshee Mk57 8英寸一体式导轨 (右)"
+   },
+   "GunsOfTienPost93.BANSHEE8_Integrated_Rail_Up": {
+    "en": "Banshee Mk57 8in Integrated Rail (Up)",
+    "ch": "Banshee Mk57 8吋整合導軌 (上)",
+    "cn": "Banshee Mk57 8英寸一体式导轨 (上)"
+   },
+   "GunsOfTienPost93.BANSHEE8_Integrated_Stock_Deployed": {
+    "en": "Banshee Mk57 8in Integrated Stock (Deployed)",
+    "ch": "Banshee Mk57 8吋整合槍托 (展開)",
+    "cn": "Banshee Mk57 8英寸一体式枪托 (展开)"
+   },
+   "GunsOfTienPost93.BANSHEE8_Integrated_Stock_Folded": {
+    "en": "Banshee Mk57 8in Integrated Stock (Folded)",
+    "ch": "Banshee Mk57 8吋整合槍托 (摺疊)",
+    "cn": "Banshee Mk57 8英寸一体式枪托 (折叠)"
+   },
+   "GunsOfTienPost93.F2000": {
+    "en": "F2000 Assault Rifle",
+    "ch": "F2000自動步槍",
+    "cn": "F2000突击步枪"
+   },
+   "GunsOfTienPost93.F2000GL": {
+    "en": "F2000 Assault Rifle with LG1",
+    "ch": "F2000自動步槍 (附LG1)",
+    "cn": "F2000突击步枪 (带LG1)"
+   },
+   "GunsOfTienPost93.F2000GL_LG1": {
+    "en": "LG1 Grenade Launcher",
+    "ch": "LG1榴彈發射器",
+    "cn": "LG1榴弹发射器"
+   },
+   "GunsOfTienPost93.F2000GL_LG1_Integrated": {
+    "en": "LG1 Integrated Grenade Launcher",
+    "ch": "LG1整合榴彈發射器",
+    "cn": "LG1一体式榴弹发射器"
+   },
+   "GunsOfTienPost93.F2000TAC": {
+    "en": "F2000 Tactical Assault Rifle",
+    "ch": "F2000戰術型自動步槍",
+    "cn": "F2000战术型突击步枪"
+   },
+   "GunsOfTienPost93.F2000TAC_Integrated_Rail_Up": {
+    "en": "F2000 Tactical Integrated Rail (Up)",
+    "ch": "F2000戰術型整合導軌 (上)",
+    "cn": "F2000战术型一体式导轨 (上)"
+   },
+   "GunsOfTienPost93.F2000_Integrated_Scope": {
+    "en": "F2000 Integrated Scope",
+    "ch": "F2000整合瞄準鏡",
+    "cn": "F2000一体式瞄准镜"
+   },
+   "GunsOfTienPost93.M17": {
+    "en": "M17 Pistol",
+    "ch": "M17手槍",
+    "cn": "M17手枪"
+   },
+   "GunsOfTienPost93.M18": {
+    "en": "M18 Pistol",
+    "ch": "M18手槍",
+    "cn": "M18手枪"
+   },
+   "GunsOfTienPost93.P50": {
+    "en": "P50 Pistol",
+    "ch": "P50手槍",
+    "cn": "P50手枪"
+   },
+   "GunsOfTienPost93.P50_Integrated_Rail_Up": {
+    "en": "P50 Integrated Rail (Up)",
+    "ch": "P50整合導軌 (上)",
+    "cn": "P50一体式导轨 (上)"
+   },
+   "Base.EllieTacticalBackpack": {
+    "en": "FEDRA Tactical Backpack",
+    "ch": "FEDRA 戰術背包",
+    "cn": "FEDRA 战术背包"
+   },
+   "Base.KFRRecipeMagazine": {
+    "en": "Melixirism's Secret Rabbit Recipe",
+    "ch": "Melixirism 的秘傳兔肉食譜",
+    "cn": "Melixirism 的秘传兔肉食谱"
+   },
+   "Base.KentuckyFriedRabbit": {
+    "en": "Kentucky Fried Rabbit",
+    "ch": "肯塔基炸兔",
+    "cn": "肯塔基炸兔"
    }
   },
   "Print_Media.json": {
@@ -372775,6 +374135,311 @@
     "en": "Produce 12.7x55mm STs-130VPS",
     "ch": "生產12.7x55mm STs-130VPS子彈 (穿甲)",
     "cn": "生产12.7x55mm STs-130VPS子弹 (穿甲)"
+   },
+   "GSmithCraft_3030Bullets_x100": {
+    "en": "Make .30-30 Round (x100)",
+    "ch": "製作.30-30子彈 (x100)",
+    "cn": "制作.30-30子弹 (x100)"
+   },
+   "GSmithCraft_SWMG_3030_Bullet_x100": {
+    "en": "Make .30-30 Round (x100)",
+    "ch": "製作.30-30子彈 (x100)",
+    "cn": "制作.30-30子弹 (x100)"
+   },
+   "GSmithCraft_308Bullets_x100": {
+    "en": "Make 7.62x51mm Round (x100)",
+    "ch": "製作7.62x51mm子彈 (x100)",
+    "cn": "制作7.62x51mm子弹 (x100)"
+   },
+   "GSmithCraft_SWMG_762x51_Bullet_x100": {
+    "en": "Make 7.62x51mm Round (x100)",
+    "ch": "製作7.62x51mm子彈 (x100)",
+    "cn": "制作7.62x51mm子弹 (x100)"
+   },
+   "GSmithCraft_556Bullets_x100": {
+    "en": "Make 5.56x45mm Round (x100)",
+    "ch": "製作5.56x45mm子彈 (x100)",
+    "cn": "制作5.56x45mm子弹 (x100)"
+   },
+   "GSmithCraft_SWMG_556x45_Bullet_x100": {
+    "en": "Make 5.56x45mm Round (x100)",
+    "ch": "製作5.56x45mm子彈 (x100)",
+    "cn": "制作5.56x45mm子弹 (x100)"
+   },
+   "GSmithCraft_Bullets357_x100": {
+    "en": "Make .357 Magnum Round (x100)",
+    "ch": "製作.357 Magnum子彈 (x100)",
+    "cn": "制作.357 Magnum子弹 (x100)"
+   },
+   "GSmithCraft_SWMG_357_Bullet_x100": {
+    "en": "Make .357 Magnum Round (x100)",
+    "ch": "製作.357 Magnum子彈 (x100)",
+    "cn": "制作.357 Magnum子弹 (x100)"
+   },
+   "GSmithCraft_Bullets38_x100": {
+    "en": "Make .38 Special Round (x100)",
+    "ch": "製作.38 Special子彈 (x100)",
+    "cn": "制作.38 Special子弹 (x100)"
+   },
+   "GSmithCraft_SWMG_38_Bullet_x100": {
+    "en": "Make .38 Special Round (x100)",
+    "ch": "製作.38 Special子彈 (x100)",
+    "cn": "制作.38 Special子弹 (x100)"
+   },
+   "GSmithCraft_Bullets44_x100": {
+    "en": "Make .44 Magnum Round (x100)",
+    "ch": "製作.44 Magnum子彈 (x100)",
+    "cn": "制作.44 Magnum子弹 (x100)"
+   },
+   "GSmithCraft_SWMG_44_Bullet_x100": {
+    "en": "Make .44 Magnum Round (x100)",
+    "ch": "製作.44 Magnum子彈 (x100)",
+    "cn": "制作.44 Magnum子弹 (x100)"
+   },
+   "GSmithCraft_Bullets45_x100": {
+    "en": "Make .45 ACP Round (x100)",
+    "ch": "製作.45 ACP子彈 (x100)",
+    "cn": "制作.45 ACP子弹 (x100)"
+   },
+   "GSmithCraft_SWMG_45_Bullet_x100": {
+    "en": "Make .45 ACP Round (x100)",
+    "ch": "製作.45 ACP子彈 (x100)",
+    "cn": "制作.45 ACP子弹 (x100)"
+   },
+   "GSmithCraft_Bullets9mm_x100": {
+    "en": "Make 9x19mm Round (x100)",
+    "ch": "製作9x19mm子彈 (x100)",
+    "cn": "制作9x19mm子弹 (x100)"
+   },
+   "GSmithCraft_SWMG_9x19_Bullet_x100": {
+    "en": "Make 9x19mm Round (x100)",
+    "ch": "製作9x19mm子彈 (x100)",
+    "cn": "制作9x19mm子弹 (x100)"
+   },
+   "GSmithCraft_PSA_12x70ShotgunShells_x100": {
+    "en": "Make 12x70 Shotgun Shells (x100)",
+    "ch": "製作12x70霰彈 (x100)",
+    "cn": "制作12x70霰弹 (x100)"
+   },
+   "GSmithCraft_PSA_23x75ShotgunShells_x100": {
+    "en": "Make 23x75mmR Shells (x100)",
+    "ch": "製作23x75mmR霰彈 (x100)",
+    "cn": "制作23x75mmR霰弹 (x100)"
+   },
+   "GSmithCraft_PSA_Bullets22LR_x100": {
+    "en": "Make .22LR Rounds (x100)",
+    "ch": "製作.22LR子彈 (x100)",
+    "cn": "制作.22LR子弹 (x100)"
+   },
+   "GSmithCraft_PSA_Bullets545x39_x100": {
+    "en": "Make 5.45x39 Rounds (x100)",
+    "ch": "製作5.45x39子彈 (x100)",
+    "cn": "制作5.45x39子弹 (x100)"
+   },
+   "GSmithCraft_PSA_Bullets762x25_x100": {
+    "en": "Make 7.62x25 Rounds (x100)",
+    "ch": "製作7.62x25子彈 (x100)",
+    "cn": "制作7.62x25子弹 (x100)"
+   },
+   "GSmithCraft_PSA_Bullets762x38R_x100": {
+    "en": "Make 7.62x38R Rounds (x100)",
+    "ch": "製作7.62x38R子彈 (x100)",
+    "cn": "制作7.62x38R子弹 (x100)"
+   },
+   "GSmithCraft_PSA_Bullets762x39_x100": {
+    "en": "Make 7.62x39 Rounds (x100)",
+    "ch": "製作7.62x39子彈 (x100)",
+    "cn": "制作7.62x39子弹 (x100)"
+   },
+   "GSmithCraft_PSA_Bullets762x54R_x100": {
+    "en": "Make 7.62x54R Rounds (x100)",
+    "ch": "製作7.62x54R子彈 (x100)",
+    "cn": "制作7.62x54R子弹 (x100)"
+   },
+   "GSmithCraft_PSA_Bullets765x21mm_x100": {
+    "en": "Make 7.65x21mm Rounds (x100)",
+    "ch": "製作7.65x21mm子彈 (x100)",
+    "cn": "制作7.65x21mm子弹 (x100)"
+   },
+   "GSmithCraft_PSA_Bullets9x18mm_x100": {
+    "en": "Make 9x18mm Rounds (x100)",
+    "ch": "製作9x18mm子彈 (x100)",
+    "cn": "制作9x18mm子弹 (x100)"
+   },
+   "GSmithCraft_PSA_Bullets9x19mm_x100": {
+    "en": "Make 9x19mm Rounds (x100)",
+    "ch": "製作9x19mm子彈 (x100)",
+    "cn": "制作9x19mm子弹 (x100)"
+   },
+   "GSmithCraft_PSA_Bullets9x39mm_x100": {
+    "en": "Make 9x39mm Rounds (x100)",
+    "ch": "製作9x39mm子彈 (x100)",
+    "cn": "制作9x39mm子弹 (x100)"
+   },
+   "GSmithCraft_SWMG_12Gauge_Shell_Buckshot_x100": {
+    "en": "Make 12 Gauge Buckshot Shell (x100)",
+    "ch": "製作12號鹿彈 (x100)",
+    "cn": "制作12号鹿弹 (x100)"
+   },
+   "GSmithCraft_SWMG_12Gauge_Shell_Slug_x100": {
+    "en": "Make 12 Gauge Slug Shell (x100)",
+    "ch": "製作12號獨頭彈 (x100)",
+    "cn": "制作12号独头弹 (x100)"
+   },
+   "GSmithCraft_SWMG_223_Bullet_x100": {
+    "en": "Make .223 Remington Round (x100)",
+    "ch": "製作.223 Remington子彈 (x100)",
+    "cn": "制作.223 Remington子弹 (x100)"
+   },
+   "GSmithCraft_SWMG_2Bore_Bullet_x100": {
+    "en": "Make 2 Bore Bullet (x100)",
+    "ch": "製作2號子彈 (x100)",
+    "cn": "制作2号子弹 (x100)"
+   },
+   "GSmithCraft_SWMG_3006_Bullet_x100": {
+    "en": "Make .30-06 Springfield Round (x100)",
+    "ch": "製作.30-06 Springfield子彈 (x100)",
+    "cn": "制作.30-06 Springfield子弹 (x100)"
+   },
+   "GSmithCraft_SWMG_308_Bullet_x100": {
+    "en": "Make .308 Winchester Round (x100)",
+    "ch": "製作.308 Winchester子彈 (x100)",
+    "cn": "制作.308 Winchester子弹 (x100)"
+   },
+   "GSmithCraft_SWMG_4570_Bullet_x100": {
+    "en": "Make .45-70 Government Round (x100)",
+    "ch": "製作.45-70 Government子彈 (x100)",
+    "cn": "制作.45-70 Government子弹 (x100)"
+   },
+   "GSmithCraft_SWMG_50_Bullet_x100": {
+    "en": "Make .50 AE Round (x100)",
+    "ch": "製作.50 AE子彈 (x100)",
+    "cn": "制作.50 AE子弹 (x100)"
+   },
+   "GSmithCraft_SWMG_545x39_Bullet_x100": {
+    "en": "Make 5.45x39mm Round (x100)",
+    "ch": "製作5.45x39mm子彈 (x100)",
+    "cn": "制作5.45x39mm子弹 (x100)"
+   },
+   "GSmithCraft_SWMG_556x45_Bullet_ArmorPiercing_x100": {
+    "en": "Make 5.56x45mm Armor Piercing Round (x100)",
+    "ch": "製作5.56x45mm穿甲彈 (x100)",
+    "cn": "制作5.56x45mm穿甲弹 (x100)"
+   },
+   "GSmithCraft_SWMG_556x45_Bullet_HollowPoint_x100": {
+    "en": "Make 5.56x45mm Hollow Point Round (x100)",
+    "ch": "製作5.56x45mm空尖彈 (x100)",
+    "cn": "制作5.56x45mm空尖弹 (x100)"
+   },
+   "GSmithCraft_SWMG_556x45_Bullet_Overpressured_x100": {
+    "en": "Make 5.56x45mm [+P] Round (x100)",
+    "ch": "製作5.56x45mm [+P] 子彈 (x100)",
+    "cn": "制作5.56x45mm [+P] 子弹 (x100)"
+   },
+   "GSmithCraft_SWMG_556x45_Bullet_Subsonic_x100": {
+    "en": "Make 5.56x45mm Subsonic Round (x100)",
+    "ch": "製作5.56x45mm亞音速彈 (x100)",
+    "cn": "制作5.56x45mm亚音速弹 (x100)"
+   },
+   "GSmithCraft_SWMG_762x39_Bullet_x100": {
+    "en": "Make 7.62x39mm Round (x100)",
+    "ch": "製作7.62x39mm子彈 (x100)",
+    "cn": "制作7.62x39mm子弹 (x100)"
+   },
+   "GSmithCraft_VFE_762Bullets_x100": {
+    "en": "Make 7.62x39mm Round (x100)",
+    "ch": "製作7.62x39mm子彈 (x100)",
+    "cn": "制作7.62x39mm子弹 (x100)"
+   },
+   "GSmithCraft_SWMG_762x54_Bullet_x100": {
+    "en": "Make 7.62x54mm Round (x100)",
+    "ch": "製作7.62x54mm子彈 (x100)",
+    "cn": "制作7.62x54mm子弹 (x100)"
+   },
+   "GSmithCraft_SWMG_9x39_Bullet_x100": {
+    "en": "Make 9x39mm Round (x100)",
+    "ch": "製作9x39mm子彈 (x100)",
+    "cn": "制作9x39mm子弹 (x100)"
+   },
+   "GSmithCraft_ShotgunShells_x100": {
+    "en": "Make 12g Round (x100)",
+    "ch": "製作12號霰彈 (x100)",
+    "cn": "制作12号霰弹 (x100)"
+   },
+   "GSmithCraft_VFE_223Bullets_x100": {
+    "en": "Make .223 Rounds (x100)",
+    "ch": "製作.223子彈 (x100)",
+    "cn": "制作.223子弹 (x100)"
+   },
+   "GSmithCraft_VFE_22Bullets_x100": {
+    "en": "Make .22 Rounds (x100)",
+    "ch": "製作.22子彈 (x100)",
+    "cn": "制作.22子弹 (x100)"
+   },
+   "GSmithCraft_VFE_308BulletsLinked_x100": {
+    "en": "Make Linked 7.62x51mm Round (x100)",
+    "ch": "製作彈鏈連結 7.62x51mm 彈藥 (x100)",
+    "cn": "制作弹链连结 7.62x51mm 弹药 (x100)"
+   },
+   "GSmithGatherGunpowder_x100": {
+    "en": "Gather Gunpowder (x100)",
+    "ch": "收集火藥 (x100)",
+    "cn": "收集火药 (x100)"
+   },
+   "GSmithOpenCaliberPartsLargeCarton": {
+    "en": "Open Carton of Large Caliber Parts",
+    "ch": "打開箱裝大口徑零件",
+    "cn": "打开箱装大口径零件"
+   },
+   "GSmithOpenCaliberPartsMediumCarton": {
+    "en": "Open Carton of Medium Caliber Parts",
+    "ch": "打開箱裝中口徑零件",
+    "cn": "打开箱装中口径零件"
+   },
+   "GSmithOpenCaliberPartsSmallCarton": {
+    "en": "Open Carton of Small Caliber Parts",
+    "ch": "打開箱裝小口徑零件",
+    "cn": "打开箱装小口径零件"
+   },
+   "GSmithOpenCaliberPartsSpecialCarton": {
+    "en": "Open Carton of Special Caliber Parts",
+    "ch": "打開箱裝特殊口徑零件",
+    "cn": "打开箱装特殊口径零件"
+   },
+   "GSmithPackCaliberPartsLargeCarton": {
+    "en": "Pack Carton of Large Caliber Parts",
+    "ch": "將大口徑零件裝箱",
+    "cn": "将大口径零件装箱"
+   },
+   "GSmithPackCaliberPartsMediumCarton": {
+    "en": "Pack Carton of Medium Caliber Parts",
+    "ch": "將中口徑零件裝箱",
+    "cn": "将中口径零件装箱"
+   },
+   "GSmithPackCaliberPartsSmallCarton": {
+    "en": "Pack Carton of Small Caliber Parts",
+    "ch": "將小口徑零件裝箱",
+    "cn": "将小口径零件装箱"
+   },
+   "GSmithPackCaliberPartsSpecialCarton": {
+    "en": "Pack Carton of Special Caliber Parts",
+    "ch": "將特殊口徑零件裝箱",
+    "cn": "将特殊口径零件装箱"
+   },
+   "MFS_Convert_M320_To_MFS": {
+    "en": "Convert Legacy M320 to New M320",
+    "ch": "將舊版 M320 轉換為新版 M320",
+    "cn": "将旧版 M320 转换为新版 M320"
+   },
+   "MFS_Convert_MFS_To_M320": {
+    "en": "Convert New M320 to Legacy M320",
+    "ch": "將新版 M320 轉換為舊版 M320",
+    "cn": "将新版 M320 转换为旧版 M320"
+   },
+   "MFS_Craft_Empty_M320_Launcher": {
+    "en": "Assemble Empty M320 Grenade Launcher",
+    "ch": "組裝空載 M320 榴彈發射器",
+    "cn": "组装空载 M320 榴弹发射器"
    }
   },
   "Sandbox.json": {
@@ -424874,9 +426539,9 @@
     "cn": "扩大枪械出现范围"
    },
    "Sandbox_GunsOfTien_ExtendLootAreas_tooltip": {
-    "en": "Zombies carry guns far more often, and every gun, Guns of Marz's included, turns up in more places that bend reality but still make sense in game. Most police officers, soldiers, bandits, hunters, park rangers, survivalists and militia carry a gun (the game arms about one police zombie in four and one soldier or hunter in fifty), ghillie snipers always their rifle. Guns of Marz's post-1993 guns reach gun stores, SWAT armouries and police and civilian zombies, its short submachine guns shoulder holsters and drug labs, its imported pistols holsters, its Russian rifles criminals and survivalists, its M79 and M60 more soldiers, its Double Deuce hunters and its cowboy rifles gun stores and ranger stations. Guns that were still rare are found far more often: crowded spawners turn up more, and a gun that shared one slot with its siblings gets one of its own. Attachments (muzzle devices, chokes and suppressors, optics, foregrips, lights and lasers, bayonets) turn up in more places too: pistol and shotgun counters, police and army armouries, pawn shops, hunting lockers, home gun cabinets, survivalists' and hunters' trucks. With the Post-93 add-on, regular police also carry submachine guns, criminals Grozas, UMP45s and Vector 9mms, survivalists SCAR-Ls, HK416s and Groza-1s, civilians Five-seveNs and Vector SDPs, and the Post-93 civilian rifles can take the place of the game's own semi-automatic rifle wherever it spawns, homes included (only while Guns of Marz's vanilla weapon replacement is on). Guns of Marz's own guns get rarer in the spawners other guns join.\nOff = guns only turn up where they would in reality. A change takes effect the next time the game is loaded.",
-    "ch": "殭屍更常帶槍. 所有槍械, 包括馬茲槍械的槍, 都可能出現在更多地點. 有些地點不盡符合現實, 但在遊戲中仍說得通. 大多數警察、士兵、強盜、獵人、護林員、生存主義者與民兵殭屍都會帶槍; 穿吉利服的狙擊手一定帶著步槍. 相較之下, 原版大約每4名警察殭屍有1名帶槍, 士兵或獵人殭屍則是每50名有1名. 馬茲槍械中1993年後的槍會出現在槍店、SWAT軍械庫及警察與平民殭屍身上. 肩掛槍套與製毒場所可能出現短衝鋒槍, 槍套裡可能有進口手槍, 罪犯與生存主義者可能帶著俄製步槍. 更多士兵會帶著M79或M60, 獵人可能帶著Stolzer & Son of Kansas 2號口徑步槍, 槍店與護林站則可能找到牛仔步槍. 原本稀有的槍也更常見: 如果同一份掉落清單裡有很多種槍可抽, 就會更常抽到這份清單; 原本共用一個抽選名額的同系列槍款, 現在各有一個名額. 配件 (槍口裝置、喉縮與消音器、光學瞄具、前握把、戰術手電筒與雷射、刺刀) 也會出現在更多地點: 手槍與霰彈槍櫃台、警用與軍用軍械庫、當鋪、狩獵儲物櫃、家用槍櫃, 以及生存主義者與獵人的貨車. 啟用Post-93擴充包後, 一般警察也可能帶著衝鋒槍, 罪犯可能帶著Groza、UMP45或Vector 9mm衝鋒槍, 生存主義者可能帶著SCAR-L、HK416或Groza-1, 平民則可能帶著赫斯塔爾57手槍或Vector 9mm手槍. 若馬茲槍械的「啟用原版武器替換」已開啟, 任何原本會出現原版半自動步槍 (JS-14式步槍) 的地方, 包括住家, 都可能改為出現Post-93的民用步槍. 其他槍款加入同一份掉落清單後, 抽到馬茲槍械原有槍款的機會會降低.\n關閉 = 槍械只會出現在符合現實的地點. 變更會在下次載入遊戲時生效.",
-    "cn": "僵尸更常带枪. 所有枪械, 包括Marz的枪械中的枪, 都可能出现在更多地方. 有些地点不完全符合现实, 但在游戏中仍说得通. 大多数警察、士兵、匪徒、猎人、护林员、生存主义者和民兵僵尸都会带枪; 身穿吉利服的狙击手一定带着步枪. 相比之下, 原版大约每4名警察僵尸中有1名带枪, 士兵或猎人僵尸则是每50名中有1名. Marz的枪械中1993年后的枪会出现在枪店、SWAT军械库以及警察和平民僵尸身上. 肩挂枪套和制毒场所可能出现短冲锋枪, 枪套里可能有进口手枪, 罪犯和生存主义者可能带着俄制步枪. 更多士兵会带着M79或M60, 猎人可能带着Stolzer & Son of Kansas 2号口径步枪, 枪店和护林站则可能找到牛仔步枪. 原本稀有的枪也更常见: 如果同一份掉落列表里有很多枪型可抽取, 这份列表就会更常被抽中; 原本共用一个抽取名额的同系列枪型, 现在各有一个名额. 配件 (枪口装置、喉缩管和消音器、光学瞄具、前握把、战术手电和激光、刺刀) 也会出现在更多地点: 手枪和霰弹枪柜台、警用和军用军械库、当铺、狩猎储物柜、家用枪柜, 以及生存主义者和猎人的卡车. 启用Post-93扩展包后, 普通警察也可能携带冲锋枪, 罪犯可能携带Groza、UMP45或Vector 9mm冲锋枪, 生存主义者可能携带SCAR-L、HK416或Groza-1, 平民则可能携带赫斯塔尔57手枪或Vector 9mm手枪. 如果在Marz的枪械中开启了“启用原版武器替换”, 任何原本会出现原版半自动步枪 (JS-14式步枪) 的地方, 包括住宅, 都可能改为出现Post-93的民用步枪. 其他枪型加入同一份掉落列表后, 抽到Marz的枪械原有枪型的机会会降低.\n关闭 = 枪械只会出现在符合现实的地点. 更改将在下次加载游戏时生效."
+    "en": "Zombies carry guns far more often, and every gun, Guns of Marz's included, turns up in more places that bend reality but still make sense in game. Most police officers, soldiers, bandits, hunters, park rangers, survivalists and militia carry a gun (the game arms about one police zombie in four and one soldier or hunter in fifty), ghillie snipers always their rifle. Guns of Marz's post-1993 guns reach gun stores, SWAT armouries and police and civilian zombies, its short submachine guns shoulder holsters and drug labs, its imported pistols holsters, its Russian rifles criminals and survivalists, its M79 and M60 more soldiers, its Double Deuce hunters and its cowboy rifles gun stores and ranger stations. Guns that were still rare are found far more often: crowded spawners turn up more, and a gun that shared one slot with its siblings gets one of its own. Attachments (muzzle devices, chokes and suppressors, optics, foregrips, lights and lasers, bayonets) turn up in more places too: pistol and shotgun counters, police and army armouries, pawn shops, hunting lockers, home gun cabinets, survivalists' and hunters' trucks. With the Post-93 add-on, regular police also carry submachine guns, criminals Grozas, UMP45s and Vector 9mms, survivalists SCAR-Ls, HK416s and Groza-1s, civilians Five-seveNs, and the Post-93 civilian rifles can take the place of the game's own semi-automatic rifle wherever it spawns, homes included (only while Guns of Marz's vanilla weapon replacement is on). Guns of Marz's own guns get rarer in the spawners other guns join.\nOff = guns only turn up where they would in reality. A change takes effect the next time the game is loaded.",
+    "ch": "殭屍更常帶槍. 所有槍械, 包括馬茲槍械的槍, 都可能出現在更多地點. 有些地點不盡符合現實, 但在遊戲中仍說得通. 大多數警察、士兵、強盜、獵人、護林員、生存主義者與民兵殭屍都會帶槍; 穿吉利服的狙擊手一定帶著步槍. 相較之下, 原版大約每4名警察殭屍有1名帶槍, 士兵或獵人殭屍則是每50名有1名. 馬茲槍械中1993年後的槍會出現在槍店、SWAT軍械庫及警察與平民殭屍身上. 肩掛槍套與製毒場所可能出現短衝鋒槍, 槍套裡可能有進口手槍, 罪犯與生存主義者可能帶著俄製步槍. 更多士兵會帶著M79或M60, 獵人可能帶著Stolzer & Son of Kansas 2號口徑步槍, 槍店與護林站則可能找到牛仔步槍. 原本稀有的槍也更常見: 如果同一份掉落清單裡有很多種槍可抽, 就會更常抽到這份清單; 原本共用一個抽選名額的同系列槍款, 現在各有一個名額. 配件 (槍口裝置、喉縮與消音器、光學瞄具、前握把、戰術手電筒與雷射、刺刀) 也會出現在更多地點: 手槍與霰彈槍櫃台、警用與軍用軍械庫、當鋪、狩獵儲物櫃、家用槍櫃, 以及生存主義者與獵人的貨車. 啟用Post-93擴充包後, 一般警察也可能帶著衝鋒槍, 罪犯可能帶著Groza、UMP45或Vector 9mm衝鋒槍, 生存主義者可能帶著SCAR-L、HK416或Groza-1, 平民則可能帶著赫斯塔爾57手槍. 若馬茲槍械的「啟用原版武器替換」已開啟, 任何原本會出現原版半自動步槍 (JS-14式步槍) 的地方, 包括住家, 都可能改為出現Post-93的民用步槍. 其他槍款加入同一份掉落清單後, 抽到馬茲槍械原有槍款的機會會降低.\n關閉 = 槍械只會出現在符合現實的地點. 變更會在下次載入遊戲時生效.",
+    "cn": "僵尸更常带枪. 所有枪械, 包括Marz的枪械中的枪, 都可能出现在更多地方. 有些地点不完全符合现实, 但在游戏中仍说得通. 大多数警察、士兵、匪徒、猎人、护林员、生存主义者和民兵僵尸都会带枪; 身穿吉利服的狙击手一定带着步枪. 相比之下, 原版大约每4名警察僵尸中有1名带枪, 士兵或猎人僵尸则是每50名中有1名. Marz的枪械中1993年后的枪会出现在枪店、SWAT军械库以及警察和平民僵尸身上. 肩挂枪套和制毒场所可能出现短冲锋枪, 枪套里可能有进口手枪, 罪犯和生存主义者可能带着俄制步枪. 更多士兵会带着M79或M60, 猎人可能带着Stolzer & Son of Kansas 2号口径步枪, 枪店和护林站则可能找到牛仔步枪. 原本稀有的枪也更常见: 如果同一份掉落列表里有很多枪型可抽取, 这份列表就会更常被抽中; 原本共用一个抽取名额的同系列枪型, 现在各有一个名额. 配件 (枪口装置、喉缩管和消音器、光学瞄具、前握把、战术手电和激光、刺刀) 也会出现在更多地点: 手枪和霰弹枪柜台、警用和军用军械库、当铺、狩猎储物柜、家用枪柜, 以及生存主义者和猎人的卡车. 启用Post-93扩展包后, 普通警察也可能携带冲锋枪, 罪犯可能携带Groza、UMP45或Vector 9mm冲锋枪, 生存主义者可能携带SCAR-L、HK416或Groza-1, 平民则可能携带赫斯塔尔57手枪. 如果在Marz的枪械中开启了“启用原版武器替换”, 任何原本会出现原版半自动步枪 (JS-14式步枪) 的地方, 包括住宅, 都可能改为出现Post-93的民用步枪. 其他枪型加入同一份掉落列表后, 抽到Marz的枪械原有枪型的机会会降低.\n关闭 = 枪械只会出现在符合现实的地点. 更改将在下次加载游戏时生效."
    },
    "Sandbox_GunsOfTien_FixedBayonets": {
     "en": "Toggle Bayonet Usage",
@@ -430294,6 +431959,486 @@
     "en": "Defaults to 3,000. Set to 0 to disable global pruning. A positive limit enables gradual server-wide despawning of eligible loaded zombies and pauses Regioes population additions at the limit. Zombies near living players, zombies with a target, reanimated players, and zombies with a registered module outfit are protected.",
     "ch": "預設為 3,000. 設為 0 可停用全域清理. 設為正數上限時, 會啟用全伺服器逐步移除符合條件的已載入殭屍, 並在達到上限時暫停 Regioes 的殭屍數量新增. 活著的玩家附近的殭屍、已鎖定目標的殭屍、屍變玩家, 以及穿著已註冊模組服裝的殭屍都會受到保護.",
     "cn": "默认为 3,000. 设为 0 可禁用全局清理. 设为正数上限时, 会启用全服务器逐步移除符合条件的已加载僵尸, 并在达到上限时暂停 Regioes 的僵尸数量新增. 存活玩家附近的僵尸、已锁定目标的僵尸、尸变玩家, 以及穿着已注册模组服装的僵尸都会受到保护."
+   },
+   "Sandbox_BPE_MutedVolatileSkins": {
+    "en": "Muted skins for ordinary Volatiles",
+    "ch": "普通夜魔使用暗淡膚色",
+    "cn": "普通夜魔使用暗淡肤色"
+   },
+   "Sandbox_BPE_MutedVolatileSkins_tooltip": {
+    "en": "Gives ordinary Volatiles a muted skin tone while keeping their silhouette.",
+    "ch": "讓普通夜魔改用較暗淡的膚色, 輪廓維持不變.",
+    "cn": "让普通夜魔改用较暗淡的肤色, 轮廓保持不变."
+   },
+   "Sandbox_BPE_OrdinaryZombieUV": {
+    "en": "Ordinary zombies avoid fixed UV lamps",
+    "ch": "普通殭屍避開固定式紫外線燈",
+    "cn": "普通僵尸避开固定式紫外线灯"
+   },
+   "Sandbox_BPE_OrdinaryZombieUV_tooltip": {
+    "en": "Ordinary zombies steer away from powered purple-bulb fixtures. Walls and closed doors block the effect.",
+    "ch": "普通殭屍會避開通電的紫色燈泡燈具. 牆壁與關閉的門會阻擋效果.",
+    "cn": "普通僵尸会避开通电的紫色灯泡灯具. 墙壁和关闭的门会阻隔效果."
+   },
+   "Sandbox_BPE_RoamingChimeraSampleChance": {
+    "en": "Roaming Chimera sample chance (%%)",
+    "ch": "遊蕩奇美拉的樣本掉落機率 (%%)",
+    "cn": "游荡奇美拉的样本掉落几率 (%%)"
+   },
+   "Sandbox_BPE_RoamingChimeraSampleChance_tooltip": {
+    "en": "Chance that a roaming Chimera drops its sample. Lair Chimera samples still drop whenever creature loot is enabled.",
+    "ch": "遊蕩奇美拉掉落其樣本的機率. 只要啟用「生物掉落物」, 巢窟奇美拉仍會掉落樣本.",
+    "cn": "游荡奇美拉掉落其样本的几率. 只要启用“生物掉落物”, 巢窟奇美拉仍会掉落样本."
+   },
+   "Sandbox_GSmith_AllowAmmoCraft": {
+    "en": "Allow ammo crafting",
+    "ch": "允許製作彈藥",
+    "cn": "允许制造弹药"
+   },
+   "Sandbox_GSmith_AllowAmmoCraft_tooltip": {
+    "en": "Allows players to craft ammunition from caliber parts after researching the round<br>",
+    "ch": "允許玩家在研究子彈後, 用口徑零件製作彈藥<br>",
+    "cn": "允许玩家在研究子弹后, 用口径零件制造弹药<br>"
+   },
+   "Sandbox_GSmith_AllowAttachmentCraft": {
+    "en": "Allow attachment crafting",
+    "ch": "允許製作武器配件",
+    "cn": "允许制造武器配件"
+   },
+   "Sandbox_GSmith_AllowAttachmentCraft_tooltip": {
+    "en": "Allows players to craft weapon attachments from attachment parts after researching the attachment<br>",
+    "ch": "允許玩家在研究配件後, 用配件零件製作武器配件<br>",
+    "cn": "允许玩家在研究配件后, 用配件零件制造武器配件<br>"
+   },
+   "Sandbox_GunsOfTien_HighCapMagLootPercent": {
+    "en": "High-Capacity Magazine Loot (%%)",
+    "ch": "大容量彈匣出現率 (%%)",
+    "cn": "高容量弹匣出现率 (%%)"
+   },
+   "Sandbox_GunsOfTien_HighCapMagLootPercent_tooltip": {
+    "en": "How often the loose high-capacity magazines turn up: Guns of Marz's (the MP5, M92FS, AA-12, AK-74 and Thompson drums, the 7.62x39mm 75-round magazine, the long STANAGs) and the ones Guns of Tien and the Post-93 add-on put with them (the Uzi's 40, 50 and 100, the RPK's 40 and drum, the C-Mags...). At 100%% Guns of Marz's own are found as often as without Guns of Tien, and each of ours as often as one of them. 200%% doubles that, 50%% halves it and 0%% means none of them spawn loose. Magazines that come with a gun or in it are not changed. Only while Guns of Marz's Spawn High-Capacity Magazines is on; its Loot Multiplier still applies on top of this.\nA change takes effect the next time the game is loaded. Containers already filled do not change.",
+    "ch": "散落的大容量彈匣出現頻率: 包括馬茲槍械的 (MP5, M92FS, AA-12, AK-74 與湯普森的彈鼓, 7.62x39mm 75發彈匣, 長版STANAG彈匣), 以及 Tien 的槍械與 Post-93 擴充包加入同一組的 (Uzi 的40, 50與100發, RPK 的40發與彈鼓, C-Mag...). 設為 100%% 時, 馬茲槍械自己的大容量彈匣出現頻率與未安裝 Tien 的槍械時相同, 我們加入的每一種則與其中任一種相同. 200%% 為兩倍, 50%% 為一半, 0%% 表示都不會散落生成. 隨槍附帶或裝在槍內的彈匣不受影響. 僅在馬茲槍械的「生成大容量彈匣」開啟時生效; 「馬茲槍械物資倍率」仍會再套用在此數值上.\n變更會在下次載入遊戲時生效. 已填充的容器不會改變.",
+    "cn": "散落的高容量弹匣出现频率: 包括Marz的枪械的 (MP5, M92FS, AA-12, AK-74和汤普森的弹鼓, 7.62x39mm 75发弹匣, 长版STANAG弹匣), 以及Tien的枪械与Post-93扩展包加入同一组的 (Uzi的40, 50和100发, RPK的40发和弹鼓, C-Mag...). 设为 100%% 时, Marz的枪械自己的高容量弹匣出现频率与未安装Tien的枪械时相同, 我们加入的每一种则与其中任一种相同. 200%% 为两倍, 50%% 为一半, 0%% 表示都不会散落生成. 随枪附带或装在枪内的弹匣不受影响. 仅在Marz的枪械的“生成高容量弹匣”开启时生效; 其战利品倍率仍会再叠加在此数值上.\n更改将在下次加载游戏时生效. 已填充的容器不会改变."
+   },
+   "Sandbox_GunsOfTien_UnderbarrelHotbar": {
+    "en": "Underbarrel Switch Keeps the Hotbar Slot",
+    "ch": "切換下掛武器時保留快捷欄位置",
+    "cn": "切换下挂武器时保留快捷栏位置"
+   },
+   "Sandbox_GunsOfTien_UnderbarrelHotbar_tooltip": {
+    "en": "On a server, a gun switched to its underbarrel weapon (the M203, GP-25 and other grenade launchers) or back stays in its hotbar slot. Gunworks keeps the slot only in single player, so on a server the gun fell off the hotbar.\nOff = Gunworks' own switch. A change takes effect at once.",
+    "ch": "在伺服器上, 槍械切換到下掛武器 (M203, GP-25 與其他榴彈發射器) 或切換回來時, 仍會留在原本的快捷欄位置. Gunworks 只在單人模式保留該位置, 因此在伺服器上槍械會從快捷欄掉出.\n關閉 = 使用 Gunworks 原本的切換方式. 變更會立即生效.",
+    "cn": "在服务器上, 枪械切换到下挂武器 (M203, GP-25 和其他榴弹发射器) 或切换回来时, 仍会留在原本的快捷栏位置. Gunworks 只在单人模式保留该位置, 因此在服务器上枪械会从快捷栏掉出.\n关闭 = 使用 Gunworks 原本的切换方式. 更改将立即生效."
+   },
+   "Sandbox_MFSCommunityFixAirdrop_CartItemLimit": {
+    "en": "[Multiplayer] Airdrop Order Limit (Items)",
+    "ch": "[多人] 空投訂單上限 (物品數)",
+    "cn": "[多人] 空投订单上限 (物品数)"
+   },
+   "Sandbox_MFSCommunityFixAirdrop_CartItemLimit_tooltip": {
+    "en": "Most items one radio order can hold. Further purchases are refused without charge. Default 50. Multiplayer only.",
+    "ch": "一次無線電訂單最多可容納的物品數. 超過後的購買會被拒絕, 且不會扣款. 預設 50. 僅限多人.",
+    "cn": "一次无线电订单最多可容纳的物品数. 超过后的购买会被拒绝, 且不会扣款. 默认 50. 仅限多人."
+   },
+   "Sandbox_MFSCommunityFixAirdrop_MaxZombiesPerAirdrop": {
+    "en": "[Multiplayer] Airdrop: Most Zombies in Total",
+    "ch": "[多人] 空投: 殭屍總數上限",
+    "cn": "[多人] 空投: 僵尸总数上限"
+   },
+   "Sandbox_MFSCommunityFixAirdrop_MaxZombiesPerAirdrop_tooltip": {
+    "en": "Upper limit for all waves of one airdrop together. When it is reached, no further waves spawn. Each player's airdrop counts separately. Default 216. Multiplayer only.",
+    "ch": "單次空投所有波次合計的上限. 達到上限後不會再生成新的波次. 每位玩家的空投分開計算. 預設 216. 僅限多人.",
+    "cn": "单次空投所有波次合计的上限. 达到上限后不会再生成新的波次. 每位玩家的空投分开计算. 默认 216. 仅限多人."
+   },
+   "Sandbox_MFSCommunityFixAirdrop_MaxZombiesPerWave": {
+    "en": "[Multiplayer] Airdrop: Most Zombies per Wave",
+    "ch": "[多人] 空投: 每波殭屍上限",
+    "cn": "[多人] 空投: 每波僵尸上限"
+   },
+   "Sandbox_MFSCommunityFixAirdrop_MaxZombiesPerWave_tooltip": {
+    "en": "Upper limit for each wave, after the cart value bonus is added. Lower it if airdrops cause lag or flickering. Default 12. Multiplayer only.",
+    "ch": "每一波的上限, 在加上購物車價值加成之後計算. 空投造成卡頓或閃爍時可調低. 預設 12. 僅限多人.",
+    "cn": "每一波的上限, 在加上购物车价值加成之后计算. 空投造成卡顿或闪烁时可调低. 默认 12. 仅限多人."
+   },
+   "Sandbox_Bunnies": {
+    "en": "Bunnies",
+    "ch": "兔子",
+    "cn": "兔子"
+   },
+   "Sandbox_Bunnies_BonesMultiplier": {
+    "en": "Rabbit bones multiplier",
+    "ch": "兔骨倍率",
+    "cn": "兔骨倍率"
+   },
+   "Sandbox_Bunnies_BonesMultiplier_tooltip": {
+    "en": "Multiplies the amount of bones dropped when butchering rabbits, Lops, and Dwarfs (1.0 = mod default).",
+    "ch": "屠宰兔子, 垂耳兔和侏儒兔時掉落骨頭數量的倍率 (1.0 = 模組預設).",
+    "cn": "屠宰兔子, 垂耳兔和侏儒兔时掉落骨头数量的倍率 (1.0 = 模组默认)."
+   },
+   "Sandbox_Bunnies_DwarfMigrationChance": {
+    "en": "Dwarf migration spawn weight",
+    "ch": "侏儒兔遷徙生成權重",
+    "cn": "侏儒兔迁徙生成权重"
+   },
+   "Sandbox_Bunnies_DwarfMigrationChance_tooltip": {
+    "en": "Relative spawn weight for dwarf groups compared to standard rabbits (default 40 vs 100).",
+    "ch": "侏儒兔群相對於一般兔子的生成權重 (預設 40 比 100).",
+    "cn": "侏儒兔群相对于普通兔子的生成权重 (默认 40 比 100)."
+   },
+   "Sandbox_Bunnies_EnableCustomRabbitMigration": {
+    "en": "Enable custom rabbit breeds in migration",
+    "ch": "啟用模組兔種參與遷徙",
+    "cn": "启用模组兔种参与迁徙"
+   },
+   "Sandbox_Bunnies_EnableCustomRabbitMigration_tooltip": {
+    "en": "If enabled, custom breeds from the mod will spawn in wild rabbit migration groups. If disabled, only vanilla breeds will spawn.",
+    "ch": "啟用時, 本模組的兔種會出現在野兔遷徙群中. 停用時只會生成原版品種.",
+    "cn": "启用时, 本模组的兔种会出现在野兔迁徙群中. 禁用时只会生成原版品种."
+   },
+   "Sandbox_Bunnies_EnableDwarfMigration": {
+    "en": "Enable dwarfs in migration",
+    "ch": "啟用侏儒兔參與遷徙",
+    "cn": "启用侏儒兔参与迁徙"
+   },
+   "Sandbox_Bunnies_EnableDwarfMigration_tooltip": {
+    "en": "If enabled, dwarfs can spawn in wild rabbit and small animal migration groups.",
+    "ch": "啟用時, 侏儒兔可能出現在野兔與小型動物的遷徙群中.",
+    "cn": "启用时, 侏儒兔可能出现在野兔和小型动物的迁徙群中."
+   },
+   "Sandbox_Bunnies_EnableLopMigration": {
+    "en": "Enable lops in migration",
+    "ch": "啟用垂耳兔參與遷徙",
+    "cn": "启用垂耳兔参与迁徙"
+   },
+   "Sandbox_Bunnies_EnableLopMigration_tooltip": {
+    "en": "If enabled, lops can spawn in wild rabbit and small animal migration groups.",
+    "ch": "啟用時, 垂耳兔可能出現在野兔與小型動物的遷徙群中.",
+    "cn": "启用时, 垂耳兔可能出现在野兔和小型动物的迁徙群中."
+   },
+   "Sandbox_Bunnies_LopMigrationChance": {
+    "en": "Lop migration spawn weight",
+    "ch": "垂耳兔遷徙生成權重",
+    "cn": "垂耳兔迁徙生成权重"
+   },
+   "Sandbox_Bunnies_LopMigrationChance_tooltip": {
+    "en": "Relative spawn weight for lop groups compared to standard rabbits (default 40 vs 100).",
+    "ch": "垂耳兔群相對於一般兔子的生成權重 (預設 40 比 100).",
+    "cn": "垂耳兔群相对于普通兔子的生成权重 (默认 40 比 100)."
+   },
+   "Sandbox_Bunnies_MaxGroupSize": {
+    "en": "Maximum rabbits per group",
+    "ch": "每群兔子數量上限",
+    "cn": "每群兔子数量上限"
+   },
+   "Sandbox_Bunnies_MaxGroupSize_tooltip": {
+    "en": "Maximum number of adult rabbits that spawn in a migration group.",
+    "ch": "一個遷徙群中生成的成年兔子數量上限.",
+    "cn": "一个迁徙群中生成的成年兔子数量上限."
+   },
+   "Sandbox_Bunnies_MeatMultiplier": {
+    "en": "Rabbit meat multiplier",
+    "ch": "兔肉倍率",
+    "cn": "兔肉倍率"
+   },
+   "Sandbox_Bunnies_MeatMultiplier_tooltip": {
+    "en": "Multiplies the amount of meat dropped when butchering rabbits, Lops, and Dwarfs (1.0 = mod default).",
+    "ch": "屠宰兔子, 垂耳兔和侏儒兔時掉落肉量的倍率 (1.0 = 模組預設).",
+    "cn": "屠宰兔子, 垂耳兔和侏儒兔时掉落肉量的倍率 (1.0 = 模组默认)."
+   },
+   "Sandbox_Bunnies_MinGroupSize": {
+    "en": "Minimum rabbits per group",
+    "ch": "每群兔子數量下限",
+    "cn": "每群兔子数量下限"
+   },
+   "Sandbox_Bunnies_MinGroupSize_tooltip": {
+    "en": "Minimum number of adult rabbits that spawn in a migration group.",
+    "ch": "一個遷徙群中生成的成年兔子數量下限.",
+    "cn": "一个迁徙群中生成的成年兔子数量下限."
+   },
+   "Sandbox_Bunnies_RabbitGuardian": {
+    "en": "Rabbit Guardian",
+    "ch": "兔子守護者",
+    "cn": "兔子守护者"
+   },
+   "Sandbox_Bunnies_RabbitGuardianDepression": {
+    "en": "Rabbit Guardian depression amount",
+    "ch": "兔子守護者增加的憂鬱值",
+    "cn": "兔子守护者增加的忧郁值"
+   },
+   "Sandbox_Bunnies_RabbitGuardianDepression_tooltip": {
+    "en": "Amount of unhappiness added when killing or butchering a rabbit while Rabbit Guardian is enabled (default 30).",
+    "ch": "啟用「兔子守護者」時, 殺死或屠宰兔子所增加的憂鬱值 (預設 30).",
+    "cn": "启用“兔子守护者”时, 杀死或屠宰兔子所增加的忧郁值 (默认 30)."
+   },
+   "Sandbox_Bunnies_RabbitGuardian_tooltip": {
+    "en": "If enabled, killing or butchering rabbits will increase the player's unhappiness.",
+    "ch": "啟用時, 殺死或屠宰兔子會讓玩家更憂鬱.",
+    "cn": "启用时, 杀死或屠宰兔子会让玩家更忧郁."
+   },
+   "Sandbox_LanternFix_Blue_tooltip": {
+    "en": "The level of RGB blue for this light source's color.<LINE>The higher it is, the brighter the light.",
+    "ch": "此光源顏色中 RGB 藍色的強度.<LINE>數值越高, 光線越亮.",
+    "cn": "此光源颜色中 RGB 蓝色的强度.<LINE>数值越高, 光线越亮."
+   },
+   "Sandbox_LanternFix_Candle_Duration": {
+    "en": "Duration",
+    "ch": "持續時間",
+    "cn": "持续时间"
+   },
+   "Sandbox_LanternFix_Candle_Duration_tooltip": {
+    "en": "A vanilla lit candle lasts about 1 in-game hour. Multiply that by this number.",
+    "ch": "原版點燃的蠟燭大約能燒 1 個遊戲小時, 此數值為其倍數.",
+    "cn": "原版点燃的蜡烛大约能烧 1 个游戏小时, 此数值为其倍数."
+   },
+   "Sandbox_LanternFix_Candle_Header": {
+    "en": "[ Candle ]",
+    "ch": "[ 蠟燭 ]",
+    "cn": "[ 蜡烛 ]"
+   },
+   "Sandbox_LanternFix_Candle_Header_tooltip": {
+    "en": "Does nothing.",
+    "ch": "沒有作用.",
+    "cn": "没有作用."
+   },
+   "Sandbox_LanternFix_Divider_tooltip": {
+    "en": "Does nothing.",
+    "ch": "沒有作用.",
+    "cn": "没有作用."
+   },
+   "Sandbox_LanternFix_Empty_tooltip": {
+    "en": "Does nothing.",
+    "ch": "沒有作用.",
+    "cn": "没有作用."
+   },
+   "Sandbox_LanternFix_FlashLight_AngleHead_Header_tooltip": {
+    "en": "Does nothing.",
+    "ch": "沒有作用.",
+    "cn": "没有作用."
+   },
+   "Sandbox_LanternFix_Flashlight_Crafted_Header_tooltip": {
+    "en": "Does nothing.",
+    "ch": "沒有作用.",
+    "cn": "没有作用."
+   },
+   "Sandbox_LanternFix_Flashlight_Header_tooltip": {
+    "en": "Does nothing.",
+    "ch": "沒有作用.",
+    "cn": "没有作用."
+   },
+   "Sandbox_LanternFix_Flashlight_Large_Header_tooltip": {
+    "en": "Does nothing.",
+    "ch": "沒有作用.",
+    "cn": "没有作用."
+   },
+   "Sandbox_LanternFix_Flashlight_Small_Header_tooltip": {
+    "en": "Does nothing.",
+    "ch": "沒有作用.",
+    "cn": "没有作用."
+   },
+   "Sandbox_LanternFix_Lantern_CraftedElectric_Header_tooltip": {
+    "en": "Does nothing.",
+    "ch": "沒有作用.",
+    "cn": "没有作用."
+   },
+   "Sandbox_LanternFix_Lantern_Hurricane_Header_tooltip": {
+    "en": "Does nothing.",
+    "ch": "沒有作用.",
+    "cn": "没有作用."
+   },
+   "Sandbox_LanternFix_Lantern_Propane_Header_tooltip": {
+    "en": "Does nothing.",
+    "ch": "沒有作用.",
+    "cn": "没有作用."
+   },
+   "Sandbox_LanternFix_LighterBBQ_Header_tooltip": {
+    "en": "Does nothing.",
+    "ch": "沒有作用.",
+    "cn": "没有作用."
+   },
+   "Sandbox_LanternFix_LighterDisposable_Header_tooltip": {
+    "en": "Does nothing.",
+    "ch": "沒有作用.",
+    "cn": "没有作用."
+   },
+   "Sandbox_LanternFix_Lighter_Header_tooltip": {
+    "en": "Does nothing.",
+    "ch": "沒有作用.",
+    "cn": "没有作用."
+   },
+   "Sandbox_LanternFix_PenLight_Header_tooltip": {
+    "en": "Does nothing.",
+    "ch": "沒有作用.",
+    "cn": "没有作用."
+   },
+   "Sandbox_LanternFix_Torch_Header_tooltip": {
+    "en": "Does nothing.",
+    "ch": "沒有作用.",
+    "cn": "没有作用."
+   },
+   "Sandbox_LanternFix_Distance": {
+    "en": "Distance",
+    "ch": "光照距離",
+    "cn": "光照距离"
+   },
+   "Sandbox_LanternFix_Distance_tooltip": {
+    "en": "How far the light can reach in squares.",
+    "ch": "光線能照到多遠 (格).",
+    "cn": "光线能照到多远 (格)."
+   },
+   "Sandbox_LanternFix_Radius_tooltip": {
+    "en": "How far the light can reach in squares.",
+    "ch": "光線能照到多遠 (格).",
+    "cn": "光线能照到多远 (格)."
+   },
+   "Sandbox_LanternFix_Divider": {
+    "en": "------------------------------",
+    "ch": "------------------------------",
+    "cn": "------------------------------"
+   },
+   "Sandbox_LanternFix_Equipped": {
+    "en": "Lantern Fix - Equipped Light",
+    "ch": "提燈修復 - 裝備光源",
+    "cn": "提灯修复 - 装备光源"
+   },
+   "Sandbox_LanternFix_FlashLight_AngleHead_Header": {
+    "en": "[ Flashlight - Angle Headed ]",
+    "ch": "[ 彎頭手電筒 ]",
+    "cn": "[ 弯头手电筒 ]"
+   },
+   "Sandbox_LanternFix_Flashlight_Crafted_Header": {
+    "en": "[ Flashlight - Improvised ]",
+    "ch": "[ 自製手電筒 ]",
+    "cn": "[ 自制手电筒 ]"
+   },
+   "Sandbox_LanternFix_Flashlight_Header": {
+    "en": "[ Flashlight ]",
+    "ch": "[ 手電筒 ]",
+    "cn": "[ 手电筒 ]"
+   },
+   "Sandbox_LanternFix_Flashlight_Large_Header": {
+    "en": "[ Flashlight - Large ]",
+    "ch": "[ 手電筒 - 大型 ]",
+    "cn": "[ 手电筒 - 大型 ]"
+   },
+   "Sandbox_LanternFix_Flashlight_Small_Header": {
+    "en": "[ Flashlight - Small ]",
+    "ch": "[ 手電筒 - 小型 ]",
+    "cn": "[ 手电筒 - 小型 ]"
+   },
+   "Sandbox_LanternFix_Flashlights_Enable": {
+    "en": "Enable Flashlights",
+    "ch": "啟用手電筒",
+    "cn": "启用手电筒"
+   },
+   "Sandbox_LanternFix_Flashlights_Enable_tooltip": {
+    "en": "Directional light sources are disabled by default.<LINE>Includes: Flashlight, Flashlight - Improvised, Flashlight - Angle Headed<LINE>Large: Flashlight - Heavy Duty<LINE>Small: Penlight",
+    "ch": "定向光源預設為停用.<LINE>包含: 手電筒, 自製手電筒, 彎頭手電筒<LINE>大型: 手提探照燈<LINE>小型: 筆形手電筒",
+    "cn": "定向光源默认禁用.<LINE>包括: 手电筒, 自制手电筒, 弯头手电筒<LINE>大型: 手提探照灯<LINE>小型: 笔形手电筒"
+   },
+   "Sandbox_LanternFix_Green_tooltip": {
+    "en": "The level of RGB green for this light source's color.<LINE>The higher it is, the brighter the light.",
+    "ch": "此光源顏色中 RGB 綠色的強度.<LINE>數值越高, 光線越亮.",
+    "cn": "此光源颜色中 RGB 绿色的强度.<LINE>数值越高, 光线越亮."
+   },
+   "Sandbox_LanternFix_Lantern_CraftedElectric_Header": {
+    "en": "[ Improvised Lantern ]",
+    "ch": "[ 自製提燈 ]",
+    "cn": "[ 自制提灯 ]"
+   },
+   "Sandbox_LanternFix_Lantern_Hurricane_Header": {
+    "en": "[ Hurricane Lantern ]",
+    "ch": "[ 防風提燈 ]",
+    "cn": "[ 防风提灯 ]"
+   },
+   "Sandbox_LanternFix_Lantern_Propane_Header": {
+    "en": "[ Propane Lantern ]",
+    "ch": "[ 丙烷提燈 ]",
+    "cn": "[ 丙烷提灯 ]"
+   },
+   "Sandbox_LanternFix_LighterBBQ_Header": {
+    "en": "[ Lighter - BBQ ]",
+    "ch": "[ 燒烤打火機 ]",
+    "cn": "[ 烧烤打火机 ]"
+   },
+   "Sandbox_LanternFix_LighterDisposable_Header": {
+    "en": "[ Lighter - Disposable ]",
+    "ch": "[ 拋棄式打火機 ]",
+    "cn": "[ 一次性打火机 ]"
+   },
+   "Sandbox_LanternFix_Lighter_Header": {
+    "en": "[ Lighter ]",
+    "ch": "[ 打火機 ]",
+    "cn": "[ 打火机 ]"
+   },
+   "Sandbox_LanternFix_PenLight_Header": {
+    "en": "[ Penlight ]",
+    "ch": "[ 筆形手電筒 ]",
+    "cn": "[ 笔形手电筒 ]"
+   },
+   "Sandbox_LanternFix_Red_tooltip": {
+    "en": "The level of RGB red for this light source's color.<LINE>The higher it is, the brighter the light.",
+    "ch": "此光源顏色中 RGB 紅色的強度.<LINE>數值越高, 光線越亮.",
+    "cn": "此光源颜色中 RGB 红色的强度.<LINE>数值越高, 光线越亮."
+   },
+   "Sandbox_LanternFix_Strength": {
+    "en": "Strength",
+    "ch": "光照強度",
+    "cn": "光照强度"
+   },
+   "Sandbox_LanternFix_Strength_tooltip": {
+    "en": "Sets the brightness of the light for this item.",
+    "ch": "設定此物品的光線亮度.",
+    "cn": "设置此物品的光线亮度."
+   },
+   "Sandbox_LanternFix_Torch_Header": {
+    "en": "[ Flashlight - Heavy Duty ]",
+    "ch": "[ 手提探照燈 ]",
+    "cn": "[ 手提探照灯 ]"
+   },
+   "Sandbox_NightSprintersDyn_nightfallScream": {
+    "en": "Nightfall warning scream",
+    "ch": "入夜警示尖叫",
+    "cn": "入夜警示尖叫"
+   },
+   "Sandbox_NightSprintersDyn_nightfallScream_tooltip": {
+    "en": "Plays a distant zombie scream when night begins as an audio cue. <LINE> Audio only: it does not attract zombies. Never plays if you are asleep or when loading into an already-active night. Default: Off.",
+    "ch": "夜晚開始時播放一聲遠方的殭屍尖叫, 作為聲音提示. <LINE> 純音效: 不會吸引殭屍. 你在睡覺時, 或讀檔進入已經開始的夜晚時不會播放. 預設: 關閉.",
+    "cn": "夜晚开始时播放一声远处的僵尸尖叫, 作为声音提示. <LINE> 纯音效: 不会吸引僵尸. 你在睡觉时, 或读档进入已经开始的夜晚时不会播放. 默认: 关闭."
+   },
+   "Sandbox_NightSprintersDyn_nightfallScreams_option1": {
+    "en": "Off",
+    "ch": "關閉",
+    "cn": "关闭"
+   },
+   "Sandbox_NightSprintersDyn_nightfallScreams_option2": {
+    "en": "Single distant scream",
+    "ch": "遠方單聲尖叫",
+    "cn": "远处单声尖叫"
+   },
+   "Sandbox_NightSprintersDyn_nightfallScreams_option3": {
+    "en": "Multiple distant screams",
+    "ch": "遠方多聲尖叫",
+    "cn": "远处多声尖叫"
+   },
+   "Sandbox_NightSprintersDyn_sprinterSpeedVariation": {
+    "en": "Sprinter speed variation (%%)",
+    "ch": "跑屍速度浮動 (%%)",
+    "cn": "跑尸速度浮动 (%%)"
+   },
+   "Sandbox_NightSprintersDyn_sprinterSpeedVariation_tooltip": {
+    "en": "Random per-zombie movement speed variation (plus or minus this percentage) for nighttime sprinters. <LINE> For example, at 10%%, sprinters run between 90%% and 110%% of normal sprint speed so packs stretch out naturally instead of arriving in lockstep. Set to 0 to disable. Default: 0 (off).",
+    "ch": "夜間跑屍每隻各自隨機的移動速度浮動 (正負此百分比). <LINE> 例如設為 10%% 時, 跑屍的速度介於一般衝刺速度的 90%% 到 110%% 之間, 屍群會自然拉開, 不會整齊劃一地同時抵達. 設為 0 則停用. 預設: 0 (關閉).",
+    "cn": "夜间跑尸每只各自随机的移动速度浮动 (正负此百分比). <LINE> 例如设为 10%% 时, 跑尸的速度介于普通冲刺速度的 90%% 到 110%% 之间, 尸群会自然拉开, 不会整齐划一地同时抵达. 设为 0 则禁用. 默认: 0 (关闭)."
+   },
+   "Sandbox_VanillaTrackingFix_WildPredatorsTrailChance": {
+    "en": "Wild Predators trails (%%)",
+    "ch": "Wild Predators 蹤跡 (%%)",
+    "cn": "Wild Predators 踪迹 (%%)"
+   },
+   "Sandbox_VanillaTrackingFix_WildPredatorsTrailChance_tooltip": {
+    "en": "Percentage of new mod-generated trails that lead to predators. Requires an active Wild Predators mod. Species density determines relative frequency. Set to 0 to disable the integration.",
+    "ch": "模組新生成的蹤跡中, 通往掠食者的百分比. 需要啟用 Wild Predators 模組. 各物種的相對頻率由其密度決定. 設為 0 則停用此整合.",
+    "cn": "模组新生成的踪迹中, 通往掠食者的百分比. 需要启用 Wild Predators 模组. 各物种的相对频率由其密度决定. 设为 0 则禁用此联动."
    }
   },
   "Tooltip.json": {
@@ -440034,14 +442179,14 @@
     "cn": "靠着室内墙建造热水暖气片, 包括窗户下方. 建好时未连接且是冷的. 连接时管道必须排空, 包括加压水; 储水罐的水和供暖开关不影响连接."
    },
    "Tooltip_craft_RRH2HydronicStationDesc": {
-    "en": "Build an indoor propane boiler against an exterior wall. Connect radiators and fill the water loop. Add an actual propane tank, or mount a four-tank rack after removing the onboard tank, then restart manually.",
-    "ch": "靠著外牆建造室內丙烷鍋爐. 連接散熱器並將水路注滿. 放入一個實際的丙烷罐, 或拆下機上的丙烷罐後裝設四罐架, 再手動重新啟動.",
-    "cn": "靠着外墙建造室内丙烷锅炉. 连接暖气片并将水路注满. 放入一个实际的丙烷罐, 或拆下机上的丙烷罐后安装四罐架, 再手动重新启动."
+    "en": "Build a propane boiler indoors against a wall. Connect radiators and fill the water loop. Add a tank through the inventory window, then restart manually. The tank can stay in place when you mount a rack above the boiler.",
+    "ch": "靠著牆在室內建造丙烷鍋爐. 連接散熱器並將水路注滿. 從物品欄視窗放入丙烷罐, 再手動重新啟動. 在鍋爐上方裝設罐架時, 原本的丙烷罐可以留著.",
+    "cn": "靠着墙在室内建造丙烷锅炉. 连接暖气片并将水路注满. 通过物品栏窗口放入丙烷罐, 再手动重新启动. 在锅炉上方安装罐架时, 原本的丙烷罐可以保留."
    },
    "Tooltip_craft_RRH2HydronicTankRackDesc": {
-    "en": "Build an empty four-tank wall rack directly above an existing south-facing central heating station on the same square. Remove the station tank first. Add actual propane tanks through its controls; they feed the station one at a time. One direction is available initially.",
-    "ch": "在同一格上, 既有朝南的中央暖氣站正上方建造一個空的四罐壁掛架. 先拆下暖氣站的丙烷罐. 透過它的控制介面放入實際的丙烷罐; 丙烷罐會一次一罐供給暖氣站. 初期只有一個方向可用.",
-    "cn": "在同一格上, 现有朝南的中央供暖站正上方建造一个空的四罐壁挂架. 先拆下供暖站的丙烷罐. 通过它的控制界面放入实际的丙烷罐; 丙烷罐会一次一罐供给供暖站. 初期只有一个方向可用."
+    "en": "Switch off the burner and pump. Place the rack on the station's tile facing the same way. All four directions work. The station tank can stay. Load up to four tanks through the inventory window. The rack feeds one tank at a time.",
+    "ch": "關閉燃燒器與循環泵. 將罐架放在暖氣站所在的格子上, 朝向與暖氣站相同. 四個方向都可以. 暖氣站的丙烷罐可以留著. 從物品欄視窗最多放入四個丙烷罐. 罐架一次供給一罐.",
+    "cn": "关闭燃烧器和循环泵. 将罐架放在供暖站所在的格子上, 朝向与供暖站相同. 四个方向都可以. 供暖站的丙烷罐可以保留. 通过物品栏窗口最多放入四个丙烷罐. 罐架一次供给一罐."
    },
    "Tooltip_craft_RRH2HydronicWideRadiatorDesc": {
     "en": "Build a double-width hot-water radiator on two adjacent wall squares in the same room. Either square can be beneath a window. Maximum output 3 kW at a 50°C water-to-room temperature difference; radiator water 4 L. Connect to a drained central heating loop.",
@@ -449248,6 +451393,36 @@
     "en": "VHS XP",
     "ch": "VHS 經驗",
     "cn": "VHS 经验"
+   },
+   "Tooltip_BPE_ConvertCondition": {
+    "en": "Use a working flashlight that is not favourited.",
+    "ch": "使用一支可運作且未收藏的手電筒.",
+    "cn": "使用一支可用且未收藏的手电筒."
+   },
+   "Tooltip_BPE_ConvertInventory": {
+    "en": "Put the flashlight in your main inventory.",
+    "ch": "把手電筒放在你的主物品欄.",
+    "cn": "把手电筒放在你的主物品栏."
+   },
+   "Tooltip_BPE_ConvertParts": {
+    "en": "Put an unfavourited purple bulb and two unfavourited electronics scrap in your main inventory.",
+    "ch": "在主物品欄放入一個未收藏的紫色燈泡與兩個未收藏的電子廢料.",
+    "cn": "在主物品栏放入一个未收藏的紫色灯泡和两个未收藏的电子废料."
+   },
+   "Tooltip_BPE_ConvertSwitchOff": {
+    "en": "Switch off and unequip the flashlight.",
+    "ch": "關閉並解除裝備手電筒.",
+    "cn": "关闭并解除装备手电筒."
+   },
+   "Tooltip_BPE_DismantleCache": {
+    "en": "Empty the crate and destroy the breeder first.",
+    "ch": "先清空補給箱並摧毀繁殖體.",
+    "cn": "先清空补给箱并摧毁繁殖体."
+   },
+   "Tooltip_M320_cat": {
+    "en": "Aim and press G to load<br>Aim and press G to fire",
+    "ch": "瞄準並按 G 鍵裝填<br>瞄準並按 G 鍵開火",
+    "cn": "瞄准并按 G 键装填<br>瞄准并按 G 键开火"
    }
   },
   "UI.json": {
@@ -461075,9 +463250,9 @@
     "_note": "2026-10-01 As1 v3.10.1 同步：As1 譯文放在 PZTrainer_UI.json|UI_PZT_Shortcut_Reload，PZ 不會讀到，原句歸位到 UI.json。"
    },
    "UI_PZT_Shortcut_Reload_tooltip": {
-    "en": "Reload the global shortcut from your Zomboid/Lua/PZTrainer.ini file.",
-    "ch": "從你的 Zomboid/Lua/PZTrainer.ini 檔案中重新載入全域快捷鍵.",
-    "cn": "从你的 Zomboid/Lua/PZTrainer.ini 文件中重新加载全局快捷键.",
+    "en": "Reload the shortcut from mod_storage/pztrainer/PZTrainer.ini. If absent, the old Lua folder is checked.",
+    "ch": "從 mod_storage/pztrainer/PZTrainer.ini 重新載入快捷鍵. 找不到時會檢查舊的 Lua 資料夾.",
+    "cn": "从 mod_storage/pztrainer/PZTrainer.ini 重新加载快捷键. 找不到时会检查旧的 Lua 文件夹.",
     "_note": "2026-10-01 As1 v3.10.1 同步：As1 譯文放在 PZTrainer_UI.json|UI_PZT_Shortcut_Reload_tooltip，PZ 不會讀到，原句歸位到 UI.json。"
    },
    "UI_PZT_Shortcut_Reset": {
@@ -548701,9 +550876,9 @@
     "cn": "僵尸每秒会尝试加入游荡尸群一次, 但更新频率较低的僵尸 (距离较远或高帧率时) 大多会错过那个时机, 导致落单僵尸原地发呆的时间大约是原来的两倍. 现在每只僵尸都会在自己的更新中执行这项检查."
    },
    "UI_MPOptim_SetTip_JVM_ZombieImpostors": {
-    "en": "Zombies far from you that are just walking or standing are drawn as the game's own flat zombie pictures instead of full 3D models: more than 30 tiles away when zoomed in, 15 at zoom 2 and 10 when zoomed out further. Far zombies all wear the same plain look (not their own clothes). Zombies that attack, lunge, fall, crawl, burn or sprint, and every zombie near you, keep their 3D model. Not used in Viewpoint's 3D view.",
-    "ch": "距離你較遠且只是在行走或站立的殭屍, 會改用遊戲內建的平面殭屍圖片繪製, 而非完整的 3D 模型: 拉近視角時距離超過 30 格、2 倍縮放時超過 15 格, 拉得更遠時超過 10 格. 遠處殭屍會統一顯示相同的樸素外觀 (不是各自的服裝). 正在攻擊、撲擊、倒地、爬行、燃燒或奔跑的殭屍, 以及你附近的所有殭屍, 仍會保留 3D 模型. 不適用於 Viewpoint 的 3D 視角.",
-    "cn": "距离你较远且只是在行走或站立的僵尸, 会改用游戏自带的平面僵尸图片绘制, 而不是完整的 3D 模型: 拉近视角时距离超过 30 格、2 倍缩放时超过 15 格, 拉得更远时超过 10 格. 远处僵尸会统一显示相同的朴素外观 (不是各自的服装). 正在攻击、扑击、倒地、爬行、燃烧或奔跑的僵尸, 以及你附近的所有僵尸, 仍会保留 3D 模型. 不适用于 Viewpoint 的 3D 视角."
+    "en": "At 250% zoom and 40 tiles, eligible walking or idle zombies can use the game's flat pictures. These pictures show a generic outfit. Nearby zombies and special actions keep their 3D models.",
+    "ch": "縮放 250%% 且距離 40 格時, 符合條件且正在行走或閒置的殭屍可以改用遊戲的平面圖片. 這些圖片顯示的是通用服裝. 附近的殭屍與正在進行特殊動作的殭屍仍保留 3D 模型.",
+    "cn": "缩放 250%% 且距离 40 格时, 符合条件且正在行走或空闲的僵尸可以改用游戏的平面图片. 这些图片显示的是通用服装. 附近的僵尸和正在进行特殊动作的僵尸仍保留 3D 模型."
    },
    "UI_MPOptim_SetTip_JVM_ZombieOutfitsAhead": {
     "en": "The game puts together a zombie's clothes and hair the moment it first comes into view, so a horde running onto the screen did dozens of them in a few frames. Zombies just outside the edge of the screen are now dressed a few at a time before that, and the outfit lists the game rebuilds after loading are made while the loading screen is still up. Same clothes as before.",
@@ -552124,6 +554299,1021 @@
     "en": "Show which skills a VHS tape can teach.",
     "ch": "顯示 VHS 錄影帶可以教導哪些技能.",
     "cn": "显示 VHS 录像带可以教导哪些技能."
+   },
+   "UI_MPOptim_Ahri_Held": {
+    "en": "Ahri compatibility recovery is active after an unclean shutdown. Switch this off and on to try again.",
+    "ch": "不正常關閉後, Ahri 相容性復原模式已啟用. 請將此選項關閉再開啟以重試.",
+    "cn": "非正常关闭后, Ahri 兼容性恢复模式已启用. 请将此选项关闭再开启以重试."
+   },
+   "UI_MPOptim_SetHint_JVM_AhriFrameGen": {
+    "en": "Shows an extra picture between real frames, so 60 FPS can look closer to 120. Real frames and controls are not held back for it. Limit your FPS to half your monitor's refresh rate or less with the game's own Framerate option. The FPS counter only counts real frames, and fast movement can show small flaws. Needs OpenGL 4.3. Off is the safe choice. Takes effect on the next launch.",
+    "ch": "在真實影格之間多顯示一張補插畫面, 讓 60 FPS 看起來更接近 120. 真實影格與操作不會因此延後. 請用遊戲本身的「鎖定幀率」選項, 把 FPS 限制在螢幕更新率的一半以下. FPS 計數器只計算真實影格, 快速移動時可能看到些微瑕疵. 需要 OpenGL 4.3. 關閉是最安全的選擇. 下次啟動遊戲時生效.",
+    "cn": "在真实帧之间多显示一幅插帧画面, 让 60 FPS 看起来更接近 120. 真实帧和操作不会因此延后. 请用游戏自带的“锁定帧率”选项, 把 FPS 限制在显示器刷新率的一半或更低. FPS 计数器只统计真实帧, 快速移动时可能看到轻微瑕疵. 需要 OpenGL 4.3. 关闭是最安全的选择. 下次启动游戏时生效."
+   },
+   "UI_MPOptim_SetHint_JVM_AhriSpriteBuffer": {
+    "en": "Best size by video memory: 64 KB for 4 GB or less and for graphics built into the CPU, 128 KB for 6 GB, 256 KB for 8 GB or more. Auto picks this for you. All of the buffers together use about 9, 17 or 35 MB. Smaller leaves more room on the graphics card, larger draws sprites in fewer steps. If the game crashes on a card with little video memory, use 64 KB.",
+    "ch": "依顯示記憶體選擇最佳大小: 4 GB 以下及 CPU 內建顯示晶片用 64 KB, 6 GB 用 128 KB, 8 GB 以上用 256 KB. 「自動」會替你選擇. 所有緩衝區合計約使用 9, 17 或 35 MB. 較小可在顯示卡上留下更多空間, 較大則能以較少步驟繪製精靈圖. 若遊戲在顯示記憶體較少的顯示卡上崩潰, 請使用 64 KB.",
+    "cn": "按显存选择最佳大小: 4 GB 及以下和 CPU 集成显卡用 64 KB, 6 GB 用 128 KB, 8 GB 及以上用 256 KB. “自动”会替你选择. 所有缓冲区合计约占用 9, 17 或 35 MB. 较小可在显卡上留出更多空间, 较大则能以更少步骤绘制精灵图. 如果游戏在显存较小的显卡上崩溃, 请使用 64 KB."
+   },
+   "UI_MPOptim_SetNote_JVM_AhriRenderer": {
+    "en": "Takes effect on the next launch.",
+    "ch": "下次啟動遊戲時生效.",
+    "cn": "下次启动游戏时生效."
+   },
+   "UI_MPOptim_SetNote_JVM_LuaNumericTier": {
+    "en": "Takes effect on the next launch.",
+    "ch": "下次啟動遊戲時生效.",
+    "cn": "下次启动游戏时生效."
+   },
+   "UI_MPOptim_SetNote_JVM_ZombieAnimationLod": {
+    "en": "Takes effect on the next launch.",
+    "ch": "下次啟動遊戲時生效.",
+    "cn": "下次启动游戏时生效."
+   },
+   "UI_MPOptim_SetNote_JVM_ZombieBakedPose": {
+    "en": "Takes effect on the next launch.",
+    "ch": "下次啟動遊戲時生效.",
+    "cn": "下次启动游戏时生效."
+   },
+   "UI_MPOptim_SetNote_JVM_ZombieFramePalette": {
+    "en": "Takes effect on the next launch.",
+    "ch": "下次啟動遊戲時生效.",
+    "cn": "下次启动游戏时生效."
+   },
+   "UI_MPOptim_SetTip_JVM_AhriRenderer": {
+    "en": "PZO's own engine for drawing and for the game's busiest thread. It draws the world and characters, reuses work that hasn't changed and spreads zombie and drawing work over your CPU cores.",
+    "ch": "PZO 自有的繪圖引擎, 也接管遊戲最繁忙的執行緒. 它負責繪製世界與角色, 重複利用沒有改變的成果, 並把殭屍與繪圖工作分散到你的各個 CPU 核心.",
+    "cn": "PZO 自有的绘图引擎, 也接管游戏最繁忙的线程. 它负责绘制世界和角色, 复用没有变化的结果, 并把僵尸和绘图工作分散到你的各个 CPU 核心."
+   },
+   "UI_MPOptim_SetTip_JVM_LuaNumericTier": {
+    "en": "Uses a second compiler tier for repeatedly hot numeric blocks. This is experimental and requires the Lua compiler.",
+    "ch": "對反覆執行的熱點數值區塊使用第二層編譯器. 此功能為實驗性質, 且需要 Lua 編譯器.",
+    "cn": "对反复执行的热点数值代码块使用第二层编译器. 此功能为实验性质, 且需要 Lua 编译器."
+   },
+   "UI_MPOptim_SetTip_JVM_ZombieAnimationLod": {
+    "en": "At 175% zoom and 24 tiles, eligible zombies update their bone pose every other tick. Their animation clock, movement and events still run every tick. Single player only.",
+    "ch": "縮放 175%% 且距離 24 格時, 符合條件的殭屍每隔一個 tick 才更新骨骼姿勢. 牠們的動畫時鐘, 移動與事件仍每個 tick 執行. 僅限單人遊戲.",
+    "cn": "缩放 175%% 且距离 24 格时, 符合条件的僵尸每隔一个 tick 才更新骨骼姿势. 它们的动画时钟, 移动和事件仍每个 tick 运行. 仅限单人游戏."
+   },
+   "UI_MPOptim_SetTip_JVM_ZombieBakedPose": {
+    "en": "At 225% zoom and 32 tiles, validated idle and walk loops can use cached GPU poses. Special actions and unsupported models use full CPU animation.",
+    "ch": "縮放 225%% 且距離 32 格時, 已驗證的閒置與行走循環可使用快取的 GPU 姿勢. 特殊動作與不支援的模型會使用完整的 CPU 動畫.",
+    "cn": "缩放 225%% 且距离 32 格时, 已验证的空闲和行走循环可使用缓存的 GPU 姿势. 特殊动作和不支持的模型会使用完整的 CPU 动画."
+   },
+   "UI_MPOptim_SetTip_JVM_ZombieFramePalette": {
+    "en": "Shares bone palettes between compatible zombie layers and batches adjacent draws in stock order. Uses a shader storage buffer or a texture buffer, depending on your graphics driver.",
+    "ch": "在相容的殭屍圖層之間共用骨骼矩陣組, 並依原版順序合併相鄰的繪製作業. 視顯示卡驅動程式而定, 使用著色器儲存緩衝區或材質緩衝區.",
+    "cn": "在兼容的僵尸图层之间共用骨骼矩阵组, 并按原版顺序合并相邻的绘制调用. 根据显卡驱动程序, 使用着色器存储缓冲区或纹理缓冲区."
+   },
+   "UI_MPOptim_SetValue_JVM_AhriFrameGen": {
+    "en": "Frame generation (experimental)",
+    "ch": "影格生成 (實驗性)",
+    "cn": "帧生成 (实验性)"
+   },
+   "UI_MPOptim_SetValue_JVM_AhriSpriteBuffer": {
+    "en": "Sprite buffer size",
+    "ch": "精靈圖緩衝區大小",
+    "cn": "精灵图缓冲区大小"
+   },
+   "UI_MPOptim_Set_JVM_AhriRenderer": {
+    "en": "Ahri Renderer",
+    "ch": "Ahri 渲染器",
+    "cn": "Ahri 渲染器"
+   },
+   "UI_MPOptim_Set_JVM_LuaNumericTier": {
+    "en": "Optimise Hot Lua Arithmetic",
+    "ch": "最佳化熱點 Lua 運算",
+    "cn": "优化热点 Lua 运算"
+   },
+   "UI_MPOptim_Set_JVM_ZombieAnimationLod": {
+    "en": "Half-Rate Bones for Distant Zombies",
+    "ch": "遠處殭屍骨骼半速更新",
+    "cn": "远处僵尸骨骼半速更新"
+   },
+   "UI_MPOptim_Set_JVM_ZombieBakedPose": {
+    "en": "Baked Poses for Far Zombies",
+    "ch": "遠處殭屍使用預烘焙姿勢",
+    "cn": "远处僵尸使用预烘焙姿势"
+   },
+   "UI_MPOptim_Set_JVM_ZombieFramePalette": {
+    "en": "Ordered Zombie Model Batching",
+    "ch": "依序合併殭屍模型繪製",
+    "cn": "按顺序合批僵尸模型"
+   },
+   "UI_MPOptim_Unit_KB": {
+    "en": "KB",
+    "ch": "KB",
+    "cn": "KB"
+   },
+   "UI_MPOptim_V2_NoticeAhri": {
+    "en": "New in 5.0: Ahri Renderer",
+    "ch": "5.0 新功能: Ahri 渲染器",
+    "cn": "5.0 新功能: Ahri 渲染器"
+   },
+   "UI_MPOptim_V2_NoticeAhriBody": {
+    "en": "PZO now draws the world and characters itself and takes over more of the game's busiest work, for faster and smoother frames on most PCs. It is on for everyone. If the picture looks wrong or the game becomes unstable, switch off the Ahri Renderer card on the Graphics & CPU tab of the Optimiser settings and report it on GitHub.",
+    "ch": "PZO 現在會自行繪製世界與角色, 並接管更多遊戲最繁忙的工作, 讓大多數電腦的畫面更快更流暢. 所有人都已預設開啟. 若畫面看起來不對或遊戲變得不穩定, 請在最佳化器設定的「圖形與 CPU」分頁關閉「Ahri 渲染器」卡片, 並到 GitHub 回報.",
+    "cn": "PZO 现在会自行绘制世界和角色, 并接管更多游戏最繁忙的工作, 让大多数电脑的画面更快更流畅. 所有人都已默认开启. 如果画面看起来不对或游戏变得不稳定, 请在优化器设置的“图形与CPU”标签页关闭“Ahri 渲染器”卡片, 并到 GitHub 反馈."
+   },
+   "UI_MPOptim_Workspace_Add": {
+    "en": "Add",
+    "ch": "新增",
+    "cn": "添加"
+   },
+   "UI_MPOptim_Workspace_AddItems": {
+    "en": "Add items",
+    "ch": "新增項目",
+    "cn": "添加项目"
+   },
+   "UI_MPOptim_Workspace_Appearance": {
+    "en": "Appearance",
+    "ch": "外觀",
+    "cn": "外观"
+   },
+   "UI_MPOptim_Workspace_Apply": {
+    "en": "Apply",
+    "ch": "套用",
+    "cn": "应用"
+   },
+   "UI_MPOptim_Workspace_Automatic": {
+    "en": "Use default workspace",
+    "ch": "使用預設工作區",
+    "cn": "使用默认工作区"
+   },
+   "UI_MPOptim_Workspace_Back": {
+    "en": "Back",
+    "ch": "返回",
+    "cn": "返回"
+   },
+   "UI_MPOptim_Workspace_Bars": {
+    "en": "Bars",
+    "ch": "長條圖",
+    "cn": "柱状图"
+   },
+   "UI_MPOptim_Workspace_Cancel": {
+    "en": "Cancel",
+    "ch": "取消",
+    "cn": "取消"
+   },
+   "UI_MPOptim_Workspace_Cards": {
+    "en": "Settings cards",
+    "ch": "設定卡片",
+    "cn": "设置卡片"
+   },
+   "UI_MPOptim_Workspace_ClickThrough": {
+    "en": "Click through",
+    "ch": "滑鼠穿透",
+    "cn": "鼠标穿透"
+   },
+   "UI_MPOptim_Workspace_ClipboardUnavailable": {
+    "en": "The clipboard is unavailable.",
+    "ch": "無法使用剪貼簿.",
+    "cn": "无法使用剪贴板."
+   },
+   "UI_MPOptim_Workspace_Collapse": {
+    "en": "Collapse",
+    "ch": "收合",
+    "cn": "折叠"
+   },
+   "UI_MPOptim_Workspace_Colour": {
+    "en": "Colour",
+    "ch": "顏色",
+    "cn": "颜色"
+   },
+   "UI_MPOptim_Workspace_ColourError": {
+    "en": "Enter a six-digit hex colour, such as #59D9FF.",
+    "ch": "請輸入六位數的十六進位色碼, 例如 #59D9FF.",
+    "cn": "请输入六位十六进制颜色代码, 例如 #59D9FF."
+   },
+   "UI_MPOptim_Workspace_Column": {
+    "en": "Column",
+    "ch": "欄",
+    "cn": "列"
+   },
+   "UI_MPOptim_Workspace_ConfirmDelete": {
+    "en": "Delete this item?",
+    "ch": "要刪除此項目嗎?",
+    "cn": "要删除此项目吗?"
+   },
+   "UI_MPOptim_Workspace_Contexts": {
+    "en": "Automatic switching",
+    "ch": "自動切換",
+    "cn": "自动切换"
+   },
+   "UI_MPOptim_Workspace_Copied": {
+    "en": "Workspace copied to the clipboard.",
+    "ch": "已將工作區複製到剪貼簿.",
+    "cn": "已将工作区复制到剪贴板."
+   },
+   "UI_MPOptim_Workspace_Dashboard": {
+    "en": "Dashboard",
+    "ch": "儀表板",
+    "cn": "仪表盘"
+   },
+   "UI_MPOptim_Workspace_DashboardHelp": {
+    "en": "On narrow windows, both columns stack.",
+    "ch": "視窗較窄時, 兩欄會上下堆疊.",
+    "cn": "窗口较窄时, 两列会上下堆叠."
+   },
+   "UI_MPOptim_Workspace_Default": {
+    "en": "Default",
+    "ch": "預設",
+    "cn": "默认"
+   },
+   "UI_MPOptim_Workspace_Delete": {
+    "en": "Delete",
+    "ch": "刪除",
+    "cn": "删除"
+   },
+   "UI_MPOptim_Workspace_Density": {
+    "en": "Spacing (%)",
+    "ch": "間距 (%%)",
+    "cn": "间距 (%%)"
+   },
+   "UI_MPOptim_Workspace_Duplicate": {
+    "en": "Duplicate",
+    "ch": "建立副本",
+    "cn": "创建副本"
+   },
+   "UI_MPOptim_Workspace_Earlier": {
+    "en": "Move up",
+    "ch": "上移",
+    "cn": "上移"
+   },
+   "UI_MPOptim_Workspace_Edit": {
+    "en": "Edit layout",
+    "ch": "編輯版面",
+    "cn": "编辑布局"
+   },
+   "UI_MPOptim_Workspace_EditDrag": {
+    "en": "Drop at the highlighted position.",
+    "ch": "放到標示的位置.",
+    "cn": "放到高亮显示的位置."
+   },
+   "UI_MPOptim_Workspace_EditHint": {
+    "en": "Drag to move. Click an item or its options to edit it.",
+    "ch": "拖曳即可移動. 點選項目或其選項即可編輯.",
+    "cn": "拖动即可移动. 点击项目或其选项即可编辑."
+   },
+   "UI_MPOptim_Workspace_EditMode": {
+    "en": "Editing layout",
+    "ch": "正在編輯版面",
+    "cn": "正在编辑布局"
+   },
+   "UI_MPOptim_Workspace_EditShortcut": {
+    "en": "F8 or right stick click",
+    "ch": "F8 或按下右搖桿",
+    "cn": "F8 或按下右摇杆"
+   },
+   "UI_MPOptim_Workspace_EditorHelp": {
+    "en": "Changes are previewed live. Apply saves them. F9 switches saved workspaces.",
+    "ch": "變更會即時預覽. 按「套用」即可儲存. F9 可切換已儲存的工作區.",
+    "cn": "更改会实时预览. 点击“应用”即可保存. F9 可切换已保存的工作区."
+   },
+   "UI_MPOptim_Workspace_EmptyEditPage": {
+    "en": "Use Add to place settings and widgets on this page.",
+    "ch": "使用「新增」在此頁面放置設定與小工具.",
+    "cn": "使用“添加”在此页面放置设置和小组件."
+   },
+   "UI_MPOptim_Workspace_EmptyPage": {
+    "en": "Use Edit layout to add settings and widgets to this page.",
+    "ch": "使用「編輯版面」在此頁面加入設定與小工具.",
+    "cn": "使用“编辑布局”在此页面添加设置和小组件."
+   },
+   "UI_MPOptim_Workspace_Expand": {
+    "en": "Expand",
+    "ch": "展開",
+    "cn": "展开"
+   },
+   "UI_MPOptim_Workspace_Export": {
+    "en": "Copy workspace",
+    "ch": "複製工作區",
+    "cn": "复制工作区"
+   },
+   "UI_MPOptim_Workspace_Font": {
+    "en": "Text size",
+    "ch": "文字大小",
+    "cn": "文字大小"
+   },
+   "UI_MPOptim_Workspace_GraphHeight": {
+    "en": "Graph height (px)",
+    "ch": "圖表高度 (px)",
+    "cn": "图表高度 (px)"
+   },
+   "UI_MPOptim_Workspace_GraphStyle": {
+    "en": "Graph style",
+    "ch": "圖表樣式",
+    "cn": "图表样式"
+   },
+   "UI_MPOptim_Workspace_HUD": {
+    "en": "HUD panels",
+    "ch": "HUD 面板",
+    "cn": "HUD 面板"
+   },
+   "UI_MPOptim_Workspace_Heading": {
+    "en": "Section heading",
+    "ch": "區段標題",
+    "cn": "分区标题"
+   },
+   "UI_MPOptim_Workspace_Height": {
+    "en": "Extra height (px)",
+    "ch": "額外高度 (px)",
+    "cn": "额外高度 (px)"
+   },
+   "UI_MPOptim_Workspace_Hidden": {
+    "en": "Hidden",
+    "ch": "已隱藏",
+    "cn": "已隐藏"
+   },
+   "UI_MPOptim_Workspace_Hide": {
+    "en": "Hide",
+    "ch": "隱藏",
+    "cn": "隐藏"
+   },
+   "UI_MPOptim_Workspace_High": {
+    "en": "Good FPS threshold",
+    "ch": "良好 FPS 門檻",
+    "cn": "良好 FPS 阈值"
+   },
+   "UI_MPOptim_Workspace_HudEnabled": {
+    "en": "Show HUD in game",
+    "ch": "在遊戲中顯示 HUD",
+    "cn": "在游戏中显示 HUD"
+   },
+   "UI_MPOptim_Workspace_HudPreview": {
+    "en": "Toggle HUD preview",
+    "ch": "切換 HUD 預覽",
+    "cn": "切换 HUD 预览"
+   },
+   "UI_MPOptim_Workspace_Import": {
+    "en": "Paste workspace",
+    "ch": "貼上工作區",
+    "cn": "粘贴工作区"
+   },
+   "UI_MPOptim_Workspace_InvalidImport": {
+    "en": "The clipboard does not contain a PZO workspace.",
+    "ch": "剪貼簿中沒有 PZO 工作區.",
+    "cn": "剪贴板中没有 PZO 工作区."
+   },
+   "UI_MPOptim_Workspace_Labels": {
+    "en": "Show labels",
+    "ch": "顯示標籤",
+    "cn": "显示标签"
+   },
+   "UI_MPOptim_Workspace_Later": {
+    "en": "Move down",
+    "ch": "下移",
+    "cn": "下移"
+   },
+   "UI_MPOptim_Workspace_Layout": {
+    "en": "Window layout",
+    "ch": "視窗版面",
+    "cn": "窗口布局"
+   },
+   "UI_MPOptim_Workspace_LayoutHelp": {
+    "en": "Drag rows to reorder. Click a checkbox to show or hide an item. Options also has move buttons.",
+    "ch": "拖曳列即可重新排序. 點選勾選框可顯示或隱藏項目. 「選項」中也有移動按鈕.",
+    "cn": "拖动行即可重新排序. 点击复选框可显示或隐藏项目. “选项”中也有移动按钮."
+   },
+   "UI_MPOptim_Workspace_Left": {
+    "en": "Left",
+    "ch": "左",
+    "cn": "左"
+   },
+   "UI_MPOptim_Workspace_Limit": {
+    "en": "This list is full.",
+    "ch": "此清單已滿.",
+    "cn": "此列表已满."
+   },
+   "UI_MPOptim_Workspace_Line": {
+    "en": "Line",
+    "ch": "折線圖",
+    "cn": "折线图"
+   },
+   "UI_MPOptim_Workspace_Low": {
+    "en": "Low FPS threshold",
+    "ch": "低 FPS 門檻",
+    "cn": "低 FPS 阈值"
+   },
+   "UI_MPOptim_Workspace_Manage": {
+    "en": "Manage workspaces",
+    "ch": "管理工作區",
+    "cn": "管理工作区"
+   },
+   "UI_MPOptim_Workspace_Medium": {
+    "en": "Medium",
+    "ch": "中",
+    "cn": "中"
+   },
+   "UI_MPOptim_Workspace_Metrics": {
+    "en": "Metrics",
+    "ch": "指標",
+    "cn": "指标"
+   },
+   "UI_MPOptim_Workspace_Name": {
+    "en": "Name",
+    "ch": "名稱",
+    "cn": "名称"
+   },
+   "UI_MPOptim_Workspace_NameError": {
+    "en": "Enter a unique name (1-64 bytes).",
+    "ch": "請輸入不重複的名稱 (1-64 位元組).",
+    "cn": "请输入不重复的名称 (1-64 字节)."
+   },
+   "UI_MPOptim_Workspace_New": {
+    "en": "New",
+    "ch": "新建",
+    "cn": "新建"
+   },
+   "UI_MPOptim_Workspace_NewPage": {
+    "en": "New custom page",
+    "ch": "新增自訂頁面",
+    "cn": "新建自定义页面"
+   },
+   "UI_MPOptim_Workspace_NewPanel": {
+    "en": "New HUD panel",
+    "ch": "新增 HUD 面板",
+    "cn": "新建 HUD 面板"
+   },
+   "UI_MPOptim_Workspace_NoHidden": {
+    "en": "There are no hidden items to restore.",
+    "ch": "沒有可還原的隱藏項目.",
+    "cn": "没有可恢复的隐藏项目."
+   },
+   "UI_MPOptim_Workspace_NumberError": {
+    "en": "Enter a number in the displayed range.",
+    "ch": "請輸入顯示範圍內的數字.",
+    "cn": "请输入显示范围内的数字."
+   },
+   "UI_MPOptim_Workspace_Opacity": {
+    "en": "Opacity (%)",
+    "ch": "不透明度 (%%)",
+    "cn": "不透明度 (%%)"
+   },
+   "UI_MPOptim_Workspace_Options": {
+    "en": "Options",
+    "ch": "選項",
+    "cn": "选项"
+   },
+   "UI_MPOptim_Workspace_Pages": {
+    "en": "Custom pages",
+    "ch": "自訂頁面",
+    "cn": "自定义页面"
+   },
+   "UI_MPOptim_Workspace_Palette": {
+    "en": "Colour swatches",
+    "ch": "色票",
+    "cn": "色板"
+   },
+   "UI_MPOptim_Workspace_Panel": {
+    "en": "Panel",
+    "ch": "面板",
+    "cn": "面板"
+   },
+   "UI_MPOptim_Workspace_PanelHelp": {
+    "en": "Drag a panel to move it. Drag its lower-right corner to resize it. Panels can be moved during preview.",
+    "ch": "拖曳面板即可移動. 拖曳右下角即可調整大小. 預覽期間也能移動面板.",
+    "cn": "拖动面板即可移动. 拖动右下角即可调整大小. 预览期间也能移动面板."
+   },
+   "UI_MPOptim_Workspace_Preview": {
+    "en": "Preview workspace",
+    "ch": "預覽工作區",
+    "cn": "预览工作区"
+   },
+   "UI_MPOptim_Workspace_PreviewHint": {
+    "en": "Add this workspace to the draft to preview it. Apply saves it locally.",
+    "ch": "將此工作區加入草稿即可預覽. 按「套用」會將它儲存在本機.",
+    "cn": "将此工作区加入草稿即可预览. 点击“应用”会将其保存到本地."
+   },
+   "UI_MPOptim_Workspace_Range": {
+    "en": "Graph window (seconds)",
+    "ch": "圖表時間範圍 (秒)",
+    "cn": "图表时间范围 (秒)"
+   },
+   "UI_MPOptim_Workspace_Remove": {
+    "en": "Remove from page",
+    "ch": "從頁面移除",
+    "cn": "从页面移除"
+   },
+   "UI_MPOptim_Workspace_Rename": {
+    "en": "Rename",
+    "ch": "重新命名",
+    "cn": "重命名"
+   },
+   "UI_MPOptim_Workspace_Reset": {
+    "en": "Reset layout",
+    "ch": "重設版面",
+    "cn": "重置布局"
+   },
+   "UI_MPOptim_Workspace_Restore": {
+    "en": "Restore hidden items",
+    "ch": "還原隱藏項目",
+    "cn": "恢复隐藏项目"
+   },
+   "UI_MPOptim_Workspace_Right": {
+    "en": "Right",
+    "ch": "右",
+    "cn": "右"
+   },
+   "UI_MPOptim_Workspace_Save": {
+    "en": "Save",
+    "ch": "儲存",
+    "cn": "保存"
+   },
+   "UI_MPOptim_Workspace_Saved": {
+    "en": "Workspace saved",
+    "ch": "工作區已儲存",
+    "cn": "工作区已保存"
+   },
+   "UI_MPOptim_Workspace_ScreenEdge": {
+    "en": "Anchor to screen edge",
+    "ch": "貼齊螢幕邊緣",
+    "cn": "吸附屏幕边缘"
+   },
+   "UI_MPOptim_Workspace_SettingsOpacity": {
+    "en": "Window opacity (%)",
+    "ch": "視窗不透明度 (%%)",
+    "cn": "窗口不透明度 (%%)"
+   },
+   "UI_MPOptim_Workspace_Sidebar": {
+    "en": "Sidebar side",
+    "ch": "側邊欄位置",
+    "cn": "侧边栏位置"
+   },
+   "UI_MPOptim_Workspace_SidebarSide": {
+    "en": "Move sidebar",
+    "ch": "移動側邊欄",
+    "cn": "移动侧边栏"
+   },
+   "UI_MPOptim_Workspace_Small": {
+    "en": "Small",
+    "ch": "小",
+    "cn": "小"
+   },
+   "UI_MPOptim_Workspace_Spacing": {
+    "en": "Spacing",
+    "ch": "間距",
+    "cn": "间距"
+   },
+   "UI_MPOptim_Workspace_Tabs": {
+    "en": "Navigation tabs",
+    "ch": "導覽分頁",
+    "cn": "导航标签页"
+   },
+   "UI_MPOptim_Workspace_Theme": {
+    "en": "Theme",
+    "ch": "主題",
+    "cn": "主题"
+   },
+   "UI_MPOptim_Workspace_Themes": {
+    "en": "Saved themes",
+    "ch": "已儲存的主題",
+    "cn": "已保存的主题"
+   },
+   "UI_MPOptim_Workspace_Unsaved": {
+    "en": "Could not save the workspace.",
+    "ch": "無法儲存工作區.",
+    "cn": "无法保存工作区."
+   },
+   "UI_MPOptim_Workspace_Visible": {
+    "en": "Visible",
+    "ch": "顯示中",
+    "cn": "可见"
+   },
+   "UI_MPOptim_Workspace_Width": {
+    "en": "Width (px)",
+    "ch": "寬度 (px)",
+    "cn": "宽度 (px)"
+   },
+   "UI_MPOptim_Workspace_WidthHint": {
+    "en": "Widen the window to use two columns.",
+    "ch": "將視窗加寬即可使用兩欄.",
+    "cn": "将窗口加宽即可使用两列."
+   },
+   "UI_MPOptim_Workspace_WindowText": {
+    "en": "Window text size",
+    "ch": "視窗文字大小",
+    "cn": "窗口文字大小"
+   },
+   "UI_MPOptim_Workspace_Workspace": {
+    "en": "Workspace",
+    "ch": "工作區",
+    "cn": "工作区"
+   },
+   "UI_MPOptim_Workspace_Workspaces": {
+    "en": "Workspaces",
+    "ch": "工作區",
+    "cn": "工作区"
+   },
+   "UI_MPOptim_Workspace_X": {
+    "en": "Horizontal offset (px)",
+    "ch": "水平偏移 (px)",
+    "cn": "水平偏移 (px)"
+   },
+   "UI_MPOptim_Workspace_Y": {
+    "en": "Vertical offset (px)",
+    "ch": "垂直偏移 (px)",
+    "cn": "垂直偏移 (px)"
+   },
+   "UI_MPOptim_Workspace_accent": {
+    "en": "Accent",
+    "ch": "強調色",
+    "cn": "强调色"
+   },
+   "UI_MPOptim_Workspace_bad": {
+    "en": "Bad status",
+    "ch": "不良狀態",
+    "cn": "不良状态"
+   },
+   "UI_MPOptim_Workspace_bg": {
+    "en": "Background",
+    "ch": "背景",
+    "cn": "背景"
+   },
+   "UI_MPOptim_Workspace_card": {
+    "en": "Cards",
+    "ch": "卡片",
+    "cn": "卡片"
+   },
+   "UI_MPOptim_Workspace_cardHi": {
+    "en": "Highlighted cards",
+    "ch": "醒目卡片",
+    "cn": "高亮卡片"
+   },
+   "UI_MPOptim_Workspace_controller": {
+    "en": "Controller",
+    "ch": "控制器",
+    "cn": "手柄"
+   },
+   "UI_MPOptim_Workspace_dim": {
+    "en": "Secondary text",
+    "ch": "次要文字",
+    "cn": "次要文字"
+   },
+   "UI_MPOptim_Workspace_engine": {
+    "en": "Engine",
+    "ch": "引擎",
+    "cn": "引擎"
+   },
+   "UI_MPOptim_Workspace_fps": {
+    "en": "Frame rate",
+    "ch": "影格率",
+    "cn": "帧率"
+   },
+   "UI_MPOptim_Workspace_good": {
+    "en": "Good status",
+    "ch": "良好狀態",
+    "cn": "良好状态"
+   },
+   "UI_MPOptim_Workspace_graph": {
+    "en": "FPS graph",
+    "ch": "FPS 圖表",
+    "cn": "FPS 图表"
+   },
+   "UI_MPOptim_Workspace_line": {
+    "en": "Borders",
+    "ch": "邊框",
+    "cn": "边框"
+   },
+   "UI_MPOptim_Workspace_memory": {
+    "en": "Lua memory",
+    "ch": "Lua 記憶體",
+    "cn": "Lua内存"
+   },
+   "UI_MPOptim_Workspace_menu": {
+    "en": "Main menu",
+    "ch": "主選單",
+    "cn": "主菜单"
+   },
+   "UI_MPOptim_Workspace_multi": {
+    "en": "Multiplayer",
+    "ch": "多人遊戲",
+    "cn": "多人游戏"
+   },
+   "UI_MPOptim_Workspace_preset": {
+    "en": "Preset",
+    "ch": "預設組",
+    "cn": "预设"
+   },
+   "UI_MPOptim_Workspace_side": {
+    "en": "Sidebar",
+    "ch": "側邊欄",
+    "cn": "侧边栏"
+   },
+   "UI_MPOptim_Workspace_single": {
+    "en": "Single player",
+    "ch": "單人遊戲",
+    "cn": "单人游戏"
+   },
+   "UI_MPOptim_Workspace_text": {
+    "en": "Text",
+    "ch": "文字",
+    "cn": "文字"
+   },
+   "UI_MPOptim_Workspace_warn": {
+    "en": "Warning status",
+    "ch": "警告狀態",
+    "cn": "警告状态"
+   },
+   "UI_MPOptim_Workspace_well": {
+    "en": "Input and graph background",
+    "ch": "輸入框與圖表背景",
+    "cn": "输入框和图表背景"
+   },
+   "UI_PZO_SlowCheck_AlreadyRunning": {
+    "en": "The check is already running.",
+    "ch": "檢查已在進行中.",
+    "cn": "检查已在进行中."
+   },
+   "UI_PZO_SlowCheck_Button": {
+    "en": "Find what slows my PC",
+    "ch": "找出拖慢電腦的原因",
+    "cn": "找出拖慢电脑的原因"
+   },
+   "UI_PZO_SlowCheck_Title": {
+    "en": "Find what slows my PC",
+    "ch": "找出拖慢電腦的原因",
+    "cn": "找出拖慢电脑的原因"
+   },
+   "UI_PZO_SlowCheck_ButtonTip": {
+    "en": "Measures your PC with parts of PZO switched off and shows which part costs FPS.",
+    "ch": "在關閉 PZO 部分功能的情況下測量你的電腦, 顯示哪個部分讓 FPS 下降.",
+    "cn": "在关闭 PZO 部分功能的情况下测量你的电脑, 显示哪个部分导致 FPS 下降."
+   },
+   "UI_PZO_SlowCheck_Cancel": {
+    "en": "Stop the check",
+    "ch": "停止檢查",
+    "cn": "停止检查"
+   },
+   "UI_PZO_SlowCheck_Closing": {
+    "en": "This part is done. The game saves and closes now. Start it again to continue (part %%s of %%s).",
+    "ch": "這個階段已完成. 遊戲現在會存檔並關閉. 請再次啟動遊戲以繼續 (第 %%s / %%s 階段).",
+    "cn": "这个阶段已完成. 游戏现在会存档并关闭. 请再次启动游戏以继续 (第 %%s / %%s 阶段)."
+   },
+   "UI_PZO_SlowCheck_Closing_Done": {
+    "en": "Measuring is done. The game saves and closes now. Start it again to see your report.",
+    "ch": "測量完成. 遊戲現在會存檔並關閉. 再次啟動遊戲即可看到你的報告.",
+    "cn": "测量完成. 游戏现在会存档并关闭. 再次启动游戏即可看到你的报告."
+   },
+   "UI_PZO_SlowCheck_Copied": {
+    "en": "Copied. Paste it with Ctrl+V.",
+    "ch": "已複製. 用 Ctrl+V 貼上.",
+    "cn": "已复制. 用 Ctrl+V 粘贴."
+   },
+   "UI_PZO_SlowCheck_Copy": {
+    "en": "Copy report",
+    "ch": "複製報告",
+    "cn": "复制报告"
+   },
+   "UI_PZO_SlowCheck_How": {
+    "en": "How it works",
+    "ch": "運作方式",
+    "cn": "工作原理"
+   },
+   "UI_PZO_SlowCheck_Intro": {
+    "en": "This measures your FPS with parts of PZO switched off, so you can see what helps and what costs FPS on your PC.",
+    "ch": "這會在關閉 PZO 部分功能的情況下測量你的 FPS, 讓你看出在你的電腦上哪些功能有幫助, 哪些會讓 FPS 下降.",
+    "cn": "这会在关闭 PZO 部分功能的情况下测量你的 FPS, 让你看出在你的电脑上哪些功能有帮助, 哪些会导致 FPS 下降."
+   },
+   "UI_PZO_SlowCheck_Multiplayer": {
+    "en": "The check only works in single player.",
+    "ch": "此檢查僅能在單人遊戲中使用.",
+    "cn": "此检查仅能在单人游戏中使用."
+   },
+   "UI_PZO_SlowCheck_NotInGame": {
+    "en": "Load a game first: the check measures inside your game.",
+    "ch": "請先載入遊戲: 檢查會在你的遊戲中進行測量.",
+    "cn": "请先加载游戏: 检查会在你的游戏中进行测量."
+   },
+   "UI_PZO_SlowCheck_ReportIntro": {
+    "en": "This is what the check measured on your PC. Copy it and paste it on our Discord so we can fix what slows your PC down.",
+    "ch": "以下是檢查在你的電腦上測得的結果. 請複製並貼到我們的 Discord, 讓我們修正拖慢你電腦的問題.",
+    "cn": "以下是检查在你的电脑上测得的结果. 请复制并粘贴到我们的 Discord, 让我们修复拖慢你电脑的问题."
+   },
+   "UI_PZO_SlowCheck_ReportTitle": {
+    "en": "Your PZO slowdown check",
+    "ch": "你的 PZO 降速檢查",
+    "cn": "你的 PZO 降速检查"
+   },
+   "UI_PZO_SlowCheck_Running": {
+    "en": "PZO slowdown check, part %%s of %%s. Please don't move. About %%s s left.",
+    "ch": "PZO 降速檢查, 第 %%s / %%s 階段. 請不要移動. 約剩 %%s 秒.",
+    "cn": "PZO 降速检查, 第 %%s / %%s 阶段. 请不要移动. 约剩 %%s 秒."
+   },
+   "UI_PZO_SlowCheck_Start": {
+    "en": "Start the check",
+    "ch": "開始檢查",
+    "cn": "开始检查"
+   },
+   "UI_PZO_SlowCheck_Started": {
+    "en": "Started. Close this menu and stand still.",
+    "ch": "已開始. 請關閉此選單並站著不動.",
+    "cn": "已开始. 请关闭此菜单并站着不动."
+   },
+   "UI_PZO_SlowCheck_Step1": {
+    "en": "Stand somewhere safe and quiet, ideally with some zombies in view, then close this menu. Don't move or touch anything.",
+    "ch": "站在安全安靜的地方, 最好視野內有一些殭屍, 然後關閉此選單. 不要移動或碰任何東西.",
+    "cn": "站在安全安静的地方, 最好视野内有一些僵尸, 然后关闭此菜单. 不要移动或碰任何东西."
+   },
+   "UI_PZO_SlowCheck_Step2": {
+    "en": "It measures here for about a minute, then the game saves and closes.",
+    "ch": "它會在這裡測量約一分鐘, 接著遊戲會存檔並關閉.",
+    "cn": "它会在这里测量约一分钟, 接着游戏会存档并关闭."
+   },
+   "UI_PZO_SlowCheck_Step3": {
+    "en": "Start the game again, twice: each time it loads your save on its own, measures for about a minute and closes again.",
+    "ch": "再啟動遊戲兩次: 每次都會自動載入你的存檔, 測量約一分鐘後再次關閉.",
+    "cn": "再启动游戏两次: 每次都会自动加载你的存档, 测量约一分钟后再次关闭."
+   },
+   "UI_PZO_SlowCheck_Step4": {
+    "en": "The next time you start the game, your report shows on the main menu. Copy it and send it to us on Discord.",
+    "ch": "下次啟動遊戲時, 你的報告會顯示在主選單. 請複製並透過 Discord 傳給我們.",
+    "cn": "下次启动游戏时, 你的报告会显示在主菜单. 请复制并通过 Discord 发给我们."
+   },
+   "UI_PZO_SlowCheck_StopNote": {
+    "en": "Moving your character or getting hurt stops the check, and the game goes back to normal.",
+    "ch": "移動角色或受傷會停止檢查, 遊戲也會恢復正常.",
+    "cn": "移动角色或受伤会停止检查, 游戏也会恢复正常."
+   },
+   "UI_PZO_SlowCheck_Stop_Cancelled": {
+    "en": "PZO slowdown check stopped.",
+    "ch": "PZO 降速檢查已停止.",
+    "cn": "PZO 降速检查已停止."
+   },
+   "UI_PZO_SlowCheck_Stop_Hurt": {
+    "en": "PZO slowdown check stopped: your character got hurt.",
+    "ch": "PZO 降速檢查已停止: 你的角色受傷了.",
+    "cn": "PZO 降速检查已停止: 你的角色受伤了."
+   },
+   "UI_PZO_SlowCheck_Stop_Moved": {
+    "en": "PZO slowdown check stopped: your character moved.",
+    "ch": "PZO 降速檢查已停止: 你的角色移動了.",
+    "cn": "PZO 降速检查已停止: 你的角色移动了."
+   },
+   "UI_PZO_SlowCheck_Stop_Other": {
+    "en": "PZO slowdown check stopped. Details are in pzo_engine.log.",
+    "ch": "PZO 降速檢查已停止. 詳細資訊請見 pzo_engine.log.",
+    "cn": "PZO 降速检查已停止. 详细信息见 pzo_engine.log."
+   },
+   "UI_PZO_SlowCheck_Stop_Stock": {
+    "en": "Restart the game to turn PZO back on.",
+    "ch": "重新啟動遊戲即可重新開啟 PZO.",
+    "cn": "重启游戏即可重新开启 PZO."
+   },
+   "UI_BathTowelsOverhaul_MigrationNotice": {
+    "en": "<CENTRE> <RGB:1,0.7,0.2> Bath Towels Overhaul: Migration Notice <LINE> <LEFT> <RGB:1,1,1> You are using the old Bath Towels Overhaul (BTO). Please migrate to Bath Towels Overhaul 2 (BTO2). <LINE> <LINE> BTO2 requires Project Zomboid Build 42.20 or later. Please check your game version before migrating. <LINE> <LINE> When migrating an existing BTO save, back up your save, disable the old BTO, and enable BTO2 together with Bath Towels Overhaul 2 - Legacy Save Compatibility. For a new world, the compatibility mod is not needed. <LINE> <LINE> This notice appears every time you start a game with the old BTO enabled.",
+    "ch": "<CENTRE> <RGB:1,0.7,0.2> Bath Towels Overhaul: 遷移通知 <LINE> <LEFT> <RGB:1,1,1> 你目前使用的是舊版 Bath Towels Overhaul (BTO). 請遷移至 Bath Towels Overhaul 2 (BTO2). <LINE> <LINE> BTO2 需要 Project Zomboid Build 42.20 或更新版本. 遷移前請先確認你的遊戲版本. <LINE> <LINE> 遷移既有 BTO 存檔時, 請先備份存檔、停用舊版 BTO, 並同時啟用 BTO2 與 Bath Towels Overhaul 2 - Legacy Save Compatibility. 若是新世界, 則不需要相容性模組. <LINE> <LINE> 只要啟用舊版 BTO, 每次開始遊戲時都會顯示此通知.",
+    "cn": "<CENTRE> <RGB:1,0.7,0.2> Bath Towels Overhaul: 迁移通知 <LINE> <LEFT> <RGB:1,1,1> 你当前使用的是旧版 Bath Towels Overhaul (BTO). 请迁移至 Bath Towels Overhaul 2 (BTO2). <LINE> <LINE> BTO2 需要 Project Zomboid Build 42.20 或更高版本. 迁移前请先检查你的游戏版本. <LINE> <LINE> 迁移已有 BTO 存档时, 请先备份存档、禁用旧版 BTO, 并同时启用 BTO2 与 Bath Towels Overhaul 2 - Legacy Save Compatibility. 如果是新世界, 则不需要该兼容性模组. <LINE> <LINE> 只要启用了旧版 BTO, 每次开始游戏时都会显示此通知."
+   },
+   "UI_DeadMagic_SpellAimingOpacity": {
+    "en": "Spell aiming guide opacity (%%)",
+    "ch": "法術瞄準指引不透明度 (%%)",
+    "cn": "法术瞄准指引不透明度 (%%)"
+   },
+   "UI_JB_MoveCorpses_Move_Floor": {
+    "en": "Move All Corpses On This Floor",
+    "ch": "移動此樓層的所有屍體",
+    "cn": "移动此楼层的所有尸体"
+   },
+   "UI_JB_MoveCorpses_Move_Selected": {
+    "en": "Move Selected Corpses",
+    "ch": "移動選取的屍體",
+    "cn": "移动选中的尸体"
+   },
+   "UI_JB_MoveCorpses_Tooltip_Floor": {
+    "en": "Choose a spot to put your corpses then move all corpses on the floor you are on to that spot",
+    "ch": "選擇一個放置屍體的位置, 然後將你所在樓層的所有屍體移動到該位置",
+    "cn": "选择一个放置尸体的位置, 然后将你所在楼层的所有尸体移动到该位置"
+   },
+   "UI_JB_MoveCorpses_Tooltip_Selected": {
+    "en": "Choose a spot to put your corpses then select the corpses you would like to move to that spot",
+    "ch": "選擇一個放置屍體的位置, 然後選取你想移動到該位置的屍體",
+    "cn": "选择一个放置尸体的位置, 然后选择你想移动到该位置的尸体"
+   },
+   "UI_ModManagerExt_HideFolders": {
+    "en": "Hide Folders",
+    "ch": "隱藏資料夾",
+    "cn": "隐藏文件夹"
+   },
+   "UI_ModManagerExt_HideFoldersTip": {
+    "en": "Shows Mod Manager's own list without folders. Your folders are kept. Same as the Folders option in the mod settings.",
+    "ch": "顯示模組管理器原本不分資料夾的清單. 你的資料夾會保留. 與模組設定中的「資料夾」選項相同.",
+    "cn": "显示模组管理器原本不分文件夹的列表. 你的文件夹会保留. 与模组设置中的“文件夹”选项相同."
+   },
+   "UI_ModManagerExt_LoadElapsed": {
+    "en": "Elapsed %1",
+    "ch": "已經過 %1",
+    "cn": "已用时 %1"
+   },
+   "UI_ModManagerExt_LoadLeft": {
+    "en": "About %1 left",
+    "ch": "約剩 %1",
+    "cn": "约剩 %1"
+   },
+   "UI_ModManagerExt_ShowFolders": {
+    "en": "Show Folders",
+    "ch": "顯示資料夾",
+    "cn": "显示文件夹"
+   },
+   "UI_ModManagerExt_ShowFoldersTip": {
+    "en": "Groups the mod list into your folders again. Same as the Folders option in the mod settings.",
+    "ch": "再次將模組清單依你的資料夾分組. 與模組設定中的「資料夾」選項相同.",
+    "cn": "再次将模组列表按你的文件夹分组. 与模组设置中的“文件夹”选项相同."
+   },
+   "UI_ModManagerExt_emptyLogo": {
+    "en": "Empty Panel Logo",
+    "ch": "空白面板標誌",
+    "cn": "空白面板标志"
+   },
+   "UI_ModManagerExt_emptyLogoTip": {
+    "en": "Shows The Indie Stone logo where the mod info goes while no mod is selected. Off leaves the space empty.",
+    "ch": "未選取模組時, 在模組資訊的位置顯示 The Indie Stone 標誌. 關閉則該處留白.",
+    "cn": "未选中模组时, 在模组信息的位置显示 The Indie Stone 标志. 关闭则该处留空."
+   },
+   "UI_ModManagerExt_folderBoxes": {
+    "en": "Folder Checkboxes",
+    "ch": "資料夾勾選框",
+    "cn": "文件夹复选框"
+   },
+   "UI_ModManagerExt_folderBoxesTip": {
+    "en": "Adds a box on the left of each folder header that enables every mod in the folder, or disables them all when all are on. Off removes the box; the header's right-click menu still has Enable All and Disable All.",
+    "ch": "在每個資料夾標題左側加上勾選框, 可啟用資料夾中的所有模組, 或在全部啟用時將它們全部停用. 關閉則移除勾選框; 標題的右鍵選單仍有「全部啟用」與「全部停用」.",
+    "cn": "在每个文件夹标题左侧添加复选框, 可启用文件夹中的所有模组, 或在全部启用时将其全部禁用. 关闭则移除复选框; 标题的右键菜单仍有“全部启用”和“全部禁用”."
+   },
+   "UI_ModManagerExt_hideAboutMods": {
+    "en": "Hide About Mods",
+    "ch": "隱藏「關於模組」",
+    "cn": "隐藏“关于模组”"
+   },
+   "UI_ModManagerExt_hideAboutModsTip": {
+    "en": "Stops the About Mods notice from opening the first time the mod list is opened after starting the game. Off shows it as the game does.",
+    "ch": "啟動遊戲後第一次開啟模組清單時, 不再跳出「關於模組」通知. 關閉則照遊戲原本的方式顯示.",
+    "cn": "启动游戏后第一次打开模组列表时, 不再弹出“关于模组”通知. 关闭则按游戏原本的方式显示."
+   },
+   "UI_ModManagerExt_searchFolders": {
+    "en": "Search Unfolds",
+    "ch": "搜尋時展開資料夾",
+    "cn": "搜索时展开文件夹"
+   },
+   "UI_ModManagerExt_searchFoldersTip": {
+    "en": "Typing in the search box opens every folder so the matching mods show. Clearing the search folds every folder again. Off leaves the folders as you set them.",
+    "ch": "在搜尋框輸入文字時會展開所有資料夾, 顯示符合的模組. 清除搜尋後會再次收合所有資料夾. 關閉則保持你設定的資料夾狀態.",
+    "cn": "在搜索框输入文字时会展开所有文件夹, 显示匹配的模组. 清除搜索后会再次折叠所有文件夹. 关闭则保持你设置的文件夹状态."
+   },
+   "UI_ModManagerExt_tallDesc": {
+    "en": "Taller Description",
+    "ch": "加高描述框",
+    "cn": "加高描述框"
+   },
+   "UI_ModManagerExt_tallDescTip": {
+    "en": "Makes the mod description box three lines taller. The poster beside it keeps its size. Off keeps Mod Manager's height.",
+    "ch": "讓模組描述框加高三行. 旁邊的海報維持原本大小. 關閉則保持模組管理器的高度.",
+    "cn": "让模组描述框加高三行. 旁边的海报保持原有大小. 关闭则保持模组管理器的高度."
+   },
+   "UI_PZT_Shortcut_Result_read_failed": {
+    "en": "Could not read PZTrainer.ini. The current shortcut was kept.",
+    "ch": "無法讀取 PZTrainer.ini. 已保留目前快捷鍵.",
+    "cn": "无法读取 PZTrainer.ini. 已保留当前快捷键."
+   },
+   "UI_SMA_ManualTiming": {
+    "en": "Manual combo input window",
+    "ch": "手動連段輸入時限",
+    "cn": "手动连招输入时限"
+   },
+   "UI_SMA_ManualTimingHint": {
+    "en": "Choose how long you can select a follow-up after recovery. Guided practice always allows five seconds.",
+    "ch": "選擇收招後可銜接追擊的時間長度. 引導練習一律提供五秒.",
+    "cn": "选择收招后可选择跟进招式的时间长度. 引导练习始终提供五秒."
+   },
+   "UI_SMA_PracticeSpeed": {
+    "en": "Guided practice speed",
+    "ch": "引導練習速度",
+    "cn": "引导练习速度"
+   },
+   "UI_SMA_PracticeSpeedHint": {
+    "en": "Slow down the strikes in guided martial arts drills. Recall practice and combat keep their usual speed.",
+    "ch": "放慢引導式武術練習中的出招速度. 記憶練習與實戰維持原本的速度.",
+    "cn": "放慢引导式武术练习中的出招速度. 记忆练习和实战保持原本的速度."
+   },
+   "UI_SMA_TimingClassic": {
+    "en": "Classic timing",
+    "ch": "經典時限",
+    "cn": "经典时限"
+   },
+   "UI_SMA_TimingLong": {
+    "en": "2 seconds",
+    "ch": "2 秒",
+    "cn": "2 秒"
+   },
+   "UI_SMA_TimingStandard": {
+    "en": "1 second",
+    "ch": "1 秒",
+    "cn": "1 秒"
+   },
+   "UI_optionscreen_binding_DeadMagicOpenGrimoireRadial": {
+    "en": "Open Grimoire Radial (Hold)",
+    "ch": "開啟魔法書環形選單 (按住)",
+    "cn": "打开魔法书环形菜单 (按住)"
    }
   },
   "MakeUp.json": {

@@ -4,6 +4,25 @@
 
 格式基於 [Keep a Changelog](https://keepachangelog.com/zh-TW/1.1.0/)，版本號遵循 `{PZ版本}-{Mod主版本}.{次版本}.{修訂}` 格式。
 
+## [Unreleased]
+
+### Added
+
+- 補上 Project Zomboid Optimiser 的自訂工作區介面與降速檢查（172 項），以及 Surplus & Thrift: The 1993 Wardrobe 的新衣物（151 項）。
+- 補上 Gunsmith 的口徑零件裝箱與 x100 彈藥配方（66 項）、Guns of Tien 的新槍與一體式導軌槍托（53 項）。
+- 補上 Better Vanilla Firearms、MFS Community Fix、Blackout Predators Extended 與 MFS 的新物品和設定（47 項）。
+- 補上 Lantern Fix 的手電筒與蠟燭光源設定（47 項）、Bunnies 的兔子遷徙設定（25 項）、Dear, Safehouse 的整理紀錄（23 項）。
+- 補上 Mod Manager Extension 的資料夾選項（16 項），以及 Project Crossed 與 Clip Space 的新設定和提示（24 項）。
+- 補上 CleanHotBar、Night Sprinters、Senators Martial Arts 等 10 個模組的新設定和介面文字（42 項）。
+
+### Fixed
+
+- CleanHotBar 的設定改成「手中物品」「武器耐久下降警告」，只在啟用 CleanHotBar 時套用，RE Hotbar 等共用代號的模組維持原譯。
+- Better Vanilla Firearms 的 GS-2355／GS-2450 跟著上游改名為 SG-2355／SG-2450。
+- Container Space 與 Project Crossed 移除上游已拿掉的設定，並更新 9 則說明。
+- Lantern Fix、Real Room Heat 2.0、Project Zomboid Optimiser 等 8 個模組跟著上游更新說明（13 項）。
+- Gunworks-gang 的 12 號鹿彈簡中補上漏掉的「号」。
+
 ## [42.23.0-1.102.0] - 2026-12-18
 
 ### Added
