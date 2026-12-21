@@ -12,7 +12,7 @@
 - Liel's Drinks 的飲料容器跟內容物用同一個品名，繁中不再混用「易拉罐」「易開罐」「飲料罐」，統一寫成「可口可樂罐」這種形式（184 項）。
   - BadWolf 改為能量飲料、Lokal 改為啤酒、LaFruit 改為果汁，12 款啤酒瓶改寫玻璃瓶，Corote 系列改為酒。
 - Bundle Up! 的整捆物品與沙盒說明（38 項）、Functional Pager 的尋呼機與尋呼機塔（28 項）統一名稱。
-- School's Out 的領帶（18 項）、Knox Packs 的背包（10 項）與 Real Firearms 的彈藥和槍枝設定（9 項）對齊物品名。
+- School's Out 的領帶與領結（18 項）、Knox Packs 的背包（10 項）與 Real Firearms 的彈藥和槍枝設定（9 項）對齊物品名。
 - Junkyard Sentinel、Tomb's Wardrobe - Alternative、Chainsaw B42、Global Storage SiK 等 16 個模組的設定或物品名稱也改成一致（41 項）。
 - Simple Silencers 的消音器在啟用該模組時顯示「自製消音器」，和它的沙盒選項、右鍵選單相同。
 
