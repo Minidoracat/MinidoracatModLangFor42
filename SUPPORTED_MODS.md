@@ -10,7 +10,7 @@
 > 「涵蓋範圍」欄若有 ⚠️，代表該 MOD 有部分文字沒有走遊戲的翻譯機制（Lua 寫死、自有文字系統等），本包（以及任何翻譯包）都無法覆蓋，該部分會維持英文。
 > 此欄為**遇到才查證**的登記，並非全庫普查；空白只代表未發現或未查證，不保證完全涵蓋。
 
-共支援 **1529 個 Workshop 模組**（2219 個 mod ID）；另 **19 個已下架**（翻譯保留，見文末）。
+共支援 **1528 個 Workshop 模組**（2219 個 mod ID）；另 **20 個已下架**（翻譯保留，見文末）。
 
 | MOD | 中文名稱 | 摘要 | Mod IDs | 鍵數 | 覆寫本體 | 涵蓋範圍 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -592,7 +592,6 @@
 | [Cathaya Valley 2.0 B42 version〔原創翻譯〕](https://steamcommunity.com/sharedfiles/filedetails/?id=3576150391) | 銀杉谷 2.0 | 諾克斯縣的工業小鎮地圖，災後遭軍方封鎖，傳聞北方有倖存者基地；另含公路版出生點。 | `Cathaya Valley 2.0 B42 version`, `Cathaya Valley 2.0 B42 version highway` | 4 | — | — |
 | [TwisTonFire - Dude, Where Is My Car?](https://steamcommunity.com/sharedfiles/filedetails/?id=3576268735) | TwisTonFire - 老兄，我的車呢？ | 可用筆在地圖上標記並追蹤車輛位置，方便找回愛車。 | `twistdwimc` | 6 | — | — |
 | [Combine small leather into medium〔原創翻譯〕](https://steamcommunity.com/sharedfiles/filedetails/?id=3576417449) | 小型皮革合併 | 可將兩塊小型原始皮合併成一塊中型原始皮。 | `leathersmalltomedium` | 1 | — | — |
-| [Hartburg B42〔原創翻譯〕](https://steamcommunity.com/sharedfiles/filedetails/?id=3576750203) | 哈特堡 | 羅斯伍德西邊的狩獵村莊地圖，有家具工廠、工人村與槍械店。 | `hartburgb42` | 2 | — | — |
 | [Cold Winters](https://steamcommunity.com/sharedfiles/filedetails/?id=3577100076) | — | — | `coldwinters` | 7 | — | — |
 | [Vanilla Foods Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=3577903007) | 原版食物擴充 | 大幅擴充原版食物種類，新增啤酒、零食、乳製品等大量品項。 | `VanillaFoodsExpanded` | 3304 | ⚠️ ≥44 | — |
 | [Generator Streetlights Restored [42.13]](https://steamcommunity.com/sharedfiles/filedetails/?id=3578735933) | 發電機路燈恢復 | 恢復發電機供電時的路燈照明，燈色、亮度倍率與色序皆可調。 | `GenStreetlightRestore` | 59 | — | — |
@@ -861,7 +860,7 @@
 | [PZLinux B42.17](https://steamcommunity.com/sharedfiles/filedetails/?id=3700371875) | — | — | `B42_PZLinux42` | 290 | ⚠️ ≥2 | — |
 | [Yumi's Fishing Expansion](https://steamcommunity.com/sharedfiles/filedetails/?id=3700643615) | — | — | `FishingExpansion 2.0` | 31 | — | — |
 | [Yumi's Advanced Trapping Overhaul](https://steamcommunity.com/sharedfiles/filedetails/?id=3700831155) | — | — | `AdvancedTrapping` | 41 | — | — |
-| [[OC] Ellie's Outfits [Tomb Body/B42.16+]](https://steamcommunity.com/sharedfiles/filedetails/?id=3701066084) | — | — | `ElliesOutfits` | 48 | — | — |
+| [[OC] Ellie's Outfits [Tomb Body/B42.16+]](https://steamcommunity.com/sharedfiles/filedetails/?id=3701066084) | — | — | `ellieoutfit` | 48 | — | — |
 | [Macon From TWD〔原創翻譯〕](https://steamcommunity.com/sharedfiles/filedetails/?id=3701164856) | 梅肯（陰屍路） | 以《陰屍路》遊戲為藍本的梅肯小鎮地圖。 | `Macon` | 2 | — | — |
 | [Muldraugh 1993 B42〔原創翻譯〕](https://steamcommunity.com/sharedfiles/filedetails/?id=3701834205) | 馬爾德勞 1993 | 1993 年的馬爾德勞城鎮地圖，位於 31W 號公路旁、緊鄰諾克斯堡軍事基地。 | `muldraugh1993b42` | 2 | — | — |
 | [[PZCh] Growing Up - Kid mod challenge](https://steamcommunity.com/sharedfiles/filedetails/?id=3701972216) | — | — | `GrowingUp` | 16 | — | — |
@@ -1458,7 +1457,7 @@
 | [They Knew Continued](https://steamcommunity.com/sharedfiles/filedetails/?id=3813362974) | They Knew Continued 他們早就知道（續） | 新增治癒、延緩與預防諾克斯感染的多種藥物，為 They Knew 的延續版。 | `TheyKnewContinued`, `TheyKnewContinued_AZ`, `TheyKnewContinued_AZBP`, `TheyKnewContinued_ZVV` | 163 | — | — |
 | [Cry of Fear Monster NPCs [Beta]](https://steamcommunity.com/sharedfiles/filedetails/?id=3813406470) | Cry of Fear 怪物 NPC | 加入《Cry of Fear》的怪物，保留原版模型、動作與音效，各有獨特攻擊與生成族群。 | `CryOfFearMonsters` | 85 | — | — |
 | [SMB steps](https://steamcommunity.com/sharedfiles/filedetails/?id=3813489363) | SMB 爬梯 | 可攀爬垂直梯子與消防桿，按住慢跑鍵加速攀爬或滑下；可建造木梯、鋼梯與消防桿，並把梯子一段段往上延伸。 | `SMB_steps` | 52 | — | — |
-| [Gunsmith: The 1993 Arsenal](https://steamcommunity.com/sharedfiles/filedetails/?id=3813655486) | 槍匠：1993 軍火庫 | 將原版槍械與彈藥全換成 1993 年以前的真實槍彈，並可用零件拆裝改造槍枝。 | `Gunsmith1993` | 1 | — | — |
+| [Gunsmith: The 1993 Arsenal](https://steamcommunity.com/sharedfiles/filedetails/?id=3813655486) | 槍匠：1993 軍火庫 | 將原版槍械與彈藥全換成 1993 年以前的真實槍彈，並可用零件拆裝改造槍枝。 | `Gunsmith1993`, `Gunsmith1993Downrange` | 1 | — | — |
 | [Live to Fight Another Day](https://steamcommunity.com/sharedfiles/filedetails/?id=3813658145) | Live to Fight Another Day 留得青山在 | 角色瀕死時會昏迷，約 30 小時後在陌生房屋醒來，由救援者留下的日記說明經過。 | `LiveToFightAnotherDay` | 201 | ⚠️ ≥1 | — |
 | [BoatCore SP Gold](https://steamcommunity.com/sharedfiles/filedetails/?id=3813791850) | BoatCore SP Gold：單人船艇與拖車整合包 | 整合動力船、划槳船和船用拖車，可分別設定生成機率。限單人新存檔。 | `BoatCoreSPGold` | 5 | — | 翻譯船名、零件、物品與沙盒設定。上下船、部分環形選單與空調面板仍為英文。 |
 | [Fletcher: Archery Overhaul](https://steamcommunity.com/sharedfiles/filedetails/?id=3813857786) | Fletcher 弓箭製作：射箭大改 | 從頭重做射箭系統，新增弓、十字弓、真實飛行的箭矢、射箭技能、動作捕捉動畫與完整製作配方。 | `Fletcher`, `FletcherViewpoint` | 530 | — | — |
@@ -1544,7 +1543,7 @@
 | [More Builds (B42)〔原創翻譯〕](https://steamcommunity.com/sharedfiles/filedetails/?id=515555911) | 更多建築 | 新增大量原版風格家具、家電、牆面、門窗、地板與戶外物件的建造介面. | `MoreBuilds` | 1403 | — | — |
 | [US Military Pack [B 41\|42.12\|42.13]](https://steamcommunity.com/sharedfiles/filedetails/?id=612100872) | 美軍裝備包 | 新增 OCP 與 UCP 迷彩的美軍制服與多款軍用背包，殭屍生成機率可調。 | `USMilitaryPack` | 9 | — | — |
 
-## 已下架模組（19 個，翻譯保留）
+## 已下架模組（20 個，翻譯保留）
 
 以下模組已無法於 Workshop 存取（作者隱藏／移除或遭下架）。翻譯內容保留，既有訂閱者與側載玩家仍可使用；若重新上架會自動恢復追蹤並移回上表。
 
@@ -1553,6 +1552,7 @@
 | [Tow Truck [B42]](https://steamcommunity.com/sharedfiles/filedetails/?id=3446203945) | 拖吊車 | 新增拖吊車輛，可掛鉤牽引車輛並調整牽引高度。 | `STowTruck_B42`, `STowTruck_SVUPatch_B42` | 24 | — | — | 2026-12-14 |
 | [Matheba's Cheat Menu](https://steamcommunity.com/sharedfiles/filedetails/?id=3495695428) | Matheba 的作弊選單 | 透過右鍵選單提供作弊功能，例如添加火焰、添加柴火、學會所有配方等。 | `MathebasInfiniteAmmo` | 230 | — | — | 2026-11-09 |
 | [[Federal Rangers] CHIMERA V11 [B42.13.1+]](https://steamcommunity.com/sharedfiles/filedetails/?id=3564110652) | [Federal Rangers] CHIMERA V11 | 新增大量戰術服裝與裝備，如背包、頭盔耳機與護具。 | `Federal_Rangers_Chimera`, `Federal_Rangers_Chimera_PatchN1` | 110 | — | — | 2026-07-18 |
+| [Hartburg B42〔原創翻譯〕](https://steamcommunity.com/sharedfiles/filedetails/?id=3576750203) | 哈特堡 | 羅斯伍德西邊的狩獵村莊地圖，有家具工廠、工人村與槍械店。 | `hartburgb42` | 2 | — | — | 2026-12-21 |
 | [Todo Caserito [Build 42/42.19 SP/MP]](https://steamcommunity.com/sharedfiles/filedetails/?id=3600616323) | Todo Caserito 家常料理 | 新增拉美風家常料理與配方，如薯條、塔可、玉米餅與布丁等。 | `Todo Caserito` | 410 | — | ⚠️ 有一項配方名稱（代號 MakeTortilla）與草藥師、Abuelita Linda 兩個 MOD 撞名、卻是不同的食物——本 MOD 的是阿根廷豬油餅（tortillas de grasa），那兩邊的同一代號是墨西哥玉米餅。翻譯包只有一份全域文字表、無法依玩家啟用了哪些 MOD 切換，任一譯名都會讓另一批玩家看到錯的內容，故此鍵不出貨、遊戲內顯示該 MOD 自己的英文原文。本 MOD 另有專門表示玉米餅的配方（MakeTortillaCasera），該項不受影響。 | 2026-09-12 |
 | [[42] Vanilla Firearms Expansion](https://steamcommunity.com/sharedfiles/filedetails/?id=3611718925) | 原版槍械擴充 | 擴充原版風格槍械與彈藥，新增多款步槍、霰彈槍與各式彈匣。 | `VFExpansion2Reduxb42`, `VFExpansion3Reduxb42`, `VFExpansionReduxb42` | 459 | ⚠️ ≥24 | — | 2026-10-30 |
 | [[42.20MP] Hot Brass - Ammo Craft](https://steamcommunity.com/sharedfiles/filedetails/?id=3637364024) | — | — | `HBAC` | 34 | — | — | 2026-10-30 |
