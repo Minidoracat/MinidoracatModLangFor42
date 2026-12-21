@@ -4,16 +4,11 @@
 
 格式基於 [Keep a Changelog](https://keepachangelog.com/zh-TW/1.1.0/)，版本號遵循 `{PZ版本}-{Mod主版本}.{次版本}.{修訂}` 格式。
 
-## [Unreleased]
-
-### Added
-
-- 新增 Neru Plush 與 BUTCHER VANITY Yi Xi Plush 兩款絨毛玩偶的繁簡中文：亞北音留、奕夕玩偶的物品名與坐姿、站姿切換配方（9 項），以及共用娃娃函式庫的選單與類別文字（2 項）。
-
 ## [42.23.0-1.103.0] - 2026-12-22
 
 ### Added
 
+- 新增 Neru Plush 與 BUTCHER VANITY Yi Xi Plush 兩款絨毛玩偶的繁簡中文：亞北音留、奕夕玩偶的物品名與坐姿、站姿切換配方（9 項），以及共用娃娃函式庫的選單與類別文字（2 項）。
 - 補上 Project Zomboid Optimiser 的自訂工作區介面與降速檢查（172 項），以及 Surplus & Thrift: The 1993 Wardrobe 的新衣物（151 項）。
 - 補上 Gunsmith 的口徑零件裝箱與 x100 彈藥配方（66 項）、Guns of Tien 的新槍與一體式導軌槍托（53 項）。
 - 補上 Better Vanilla Firearms、MFS Community Fix、Blackout Predators Extended 與 MFS 的新物品和設定（47 項）。

@@ -8,10 +8,12 @@
 [*] Lantern Fix, Bunnies, Dear Safehouse, Mod Manager Extension, Project Crossed, Clip Space and 10 more mods now show their new options and messages in Chinese.
 [*] CleanHotBar settings use new Chinese wording only while CleanHotBar is enabled; other mods sharing those settings keep the old text.
 [*] Better Vanilla Firearms GS-2355/GS-2450 are renamed SG-2355/SG-2450 to match upstream, and removed Container Space and Project Crossed options are gone.
+[*] The Neru Plush and BUTCHER VANITY Yi Xi Plush mods now show their plush names, sitting and standing recipes, and shared plush library menu text in Chinese.
 [/list]
 
 [h3]✨ Added[/h3]
 [list]
+[*] 新增 Neru Plush 與 BUTCHER VANITY Yi Xi Plush 兩款絨毛玩偶的繁簡中文：亞北音留、奕夕玩偶的物品名與坐姿、站姿切換配方（9 項），以及共用娃娃函式庫的選單與類別文字（2 項）。
 [*] 補上 Project Zomboid Optimiser 的自訂工作區介面與降速檢查（172 項），以及 Surplus & Thrift: The 1993 Wardrobe 的新衣物（151 項）。
 [*] 補上 Gunsmith 的口徑零件裝箱與 x100 彈藥配方（66 項）、Guns of Tien 的新槍與一體式導軌槍托（53 項）。
 [*] 補上 Better Vanilla Firearms、MFS Community Fix、Blackout Predators Extended 與 MFS 的新物品和設定（47 項）。
