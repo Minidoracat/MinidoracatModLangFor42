@@ -23,6 +23,9 @@
 - Container Space 與 Project Crossed 移除上游已拿掉的設定，並更新 9 則說明。
 - Lantern Fix、Real Room Heat 2.0、Project Zomboid Optimiser 等 8 個模組跟著上游更新說明（13 項）。
 - Gunworks-gang 的 12 號鹿彈簡中補上漏掉的「号」。
+- RaccoonCityB42 的生化背包在物品欄與沙盒設定不再寫成「生化危機背包」，背帶不再寫成「吊帶」，和物品名一致；兩者的減重設定改叫「減重率」。
+- RaccoonCityB42 的消音器、武士之刃、大保健、車頂架設定名稱對齊物品名，密碼門的「清潔」鈕改為「清除」，拼圖視窗已開啟的提示不再誤寫成窗戶。
+- RaccoonCityB42 的繁中把 Resident Evil 統一寫成「惡靈古堡」，歌名「猛独が襲う」改回日文原名。
 
 ## [42.23.0-1.102.0] - 2026-12-18
 

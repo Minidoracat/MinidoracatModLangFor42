@@ -6,8 +6,8 @@
 [*] Project Zomboid Optimiser's custom workspace panel and slowdown checks, plus the new Surplus & Thrift 1993 Wardrobe clothes, now show in Chinese.
 [*] Gunsmith, Guns of Tien, Better Vanilla Firearms, MFS and Blackout Predators Extended add Chinese names for their new guns, parts, ammo recipes and options.
 [*] Lantern Fix, Bunnies, Dear Safehouse, Mod Manager Extension, Project Crossed, Clip Space and 10 more mods now show their new options and messages in Chinese.
-[*] CleanHotBar settings use new Chinese wording only while CleanHotBar is enabled; other mods sharing those settings keep the old text.
-[*] Better Vanilla Firearms GS-2355/GS-2450 are renamed SG-2355/SG-2450 to match upstream, and removed Container Space and Project Crossed options are gone.
+[*] CleanHotBar's new setting names apply only while it is enabled. Better Vanilla Firearms GS-2355/GS-2450 are now SG-2355/SG-2450, and removed Container Space and Project Crossed options are gone.
+[*] RaccoonCityB42's biochemical backpack and suspenders now have the same Chinese names in the inventory and sandbox options, and Traditional Chinese uses the Taiwanese title for Resident Evil.
 [*] The Neru Plush and BUTCHER VANITY Yi Xi Plush mods now show their plush names, sitting and standing recipes, and shared plush library menu text in Chinese.
 [/list]
 
@@ -29,4 +29,7 @@
 [*] Container Space 與 Project Crossed 移除上游已拿掉的設定，並更新 9 則說明。
 [*] Lantern Fix、Real Room Heat 2.0、Project Zomboid Optimiser 等 8 個模組跟著上游更新說明（13 項）。
 [*] Gunworks-gang 的 12 號鹿彈簡中補上漏掉的「号」。
+[*] RaccoonCityB42 的生化背包在物品欄與沙盒設定不再寫成「生化危機背包」，背帶不再寫成「吊帶」，和物品名一致；兩者的減重設定改叫「減重率」。
+[*] RaccoonCityB42 的消音器、武士之刃、大保健、車頂架設定名稱對齊物品名，密碼門的「清潔」鈕改為「清除」，拼圖視窗已開啟的提示不再誤寫成窗戶。
+[*] RaccoonCityB42 的繁中把 Resident Evil 統一寫成「惡靈古堡」，歌名「猛独が襲う」改回日文原名。
 [/list]
