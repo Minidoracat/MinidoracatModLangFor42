@@ -10,7 +10,7 @@
 > 「涵蓋範圍」欄若有 ⚠️，代表該 MOD 有部分文字沒有走遊戲的翻譯機制（Lua 寫死、自有文字系統等），本包（以及任何翻譯包）都無法覆蓋，該部分會維持英文。
 > 此欄為**遇到才查證**的登記，並非全庫普查；空白只代表未發現或未查證，不保證完全涵蓋。
 
-共支援 **1528 個 Workshop 模組**（2219 個 mod ID）；另 **20 個已下架**（翻譯保留，見文末）。
+共支援 **1531 個 Workshop 模組**（2222 個 mod ID）；另 **20 個已下架**（翻譯保留，見文末）。
 
 | MOD | 中文名稱 | 摘要 | Mod IDs | 鍵數 | 覆寫本體 | 涵蓋範圍 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -646,6 +646,7 @@
 | [[B42.17]GaelGunStore 1.1 - Firearms pack](https://steamcommunity.com/sharedfiles/filedetails/?id=3616176188) | GaelGunStore 槍店 | 新增 320 餘種槍械與 280 餘種配件，含榴彈與弓弩，取代原版槍械。 | `GaelGunStore_B42` | 980 | ⚠️ ≥50 | ⚠️ 有一項手槍名稱（代號 Base.Glock23）與 Guns of 93 撞名、卻是不同的槍——本 MOD 的是 USP-45，那邊的同一代號是 Glock 23。翻譯包只有一份全域文字表、無法依玩家啟用了哪些 MOD 切換，任一譯名都會讓另一批玩家看到錯的內容，故此鍵不出貨、遊戲內顯示該 MOD 自己的英文原文。 |
 | [[J&G] MARPAT Camo Uniform [B42/41]](https://steamcommunity.com/sharedfiles/filedetails/?id=3616192072) | J&G MARPAT 迷彩制服 | 新增美軍 MARPAT 數位迷彩制服、護具與背包，可自行製作。 | `[J&G] MARPAT Camo Uniform` | 6 | — | — |
 | [Tomb's Wardrobe - Alternative](https://steamcommunity.com/sharedfiles/filedetails/?id=3616536783) | Tomb's Wardrobe - 替代版 | 新增多款服飾，如頭巾、腰帶與緊身連身衣等衣著選擇。 | `TombWardrobeALT`, `TombWardrobeALTVanilla` | 254 | — | — |
+| [BUTCHER VANITY Yi Xi Plush - B41/B42〔原創翻譯〕](https://steamcommunity.com/sharedfiles/filedetails/?id=3616846132) | BUTCHER VANITY 奕夕絨毛玩偶 | 新增〈BUTCHER VANITY〉的奕夕絨毛玩偶，可穿戴在左肩或右肩，另有不能穿戴的大玩偶擺飾。需要娃娃函式庫。 | `YiXiPlush` | 3 | — | — |
 | [Inspect Items Framework](https://steamcommunity.com/sharedfiles/filedetails/?id=3617732907) | 物品檢視框架 | 新增檢視物品功能，右鍵查看彈藥等物品的詳細描述資訊。 | `ItemInspectionUI` | 1110 | — | — |
 | [Archery Nexus](https://steamcommunity.com/sharedfiles/filedetails/?id=3617854007) | Archery Nexus 弓箭整合 | 新增原始獵弓、箭矢、箭袋與箭羽等可製作的弓箭裝備。 | `ArcheryNexus` | ? | — | — |
 | [Here Goes the Sun [B42MP]](https://steamcommunity.com/sharedfiles/filedetails/?id=3618557184) | Here Goes the Sun | 新增以 1993 年俄羅斯為背景的地圖與出生點選項。 | `HereGoesTheSun` | ? | — | — |
@@ -714,6 +715,7 @@
 | [Ford Transcontinental](https://steamcommunity.com/sharedfiles/filedetails/?id=3649632887) | — | — | `FordTranscontinental`, `FordTranscontinentalVanillaTires` | 55 | — | — |
 | [Extended categories (B42)](https://steamcommunity.com/sharedfiles/filedetails/?id=3650035249) | 擴充物品分類 | 擴充物品欄分類，新增彈藥盒、彈匣等更細緻的物品類別。 | `CAExtendedCategories` | 177 | ⚠️ ≥1 | — |
 | [True Action Dancing B42](https://steamcommunity.com/sharedfiles/filedetails/?id=3650071729) | 真實動作跳舞 | 新增多種跳舞動作表情，如康康舞、小雞舞等可供角色表演。 | `TrueActionsDancing` | 205 | — | — |
+| [Neru Plush - B41/B42〔原創翻譯〕](https://steamcommunity.com/sharedfiles/filedetails/?id=3650099269) | 亞北音留絨毛玩偶 | 新增亞北音留的黏土人造型絨毛玩偶，可穿戴在左肩或右肩，並能切換站姿與坐姿。需要娃娃函式庫。 | `NeruPlush` | 6 | — | — |
 | [[B42] Horticulture](https://steamcommunity.com/sharedfiles/filedetails/?id=3650168851) | 園藝 | 新增大麻種植與加工系統，可製作香菸、雪茄等相關物品。 | `B42Horticulture` | 85 | — | — |
 | [N.W.M.F. Weaponry](https://steamcommunity.com/sharedfiles/filedetails/?id=3651242585) | N.W.M.F. 軍械庫 | 新增武器內容，並可調整彈匣與修復工具的生成稀有度。 | `NWMF1` | 8 | — | — |
 | [SaucedCarts - Pushable Carts](https://steamcommunity.com/sharedfiles/filedetails/?id=3651954650) | SaucedCarts - 可推手推車 | 新增可推動的購物車等手推車，可調容量與耐久度，並有實驗性屍體裝載功能。 | `SaucedCarts` | 148 | — | — |
@@ -822,6 +824,7 @@
 | [PhunMart 2](https://steamcommunity.com/sharedfiles/filedetails/?id=3689006725) | — | — | `phunmart2` | 732 | — | — |
 | [Pseudo reflected light [B42.15]](https://steamcommunity.com/sharedfiles/filedetails/?id=3689190333) | — | — | `PseudoReflectedLight` | 17 | — | — |
 | [Legendary Tactical Weapons](https://steamcommunity.com/sharedfiles/filedetails/?id=3689524052) | — | — | `LTWB42` | 86 | — | — |
+| [birdbrain's B42 Plush Mod Lib](https://steamcommunity.com/sharedfiles/filedetails/?id=3689946923) | birdbrain 娃娃函式庫 | birdbrain 娃娃系列（Teto、亞北音留、奕夕等）共用的函式庫，新增左右肩兩個穿戴位置。 | `birdbrainsPlushModLib` | ? | — | — |
 | [Nutrition Makes Sense](https://steamcommunity.com/sharedfiles/filedetails/?id=3690404044) | — | — | `NutritionMakesSense` | 19 | — | — |
 | [Tougher Vehicles](https://steamcommunity.com/sharedfiles/filedetails/?id=3691268775) | 更耐用的載具 | 提供載具與各部件的耐久倍率設定，可分別調整輪胎等部件的耐用度。 | `TougherVehicles` | 67 | — | — |
 | [Connected Generators B42 (Open Beta)](https://steamcommunity.com/sharedfiles/filedetails/?id=3691730760) | — | — | `ConnectGeneratorsB42` | 13 | — | — |

@@ -4,6 +4,12 @@
 
 格式基於 [Keep a Changelog](https://keepachangelog.com/zh-TW/1.1.0/)，版本號遵循 `{PZ版本}-{Mod主版本}.{次版本}.{修訂}` 格式。
 
+## [Unreleased]
+
+### Added
+
+- 新增 Neru Plush 與 BUTCHER VANITY Yi Xi Plush 兩款絨毛玩偶的繁簡中文：亞北音留、奕夕玩偶的物品名與坐姿、站姿切換配方（9 項），以及共用娃娃函式庫的選單與類別文字（2 項）。
+
 ## [42.23.0-1.103.0] - 2026-12-22
 
 ### Added
