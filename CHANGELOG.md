@@ -4,6 +4,18 @@
 
 格式基於 [Keep a Changelog](https://keepachangelog.com/zh-TW/1.1.0/)，版本號遵循 `{PZ版本}-{Mod主版本}.{次版本}.{修訂}` 格式。
 
+## [Unreleased]
+
+### Fixed
+
+- **同一個模組裡，同一件東西不再有兩種叫法**：沙盒選項、說明和容器名稱改成跟物品名一致，共 23 個模組、328 項。
+- Liel's Drinks 的飲料容器跟內容物用同一個品名，繁中不再混用「易拉罐」「易開罐」「飲料罐」，統一寫成「可口可樂罐」這種形式（184 項）。
+  - BadWolf 改為能量飲料、Lokal 改為啤酒、LaFruit 改為果汁，12 款啤酒瓶改寫玻璃瓶，Corote 系列改為酒。
+- Bundle Up! 的整捆物品與沙盒說明（38 項）、Functional Pager 的尋呼機與尋呼機塔（28 項）統一名稱。
+- School's Out 的領帶（18 項）、Knox Packs 的背包（10 項）與 Real Firearms 的彈藥和槍枝設定（9 項）對齊物品名。
+- Junkyard Sentinel、Tomb's Wardrobe - Alternative、Chainsaw B42、Global Storage SiK 等 16 個模組的設定或物品名稱也改成一致（41 項）。
+- Simple Silencers 的消音器在啟用該模組時顯示「自製消音器」，和它的沙盒選項、右鍵選單相同。
+
 ## [42.23.0-1.103.0] - 2026-12-22
 
 ### Added
