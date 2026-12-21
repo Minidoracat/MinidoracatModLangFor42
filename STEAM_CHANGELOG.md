@@ -1,26 +1,30 @@
-[h1][B42]繁體簡體模組翻譯 By Minidoracat 如一漢化組 42.23.0-1.102.0[/h1]
-[i]2026-12-18[/i]
+[h1][B42]繁體簡體模組翻譯 By Minidoracat 如一漢化組 42.23.0-1.103.0[/h1]
+[i]2026-12-22[/i]
 
 [b]English summary[/b]
 [list]
-[*] Smart Animal Waste adds Chinese text for the new Pick up only and Discard leftover compost options. Smart Crop Care adds harvest discarding, threshing and bench drying.
-[*] Companion Dogs: Squad adds Chinese text for faction members caring for pets and single-dog formations. Treat no longer shares the same Chinese name as Care.
-[*] Smart Animal Care, Cheval de Frise, TheShortcut, Real Room Heat 2.0 and four more mods now show their new options and messages in Chinese.
-[*] Anthro Traits diet trait descriptions and 20 Guns of Tien ammo names follow the latest upstream wording.
+[*] Project Zomboid Optimiser's custom workspace panel and slowdown checks, plus the new Surplus & Thrift 1993 Wardrobe clothes, now show in Chinese.
+[*] Gunsmith, Guns of Tien, Better Vanilla Firearms, MFS and Blackout Predators Extended add Chinese names for their new guns, parts, ammo recipes and options.
+[*] Lantern Fix, Bunnies, Dear Safehouse, Mod Manager Extension, Project Crossed, Clip Space and 10 more mods now show their new options and messages in Chinese.
+[*] CleanHotBar settings use new Chinese wording only while CleanHotBar is enabled; other mods sharing those settings keep the old text.
+[*] Better Vanilla Firearms GS-2355/GS-2450 are renamed SG-2355/SG-2450 to match upstream, and removed Container Space and Project Crossed options are gone.
 [/list]
 
 [h3]✨ Added[/h3]
 [list]
-[*] 補上 Smart Animal Waste 的「只收集」「丟棄多餘的堆肥」設定與麻袋用完提示（51 項），以及 Smart Crop Care 的丟棄收成、自動脫粒與工作台乾燥（34 項）。
-[*] 補上 Companion Dogs: Squad 的陣營成員照料寵物與單隻狗編隊（17 項），以及 Smart Animal Care 的自動撫摸與親密度（15 項）。
-[*] 補上 Cheval de Frise 的刺穿殭屍功能（11 項）、TheShortcut 的建造失敗提示（8 項）與 Real Room Heat 2.0 的晾曬架進度提示（6 項）。
-[*] 補上 Common Sense、Aegis Panel、Better Item Info 與 ApocalipseBR Regioes 的新設定和介面文字（13 項）。
+[*] 補上 Project Zomboid Optimiser 的自訂工作區介面與降速檢查（172 項），以及 Surplus & Thrift: The 1993 Wardrobe 的新衣物（151 項）。
+[*] 補上 Gunsmith 的口徑零件裝箱與 x100 彈藥配方（66 項）、Guns of Tien 的新槍與一體式導軌槍托（53 項）。
+[*] 補上 Better Vanilla Firearms、MFS Community Fix、Blackout Predators Extended 與 MFS 的新物品和設定（47 項）。
+[*] 補上 Lantern Fix 的手電筒與蠟燭光源設定（47 項）、Bunnies 的兔子遷徙設定（25 項）、Dear, Safehouse 的整理紀錄（23 項）。
+[*] 補上 Mod Manager Extension 的資料夾選項（16 項），以及 Project Crossed 與 Clip Space 的新設定和提示（24 項）。
+[*] 補上 CleanHotBar、Night Sprinters、Senators Martial Arts 等 10 個模組的新設定和介面文字（42 項）。
 [/list]
 
 [h3]🔧 Fixed[/h3]
 [list]
-[*] Anthro Traits 的飲食特質說明改成能在更遠處、更快發現食物，並註明不影響搜尋到的物品。
-[*] Guns of Tien 的 20 個子彈、彈盒與配方名稱跟著上游改成 7.62x54mm。
-[*] Companion Dogs: Squad 的 Treat 從「照料」改回「治療」，照料選單裡不再出現兩個同名項目。
-[*] Smart Animal Waste、Smart Crop Care 與 Smart Animal Care 更新斷電提示、狀態排序說明和還原回收箱的詢問。
+[*] CleanHotBar 的設定改成「手中物品」「武器耐久下降警告」，只在啟用 CleanHotBar 時套用，RE Hotbar 等共用代號的模組維持原譯。
+[*] Better Vanilla Firearms 的 GS-2355／GS-2450 跟著上游改名為 SG-2355／SG-2450。
+[*] Container Space 與 Project Crossed 移除上游已拿掉的設定，並更新 9 則說明。
+[*] Lantern Fix、Real Room Heat 2.0、Project Zomboid Optimiser 等 8 個模組跟著上游更新說明（13 項）。
+[*] Gunworks-gang 的 12 號鹿彈簡中補上漏掉的「号」。
 [/list]
