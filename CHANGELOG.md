@@ -4,6 +4,32 @@
 
 格式基於 [Keep a Changelog](https://keepachangelog.com/zh-TW/1.1.0/)，版本號遵循 `{PZ版本}-{Mod主版本}.{次版本}.{修訂}` 格式。
 
+## [42.23.0-1.104.0] - 2026-12-22
+
+### Added
+
+- 補上 Custom Backpack System 的左右肩掛配件（醫療包、工具架、雙槽、擴音喇叭、警笛、氧氣罐）與 2,142 種組合背包的名稱，共 2,409 項。
+- 補上 Lifestyle: Hobbies 的 S3RV0-tron 機器人：對話、升級零件、塗裝和帽子（371 項）。
+- 補上 PZLinux 的玩家交易市場、匯率與訂單追蹤（178 項），以及 Project Zomboid Optimiser 的新版設定頁（144 項）。
+- 補上 Vehicle Skin Changer 的車色、車型和塗裝文書（130 項）。
+- 補上 Project A-Life - Jeem Extension 的測試步驟（95 項）與 Stay With Me 的同伴語音設定（88 項）。
+- 補上 Airdrop 的麥可傑克森事件（52 項）、Black Division Combat Gear 的掛包與 N-2B 派克大衣（30 項）。
+- 補上 The Only Cure+ 的假肢復健與拐杖（28 項）、Bandits 的投降對白（27 項）。
+- 補上 Totally's Long (Fire)Arm of the Law、Mod Manager、Radio Trader 與 Guns of Tien 的新文字（20 項）。
+
+### Changed
+
+- 六個模組的作者改了英文，39 項舊譯跟著更新，例如 Vehicle Skin Changer 的塗裝選單與 Project Zomboid Optimiser 的記憶體提示。
+
+### Fixed
+
+- **同一個模組裡，同一件東西不再有兩種叫法**：再統一 28 個模組、142 項。
+  - Jeeve's PC 的文件磁碟、Global Storage SiK 的軟碟機磁碟、Junkyard Sentinel 簡中的传感器桩都跟物品名一致。
+  - 二戰槍械模組裡沒翻的 Mauser 改為毛瑟。
+- Industrial Distillery 的舊版提示寫錯模組名稱、點火工具誤寫成引火物，已更正。
+- Project A-Life - Jeem Extension 簡中的「仓库」統一成「储备点」，測試按鈕名稱和實際按鈕相同（84 項）。
+- Custom Backpack System 繁中的組合背包改用同一種寫法（148 項）。
+
 ## [42.23.0-1.103.1] - 2026-12-22
 
 ### Fixed
