@@ -22,10 +22,16 @@
   "translate_en|mods/VehicleFire/42/media/lua/shared/Translate/EN/Sandbox.json|Sandbox_VehicleFire_Enabled_tooltip": "Disabling this stops new mod damage. It does not extinguish existing native grid fires or restore parts.",
   "translate_en|mods/VehicleFire/42/media/lua/shared/Translate/EN/Sandbox.json|Sandbox_VehicleFire_EngineCrashFireChance": "Critical engine smoke chance after a crash (percent)",
   "translate_en|mods/VehicleFire/42/media/lua/shared/Translate/EN/Sandbox.json|Sandbox_VehicleFire_EngineCrashFireChance_tooltip": "If engine condition is below 20 percent, a heavy front impact has a 10 percent chance to start black smoke first. A later distinct hit damaging the front will ignite the engine. Repairing or replacing the engine cancels the pending fire.",
+  "translate_en|mods/VehicleFire/42/media/lua/shared/Translate/EN/Sandbox.json|Sandbox_VehicleFire_ExtinguishMode": "Fire extinguishers",
+  "translate_en|mods/VehicleFire/42/media/lua/shared/Translate/EN/Sandbox.json|Sandbox_VehicleFire_ExtinguishMode_option1": "Realistic (early fires only)",
+  "translate_en|mods/VehicleFire/42/media/lua/shared/Translate/EN/Sandbox.json|Sandbox_VehicleFire_ExtinguishMode_option2": "Any time",
+  "translate_en|mods/VehicleFire/42/media/lua/shared/Translate/EN/Sandbox.json|Sandbox_VehicleFire_ExtinguishMode_tooltip": "Realistic: a car can be put out only while less than 20 percent of it has burned; later the body burns from inside and flames return. Any time: putting out the flames always works. Every burning side of the car has to be put out within a minute.",
   "translate_en|mods/VehicleFire/42/media/lua/shared/Translate/EN/Sandbox.json|Sandbox_VehicleFire_FuelBurnSeconds": "Rapid fuel burn time",
   "translate_en|mods/VehicleFire/42/media/lua/shared/Translate/EN/Sandbox.json|Sandbox_VehicleFire_FuelBurnSeconds_tooltip": "Simulation seconds to consume fuel present when nonexplosive tank burning starts. Flare-ups increase local heat and can add up to two native spill fires. Extinguishing interrupts consumption and the explosion fuse.",
   "translate_en|mods/VehicleFire/42/media/lua/shared/Translate/EN/Sandbox.json|Sandbox_VehicleFire_FuelExplosionChance": "Maximum fuel explosion chance (percent)",
   "translate_en|mods/VehicleFire/42/media/lua/shared/Translate/EN/Sandbox.json|Sandbox_VehicleFire_FuelExplosionChance_tooltip": "One outcome is rolled per tank when it ignites. Normal odds scale with fuel. A NONEMPTY propane cylinder or gasoline can in trunk raises odds to 80%% for a small blast (tank below half) or 60%% for a large fireball (tank at least half). Set to zero to disable all explosions.",
+  "translate_en|mods/VehicleFire/42/media/lua/shared/Translate/EN/Sandbox.json|Sandbox_VehicleFire_GunfireFireChance": "Fire chance under gunfire (percent)",
+  "translate_en|mods/VehicleFire/42/media/lua/shared/Translate/EN/Sandbox.json|Sandbox_VehicleFire_GunfireFireChance_tooltip": "Rolled about once a second while bullets keep damaging a fuelled car, including mounted guns. Doubled when the fuel tank is hit. Single hits, collisions, repairs and melee do not count. 0 disables it.",
   "translate_en|mods/VehicleFire/42/media/lua/shared/Translate/EN/Sandbox.json|Sandbox_VehicleFire_HotwireFireChance": "Failed-hotwire cabin fire chance (percent)",
   "translate_en|mods/VehicleFire/42/media/lua/shared/Translate/EN/Sandbox.json|Sandbox_VehicleFire_HotwireFireChance_tooltip": "Default 1 percent per completed unsuccessful hotwire action. Not checked each frame, on cancellation, on a successful hotwire, or on an ordinary engine start. Ignites the cabin on the vehicle's floor.",
   "translate_en|mods/VehicleFire/42/media/lua/shared/Translate/EN/Sandbox.json|Sandbox_VehicleFire_IgnitionSeconds": "Ignition delay",
@@ -95,5 +101,8 @@
   "translate_en|mods/VehicleFire/42/media/lua/shared/Translate/EN/UI.json|UI_VFDev_Success": "Done",
   "translate_en|mods/VehicleFire/42/media/lua/shared/Translate/EN/UI.json|UI_VFDev_ThemeDefault": "Standalone theme",
   "translate_en|mods/VehicleFire/42/media/lua/shared/Translate/EN/UI.json|UI_VFDev_ThemeLinked": "Rax's Cheat Menu theme",
-  "translate_en|mods/VehicleFire/42/media/lua/shared/Translate/EN/UI.json|UI_VFDev_Title": "BURNING VEHICLES | DEV"
+  "translate_en|mods/VehicleFire/42/media/lua/shared/Translate/EN/UI.json|UI_VFDev_Title": "BURNING VEHICLES | DEV",
+  "translate_en|mods/VehicleFire/42/media/lua/shared/Translate/EN/UI.json|UI_VF_ExtinguishDone": "The car fire is out",
+  "translate_en|mods/VehicleFire/42/media/lua/shared/Translate/EN/UI.json|UI_VF_ExtinguishPartly": "These flames are out - put out the rest",
+  "translate_en|mods/VehicleFire/42/media/lua/shared/Translate/EN/UI.json|UI_VF_ExtinguishTooLate": "Too late: the car is burning from inside"
 }

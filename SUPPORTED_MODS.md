@@ -10,7 +10,7 @@
 > 「涵蓋範圍」欄若有 ⚠️，代表該 MOD 有部分文字沒有走遊戲的翻譯機制（Lua 寫死、自有文字系統等），本包（以及任何翻譯包）都無法覆蓋，該部分會維持英文。
 > 此欄為**遇到才查證**的登記，並非全庫普查；空白只代表未發現或未查證，不保證完全涵蓋。
 
-共支援 **1531 個 Workshop 模組**（2224 個 mod ID）；另 **20 個已下架**（翻譯保留，見文末）。
+共支援 **1530 個 Workshop 模組**（2223 個 mod ID）；另 **21 個已下架**（翻譯保留，見文末）。
 
 | MOD | 中文名稱 | 摘要 | Mod IDs | 鍵數 | 覆寫本體 | 涵蓋範圍 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1170,7 +1170,6 @@
 | [Armor Wearing Skill](https://steamcommunity.com/sharedfiles/filedetails/?id=3776014508) | — | — | `ARMOR_WEARING_SKILL` | 8 | — | — |
 | [Advanced Medicine](https://steamcommunity.com/sharedfiles/filedetails/?id=3776028325) | 進階醫療 | 加入進階醫療系統，含腹痛、膿腫等病症判定，以及高級醫療箱、球囊面罩、血氣分析儀等器材與 AURORA-MX 監測儀組裝配方。 | `FamilyZAdvancedMedicine` | 2016 | — | — |
 | [Weight Thresholds +10 B42](https://steamcommunity.com/sharedfiles/filedetails/?id=3776034993) | — | — | `WeightThreshold95` | 18 | — | — |
-| [inu's Simple Horde Mod [B42]](https://steamcommunity.com/sharedfiles/filedetails/?id=3776086831) | — | — | `inuHorde` | 28 | — | — |
 | [Excrementum [42.20 Fix - Unofficial]](https://steamcommunity.com/sharedfiles/filedetails/?id=3776175202) | — | — | `ExcrementumB42Patched` | 275 | — | — |
 | [CH Status HUD](https://steamcommunity.com/sharedfiles/filedetails/?id=3776182375) | — | — | `CHStatusHUD` | 74 | — | — |
 | [Ping Items! Friends! 42.20 MP Official](https://steamcommunity.com/sharedfiles/filedetails/?id=3776262249) | — | — | `PingItemsFriends`, `PingItemsFriendsDefaultWheel`, `PingItemsFriendsLoLWheel` | 54 | — | — |
@@ -1546,7 +1545,7 @@
 | [More Builds (B42)〔原創翻譯〕](https://steamcommunity.com/sharedfiles/filedetails/?id=515555911) | 更多建築 | 新增大量原版風格家具、家電、牆面、門窗、地板與戶外物件的建造介面. | `MoreBuilds` | 1403 | — | — |
 | [US Military Pack [B 41\|42.12\|42.13]](https://steamcommunity.com/sharedfiles/filedetails/?id=612100872) | 美軍裝備包 | 新增 OCP 與 UCP 迷彩的美軍制服與多款軍用背包，殭屍生成機率可調。 | `USMilitaryPack` | 9 | — | — |
 
-## 已下架模組（20 個，翻譯保留）
+## 已下架模組（21 個，翻譯保留）
 
 以下模組已無法於 Workshop 存取（作者隱藏／移除或遭下架）。翻譯內容保留，既有訂閱者與側載玩家仍可使用；若重新上架會自動恢復追蹤並移回上表。
 
@@ -1569,6 +1568,7 @@
 | [Blackout Predators](https://steamcommunity.com/sharedfiles/filedetails/?id=3766513120) | 黑暗捕食者（Blackout Predators） | 新增夜魔捕食者，含固定巢穴系統（可設定活躍巢穴上限）與環境尖叫間隔等沙盒及選項設定。 | `blackoutpredators` | 33 | — | — | 2026-11-23 |
 | [Knox Immersivity B42](https://steamcommunity.com/sharedfiles/filedetails/?id=3772609548) | — | — | `KnoxImersivityB42` | 88 | — | — | 2026-11-06 |
 | [[B42][C] Safehouse & Faction Control](https://steamcommunity.com/sharedfiles/filedetails/?id=3776063020) | 安全屋與陣營管理 | 新增陣營副首領與安全屋共同擁有者、人數與數量上限，以及可隨處圈地的安全屋地契。 | `SafehouseFactionControl` | 158 | — | — | 2026-12-04 |
+| [inu's Simple Horde Mod [B42]](https://steamcommunity.com/sharedfiles/filedetails/?id=3776086831) | — | — | `inuHorde` | 28 | — | — | 2026-12-23 |
 | [[STABLE] The Last of Us Infected (WIP)](https://steamcommunity.com/sharedfiles/filedetails/?id=3776164832) | The Last of Us Infected 最後生還者感染者 | 加入《最後生還者》的追逐者、潛行者、循聲者與巨無霸等感染者（非官方相容版）。 | `TLOU_Infected_42_20` | 152 | — | — | 2026-11-28 |
 | [Dildo GTA Weapon [B42]](https://steamcommunity.com/sharedfiles/filedetails/?id=3777681298) | — | — | `DildoFunnyWeapon` | 105 | — | — | 2026-10-20 |
 | [Peachey Distillation](https://steamcommunity.com/sharedfiles/filedetails/?id=3784741776) | Peachey 蒸餾 | 加入發酵醪、蒸餾器與陳釀流程，可釀製苦艾烈酒、陳釀葡萄酒等酒品，並提供專屬蒸餾製作分類。 | `peacheysdistillation` | 122 | — | — | 2026-09-10 |
