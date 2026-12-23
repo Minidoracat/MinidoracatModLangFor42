@@ -1,40 +1,28 @@
-[h1][B42]繁體簡體模組翻譯 By Minidoracat 如一漢化組 42.23.0-1.104.0[/h1]
-[i]2026-12-22[/i]
+[h1][B42]繁體簡體模組翻譯 By Minidoracat 如一漢化組 42.23.0-1.105.0[/h1]
+[i]2026-12-23[/i]
 
 [b]English summary[/b]
 [list]
-[*] Custom Backpack System: every new shoulder attachment and backpack combination now has a Chinese name (2,404 entries).
-[*] Lifestyle: Hobbies (S3RV0-tron robot), PZLinux player trading, Project Zomboid Optimiser and Vehicle Skin Changer updates are fully translated.
-[*] New text in Project A-Life - Jeem Extension, Stay With Me, Airdrop, Black Division, The Only Cure+, Bandits and four more mods is translated.
-[*] In 28 more mods, the same thing no longer has two different Chinese names (142 entries).
-[*] Industrial Distillery: two hints that gave the wrong mod name and the wrong fire-starting tool are corrected.
+[*] Knox Inventory Beta: the whole snowbound-bar main menu story, its winter settings and the DLSS setup text are now in Chinese (133 entries).
+[*] Companion Dogs: the new pack system, breed buffs, pack panel and sandbox options are translated (65 entries).
+[*] The Only Cure+ (signing prostheses, stickers), Blackout Predators Extended, Guns of Tien, Burning Vehicles and seven more mods have their new text translated.
+[*] 34 older lines were updated where five mods changed their English, including the Bandits female lines and Radio Trader sandbox defaults.
 [/list]
 
 [h3]✨ Added[/h3]
 [list]
-[*] 補上 Custom Backpack System 的左右肩掛配件（醫療包、工具架、雙槽、擴音喇叭、警笛、氧氣罐）與 2,142 種組合背包的名稱，共 2,404 項。
-[*] 補上 Lifestyle: Hobbies 的 S3RV0-tron 機器人：對話、升級零件、塗裝和帽子（365 項）。
-[*] 補上 PZLinux 的玩家交易市場、匯率與訂單追蹤（176 項），以及 Project Zomboid Optimiser 的新版設定頁（142 項）。
-[*] 補上 Vehicle Skin Changer 的車色、車型和塗裝文書（126 項）。
-[*] 補上 Project A-Life - Jeem Extension 的測試步驟（95 項）與 Stay With Me 的同伴語音設定（87 項）。
-[*] 補上 Airdrop 的麥可傑克森事件（52 項）、Black Division Combat Gear 的掛包與 N-2B 派克大衣（30 項）。
-[*] 補上 The Only Cure+ 的假肢復健與拐杖（28 項）、Bandits 的投降對白（27 項）。
-[*] 補上 Totally's Long (Fire)Arm of the Law、Mod Manager、Radio Trader 與 Guns of Tien 的新文字（20 項）。
+[*] 補上 Knox Inventory Beta 主選單酒吧場景的文字：暴風雪夜的對話、屋內物件描述、冬日酒吧的畫面設定與 DLSS 安裝說明（133 項）。
+[*] 補上 Companion Dogs 的隊伍功能：同時帶多隻同伴、品種增益、隊伍面板與沙盒設定（65 項）。
+[*] 補上 The Only Cure+ 的假肢簽名、貼紙與食用斷肢（36 項）。
+[*] 補上 Vanilla Firearms Rework 的測試用槍枝名稱（18 項）。
+[*] 補上 Blackout Predators Extended 的夜魔曬太陽會燃燒的設定，以及 8 張新感染區地圖的名稱（12 項）。
+[*] 補上 Guns of Tien 的 SP101 左輪、10/22 步槍、彈匣與快速裝彈器（11 項）。
+[*] 補上 Burning Vehicles 的滅火方式與槍擊起火設定、Real Room Heat 的時鐘縮放（各 9 項）。
+[*] 補上 Size Matter、KI5 Engine Sounds、Easy Drop'n'Loot、CleanUI 與 Central Heating Boilers 的新選項（19 項）。
 [/list]
 
 [h3]🔄 Changed[/h3]
 [list]
-[*] 八個模組的作者改了英文，39 項舊譯跟著更新，例如 Vehicle Skin Changer 的塗裝選單與 Project Zomboid Optimiser 的記憶體提示。
-[/list]
-
-[h3]🔧 Fixed[/h3]
-[list]
-[*] [b]同一個模組裡，同一件東西不再有兩種叫法[/b]：再統一 28 個模組、142 項。
-[list]
-[*] Jeeve's PC 的文件磁碟、Global Storage SiK 的軟碟機磁碟、Junkyard Sentinel 簡中的传感器桩都跟物品名一致。
-[*] 二戰槍械模組裡沒翻的 Mauser 改為毛瑟。
-[/list]
-[*] Industrial Distillery 的舊版提示寫錯模組名稱、點火工具誤寫成引火物，已更正。
-[*] Project A-Life - Jeem Extension 簡中的「仓库」統一成「储备点」，測試按鈕名稱和實際按鈕相同（84 項）。
-[*] Custom Backpack System 繁中的組合背包改用同一種寫法（148 項）。
+[*] 五個模組的作者改了英文，34 項舊譯跟著更新：Bandits 的女強盜台詞重寫，Radio Trader 有 7 個沙盒說明改成「預設開啟」。
+[*] Size Matter 的 NPC 體型設定註明適用 Project A-Life、Last Ones Standing 與 Project Remnants；Central Heating Boilers 的電力相容說明也更新。
 [/list]
