@@ -57352,8 +57352,8 @@
   },
   "IG_UI.json|IGUI_PD_BreedDesc_husky": {
     "as1_value": "一种强壮的北方雪橇犬: 是目前最强壮的犬种, 天生适合拖运货物 (其驮袋容量最大) 和抵御严寒. 它学习战斗略快于小卡犬, 能独自击杀僵尸, 但并非战士. 固执 (学习服从较慢), 友好 (不擅长守卫) 且食量大 (饿得快). 稀有 - 仅在寒冷的冬季以及宠物店和兽医诊所出没.",
-    "value": "坚韧的雪橇犬, 是目前原始力量最强的犬种, 能提升驮袋负重, 还能在寒冷中帮你保暖. 战斗能力一般. 性格固执 (学习服从较慢), 饿得和渴得都更快. 稀有: 主要出现在寒冷的冬季, 以及宠物店和兽医诊所.",
-    "reason": "2026-10-07 #724：上游把 found only in 改為 found mostly in；原譯另與現行英文多處不符（Average fighter 譯成學戰鬥比小卡犬快、多出「友好」、漏「渴得快」、keeps you warm 譯成自身抵禦嚴寒），依現行英文重寫。"
+    "value": "坚韧的雪橇犬, 天生力量远超其他犬种, 能提高驮袋载重, 天冷时还能帮你保暖. 战斗能力一般. 性格固执 (学习服从较慢), 饿得快, 也渴得快. 稀有: 多在寒冬出没, 也会出现在宠物店和兽医诊所.",
+    "reason": "2026-10-07 #724：上游把 found only in 改為 found mostly in；原譯另與現行英文多處不符（Average fighter 譯成學戰鬥比小卡犬快、多出「友好」、漏「渴得快」、keeps you warm 譯成自身抵禦嚴寒），依現行英文重寫。；2026-12-24 卡 #576：by far 誤譯成「目前」，連同不通順處改正"
   },
   "IG_UI.json|IGUI_NeatLockpicking_InstrCrowbar": {
     "as1_value": "按空格键停止箭头",
@@ -95724,5 +95724,715 @@
     "as1_value": "火花偶尔会有一箱闯空门装备: 撬棍、断线钳、螺丝刀, 若装了 Neat Lockpicking 则还有开锁器与开锁书. 需要进阶交易. 默认关闭.",
     "value": "火花偶尔会有一箱闯空门装备: 撬棍、断线钳、螺丝刀, 若装了 Neat Lockpicking 则还有开锁器与开锁书. 需要进阶交易. 默认开启.",
     "reason": "2026-12-23 #1857–#1872 批次：上游改英文：Sometimes Sparks has a crate of break-in gear: crowbars, bol"
+  },
+  "IG_UI.json|IGUI_PD_AdminDogCount": {
+    "as1_value": "%1 只狗狗",
+    "value": "%1 只同伴",
+    "reason": "2026-12-24 卡 #576：Companion Dogs 改過英文，照現行原文重譯；繁中同步"
+  },
+  "IG_UI.json|IGUI_PD_AdminKennel": {
+    "as1_value": "狗狗档案 (管理员)",
+    "value": "同伴名册 (管理员)",
+    "reason": "2026-12-24 卡 #576：Companion Dogs 改過英文，照現行原文重譯；繁中同步"
+  },
+  "IG_UI.json|IGUI_PD_AdminKennelEmpty": {
+    "as1_value": "没有已登记的结交狗狗.",
+    "value": "没有已登记的同伴.",
+    "reason": "2026-12-24 卡 #576：Companion Dogs 改過英文，照現行原文重譯；繁中同步"
+  },
+  "IG_UI.json|IGUI_PD_AdminKennelTitle": {
+    "as1_value": "狗狗档案 (管理员)",
+    "value": "同伴名册 (管理员)",
+    "reason": "2026-12-24 卡 #576：Companion Dogs 改過英文，照現行原文重譯；繁中同步"
+  },
+  "IG_UI.json|IGUI_PD_AlertFullDesc": {
+    "as1_value": "对整个哨兵范围进行全面警戒. 对远处或少数僵尸发出低声咆哮; 对靠近, 大量或视野内的僵尸大声吠叫, 这种吠叫会引来僵尸 (这是代价). 这是默认模式.",
+    "value": "能嗅到远处的僵尸, 但会大声吠叫提醒你, 可能引来远处的僵尸.",
+    "reason": "2026-12-24 卡 #576：Companion Dogs 改過英文，照現行原文重譯；繁中同步"
+  },
+  "IG_UI.json|IGUI_PD_AlertQuiet": {
+    "as1_value": "静默",
+    "value": "轻声",
+    "reason": "2026-12-24 卡 #576：Companion Dogs 改過英文，照現行原文重譯；繁中同步"
+  },
+  "IG_UI.json|IGUI_PD_AlertQuietDesc": {
+    "as1_value": "隐蔽警戒: 仅在近距离小范围内警戒, 且最多只会发出低声咆哮和头顶提示, 绝不大声吠叫, 不会发出引来僵尸的噪音. 这是一种不会暴露你位置的隐蔽警告.",
+    "value": "能嗅到附近的僵尸, 但不会把它们引到你身边.",
+    "reason": "2026-12-24 卡 #576：Companion Dogs 改過英文，照現行原文重譯；繁中同步"
+  },
+  "IG_UI.json|IGUI_PD_AlertSilentDesc": {
+    "as1_value": "%1 的哨兵系统不会对僵尸发出任何警告. (因饥饿或受伤导致的压力吠叫是独立的, 依然会发生. )",
+    "value": "完全不出声.",
+    "reason": "2026-12-24 卡 #576：Companion Dogs 改過英文，照現行原文重譯；繁中同步"
+  },
+  "IG_UI.json|IGUI_PD_Attacking": {
+    "as1_value": "你的 %1 扑向了最近的僵尸!",
+    "value": "%1 扑向最近的僵尸!",
+    "reason": "2026-12-24 卡 #576：Companion Dogs 改過英文，照現行原文重譯；繁中同步"
+  },
+  "IG_UI.json|IGUI_PD_AutoFeedGoing": {
+    "as1_value": "正在去吃",
+    "value": "正要去吃东西",
+    "reason": "2026-12-24 卡 #576：Companion Dogs 改過英文，照現行原文重譯；繁中同步"
+  },
+  "IG_UI.json|IGUI_PD_AutoFeedGoingDrink": {
+    "as1_value": "正在去喝",
+    "value": "正要去喝水",
+    "reason": "2026-12-24 卡 #576：Companion Dogs 改過英文，照現行原文重譯；繁中同步"
+  },
+  "IG_UI.json|IGUI_PD_AutoFeedTrigger": {
+    "as1_value": "当饥饿/口渴达到时进食",
+    "value": "进食阈值 (饥饿或口渴)",
+    "reason": "2026-12-24 卡 #576：Companion Dogs 改過英文，照現行原文重譯；繁中同步"
+  },
+  "IG_UI.json|IGUI_PD_AutoProtectDesc": {
+    "as1_value": "当你做某事 (睡觉, 进食, 阅读, 坐下或钓鱼) 而失去防备时, 你的 %1 会为你站岗. 它会守在你身边击退僵尸, 在你结束后立即恢复跟随状态. 这种战斗会给狗带来压力 (它会吠叫并引来僵尸), 且不会增加忠诚度, 请明智使用. 默认关闭, 可对每只狗单独开关.",
+    "value": "你忙着阅读、建造、吃东西等事情时, 它会站岗保护你.",
+    "reason": "2026-12-24 卡 #576：Companion Dogs 改過英文，照現行原文重譯；繁中同步"
+  },
+  "IG_UI.json|IGUI_PD_BadFood": {
+    "as1_value": "对狗有害, 吃了会生病并失去对你的信任.",
+    "value": "对狗有害, 宠物吃了会生病.",
+    "reason": "2026-12-24 卡 #576：Companion Dogs 改過英文，照現行原文重譯；繁中同步"
+  },
+  "IG_UI.json|IGUI_PD_BagYours": {
+    "as1_value": "你的背包",
+    "value": "你的物品栏",
+    "reason": "2026-12-24 卡 #576：Companion Dogs 改過英文，照現行原文重譯；繁中同步"
+  },
+  "IG_UI.json|IGUI_PD_BowlNeedFood": {
+    "as1_value": "你没有可添加的狗粮.",
+    "value": "你没有可添加的食物.",
+    "reason": "2026-12-24 卡 #576：Companion Dogs 改過英文，照現行原文重譯；繁中同步"
+  },
+  "IG_UI.json|IGUI_PD_BreedDesc_bordercollie": {
+    "as1_value": "一种聪明, 不知疲倦的牧羊犬, 也是经典的农场伴侣, 以其极高的智商而闻名. 目前在游戏中属于各项能力均衡的全能犬种, 没有特别突出的单项专长. 流浪的边境牧羊犬通常出现在乡间的谷仓和农场周围.",
+    "value": "聪明的牧羊犬. 照料农场动物时有增益, 但战斗能力一般. 流浪的边境牧羊犬会出现在乡间的谷仓和农场周围.",
+    "reason": "2026-12-24 卡 #576：Companion Dogs 改過英文，照現行原文重譯；繁中同步"
+  },
+  "IG_UI.json|IGUI_PD_BreedDesc_caramelo": {
+    "as1_value": "小卡犬是最基础的常见犬种, 是遍布城市各个角落的混血犬. 它没有特殊技能, 天生较弱; 无法独自击杀僵尸, 只能将其扑倒为你争取时间. 它是未来其他犬种的基础基准线.",
+    "value": "游戏中最基础的犬种, 没有特别擅长的事, 也无法杀死僵尸, 但极具魅力.",
+    "reason": "2026-12-24 卡 #576：Companion Dogs 改過英文，照現行原文重譯；繁中同步"
+  },
+  "IG_UI.json|IGUI_PD_BreedDesc_germanshepherd": {
+    "as1_value": "一种强大且聪明的护卫犬. 天生比小卡犬强壮, 坚韧得多, 能快速学会战斗和服从技能, 战斗时几乎不会崩溃 (仅承受三分之一的压力), 能在尸群围攻中稳住阵脚而不恐慌, 且能独自击杀僵尸. 非常稀有, 仅在警察局和军事设施附近出没.",
+    "value": "强壮又聪明的狗. 战斗和服从学得快, 战斗时积累的压力也很少. 稀有: 出没于警局和军事设施附近.",
+    "reason": "2026-12-24 卡 #576：Companion Dogs 改過英文，照現行原文重譯；繁中同步"
+  },
+  "IG_UI.json|IGUI_PD_BreedDesc_retriever": {
+    "as1_value": "一种友好, 嗅觉敏锐的枪猎犬, 天生的猎手: 学习狩猎速度是小卡犬的两倍, 战斗也略快于小卡犬, 能独自击杀僵尸 (但比德国牧羊犬更容易崩溃). 它的鼻子能帮助你在更远距离上搜寻和追踪猎物. 不常见 - 偶尔出现在居民区房屋中.",
+    "value": "友好、嗅觉敏锐的枪猎犬, 狩猎学得快, 战斗能力一般. 它的嗅觉能帮你从更远处搜索物资和追踪猎物. 不常见: 偶尔出现在民宅里.",
+    "reason": "2026-12-24 卡 #576：Companion Dogs 改過英文，照現行原文重譯；繁中同步"
+  },
+  "IG_UI.json|IGUI_PD_BtnReleaseDesc": {
+    "as1_value": "将你的同伴放归野外. 它会保留已习得的训练成果和技能, 因此你以后可以再次驯服它.",
+    "value": "将你的同伴放归野外. 它会保留训练成果和技能, 以后如果再找到它, 就能重新驯服.",
+    "reason": "2026-12-24 卡 #576：Companion Dogs 改過英文，照現行原文重譯；繁中同步"
+  },
+  "IG_UI.json|IGUI_PD_BtnRenameDesc": {
+    "as1_value": "为你的同伴自定义一个名字 (最多30个字符) . 该名字在保存和重新加载后依然有效.",
+    "value": "自定义同伴的名字.",
+    "reason": "2026-12-24 卡 #576：Companion Dogs 改過英文，照現行原文重譯；繁中同步"
+  },
+  "IG_UI.json|IGUI_PD_CareAlertStress": {
+    "as1_value": "%1 的畜群正感到紧张!",
+    "value": "%1 照料的牲畜越来越紧张了!",
+    "reason": "2026-12-24 卡 #576：Companion Dogs 改過英文，照現行原文重譯；繁中同步"
+  },
+  "IG_UI.json|IGUI_PD_CareAlertZombie": {
+    "as1_value": "%1 察觉到围栏附近有僵尸!",
+    "value": "%1 察觉到畜牧区附近有僵尸!",
+    "reason": "2026-12-24 卡 #576：Companion Dogs 改過英文，照現行原文重譯；繁中同步"
+  },
+  "IG_UI.json|IGUI_PD_CareDeselectConfirm": {
+    "as1_value": "指派 %1 在此处照料牲畜吗? %1 将被取消选中且不再跟随你, 看护犬将独立工作. 你可以随时重新选中这只狗狗将其召回.",
+    "value": "要指派 %1 在这里照料牲畜吗?",
+    "reason": "2026-12-24 卡 #576：Companion Dogs 改過英文，照現行原文重譯；繁中同步"
+  },
+  "IG_UI.json|IGUI_PD_CareDeselectWarn": {
+    "as1_value": "指派看护任务将取消选中该狗狗: 看护犬将独立工作, 不再跟随你.",
+    "value": "指派后会取消选中这只宠物.",
+    "reason": "2026-12-24 卡 #576：Companion Dogs 改過英文，照現行原文重譯；繁中同步"
+  },
+  "IG_UI.json|IGUI_PD_CareLabel": {
+    "as1_value": "牲畜",
+    "value": "畜牧区",
+    "reason": "2026-12-24 卡 #576：Companion Dogs 改過英文，照現行原文重譯；繁中同步"
+  },
+  "IG_UI.json|IGUI_PD_CareModeDesc": {
+    "as1_value": "开启后, %1 将留在该围栏 (指定的动物区域) 内, 安抚畜群以保护牛奶和羊毛的产量, 并悄悄驱赶靠近的僵尸. 即使你不在场, 它也会独立工作. 只有经过训练, 忠诚且情绪稳定的狗狗才能安抚畜群; 未经训练或处于恐慌状态的狗狗无法做到这一点.",
+    "value": "开启后, %1 会留在这个畜牧区, 安抚牲畜以维持产量, 并杀死附近的僵尸. 夜间还会保护鸡群.",
+    "reason": "2026-12-24 卡 #576：Companion Dogs 改過英文，照現行原文重譯；繁中同步"
+  },
+  "IG_UI.json|IGUI_PD_CareNoPen": {
+    "as1_value": "%1 需要在此处有一个指定的动物围栏才能照料牲畜.",
+    "value": "你得先在这里划定畜牧区, %1 才能照料牲畜.",
+    "reason": "2026-12-24 卡 #576：Companion Dogs 改過英文，照現行原文重譯；繁中同步"
+  },
+  "IG_UI.json|IGUI_PD_CmdFetchDesc": {
+    "as1_value": "吹口哨让 %1 瞬间传送到你身边, 适用于它卡住, 已加载但距离太远无法走回的情况. 响亮的口哨会引来僵尸, 这是瞬间召回的代价.",
+    "value": "吹口哨让 %1 马上过来, 哨声可能引来僵尸.",
+    "reason": "2026-12-24 卡 #576：Companion Dogs 改過英文，照現行原文重譯；繁中同步"
+  },
+  "IG_UI.json|IGUI_PD_CmdFollowDesc": {
+    "as1_value": "%1 会跟随在你身后, 并攻击靠近的僵尸. 它的哨兵系统会保持警戒. 这是默认模式, 适合带着同伴一起移动.",
+    "value": "%1 会跟在你身后走.",
+    "reason": "2026-12-24 卡 #576：Companion Dogs 改過英文，照現行原文重譯；繁中同步"
+  },
+  "IG_UI.json|IGUI_PD_CmdGuardDesc": {
+    "as1_value": "%1 会死守当前位置并进行防卫, 在更大范围内主动攻击僵尸, 发出警报, 并在追击后返回岗位. 如果被包围, 它会退到你身后. (目前该模式仅在你靠近时生效.)",
+    "value": "%1 会原地守卫并攻击附近的僵尸.",
+    "reason": "2026-12-24 卡 #576：Companion Dogs 改過英文，照現行原文重譯；繁中同步"
+  },
+  "IG_UI.json|IGUI_PD_CmdStayDesc": {
+    "as1_value": "%1 会原地待命, 不再跟随. 它依然会感知并警报僵尸的出现, 但不会追击或战斗, 只会坐下观望. 适合把它安置在安全的地方.",
+    "value": "%1 会留在原地, 不再跟随.",
+    "reason": "2026-12-24 卡 #576：Companion Dogs 改過英文，照現行原文重譯；繁中同步"
+  },
+  "IG_UI.json|IGUI_PD_DishFilled": {
+    "as1_value": "已装满食物食盆.",
+    "value": "已在食盆里装满食物.",
+    "reason": "2026-12-24 卡 #576：Companion Dogs 改過英文，照現行原文重譯；繁中同步"
+  },
+  "IG_UI.json|IGUI_PD_DishFull": {
+    "as1_value": "食盆没有足够的空间容纳全部.",
+    "value": "食盆装不下这么多东西.",
+    "reason": "2026-12-24 卡 #576：Companion Dogs 改過英文，照現行原文重譯；繁中同步"
+  },
+  "IG_UI.json|IGUI_PD_DishNoWater": {
+    "as1_value": "你需要一个装水的容器来装满它.",
+    "value": "你需要水才能装满它.",
+    "reason": "2026-12-24 卡 #576：Companion Dogs 改過英文，照現行原文重譯；繁中同步"
+  },
+  "IG_UI.json|IGUI_PD_DishWatered": {
+    "as1_value": "已装满水盆.",
+    "value": "已在食盆里装满水.",
+    "reason": "2026-12-24 卡 #576：Companion Dogs 改過英文，照現行原文重譯；繁中同步"
+  },
+  "IG_UI.json|IGUI_PD_Disloyal": {
+    "as1_value": "你的 %1 不再信任你了…",
+    "value": "%1 不再信任你了...",
+    "reason": "2026-12-24 卡 #576：Companion Dogs 改過英文，照現行原文重譯；繁中同步"
+  },
+  "IG_UI.json|IGUI_PD_DogLost": {
+    "as1_value": "%1 走丢了! 打开我的狗狗 (爪印按钮) 来召回它.",
+    "value": "%1 走失了! 打开「我的同伴」 (爪印按钮) 就能召回它.",
+    "reason": "2026-12-24 卡 #576：Companion Dogs 改過英文，照現行原文重譯；繁中同步"
+  },
+  "IG_UI.json|IGUI_PD_FeedLimit": {
+    "as1_value": "已达到同伴数量上限 (%1).",
+    "value": "已达到宠物数量上限 (%1).",
+    "reason": "2026-12-24 卡 #576：Companion Dogs 改過英文，照現行原文重譯；繁中同步"
+  },
+  "IG_UI.json|IGUI_PD_ForageFound": {
+    "as1_value": "你的 %1 发现了什么! 开启搜索模式来查看.",
+    "value": "%1 发现了东西! 开启搜索模式就能看到.",
+    "reason": "2026-12-24 卡 #576：Companion Dogs 改過英文，照現行原文重譯；繁中同步"
+  },
+  "IG_UI.json|IGUI_PD_GeneDesc_aggressiveness": {
+    "as1_value": "战斗驱动力. 攻击性越高的 %1 获取战斗经验越快, 能更快学会战斗. 这不会改变 %1 决定进攻或撤退的时机.",
+    "value": "攻击性越高, 获取战斗经验的速度越快.",
+    "reason": "2026-12-24 卡 #576：Companion Dogs 改過英文，照現行原文重譯；繁中同步"
+  },
+  "IG_UI.json|IGUI_PD_GeneDesc_resistance": {
+    "as1_value": "坚韧度. 抗压性越高的 %1 在枪林弹雨中越冷静, 战斗时积累的压力越少.",
+    "value": "耐受力越高, 它能战斗得越久, 越不容易受伤或恐慌.",
+    "reason": "2026-12-24 卡 #576：Companion Dogs 改過英文，照現行原文重譯；繁中同步"
+  },
+  "IG_UI.json|IGUI_PD_GeneDesc_strength": {
+    "as1_value": "纯粹的肌肉力量. 力量越高, %1 在战斗中的攻击力就越强.",
+    "value": "力量越高, 造成的伤害越高.",
+    "reason": "2026-12-24 卡 #576：Companion Dogs 改過英文，照現行原文重譯；繁中同步"
+  },
+  "IG_UI.json|IGUI_PD_Gene_resistance": {
+    "as1_value": "抗压性",
+    "value": "耐受力",
+    "reason": "2026-12-24 卡 #576：Companion Dogs 改過英文，照現行原文重譯；繁中同步"
+  },
+  "IG_UI.json|IGUI_PD_GenomeDesc": {
+    "as1_value": "先天基因, 终生固定. 在驯服 %1 时随机生成, 每只狗各不相同. 与技能不同, 它们永远不会通过训练改变, 这是 %1 与生俱来的天性.",
+    "value": "即使是同一品种, 每只动物的基因数值也各不相同, 且不会提升.",
+    "reason": "2026-12-24 卡 #576：Companion Dogs 改過英文，照現行原文重譯；繁中同步"
+  },
+  "IG_UI.json|IGUI_PD_Hungry": {
+    "as1_value": "你的 %1 饿了.",
+    "value": "%1 饿了.",
+    "reason": "2026-12-24 卡 #576：Companion Dogs 改過英文，照現行原文重譯；繁中同步"
+  },
+  "IG_UI.json|IGUI_PD_HuntDelivered": {
+    "as1_value": "你的 %1 将猎物拖到了你面前.",
+    "value": "%1 将猎物带到了你面前.",
+    "reason": "2026-12-24 卡 #576：Companion Dogs 改過英文，照現行原文重譯；繁中同步"
+  },
+  "IG_UI.json|IGUI_PD_HuntForaging": {
+    "as1_value": "嗅探搜寻",
+    "value": "正在循着气味搜索",
+    "reason": "2026-12-24 卡 #576：Companion Dogs 改過英文，照現行原文重譯；繁中同步"
+  },
+  "IG_UI.json|IGUI_PD_HuntKill": {
+    "as1_value": "你的 %1 猎杀了猎物!",
+    "value": "%1 捕猎成功!",
+    "reason": "2026-12-24 卡 #576：Companion Dogs 改過英文，照現行原文重譯；繁中同步"
+  },
+  "IG_UI.json|IGUI_PD_HuntModeDesc": {
+    "as1_value": "开启后, 你的 %1 会在跟随你时追踪野生动物, 并在训练足够后追逐猎物: 为你杀死小型猎物, 或耗损大型猎物 (如鹿) 让你来终结. 狩猎是乡村活动 (猎物在森林和乡间, 不在城镇). 代价是对等的: 狗狗会离开你身边并暴露自己, 追逐时的吠叫可能引来僵尸, 大型猎物可能伤害它, 它可能走丢, 而且狩猎会消耗体力. 默认关闭, 可对每只狗狗单独开关.",
+    "value": "%1 会进入狩猎模式, 具体行为取决于狩猎等级 (详见技能说明).",
+    "reason": "2026-12-24 卡 #576：Companion Dogs 改過英文，照現行原文重譯；繁中同步"
+  },
+  "IG_UI.json|IGUI_PD_HuntPoint": {
+    "as1_value": "你的 %1 在附近发现了猎物…",
+    "value": "%1 在附近发现了猎物...",
+    "reason": "2026-12-24 卡 #576：Companion Dogs 改過英文，照現行原文重譯；繁中同步"
+  },
+  "IG_UI.json|IGUI_PD_HuntTrackWounded": {
+    "as1_value": "你的 %1 正在追踪受伤的猎物…",
+    "value": "%1 正在追踪受伤的猎物...",
+    "reason": "2026-12-24 卡 #576：Companion Dogs 改過英文，照現行原文重譯；繁中同步"
+  },
+  "IG_UI.json|IGUI_PD_HuntWoundedDeer": {
+    "as1_value": "你的 %1 击伤了一头鹿 - 去终结它吧!",
+    "value": "%1 击伤了一头鹿, 你得杀死它!",
+    "reason": "2026-12-24 卡 #576：Companion Dogs 改過英文，照現行原文重譯；繁中同步"
+  },
+  "IG_UI.json|IGUI_PD_Ignored": {
+    "as1_value": "你的 %1 无视了你.",
+    "value": "%1 没理你.",
+    "reason": "2026-12-24 卡 #576：Companion Dogs 改過英文，照現行原文重譯；繁中同步"
+  },
+  "IG_UI.json|IGUI_PD_Inherited": {
+    "as1_value": "%1 现在是你的同伴 (继承).",
+    "value": "已启用同伴 %1.",
+    "reason": "2026-12-24 卡 #576：Companion Dogs 改過英文，照現行原文重譯；繁中同步"
+  },
+  "IG_UI.json|IGUI_PD_KennelActive": {
+    "as1_value": "当前",
+    "value": "启用中",
+    "reason": "2026-12-24 卡 #576：Companion Dogs 改過英文，照現行原文重譯；繁中同步"
+  },
+  "IG_UI.json|IGUI_PD_KennelBtnSelect": {
+    "as1_value": "选择",
+    "value": "选中",
+    "reason": "2026-12-24 卡 #576：Companion Dogs 改過英文，照現行原文重譯；繁中同步"
+  },
+  "IG_UI.json|IGUI_PD_KennelEmpty": {
+    "as1_value": "还没有结交的狗狗.",
+    "value": "还没有结交的同伴.",
+    "reason": "2026-12-24 卡 #576：Companion Dogs 改過英文，照現行原文重譯；繁中同步"
+  },
+  "IG_UI.json|IGUI_PD_KennelRecallConfirm": {
+    "as1_value": "要从远处召回 %1 吗? 响亮的哨声会引来僵尸.",
+    "value": "要召回 %1 吗? 响亮的哨声会引来僵尸.",
+    "reason": "2026-12-24 卡 #576：Companion Dogs 改過英文，照現行原文重譯；繁中同步"
+  },
+  "IG_UI.json|IGUI_PD_KennelStatusNoData": {
+    "as1_value": "暂无记录, 请先与这只狗狗互动一次",
+    "value": "宠物已从场景中消失, 请试着找回它以重新登记",
+    "reason": "2026-12-24 卡 #576：Companion Dogs 改過英文，照現行原文重譯；繁中同步"
+  },
+  "IG_UI.json|IGUI_PD_KennelTitle": {
+    "as1_value": "我的狗狗",
+    "value": "我的同伴",
+    "reason": "2026-12-24 卡 #576：Companion Dogs 改過英文，照現行原文重譯；繁中同步"
+  },
+  "IG_UI.json|IGUI_PD_KillsFmt": {
+    "as1_value": "%1 僵尸, %2 猎物",
+    "value": "%1 只僵尸, %2 只猎物",
+    "reason": "2026-12-24 卡 #576：Companion Dogs 改過英文，照現行原文重譯；繁中同步"
+  },
+  "IG_UI.json|IGUI_PD_LoyaltyDesc": {
+    "as1_value": "%1 对你的信任程度. 它会随时间缓慢下降 (饥饿或口渴时下降更快), 可通过喂食, 喂水和抚摸来恢复. 如果降得过低, %1 将变得不服从, 拒绝跟随或战斗, 直到你重新赢回它的信任. '服从' 技能能让它在较低忠诚度时依然保持可靠.",
+    "value": "%1 对你的信任程度. 会随时间缓慢下降, 饥饿或口渴时下降更快, 可通过喂食、喂水和抚摸恢复. 如果降得过低, %1 会变得不服从.",
+    "reason": "2026-12-24 卡 #576：Companion Dogs 改過英文，照現行原文重譯；繁中同步"
+  },
+  "IG_UI.json|IGUI_PD_Moodle_CollieHerding_desc": {
+    "as1_value": "你的边境牧羊犬会协助你放牧. 只要它陪伴在你身边, 吃饱且保持忠诚, 周围的动物就会安定下来, 同时你学习畜牧和耕作的速度会更快.",
+    "value": "你的边境牧羊犬会协助你照料农场动物. 只要它受到妥善照料, 周围的动物就会安定下来, 你学习畜牧和耕作的速度也会更快.",
+    "reason": "2026-12-24 卡 #576：Companion Dogs 改過英文，照現行原文重譯；繁中同步"
+  },
+  "IG_UI.json|IGUI_PD_Moodle_GoldenNose_desc": {
+    "as1_value": "你的金毛寻回犬与你一同探索地面. 当它保持跟随, 吃饱且忠诚时, 你能在更远处发现物资, 并更快地提升搜寻, 诱捕和瞄准技能.",
+    "value": "你的金毛寻回犬会帮你狩猎. 照顾好它, 你就能从更远处发现物资, 也能更快提升搜索、诱捕和瞄准技能.",
+    "reason": "2026-12-24 卡 #576：Companion Dogs 改過英文，照現行原文重譯；繁中同步"
+  },
+  "IG_UI.json|IGUI_PD_Moodle_Hunger_desc": {
+    "as1_value": "你的狗狗饿了. 在它的生命值开始受损前喂食吧.",
+    "value": "你的宠物饿了.",
+    "reason": "2026-12-24 卡 #576：Companion Dogs 改過英文，照現行原文重譯；繁中同步"
+  },
+  "IG_UI.json|IGUI_PD_Moodle_Rested_desc": {
+    "as1_value": "你在狗狗的守护下睡得很安稳. 一段时间内你感到平静且精力充沛 - 恐慌, 压力, 悲伤和无聊感消散得更快, 疲劳也更慢.",
+    "value": "有宠物陪在身旁, 你睡得很安稳. 接下来一段时间内, 恐慌、压力、悲伤和无聊感会消退得更快, 你也更不容易疲劳.",
+    "reason": "2026-12-24 卡 #576：Companion Dogs 改過英文，照現行原文重譯；繁中同步"
+  },
+  "IG_UI.json|IGUI_PD_Moodle_Sick_desc": {
+    "as1_value": "你喂了狗狗不该吃的东西 - 你的狗狗中毒了, 感觉不适.",
+    "value": "你给宠物喂了动物不该吃的东西. 它中毒了, 身体不舒服.",
+    "reason": "2026-12-24 卡 #576：Companion Dogs 改過英文，照現行原文重譯；繁中同步"
+  },
+  "IG_UI.json|IGUI_PD_Moodle_Thirst_desc": {
+    "as1_value": "你的狗狗渴了. 在它的生命值开始受损前喂水吧.",
+    "value": "你的宠物渴了.",
+    "reason": "2026-12-24 卡 #576：Companion Dogs 改過英文，照現行原文重譯；繁中同步"
+  },
+  "IG_UI.json|IGUI_PD_Moodle_Warmed_desc": {
+    "as1_value": "你的哈士奇在你身边分担重担. 当它保持跟随, 吃饱且忠诚时, 它会为你分担一些负重, 让你能携带更多物品, 并帮助你保持体力, 让你疲劳得更慢; 当寒冷来临时, 它厚厚的皮毛还能为你保暖.",
+    "value": "你的哈士奇是个好帮手. 照顾好它, 你的力量就能提升得更快, 也更不容易疲劳. 天冷时, 它暖和的身子还能帮你保暖.",
+    "reason": "2026-12-24 卡 #576：Companion Dogs 改過英文，照現行原文重譯；繁中同步"
+  },
+  "IG_UI.json|IGUI_PD_NeedDesc_hunger": {
+    "as1_value": "随时间上升, 喂食可降低. 饥饿会抑制自愈, 吃饱的 %1 伤口恢复最快, 随着饥饿度上升恢复会变慢, 超过一半后完全停止自愈. 极高的饥饿度还会直接扣除 %1 的生命值.",
+    "value": "饥饿会减慢伤口愈合速度, %1 吃饱后伤口恢复得更快. 饥饿可能导致宠物死亡, 也会让忠诚度下降得更快.",
+    "reason": "2026-12-24 卡 #576：Companion Dogs 改過英文，照現行原文重譯；繁中同步"
+  },
+  "IG_UI.json|IGUI_PD_NeedDesc_stress": {
+    "as1_value": "由饥饿, 口渴, 低忠诚度和战斗积累, 每次攻击都会让 %1 焦躁, 被尸群围攻时尤为严重. 压力大的 %1 会不由自主地吠叫从而引来僵尸; 如果陷入恐慌, 它将无法战斗, 守卫或警戒, 但你呼叫它时它仍会逃向你. 脱离战斗后战斗压力会自行消退, 抚摸, 喂食或喂水能更快安抚它. 抗压性基因决定了它有多容易崩溃.",
+    "value": "饥饿、口渴、忠诚度低和战斗都会增加压力. 每次攻击都会给 %1 带来压力. 压力达到顶点而陷入恐慌时, 它只会跟随, 不会战斗. 压力增幅取决于基因和品种.",
+    "reason": "2026-12-24 卡 #576：Companion Dogs 改過英文，照現行原文重譯；繁中同步"
+  },
+  "IG_UI.json|IGUI_PD_NeedDesc_thirst": {
+    "as1_value": "随时间上升, 喂水可降低. 与饥饿类似, 口渴也会抑制自愈, %1 越渴, 恢复越慢, 超过一半后完全停止自愈. 极度口渴还会直接扣除其生命值.",
+    "value": "口渴和饥饿一样会减慢自愈速度. 严重缺水可能导致宠物死亡, 也会让忠诚度下降得更快.",
+    "reason": "2026-12-24 卡 #576：Companion Dogs 改過英文，照現行原文重譯；繁中同步"
+  },
+  "IG_UI.json|IGUI_PD_NeedFood": {
+    "as1_value": "你的背包里需要有食物.",
+    "value": "你的物品栏里需要有食物.",
+    "reason": "2026-12-24 卡 #576：Companion Dogs 改過英文，照現行原文重譯；繁中同步"
+  },
+  "IG_UI.json|IGUI_PD_NeedWater": {
+    "as1_value": "你的背包里需要有装水的容器.",
+    "value": "你的物品栏里需要有水.",
+    "reason": "2026-12-24 卡 #576：Companion Dogs 改過英文，照現行原文重譯；繁中同步"
+  },
+  "IG_UI.json|IGUI_PD_NoTarget": {
+    "as1_value": "你的 %1 没有找到可攻击的目标.",
+    "value": "你的 %1 找不到能接近并攻击的目标.",
+    "reason": "2026-12-24 卡 #576：Companion Dogs 改過英文，照現行原文重譯；繁中同步"
+  },
+  "IG_UI.json|IGUI_PD_PanicWarn": {
+    "as1_value": "你的 %1 正在恐慌, 它无法参与战斗.",
+    "value": "%1 陷入恐慌, 不会战斗.",
+    "reason": "2026-12-24 卡 #576：Companion Dogs 改過英文，照現行原文重譯；繁中同步"
+  },
+  "IG_UI.json|IGUI_PD_PetCooldown": {
+    "as1_value": "你的 %1 已经得到足够的关爱了.",
+    "value": "%1 已经很满足, 暂时不用再摸了.",
+    "reason": "2026-12-24 卡 #576：Companion Dogs 改過英文，照現行原文重譯；繁中同步"
+  },
+  "IG_UI.json|IGUI_PD_Petted": {
+    "as1_value": "你的 %1 很享受你的抚摸.",
+    "value": "%1 很享受你的抚摸.",
+    "reason": "2026-12-24 卡 #576：Companion Dogs 改過英文，照現行原文重譯；繁中同步"
+  },
+  "IG_UI.json|IGUI_PD_Recovered": {
+    "as1_value": "你的 %1 已经痊愈.",
+    "value": "%1 已经痊愈.",
+    "reason": "2026-12-24 卡 #576：Companion Dogs 改過英文，照現行原文重譯；繁中同步"
+  },
+  "IG_UI.json|IGUI_PD_Refused_nodata": {
+    "as1_value": "没有该狗狗的记录, 无法召回.",
+    "value": "没有这只宠物的记录, 无法召回.",
+    "reason": "2026-12-24 卡 #576：Companion Dogs 改過英文，照現行原文重譯；繁中同步"
+  },
+  "IG_UI.json|IGUI_PD_ResetSpawns": {
+    "as1_value": "重置流浪犬生成 (重新随机地图)",
+    "value": "重置同伴生成 (重新判定全图)",
+    "reason": "2026-12-24 卡 #576：Companion Dogs 改過英文，照現行原文重譯；繁中同步"
+  },
+  "IG_UI.json|IGUI_PD_ResetSpawnsTip": {
+    "as1_value": "清除已保存的每栋建筑生成判定, 使流浪犬能再次在地图各处出现. 每栋建筑在下次加载区块时重新随机——对于已加载区域, 请离开后再回来 (或重新登录).",
+    "value": "重置整个世界的同伴生成, 你去过的区域也会出现新的狗.",
+    "reason": "2026-12-24 卡 #576：Companion Dogs 改過英文，照現行原文重譯；繁中同步"
+  },
+  "IG_UI.json|IGUI_PD_Select": {
+    "as1_value": "选择 %1",
+    "value": "选中 %1",
+    "reason": "2026-12-24 卡 #576：Companion Dogs 改過英文，照現行原文重譯；繁中同步"
+  },
+  "IG_UI.json|IGUI_PD_Selected": {
+    "as1_value": "%1 现在是你的当前同伴.",
+    "value": "已启用同伴 %1.",
+    "reason": "2026-12-24 卡 #576：Companion Dogs 改過英文，照現行原文重譯；繁中同步"
+  },
+  "IG_UI.json|IGUI_PD_ShowMoodlesOff": {
+    "as1_value": "心情图标: 关",
+    "value": "状态图标: 关",
+    "reason": "2026-12-24 卡 #576：Companion Dogs 改過英文，照現行原文重譯；繁中同步"
+  },
+  "IG_UI.json|IGUI_PD_ShowMoodlesOn": {
+    "as1_value": "心情图标: 开",
+    "value": "状态图标: 开",
+    "reason": "2026-12-24 卡 #576：Companion Dogs 改過英文，照現行原文重譯；繁中同步"
+  },
+  "IG_UI.json|IGUI_PD_SkillDesc_combat": {
+    "as1_value": "战斗能力. 提升攻击伤害, 并在战斗中增强对僵尸咬伤的抵抗力.",
+    "value": "战斗能力. 提高伤害, 并减少战斗时的恐慌.",
+    "reason": "2026-12-24 卡 #576：Companion Dogs 改過英文，照現行原文重譯；繁中同步"
+  },
+  "IG_UI.json|IGUI_PD_SkillDesc_herding": {
+    "as1_value": "狗狗照料牲畜的本能. 通过安抚畜群和守卫围栏来提升等级. 等级越高, 安抚畜群的效果越强, 从而保护牛奶和羊毛的产量. 边境牧羊犬学习该技能的速度是其他犬种的两倍.",
+    "value": "照料牲畜的能力. 在畜牧区照料牲畜可以升级, 在区内击杀僵尸能获得更多经验. 等级越高, 安抚牲畜的效果越好.",
+    "reason": "2026-12-24 卡 #576：Companion Dogs 改過英文，照現行原文重譯；繁中同步"
+  },
+  "IG_UI.json|IGUI_PD_SkillDesc_hunt": {
+    "as1_value": "狗狗的狩猎本能. 通过指示猎物和搜寻来升级. L0: 指示猎物并嗅出青蛙/虫子. L3: 捕猎小型猎物 (兔子, 浣熊). L6: 猎捕鹿并将猎物带回.",
+    "value": "指出猎物位置或搜索物资就能升级. 0 级: 指出动物位置并嗅出青蛙或昆虫 (你得开启搜索模式才能看到). 3 级: 捕猎小型猎物 (兔子、浣熊). 6 级: 猎鹿并带回猎物.",
+    "reason": "2026-12-24 卡 #576：Companion Dogs 改過英文，照現行原文重譯；繁中同步"
+  },
+  "IG_UI.json|IGUI_PD_SkillDesc_obedience": {
+    "as1_value": "纪律与训练. 能让 %1 在较低忠诚度下依然保持可靠, 降低其抗命概率.",
+    "value": "降低拒绝执行指令的概率, 还能学会新技巧.",
+    "reason": "2026-12-24 卡 #576：Companion Dogs 改過英文，照現行原文重譯；繁中同步"
+  },
+  "IG_UI.json|IGUI_PD_SkillDesc_scent": {
+    "as1_value": "%1 的鼻子. 嗅觉等级越高, 哨兵警戒范围越广, 能感知到更远处的僵尸.",
+    "value": "%1 的嗅觉. 等级越高, 就能察觉到越远处的僵尸.",
+    "reason": "2026-12-24 卡 #576：Companion Dogs 改過英文，照現行原文重譯；繁中同步"
+  },
+  "IG_UI.json|IGUI_PD_SleptWithDog": {
+    "as1_value": "伴着你的 %1, 你睡得很安稳.",
+    "value": "你在 %1 身旁睡得很安稳.",
+    "reason": "2026-12-24 卡 #576：Companion Dogs 改過英文，照現行原文重譯；繁中同步"
+  },
+  "IG_UI.json|IGUI_PD_SpawnsReset": {
+    "as1_value": "流浪犬生成已重置 (%1 栋建筑重新随机).",
+    "value": "已重置同伴生成 (已重新判定 %1 栋建筑).",
+    "reason": "2026-12-24 卡 #576：Companion Dogs 改過英文，照現行原文重譯；繁中同步"
+  },
+  "IG_UI.json|IGUI_PD_TabLockedTip": {
+    "as1_value": "请先结交一只狗狗.",
+    "value": "请先结交一只动物.",
+    "reason": "2026-12-24 卡 #576：Companion Dogs 改過英文，照現行原文重譯；繁中同步"
+  },
+  "IG_UI.json|IGUI_PD_Teleported": {
+    "as1_value": "你的 %1 欢快地跑到了你身边.",
+    "value": "%1 到了.",
+    "reason": "2026-12-24 卡 #576：Companion Dogs 改過英文，照現行原文重譯；繁中同步"
+  },
+  "IG_UI.json|IGUI_PD_Thirsty": {
+    "as1_value": "你的 %1 渴了.",
+    "value": "%1 渴了.",
+    "reason": "2026-12-24 卡 #576：Companion Dogs 改過英文，照現行原文重譯；繁中同步"
+  },
+  "IG_UI.json|IGUI_PD_Whelped": {
+    "as1_value": "%1 产下了一窝幼崽",
+    "value": "%1 生了一窝幼犬",
+    "reason": "2026-12-24 卡 #576：Companion Dogs 改過英文，照現行原文重譯；繁中同步"
+  },
+  "IG_UI.json|IGUI_PD_Wounded": {
+    "as1_value": "你的 %1 受伤了.",
+    "value": "%1 受伤了.",
+    "reason": "2026-12-24 卡 #576：Companion Dogs 改過英文，照現行原文重譯；繁中同步"
+  },
+  "IG_UI.json|IGUI_PD_WoundedCritical": {
+    "as1_value": "你的 %1 受了重伤, 在痊愈前它只能勉强跟随你.",
+    "value": "%1 受了重伤, 痊愈前只会跟随你.",
+    "reason": "2026-12-24 卡 #576：Companion Dogs 改過英文，照現行原文重譯；繁中同步"
+  },
+  "Recipes.json|MakeCompanionDogsBowlFromCookware": {
+    "as1_value": "同伴犬食盆",
+    "value": "制作同伴犬食盆 (炊具)",
+    "reason": "2026-12-24 卡 #576：Companion Dogs 改過英文，照現行原文重譯；繁中同步"
+  },
+  "Recipes.json|MakeCompanionDogsBowlFromPetDish": {
+    "as1_value": "同伴犬食盆",
+    "value": "制作同伴犬食盆 (水盘)",
+    "reason": "2026-12-24 卡 #576：Companion Dogs 改過英文，照現行原文重譯；繁中同步"
+  },
+  "Recipes.json|MakeCompanionDogsSaddlebag": {
+    "as1_value": "同伴犬驮袋",
+    "value": "制作同伴犬驮袋",
+    "reason": "2026-12-24 卡 #576：Companion Dogs 改過英文，照現行原文重譯；繁中同步"
+  },
+  "Sandbox.json|Sandbox_CompanionDogs_BondingEnabled": {
+    "as1_value": "羁绊安抚 (抚摸与同眠)",
+    "value": "抚摸与同眠增益",
+    "reason": "2026-12-24 卡 #576：Companion Dogs 改過英文，照現行原文重譯；繁中同步"
+  },
+  "Sandbox.json|Sandbox_CompanionDogs_BondingEnabled_tooltip": {
+    "as1_value": "抚摸狗狗或与它同眠能略微缓解你的无聊和不开心情绪. 抚摸还能安抚狗狗并提升其忠诚度.",
+    "value": "抚摸动物或睡在它身旁能减轻无聊感.",
+    "reason": "2026-12-24 卡 #576：Companion Dogs 改過英文，照現行原文重譯；繁中同步"
+  },
+  "Sandbox.json|Sandbox_CompanionDogs_BreedChancePerDay_tooltip": {
+    "as1_value": "同一主人的附近成年公犬和母犬在每个游戏日自行受孕的百分比概率 (每小时判定一次). 条件与手动繁殖相同: 吃饱、忠诚、健康、不在冷却中、有空的狗栏位、双方均未禁止繁殖. 仅在你附近加载时生效. 0 = 关闭.",
+    "value": "同一主人饲养的成年公犬和母犬在附近时, 每个游戏日自行繁殖的概率 (以百分比表示, 每小时判定一次). 条件与手动繁殖相同: 吃饱、忠诚、健康、冷却结束、有空余的犬只名额, 且双方都未禁止繁殖. 仅当两只狗都已加载且在你附近时生效. 0 = 关闭.",
+    "reason": "2026-12-24 卡 #576：Companion Dogs 改過英文，照現行原文重譯；繁中同步"
+  },
+  "Sandbox.json|Sandbox_CompanionDogs_BreedingEnabled_tooltip": {
+    "as1_value": "允许同伴犬 (同一主人的一公一母) 交配并生幼犬. 禁用会隐藏繁殖操作.",
+    "value": "允许宠物繁殖. 对服务器性能影响较小.",
+    "reason": "2026-12-24 卡 #576：Companion Dogs 改過英文，照現行原文重譯；繁中同步"
+  },
+  "Sandbox.json|Sandbox_CompanionDogs_CombatEnabled": {
+    "as1_value": "同伴犬攻击僵尸",
+    "value": "同伴攻击僵尸",
+    "reason": "2026-12-24 卡 #576：Companion Dogs 改過英文，照現行原文重譯；繁中同步"
+  },
+  "Sandbox.json|Sandbox_CompanionDogs_CombatEnabled_tooltip": {
+    "as1_value": "允许同伴犬攻击附近的僵尸.",
+    "value": "允许宠物攻击附近的僵尸.",
+    "reason": "2026-12-24 卡 #576：Companion Dogs 改過英文，照現行原文重譯；繁中同步"
+  },
+  "Sandbox.json|Sandbox_CompanionDogs_DespawnOnOwnerOffline": {
+    "as1_value": "主人离线时隐藏狗狗",
+    "value": "主人离线时收起宠物",
+    "reason": "2026-12-24 卡 #576：Companion Dogs 改過英文，照現行原文重譯；繁中同步"
+  },
+  "Sandbox.json|Sandbox_CompanionDogs_DespawnOnOwnerOffline_tooltip": {
+    "as1_value": "多人服务器: 当玩家断开连接时, 他们的狗狗会被安全地存储在世界之外 (状态和需求保留并冻结) , 并在重连时归还. 处于跟随的当前狗狗会回到主人身边; 处于停留/守卫和被动状态的狗狗会在区域加载后出现在它们被留下的位置. 默认开启; 关闭后, 离线玩家的狗狗会留在世界中 (无敌且空闲).",
+    "value": "主人退出服务器时, 动物也会跟着离开.",
+    "reason": "2026-12-24 卡 #576：Companion Dogs 改過英文，照現行原文重譯；繁中同步"
+  },
+  "Sandbox.json|Sandbox_CompanionDogs_DogDamageMultiplier": {
+    "as1_value": "同伴伤害倍率",
+    "value": "伤害倍率",
+    "reason": "2026-12-24 卡 #576：Companion Dogs 改過英文，照現行原文重譯；繁中同步"
+  },
+  "Sandbox.json|Sandbox_CompanionDogs_DogDamageMultiplier_tooltip": {
+    "as1_value": "在每种犬种的基础力量, 技能等级和力量基因之上, 调整同伴犬对僵尸造成的伤害倍率. 1.0 为调整后的默认值; 数值越高伤害越高, 0 则使其撕咬无伤害. 弱小的混血小卡犬无论如何设置都无法独自击杀僵尸 - 这是设计如此.",
+    "value": "伤害倍率默认为 1. 设为 0 后, 宠物就无法杀死僵尸.",
+    "reason": "2026-12-24 卡 #576：Companion Dogs 改過英文，照現行原文重譯；繁中同步"
+  },
+  "Sandbox.json|Sandbox_CompanionDogs_DogNoiseAttractsZombies": {
+    "as1_value": "狗叫声吸引僵尸",
+    "value": "叫声吸引僵尸",
+    "reason": "2026-12-24 卡 #576：Companion Dogs 改過英文，照現行原文重譯；繁中同步"
+  },
+  "Sandbox.json|Sandbox_CompanionDogs_DogNoiseAttractsZombies_tooltip": {
+    "as1_value": "狗狗的大声吠叫 (压力吠叫和大声哨兵警报) 是真实的噪音, 会吸引附近的僵尸 (对等代价). 低声咆哮不会吸引. 关闭后吠叫不会引来僵尸.",
+    "value": "狗叫、猫叫等声音可能引来僵尸.",
+    "reason": "2026-12-24 卡 #576：Companion Dogs 改過英文，照現行原文重譯；繁中同步"
+  },
+  "Sandbox.json|Sandbox_CompanionDogs_DogSpawnMultiplier": {
+    "as1_value": "犬只生成率倍率",
+    "value": "动物生成倍率",
+    "reason": "2026-12-24 卡 #576：Companion Dogs 改過英文，照現行原文重譯；繁中同步"
+  },
+  "Sandbox.json|Sandbox_CompanionDogs_FarmCareEnabled_tooltip": {
+    "as1_value": "农场看护模式的主开关. 开启后, 你可以指派一只狗狗来照料指定的动物围栏: 它会留在围栏内, 安抚畜群 (降低会导致牛奶和羊毛减产的压力) , 并悄悄驱赶附近的僵尸. 即使你不在场, 它也会独立工作.",
+    "value": "允许宠物照料畜牧区内的动物. 对服务器性能影响较小.",
+    "reason": "2026-12-24 卡 #576：Companion Dogs 改過英文，照現行原文重譯；繁中同步"
+  },
+  "Sandbox.json|Sandbox_CompanionDogs_GestationDays_tooltip": {
+    "as1_value": "怀孕的狗狗在分娩前需要经历的游戏天数.",
+    "value": "宠物从怀孕到分娩所需的游戏天数.",
+    "reason": "2026-12-24 卡 #576：Companion Dogs 改過英文，照現行原文重譯；繁中同步"
+  },
+  "Sandbox.json|Sandbox_CompanionDogs_LoyaltyDecayPerDay_tooltip": {
+    "as1_value": "得到妥善照顾的狗狗每个游戏日会流失的忠诚度点数 (0-100) . 在饥饿或口渴状态下, 忠诚度衰减会更快.",
+    "value": "忠诚度的基础下降量. 宠物饥饿或口渴时下降得更快.",
+    "reason": "2026-12-24 卡 #576：Companion Dogs 改過英文，照現行原文重譯；繁中同步"
+  },
+  "Sandbox.json|Sandbox_CompanionDogs_MaturityDays_tooltip": {
+    "as1_value": "幼犬长成成年犬所需的游戏天数, 期间保留其羁绊、基因和技能. 幼犬仅在玩家附近加载时成长; 对幼犬使用 '暂停成长' 会覆盖此设置.",
+    "value": "幼犬长大成年所需的游戏天数.",
+    "reason": "2026-12-24 卡 #576：Companion Dogs 改過英文，照現行原文重譯；繁中同步"
+  },
+  "Sandbox.json|Sandbox_CompanionDogs_MaxCompanions": {
+    "as1_value": "每位玩家最大犬只数",
+    "value": "每位玩家的宠物数量上限",
+    "reason": "2026-12-24 卡 #576：Companion Dogs 改過英文，照現行原文重譯；繁中同步"
+  },
+  "Sandbox.json|Sandbox_CompanionDogs_MaxCompanions_tooltip": {
+    "as1_value": "每位玩家能同时保持结缘的犬只最大数量. 0 = 无限制. 达到上限后, 无法驯服新的流浪狗 (结交选项变红); 放归或失去一只狗狗会释放一个栏位.",
+    "value": "每位玩家同时可结交的动物数量上限. 0 = 无限制.",
+    "reason": "2026-12-24 卡 #576：Companion Dogs 改過英文，照現行原文重譯；繁中同步"
+  },
+  "Sandbox.json|Sandbox_CompanionDogs_NeedsRateMultiplier_tooltip": {
+    "as1_value": "调节同伴犬感到饥饿和口渴的速度. 1.0 为经过调整的默认值: 一只喂饱的狗狗从吃饱到饿晕大约需要 3 天, 且需要饮水的频率大约是其两倍. 数值越高, 日常维护成本越高; 数值越低, 日常维护成本越低. 设为 0 将完全冻结饥饿与口渴状态, 狗将不再需要食物或水 - 但忠诚度仍会衰减, 因此它仍会渴望你的关注. 若想彻底关闭整个照料系统, 请使用 '需求与日常维护' 选项.",
+    "value": "每天饥饿和口渴增加的速度. 数值越高, 宠物吃东西和喝水就越频繁.",
+    "reason": "2026-12-24 卡 #576：Companion Dogs 改過英文，照現行原文重譯；繁中同步"
+  },
+  "Sandbox.json|Sandbox_CompanionDogs_RestedBuffEnabled": {
+    "as1_value": "休息充分 (与狗同眠)",
+    "value": "休息充分",
+    "reason": "2026-12-24 卡 #576：Companion Dogs 改過英文，照現行原文重譯；繁中同步"
+  },
+  "Sandbox.json|Sandbox_CompanionDogs_RestedBuffEnabled_tooltip": {
+    "as1_value": "与你的狗狗同眠后, 你会获得休息充分效果一段时间: 一种温和的临时增益, 能缓解恐慌, 压力, 悲伤和无聊, 并让你疲劳更慢. 关闭可禁用.",
+    "value": "这个增益状态能减轻恐慌、压力、悲伤和无聊感, 还能让你更不容易疲劳.",
+    "reason": "2026-12-24 卡 #576：Companion Dogs 改過英文，照現行原文重譯；繁中同步"
+  },
+  "Sandbox.json|Sandbox_CompanionDogs_RestedBuffHours_tooltip": {
+    "as1_value": "与狗同眠醒来后, 休息充分增益持续的游戏小时数. 默认2小时.",
+    "value": "「休息充分」状态持续的小时数.",
+    "reason": "2026-12-24 卡 #576：Companion Dogs 改過英文，照現行原文重譯；繁中同步"
+  },
+  "Sandbox.json|Sandbox_CompanionDogs_SentinelEnabled": {
+    "as1_value": "哨兵: 僵尸预警",
+    "value": "僵尸预警",
+    "reason": "2026-12-24 卡 #576：Companion Dogs 改過英文，照現行原文重譯；繁中同步"
+  },
+  "Sandbox.json|Sandbox_CompanionDogs_SentinelEnabled_tooltip": {
+    "as1_value": "狗狗会大范围警戒并预警僵尸的出现: 对远处或少量僵尸发出低声咆哮; 对靠近、大量或视野内的僵尸大声吠叫.",
+    "value": "宠物探测僵尸的能力.",
+    "reason": "2026-12-24 卡 #576：Companion Dogs 改過英文，照現行原文重譯；繁中同步"
+  },
+  "Sandbox.json|Sandbox_CompanionDogs_ShowNameTags": {
+    "as1_value": "显示狗狗名称标签",
+    "value": "显示宠物名称标签",
+    "reason": "2026-12-24 卡 #576：Companion Dogs 改過英文，照現行原文重譯；繁中同步"
+  },
+  "Sandbox.json|Sandbox_CompanionDogs_ShowNameTags_tooltip": {
+    "as1_value": "在游戏世界中, 于每只同伴犬的头顶上方悬浮显示其名字.",
+    "value": "显示宠物名字的文字标签. 关闭可提升沉浸感.",
+    "reason": "2026-12-24 卡 #576：Companion Dogs 改過英文，照現行原文重譯；繁中同步"
+  },
+  "Sandbox.json|Sandbox_CompanionDogs_SkillXPRate_tooltip": {
+    "as1_value": "所有技能经验获取的全局倍率. 1.0 为正常速度; 数值越高, 训练升级越快。",
+    "value": "适用于宠物所有技能的经验倍率.",
+    "reason": "2026-12-24 卡 #576：Companion Dogs 改過英文，照現行原文重譯；繁中同步"
+  },
+  "Sandbox.json|Sandbox_CompanionDogs_TameThreshold_tooltip": {
+    "as1_value": "狗狗在成为你的同伴前, 必须达到的信任值 (通过喂食获得) .",
+    "value": "宠物成为你的同伴所需的信任度 (通过喂食积累).",
+    "reason": "2026-12-24 卡 #576：Companion Dogs 改過英文，照現行原文重譯；繁中同步"
+  },
+  "Sandbox.json|Sandbox_CompanionDogs_UpkeepEnabled": {
+    "as1_value": "需求与日常维护",
+    "value": "需求",
+    "reason": "2026-12-24 卡 #576：Companion Dogs 改過英文，照現行原文重譯；繁中同步"
+  },
+  "Sandbox.json|Sandbox_CompanionDogs_UpkeepEnabled_tooltip": {
+    "as1_value": "同伴犬需要照顾: 需要喂食以维持饥饿度, 忠诚度和压力值. 疏于照顾的狗狗会拒绝服从指令.",
+    "value": "启用或禁用饥饿、口渴、忠诚度和压力.",
+    "reason": "2026-12-24 卡 #576：Companion Dogs 改過英文，照現行原文重譯；繁中同步"
+  },
+  "Sandbox.json|Sandbox_CompanionDogs_WildDogsInvincible": {
+    "as1_value": "野生犬无敌",
+    "value": "野生动物无敌",
+    "reason": "2026-12-24 卡 #576：Companion Dogs 改過英文，照現行原文重譯；繁中同步"
+  },
+  "Sandbox.json|Sandbox_CompanionDogs_WildDogsInvincible_tooltip": {
+    "as1_value": "流浪犬、野生犬和放归犬无法被杀死 (僵尸、你的攻击、车辆、饥饿或火焰). 默认关闭. 开启后, 你遇到的流浪犬总能安全驯服, 世界更友善. 同伴犬无论此选项如何都已是无敌的.",
+    "value": "开启时, 野生动物不会因车辆、火焰、攻击等因素死亡.",
+    "reason": "2026-12-24 卡 #576：Companion Dogs 改過英文，照現行原文重譯；繁中同步"
+  },
+  "IG_UI.json|IGUI_PD_Moodle_GSCourage_desc": {
+    "as1_value": "身边有一只勇敢的德国牧羊犬能让你心神安定. 只要它陪伴在侧, 它那无所畏惧的存在感就能缓解你的恐慌.",
+    "value": "勇敢的德国牧羊犬陪在你身边, 能让你心神安定. 只要它在附近, 就能缓解你的恐慌.",
+    "reason": "2026-12-24 卡 #576：Companion Dogs 對照現行原文改正；繁中同步"
+  },
+  "IG_UI.json|IGUI_PD_AlertSilent": {
+    "as1_value": "静音",
+    "value": "静默",
+    "reason": "2026-12-24 卡 #576：Companion Dogs 對照現行原文改正；繁中同步"
+  },
+  "IG_UI.json|IGUI_PD_BagEquipped": {
+    "as1_value": "驮袋已装备上.",
+    "value": "已给宠物系上驮袋.",
+    "reason": "2026-12-24 卡 #576：Companion Dogs 對照現行原文改正；繁中同步"
+  },
+  "IG_UI.json|IGUI_PD_Died": {
+    "as1_value": "你的 %1 已经死了.",
+    "value": "你的同伴 %1 已经死了.",
+    "reason": "2026-12-24 卡 #576：Companion Dogs 對照現行原文改正；繁中同步"
+  },
+  "IG_UI.json|IGUI_PD_Sick": {
+    "as1_value": "%1 吃了不好的食物后生病了.",
+    "value": "%1 吃了有害的食物后生病了.",
+    "reason": "2026-12-24 卡 #576：Companion Dogs 對照現行原文改正；繁中同步"
   }
 }
