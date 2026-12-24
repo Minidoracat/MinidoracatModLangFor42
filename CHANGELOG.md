@@ -4,8 +4,6 @@
 
 格式基於 [Keep a Changelog](https://keepachangelog.com/zh-TW/1.1.0/)，版本號遵循 `{PZ版本}-{Mod主版本}.{次版本}.{修訂}` 格式。
 
-## [Unreleased]
-
 ## [42.23.0-1.106.0] - 2026-12-24
 
 ### Added
