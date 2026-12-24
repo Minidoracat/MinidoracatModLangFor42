@@ -1206,8 +1206,8 @@
   },
   "IG_UI.json|IGUI_Bicycle_ModOptionsDescriptionZombieSlowdown": {
     "as1_value": "骑行时挤压你的僵尸会使自行车减速，被完全围住会将你撞倒。",
-    "reason": "As1 這族用全角「，。」: 全 As1 快照 62388 條裡只有 187 條(0.3%)用全角, 本體官方簡中一律半角逗號+空格, 本檔其餘 As1 值亦半角——此族是 As1 自身的標點異常; own 全半角且無人稱混用(As1 的 ZombieSlowdownStrengthTooltip 混入「您」).",
-    "value": "骑行时挤压到你的僵尸会拖慢自行车, 被完全包围还会把你撞下车."
+    "value": "骑行时挤压到你的僵尸会拖慢自行车, 高速撞到它们或被包围都可能会把你撞下车.",
+    "reason": "2026-12-24 #1874–#1885 批次：上游改英文：Zombies that press against you while riding slow the bike, a"
   },
   "IG_UI.json|IGUI_Bicycle_Sidecar_AnimalBlocksPack": {
     "as1_value": "边车内有动物时，我无法收起自行车。",
@@ -1271,13 +1271,13 @@
   },
   "IG_UI.json|IGUI_Bicycle_ZombieSlowdownEnabledTooltip": {
     "as1_value": "启用后，骑行时与你身体接触的僵尸会降低速度（单个碰撞会轻微减速，被围住会几乎停止），持续接触4个以上僵尸会将你撞下自行车。",
-    "reason": "As1 這族用全角「，。」: 全 As1 快照 62388 條裡只有 187 條(0.3%)用全角, 本體官方簡中一律半角逗號+空格, 本檔其餘 As1 值亦半角——此族是 As1 自身的標點異常; own 全半角且無人稱混用(As1 的 ZombieSlowdownStrengthTooltip 混入「您」).",
-    "value": "启用后, 骑行时实际碰到你的僵尸会削减速度 (单只碰撞略微减速, 被包围则几乎停下), 且持续被 4 只以上僵尸接触会把你撞下自行车."
+    "value": "启用后, 骑行时实际碰到你的僵尸会削减速度 (单只碰撞略微减速, 被包围则几乎停下), 且高速撞上僵尸或被 3 只以上僵尸缠住时可能会把你撞下自行车.",
+    "reason": "2026-12-24 #1874–#1885 批次：上游改英文：When enabled, zombies physically touching you while riding b"
   },
   "IG_UI.json|IGUI_Bicycle_ZombieSlowdownStrengthTooltip": {
     "as1_value": "缩放接触僵尸对您的减速程度。100=默认曲线。数值越低越温和，越高越严厉。不影响撞落效果。",
-    "reason": "As1 這族用全角「，。」: 全 As1 快照 62388 條裡只有 187 條(0.3%)用全角, 本體官方簡中一律半角逗號+空格, 本檔其餘 As1 值亦半角——此族是 As1 自身的標點異常; own 全半角且無人稱混用(As1 的 ZombieSlowdownStrengthTooltip 混入「您」).",
-    "value": "调整接触僵尸的减速力度. 100 = 默认曲线. 数值越低越温和, 越高越严苛. 不影响撞下车的判定."
+    "value": "调整接触僵尸的减速力度. 100 = 默认曲线. 数值越低越温和, 越高越严苛. 也会同时调整撞下车的概率.",
+    "reason": "2026-12-24 #1874–#1885 批次：上游改英文：Scales how hard contacting zombies slow you. 100 = default c"
   },
   "IG_UI.json|IGUI_BookTracker_Faction_agoHours": {
     "value": "%%.1f 小时前",
@@ -11886,8 +11886,8 @@
   },
   "Sandbox.json|Sandbox_Bicycle_ZombieSlowdownEnabled_tooltip": {
     "as1_value": "骑行时，与你身体接触的僵尸会使自行车减速——单个碰撞会轻微减速，被围住会几乎停止。持续接触被完全围住也会将你撞下自行车。",
-    "reason": "as1 v3.7.1 的新字串在本 mod 全面改用全形「，。（）」與敬語「您」，但同 mod 批外 As1 自己的舊鍵一律半形(Sandbox_Bicycle_SpawnRate_tooltip=「基于百分比的倍率, 用于调整自行车生成几率. 设 0可完全禁用自行车生成.」)，own 與該舊鍵句式標點完全一致；另 EN 標籤含 %% 記號，own 保留而 as1 改寫成「百分比」。",
-    "value": "骑行时, 实际挤压到你的僵尸会拖慢自行车 - 单只碰撞会削减一点速度, 被包围则会慢到近乎停止. 完全被包围且持续接触还会把你撞下自行车."
+    "value": "骑行时, 实际挤压到你的僵尸会拖慢自行车 - 单只碰撞会削减一点速度, 被包围则会慢到近乎停止. 以快于步行的速度撞上僵尸可能会把你撞下车, 被 3 只以上僵尸缠住也会. 可用“被僵尸撞下车的风险”调整.",
+    "reason": "2026-12-24 #1874–#1885 批次：上游改英文：When riding, zombies that physically press against you slow "
   },
   "Sandbox.json|Sandbox_Bicycle_ZombieSlowdownStrength": {
     "as1_value": "僵尸减速强度百分比 (默认100)",
@@ -11896,8 +11896,8 @@
   },
   "Sandbox.json|Sandbox_Bicycle_ZombieSlowdownStrength_tooltip": {
     "as1_value": "缩放接触僵尸对您的减速程度。100=默认曲线（1个僵尸约85%%速度，4个以上接近停止）。数值越低越温和，越高越严厉。不影响撞落效果。",
-    "reason": "as1 v3.7.1 的新字串在本 mod 全面改用全形「，。（）」與敬語「您」，但同 mod 批外 As1 自己的舊鍵一律半形(Sandbox_Bicycle_SpawnRate_tooltip=「基于百分比的倍率, 用于调整自行车生成几率. 设 0可完全禁用自行车生成.」)，own 與該舊鍵句式標點完全一致；另 EN 標籤含 %% 記號，own 保留而 as1 改寫成「百分比」。",
-    "value": "调整接触僵尸的减速力度. 100 = 默认曲线 (1 只僵尸约 85%% 速度, 4 只以上近乎停止). 数值越低越温和, 越高越严苛. 不影响撞下车的判定."
+    "value": "调整接触僵尸的减速力度. 100 = 默认曲线 (1 只僵尸约 85%% 速度, 4 只以上近乎停止). 数值越低越温和, 越高越严苛. 也会同时调整撞到僵尸时把你撞下车的概率.",
+    "reason": "2026-12-24 #1874–#1885 批次：上游改英文：Scales how hard contacting zombies slow you. 100 = default c"
   },
   "Sandbox.json|Sandbox_BurdJournals_BaselineRecordingMode_tooltip": {
     "as1_value": "启用\"仅记录已赚取的进度\"时, 此项控制玩家日记的记录方式. \"严格仅记录已赚取\"会从记录的技能、特质和配方中减去基准初始数据. \"旧版完整当前数据\"则记录角色的完整当前数据, 匹配旧版 BSJ 行为. 禁用\"仅记录已赚取的进度\"时忽略此设置.",
@@ -76937,8 +76937,8 @@
   },
   "Sandbox.json|Sandbox_RadioTradersEvents": {
     "as1_value": "电台商人: 稀有事件",
-    "value": "电台商人 (7/8): 夜间事件",
-    "reason": "2026-11-06 #1221–#1297 批次：舊譯稽核：上游改成 Night Events 並加分頁編號 (7/8)"
+    "value": "电台商人 (7/8): 事件",
+    "reason": "2026-12-24 #1874–#1885 批次：上游改英文：Radio Traders (7/8): Events"
   },
   "Sandbox.json|Sandbox_RadioTraders_BlackmarketWalkieChance_tooltip": {
     "as1_value": "每次呼叫时火花有货的百分比概率. 默认 2.",
@@ -76952,8 +76952,8 @@
   },
   "Sandbox.json|Sandbox_RadioTraders_GraveyardShiftChance_tooltip": {
     "as1_value": "每次呼叫时的百分比概率, 仅限真正的夜晚. 默认 2.",
-    "value": "每次呼叫时的百分比概率, 仅限真正的夜晚. 默认 15.",
-    "reason": "2026-11-06 #1221–#1297 批次：舊譯稽核：預設值上游改為 15"
+    "value": "每次呼叫时的百分比概率, 仅限下午 5 点到早上 6 点. 默认 15.",
+    "reason": "2026-12-24 #1874–#1885 批次：上游改英文：Percent chance per call, only from 5 PM to 6 AM. Default 15."
   },
   "Sandbox.json|Sandbox_RadioTraders_HouseCallChance_tooltip": {
     "as1_value": "每次呼叫医生的触发概率.",
@@ -76982,8 +76982,8 @@
   },
   "Sandbox.json|Sandbox_RadioTraders_ThreadsNightEventChance_tooltip": {
     "as1_value": "每次呼叫的百分比概率, 仅限深夜. 默认 2.",
-    "value": "每次呼叫的百分比概率, 仅限深夜. 默认 15.",
-    "reason": "2026-11-06 #1221–#1297 批次：舊譯稽核：預設值上游改為 15"
+    "value": "每次呼叫的百分比概率, 仅限晚上 6 点到早上 6 点. 默认 15.",
+    "reason": "2026-12-24 #1874–#1885 批次：上游改英文：Percent chance per call, only from 6 PM to 6 AM. Default 15."
   },
   "UI.json|UI_RadioTraders_FieldworkNear": {
     "as1_value": "你在邮局附近. 箱子可以在这儿交接.",
@@ -85397,8 +85397,8 @@
   },
   "Tooltip.json|Tooltip_GW_Magazine1": {
     "as1_value": "制作图纸: 焊接车库货架, 包含轮胎架 (12个或27个) 、消音器架 (12个) 、油桶架 (12个) 和丙烷罐笼 (36个) .",
-    "value": "制作图纸: 焊接车库货架, 包含轮胎架 (12个, 或占两格的27个) 、消音器架 (12个) 、油桶架 (12个) 、丙烷罐笼 (36个) 、刹车架 (40个) 和悬挂架 (24个) .",
-    "reason": "2026-11-12 As1 v3.14.0 同步：漏譯「占兩格」與刹车 (40)、悬挂 (24) 兩項"
+    "value": "制作图纸: 焊接车库货架, 包含轮胎架 (12个, 或占两格的27个)、消音器架 (12个)、油桶架 (12个)、丙烷罐笼 (36个)、刹车架 (40个)、悬挂架 (24个) 和引擎架 (200个引擎零件).",
+    "reason": "2026-12-24 #1874–#1885 批次：上游改英文：Plans for welded garage racks: tires (12, or 27 on two squar"
   },
   "IG_UI.json|IGUI_PD_BreedDesc_anatolianshepherd": {
     "as1_value": "一个勇敢的大型牲畜护卫者, 身披浅褐色毛发, 拥有奶油色毛皮和深色头部. 它能快速学会战斗, 携带更大的马鞍袋, 并帮助平息主人的恐慌.",
@@ -96844,5 +96844,110 @@
     "as1_value": "前备箱门",
     "value": "前备箱盖",
     "reason": "2026-12-24 卡 #576：同一片前蓋的物品與配方都叫「前备箱盖」，統一。"
+  },
+  "Sandbox.json|Sandbox_RadioTraders_GraveyardShift_tooltip": {
+    "as1_value": "允许扳手偶尔在深夜以大幅折扣出售一辆二手车. 默认关闭.",
+    "value": "允许扳手偶尔在下午 5 点到早上 6 点之间以大幅折扣出售一辆二手车. 默认关闭.",
+    "reason": "2026-12-24 #1874–#1885 批次：上游改英文：Lets Wrench occasionally offer one used car at a steep disco"
+  },
+  "Sandbox.json|Sandbox_RadioTraders_SkimmerSchematicChance_tooltip": {
+    "as1_value": "火花副业箱子里同时藏有盗刷器图纸的概率, 只在那里有售, 从不出现在战利品里, 需要开启副业. 默认14.",
+    "value": "火花副业箱子里同时藏有盗刷器图纸的概率, 只在那里有售, 从不出现在战利品里. 需要启用电台商人银行 (默认关闭) 并开启副业. 默认 14.",
+    "reason": "2026-12-24 #1874–#1885 批次：上游改英文：Chance that the crate in Sparks' side job also holds the ski"
+  },
+  "Sandbox.json|Sandbox_RadioTraders_ThreadsNightEvent_tooltip": {
+    "as1_value": "夜间布店可能不上通常的货, 改出她的模组衣物挂架 —— 需要至少一个受支持的衣物模组处于启用状态, 或者在下面指定物品列表.",
+    "value": "晚上 6 点到早上 6 点之间, 布店可能不上通常的货, 改出她的模组衣物挂架 —— 需要至少一个受支持的衣物模组处于启用状态, 或者在下面指定物品列表.",
+    "reason": "2026-12-24 #1874–#1885 批次：上游改英文：From 6 PM to 6 AM, Threads may offer her modded clothing rac"
+  },
+  "Sandbox.json|Sandbox_NewMusic_ActiveDeviceLimit": {
+    "as1_value": "活动设备上限",
+    "value": "每个客户端的设备上限",
+    "reason": "2026-12-24 #1874–#1885 批次：上游改英文：Device Limit per Client"
+  },
+  "Sandbox.json|Sandbox_NewMusic_ActiveDeviceLimit_tooltip": {
+    "as1_value": "每个客户端主动同步和播放管理的设备硬上限.",
+    "value": "设置每个客户端同时可听见多少台附近的音乐设备和已连接的扬声器. 数值越高越可能降低性能.",
+    "reason": "2026-12-24 #1874–#1885 批次：上游改英文：Sets how many nearby music devices and connected speakers ea"
+  },
+  "Sandbox.json|Sandbox_NewMusic_BatteryDrainRate": {
+    "as1_value": "电池消耗速率",
+    "value": "电池续航 (现实小时)",
+    "reason": "2026-12-24 #1874–#1885 批次：上游改英文：Battery Life (Real Hours)"
+  },
+  "Sandbox.json|Sandbox_NewMusic_BatteryDrainRate_tooltip": {
+    "as1_value": "设备实时消耗电池的速度 (小时).",
+    "value": "设置在正常游戏速度下开机时的电池续航时间 (现实小时).",
+    "reason": "2026-12-24 #1874–#1885 批次：上游改英文：Sets battery life in real-time hours while powered on at nor"
+  },
+  "Sandbox.json|Sandbox_NewMusic_BoomboxSpawnRate_tooltip": {
+    "as1_value": "音箱设备的生成率倍率.",
+    "value": "设置手提音响的生成量: 0 (无) 至 4 (极多). 默认: 0.6.",
+    "reason": "2026-12-24 #1874–#1885 批次：上游改英文：Sets boombox abundance: 0 (none) to 4 (extreme). Default: 0."
+  },
+  "Sandbox.json|Sandbox_NewMusic_CDPlayerSpawnRate_tooltip": {
+    "as1_value": "CD播放器设备的生成率倍率.",
+    "value": "设置CD播放器的生成量: 0 (无) 至 4 (极多). 默认: 0.6.",
+    "reason": "2026-12-24 #1874–#1885 批次：上游改英文：Sets CD player abundance: 0 (none) to 4 (extreme). Default: "
+  },
+  "Sandbox.json|Sandbox_NewMusic_CDsSpawnRate": {
+    "as1_value": "CD光盘",
+    "value": "CD生成率",
+    "reason": "2026-12-24 #1874–#1885 批次：上游改英文：CD Spawn Rate"
+  },
+  "Sandbox.json|Sandbox_NewMusic_CDsSpawnRate_tooltip": {
+    "as1_value": "CD媒体的生成率倍率.",
+    "value": "设置CD的生成量: 0 (无) 至 4 (极多). 默认: 0.6.",
+    "reason": "2026-12-24 #1874–#1885 批次：上游改英文：Sets CD abundance: 0 (none) to 4 (extreme). Default: 0.6."
+  },
+  "Sandbox.json|Sandbox_NewMusic_CassettesSpawnRate": {
+    "as1_value": "磁带",
+    "value": "磁带生成率",
+    "reason": "2026-12-24 #1874–#1885 批次：上游改英文：Cassette Spawn Rate"
+  },
+  "Sandbox.json|Sandbox_NewMusic_CassettesSpawnRate_tooltip": {
+    "as1_value": "磁带媒体的生成率倍率.",
+    "value": "设置磁带的生成量: 0 (无) 至 4 (极多). 默认: 0.6.",
+    "reason": "2026-12-24 #1874–#1885 批次：上游改英文：Sets cassette abundance: 0 (none) to 4 (extreme). Default: 0"
+  },
+  "Sandbox.json|Sandbox_NewMusic_RecordPlayerSpawnRate_tooltip": {
+    "as1_value": "唱片机设备的生成率倍率.",
+    "value": "设置唱片机的生成量: 0 (无) 至 4 (极多). 默认: 0.6.",
+    "reason": "2026-12-24 #1874–#1885 批次：上游改英文：Sets record player abundance: 0 (none) to 4 (extreme). Defau"
+  },
+  "Sandbox.json|Sandbox_NewMusic_VinylRecordsSpawnRate": {
+    "as1_value": "黑胶唱片",
+    "value": "黑胶唱片生成率",
+    "reason": "2026-12-24 #1874–#1885 批次：上游改英文：Vinyl Record Spawn Rate"
+  },
+  "Sandbox.json|Sandbox_NewMusic_VinylRecordsSpawnRate_tooltip": {
+    "as1_value": "黑胶唱片媒体的生成率倍率.",
+    "value": "设置黑胶唱片的生成量: 0 (无) 至 4 (极多). 默认: 0.6.",
+    "reason": "2026-12-24 #1874–#1885 批次：上游改英文：Sets vinyl record abundance: 0 (none) to 4 (extreme). Defaul"
+  },
+  "Sandbox.json|Sandbox_NewMusic_WalkmanSpawnRate_tooltip": {
+    "as1_value": "随身听设备的生成率倍率.",
+    "value": "设置随身听的生成量: 0 (无) 至 4 (极多). 默认: 0.6.",
+    "reason": "2026-12-24 #1874–#1885 批次：上游改英文：Sets Walkman abundance: 0 (none) to 4 (extreme). Default: 0."
+  },
+  "Sandbox.json|Sandbox_NewMusic_BoomboxSpawnRate": {
+    "as1_value": "音箱",
+    "value": "手提音响生成率",
+    "reason": "2026-12-24 #1874–#1885 批次：原值只寫裝置名，英文是 Spawn Rate，和同頁新標籤的「…生成率」一致；boombox 同 MOD 物品名叫手提音響"
+  },
+  "Sandbox.json|Sandbox_NewMusic_CDPlayerSpawnRate": {
+    "as1_value": "CD播放器",
+    "value": "CD播放器生成率",
+    "reason": "2026-12-24 #1874–#1885 批次：原值只寫裝置名，英文是 Spawn Rate，和同頁新標籤的「…生成率」一致"
+  },
+  "Sandbox.json|Sandbox_NewMusic_RecordPlayerSpawnRate": {
+    "as1_value": "唱片机",
+    "value": "唱片机生成率",
+    "reason": "2026-12-24 #1874–#1885 批次：原值只寫裝置名，英文是 Spawn Rate，和同頁新標籤的「…生成率」一致"
+  },
+  "Sandbox.json|Sandbox_NewMusic_WalkmanSpawnRate": {
+    "as1_value": "随身听",
+    "value": "随身听生成率",
+    "reason": "2026-12-24 #1874–#1885 批次：原值只寫裝置名，英文是 Spawn Rate，和同頁新標籤的「…生成率」一致"
   }
 }
