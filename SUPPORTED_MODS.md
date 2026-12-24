@@ -10,7 +10,7 @@
 > 「涵蓋範圍」欄若有 ⚠️，代表該 MOD 有部分文字沒有走遊戲的翻譯機制（Lua 寫死、自有文字系統等），本包（以及任何翻譯包）都無法覆蓋，該部分會維持英文。
 > 此欄為**遇到才查證**的登記，並非全庫普查；空白只代表未發現或未查證，不保證完全涵蓋。
 
-共支援 **1530 個 Workshop 模組**（2223 個 mod ID）；另 **21 個已下架**（翻譯保留，見文末）。
+共支援 **1530 個 Workshop 模組**（2224 個 mod ID）；另 **21 個已下架**（翻譯保留，見文末）。
 
 | MOD | 中文名稱 | 摘要 | Mod IDs | 鍵數 | 覆寫本體 | 涵蓋範圍 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -994,7 +994,7 @@
 | [Project Remnants](https://steamcommunity.com/sharedfiles/filedetails/?id=3738362476) | — | — | `ProjectRemnants` | 2833 | — | — |
 | [Airdrop (SP/MP)](https://steamcommunity.com/sharedfiles/filedetails/?id=3738819163) | — | — | `AirdropMod` | 89 | — | — |
 | [Plysken Irrigation Pipes](https://steamcommunity.com/sharedfiles/filedetails/?id=3739173520) | — | — | `PIP` | 32 | — | — |
-| [New Music [42+]](https://steamcommunity.com/sharedfiles/filedetails/?id=3739256725) | — | — | `NewMusic` | 36 | — | — |
+| [New Music [42+]](https://steamcommunity.com/sharedfiles/filedetails/?id=3739256725) | — | — | `NewMumble`, `NewMusic` | 36 | — | — |
 | [Playable UNO: The Card Game](https://steamcommunity.com/sharedfiles/filedetails/?id=3739382095) | — | — | `playable_uno_cards` | 49 | — | — |
 | [[B42] Undead Survivor](https://steamcommunity.com/sharedfiles/filedetails/?id=3739427877) | — | — | `UndeadSurvivor42` | 117 | ⚠️ ≥3 | — |
 | [Water Pipes](https://steamcommunity.com/sharedfiles/filedetails/?id=3739595559) | — | — | `waterpipes`, `waterpipesviewpoint` | 19 | ⚠️ ≥1 | — |
