@@ -4,6 +4,18 @@
 
 格式基於 [Keep a Changelog](https://keepachangelog.com/zh-TW/1.1.0/)，版本號遵循 `{PZ版本}-{Mod主版本}.{次版本}.{修訂}` 格式。
 
+## [Unreleased]
+
+### Added
+
+- **新增六個模組的繁簡中文**（玩家許願，共 4,606 項）。
+  - Mustang's Traits（3,728 項）：特質、職業、技能、日記、養蜂、罐藏、釀酒、義肢、釣具，以及全部沙盒說明。
+  - Tomb Stockings 2K Collection（507 項）：300 款絲襪的名稱、製作配方與分類，Easy 與 Hard 兩版都適用。
+  - Bunker Gate（196 項）：大門、瞭望塔、碉堡、裝甲牆的建造名稱、右鍵選單、門禁卡與沙盒設定。
+  - Resident Evil B.O.W. NPCs（125 項）：整頁沙盒設定，怪物用台灣與大陸各自熟悉的譯名。
+  - Simple Transmog（43 項）：幻化視窗、選單與沙盒設定。
+  - Project RunwayZ（7 項）：手鏡、製作配方與沙盒設定。更衣間視窗的文字寫死在程式裡，會維持英文。
+
 ## [42.23.0-1.108.0] - 2026-12-25
 
 ### Added

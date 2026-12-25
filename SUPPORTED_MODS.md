@@ -10,7 +10,7 @@
 > 「涵蓋範圍」欄若有 ⚠️，代表該 MOD 有部分文字沒有走遊戲的翻譯機制（Lua 寫死、自有文字系統等），本包（以及任何翻譯包）都無法覆蓋，該部分會維持英文。
 > 此欄為**遇到才查證**的登記，並非全庫普查；空白只代表未發現或未查證，不保證完全涵蓋。
 
-共支援 **1531 個 Workshop 模組**（2225 個 mod ID）；另 **21 個已下架**（翻譯保留，見文末）。
+共支援 **1537 個 Workshop 模組**（2232 個 mod ID）；另 **21 個已下架**（翻譯保留，見文末）。
 
 | MOD | 中文名稱 | 摘要 | Mod IDs | 鍵數 | 覆寫本體 | 涵蓋範圍 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1251,6 +1251,7 @@
 | [Under the Hood Summer Car](https://steamcommunity.com/sharedfiles/filedetails/?id=3780938346) | Under the Hood 寫實汽車維修 | 把車輛保養變成動手的機械工作：引擎磨損、油液劣化、零件故障，要靠聽聲、檢查、診斷再修理。 | `RealisticVehicleMechanics` | ? | ⚠️ ≥2 | — |
 | [Vanilla Fishing Fix](https://steamcommunity.com/sharedfiles/filedetails/?id=3780987954) | 原版釣魚修正 | 修正並擴充原版釣魚：漁獲統計與釣魚日誌、稀有魚與寶物、斷線斷竿機率，也能坐在地上或椅子上釣魚。 | `VanillaFishingFix` | 137 | — | — |
 | [QoL Compendium](https://steamcommunity.com/sharedfiles/filedetails/?id=3781012462) | — | — | `QoLCompendium` | 212 | — | — |
+| [Simple Transmog〔原創翻譯〕](https://steamcommunity.com/sharedfiles/filedetails/?id=3781093115) | 簡易幻化 | 更換身上衣物的外觀而不影響數值，可儲存套裝、隨機搭配，並能隱藏破洞、血跡與髒汙。 | `SurvivorTransmog` | 43 | — | — |
 | [Leons Project Gunsmith](https://steamcommunity.com/sharedfiles/filedetails/?id=3781102421) | Leon's Project Gunsmith | 槍械配件介面，顯示精度、瞄準時間等進階屬性數值。 | `GunAttachment3DPreview` | 209 | — | — |
 | [AllTheInfo](https://steamcommunity.com/sharedfiles/filedetails/?id=3781129962) | 所有資訊 [BETA] | 在物品、技能、建築、動物與各類介面中顯示更完整的遊戲資訊。 | — | 738 | ⚠️ ≥185 | — |
 | [[B42.20+ MP] - Furniture Push & Pull](https://steamcommunity.com/sharedfiles/filedetails/?id=3781319724) | — | — | `FurniturePushPull` | 19 | — | — |
@@ -1360,6 +1361,7 @@
 | [Kentucky Occupations and Traits](https://steamcommunity.com/sharedfiles/filedetails/?id=3792437164) | 肯塔基職業與特質 | 新增 12 種附專屬特質的職業，以及 9 種任何角色皆可選的技能加成特質。 | `KentuckyOccupationsAndTraits` | 30 | — | — |
 | [ZED+ - A Zombie Evolution Overhaul [W.I.P]](https://steamcommunity.com/sharedfiles/filedetails/?id=3792733238) | — | — | `SZedPlus` | 111 | — | — |
 | [[42.20.+] True Line of Sight [SP/MP]](https://steamcommunity.com/sharedfiles/filedetails/?id=3792740760) | — | — | `TrueLineOfSight` | 22 | — | — |
+| [Mustang's Traits〔原創翻譯〕](https://steamcommunity.com/sharedfiles/filedetails/?id=3793114395) | Mustang 特質擴充 | 新增大量特質、職業與技能，並附帶養蜂、罐藏、草藥、釀酒、捲菸、自製釣具和義肢等玩法，特質還能在遊戲中慢慢獲得或失去。 | `MustangsTraits` | 3728 | — | 沙盒設定頁的標題「Mustang's Traits」保留英文。 |
 | [Area Tasks - Select an area for vanilla tasks [B42]](https://steamcommunity.com/sharedfiles/filedetails/?id=3793163745) | 區域任務 | 框選一塊區域，讓角色用原版動作批次割草、翻土、播種、澆水、收成、封窗、拆家具、搬屍體與收拾地上物品，不瞬移、不直接改動地圖。 | `AreaTasks` | 144 | — | — |
 | [Mattnetic's Exotic Dancer Profession [B42]](https://steamcommunity.com/sharedfiles/filedetails/?id=3793226732) | Mattnetic 的豔舞舞者職業 | 新增豔舞舞者職業與舞台魅力特質，可跳舞減輕壓力與不快樂，並提振附近倖存者士氣。 | `ExoticDancerProfession` | 170 | — | — |
 | [Instant Scratchers B42](https://steamcommunity.com/sharedfiles/filedetails/?id=3793332872) | 即時刮刮樂 B42 | 新增 10 元與 20 元刮刮樂，中大獎時獎金裝在公事包裡，中獎機率可在沙盒設定調整。 | `InstantScratchers` | ? | — | — |
@@ -1535,14 +1537,18 @@
 | [Readable HottieZ - 1992 & 1993 Collectible Magazines (27 Issues) [B42]](https://steamcommunity.com/sharedfiles/filedetails/?id=3831390901) | 可閱讀的 HottieZ 雜誌 | 讓原版 HottieZ 雜誌可以翻閱，收錄 1992 與 1993 年共 27 期收藏刊。 | `ReadableHottieZ` | 95 | — | — |
 | [[42] Ithaca Melee Anims](https://steamcommunity.com/sharedfiles/filedetails/?id=3831633833) | Ithaca 近戰動作 | 球棒、撬棍、消防斧、開山刀、長刀與小刀各有專屬揮擊動作，隨機變化，大多也有專屬爆擊與倒地攻擊。 | `ithacaMeleeAnims` | 7 | — | — |
 | [Real Water (NOT Viewpoint)](https://steamcommunity.com/sharedfiles/filedetails/?id=3832474484) | Real Water 真實水體 | 大改遊戲中的水：加入游泳與水體物理等功能，幾乎每項都能在模組或沙盒設定開關。 | `RealWater` | 93 | — | — |
+| [Project RunwayZ [B42] Transmog Mod〔原創翻譯〕](https://steamcommunity.com/sharedfiles/filedetails/?id=3835847314) | RunwayZ 更衣間 | 在衣櫃旁打開更衣間，免材料更換衣物外觀、髮型、臉型與膚色，保留原本裝備的數值。 | `DressUpMode` | 7 | — | 更衣間視窗裡的按鈕與說明是作者寫死在程式裡的，翻譯包改不到，會維持英文；中文的部分是手鏡、手鏡的製作配方和沙盒設定。 |
 | [Johnson's Motorcycles](https://steamcommunity.com/sharedfiles/filedetails/?id=3836840972) | 約翰遜摩托車 | 新增 20 多款可騎乘的摩托車與載車拖車，附完整的零件、貨架與側箱、刷漆、翹孤輪和撞車傷勢系統，並有摩托車駕駛技能。 | `JohnsonsBikes` | ? | — | 國旗視窗依英文字首分頁，所以國名前面會保留一個英文字母，例如「J 日本」。儀表板上的英文是圖片，不會變成中文。 |
 | [Living World [NPC] [B42]〔原創翻譯〕](https://steamcommunity.com/sharedfiles/filedetails/?id=3837614147) | — | — | `LivingWorld` | 2656 | — | — |
+| [Tomb_Stockings_2k_Collection [B42]〔原創翻譯〕](https://steamcommunity.com/sharedfiles/filedetails/?id=3838460229) | Tomb 絲襪 2K 合集 | 新增褲襪、高腰褲襪、開襠褲襪、及膝與大腿絲襪，各有多種顏色、亮面與撕破款，並可自行製作。 | `Tomb_Stockings_Easy_B42`, `Tomb_Stockings_Hard_B42` | 507 | — | — |
 | [天地任我行（联机未测试）〔原創翻譯〕](https://steamcommunity.com/sharedfiles/filedetails/?id=3839474970) | — | — | `TianDiRenWoXing` | 363 | — | — |
 | [Kentucky Hottie Z - Collectible Magazines & Addiction System [B42]〔原創翻譯〕](https://steamcommunity.com/sharedfiles/filedetails/?id=3845829372) | Kentucky Hottie Z：雜誌收藏與成癮系統 | 收集四期雜誌與人物日誌，閱讀能改善心情、帶來技能加成，也可能產生依賴與戒斷症狀。 | `KentuckyHottieZ` | 482 | — | 雜誌圖片與閱讀介面內寫死的英文不在翻譯範圍。 |
 | [Container Space - Kits Worth Carrying [B42]〔原創翻譯〕](https://steamcommunity.com/sharedfiles/filedetails/?id=3847330452) | Container Space：小容器減重 | 用急救包、工具箱、便當盒等小容器分類收納，減輕隨身攜帶的重量。 | `ContainerSpace` | 189 | — | — |
 | [Clip Space - Hang Gear on Your Pack [B42]〔原創翻譯〕](https://steamcommunity.com/sharedfiles/filedetails/?id=3849401991) | Clip Space：背包掛載裝備 | 把水壺、急救包和提燈掛在框架背包側邊，或將睡袋、工具捲包與備用鞋綁在底部，不占包內空間。需要 Container Space。 | `ClipSpace` | 87 | — | — |
 | [Project Crossed [Early Beta]〔原創翻譯〕](https://steamcommunity.com/sharedfiles/filedetails/?id=3850167515) | Project Crossed 感染者大改版 [早期測試版] | 以漫畫《Crossed》為靈感的高難度大改版：感染者會持武器、開車、攀爬、循血跡追蹤，並加入多種感染途徑、難度與開局選單。 | `Crossed` | 220 | ⚠️ ≥1020 | — |
 | [Vanilla Expanded: Gas Masks〔原創翻譯〕](https://steamcommunity.com/sharedfiles/filedetails/?id=3850374332) | 原版擴展：防毒面具 | 新增四款防毒面具，裝上或取下濾芯時外觀會改變，可調整物資生成倍率與軍人殭屍佩戴的機率。 | `VanillaExpandedGasMasks`, `VanillaExpandedGasMasks_OpaqueLens` | 19 | — | — |
+| [Bunker Gate - Indestructible Blast Door & Checkpoint [B42]〔原創翻譯〕](https://steamcommunity.com/sharedfiles/filedetails/?id=3857356123) | 地堡大門 | 可建造或駭入的自動鋼製大門，另有瞭望塔、碉堡、裝甲牆、探照燈與門禁卡，城鎮入口也會出現大門。 | `BunkerGate` | 196 | — | — |
+| [Resident Evil B.O.W. NPCs〔原創翻譯〕](https://steamcommunity.com/sharedfiles/filedetails/?id=3860548217) | 惡靈古堡生化武器 NPC | 加入《惡靈古堡》系列的怪物與首領，例如利卡、獵人、追跡者、暴君與 X 先生，可在沙盒分別開關與調整生成。 | `ResidentEvilBOWs` | 125 | — | — |
 | [More Builds (B42)〔原創翻譯〕](https://steamcommunity.com/sharedfiles/filedetails/?id=515555911) | 更多建築 | 新增大量原版風格家具、家電、牆面、門窗、地板與戶外物件的建造介面. | `MoreBuilds` | 1403 | — | — |
 | [US Military Pack [B 41\|42.12\|42.13]](https://steamcommunity.com/sharedfiles/filedetails/?id=612100872) | 美軍裝備包 | 新增 OCP 與 UCP 迷彩的美軍制服與多款軍用背包，殭屍生成機率可調。 | `USMilitaryPack` | 9 | — | — |
 

@@ -6,7 +6,7 @@ English: this mod translates other Workshop mods into Chinese.
 
 [h2]✨ 三個重點[/h2]
 [list]
-[*] 1550+ 個 Workshop 模組（2220+ 個模組 ID）有中文，含已下架的。[url=https://github.com/Minidoracat/MinidoracatModLangFor42/blob/main/SUPPORTED_MODS.md]先查你的模組在不在清單[/url]。
+[*] 1550+ 個 Workshop 模組（2230+ 個模組 ID）有中文，含已下架的。[url=https://github.com/Minidoracat/MinidoracatModLangFor42/blob/main/SUPPORTED_MODS.md]先查你的模組在不在清單[/url]。
 [*] [b]模組更新，翻譯也跟上：[/b]每天追蹤支援模組的更新，新文字持續補譯。
 [*] [b]沒裝的模組不影響遊戲：[/b]會改寫原版文字的模組，只在你啟用它時才顯示它的中文版本。
 [/list]
