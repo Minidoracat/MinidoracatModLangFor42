@@ -23,7 +23,7 @@ mod 啟用時生效」這種機制。因此當兩個 MOD 用同一個代號指�
 
 **上游回報責任**：本包負責把可驗證的檔名、鍵名、上游原文與機制原因查清楚並記錄在本檔，但**不代為向 MOD 作者回報，也不代為追蹤上游是否修復**。需要該 MOD 中文化的玩家（實際使用者或翻譯申請者）請自行拿本檔資訊向原作者反映。上游把文字改成標準的 JSON 翻譯機制、或把撞名的代號改開之後，本包就能接手翻譯；在那之前維持現行裁決。「已回報上游」欄僅在有人回報並提供連結時才會填寫。
 
-現況：已裁決 **2245** 個鍵（`unship` 347、`translate` 1898）。這些鍵的 owner 條目共 6282 筆：可載入 `.json` 4351、script 961、死檔 970。另有 **0** 個鍵尚未裁決。
+現況：已裁決 **2245** 個鍵（`unship` 347、`translate` 1898）。這些鍵的 owner 條目共 6282 筆：可載入 `.json` 4351、script 961、死檔 970。另有 **21** 個鍵尚未裁決。
 
 ## 不出貨的鍵（347）
 
@@ -2280,13 +2280,34 @@ mod 啟用時生效」這種機制。因此當兩個 MOD 用同一個代號指�
 | `UI\|UI_trait_scroungerdesc` | `1299328280/More Traits` = You're careful to search every nook and cranny.&lt;br&gt;Yo… _(json)_<br>`3716904170/ProfessionsTheArk` = You can read junk piles like maps and spot useful parts oth… _(json)_<br>`3728140314/LastStandProfessions` = You can read junk piles like maps and spot useful parts oth… _(json)_ | 2026-11-12 全庫補裁決：More Traits 是搜容器更容易找到物品、裝拾荒技能 MOD 時 +1, ProfessionsTheArk／LastStandProfessions 是能從垃圾堆看出別人會丟下的有用零件. 現值是 More Traits 全文 (容器、拾荒 MOD 加成另兩方沒有); 改成共通的「搜刮時更容易找到有用的物品」. | — |
 | `UI\|UI_trait_spearman` | `2459400130/DynamicTraits` = Lancer _(json)_<br>`2840805724/SimpleOverhaulTraitsAndOccupations` = Spearman _(json)_ | 首次裁決. 2459400130/DynamicTraits 'Lancer' 與 2840805724/SimpleOverhaulTraitsAndOccupations 'Spearman' 指同一個長矛系武器專精特質: 鍵名本身即 spearman, DynamicTraits 只是把顯示名取成較有風味的 Lancer. 現行值『長矛專精／长矛专精』描述的是武器類別專精, 既不綁 Lancer 的騎兵意象、也不綁 Spearman 的兵種字面, 對兩個 owner 都成立, 維持現值. | — |
 | `UI\|UI_trait_thickblood` | `1299328280/More Traits` = Thick Blooded _(json)_<br>`2840805724/SimpleOverhaulTraitsAndOccupations` = Thick-blooded _(json)_ | 2026-09-27 裁決：More Traits 寫 Thick Blooded，SOTO 寫 Thick-blooded，只差連字號與大小寫，是同一特質，沿用現值。 | — |
-| `UI\|UI_trait_thickblooddesc` | `1299328280/More Traits` = You bleed more slowly from wounds. _(json)_<br>`2840805724/SimpleOverhaulTraitsAndOccupations` = Wounds bleeds less.&lt;br&gt;(-50% damage from bleeding.) _(json)_ | 2026-09-27 裁決：More Traits 寫「傷口流血較慢」，SOTO 寫「傷口流血較少 (流血傷害 -50%)」，同一特質的同一效果，只差詳略。現值「你的傷口流血更慢.」對兩邊都成立，沿用現值。 | — |
+| `UI\|UI_trait_thickblooddesc` | `1299328280/More Traits` = You bleed more slowly from wounds. _(json)_<br>`2840805724/SimpleOverhaulTraitsAndOccupations` = Wounds bleed less.&lt;br&gt;(-50% damage from bleeding.) _(json)_ | 2026-09-27 裁決：More Traits 寫「傷口流血較慢」，SOTO 寫「傷口流血較少 (流血傷害 -50%)」，同一特質的同一效果，只差詳略。現值「你的傷口流血更慢.」對兩邊都成立，沿用現值。 | — |
 | `UI\|UI_trait_tinkererdesc` | `1299328280/More Traits` = You have a habit of tinkering with things. _(json)_<br>`3761145498/RGM` = Faster and better tinkering.&lt;br&gt;+20% chance to not co… _(json)_ | 2026-11-12 全庫補裁決：More Traits 是「習慣東修西弄」的風味句, RGM 是修補更快更好、+20% 機率不耗物品的機制說明. 現值只寫「有東修西弄的習慣」, 沒寫任何一方的數值或機制, 對 RGM 的 Tinkerer 也成立 (本包 RGM 的 Tinkering 一律譯「修補」), 維持現值. | — |
 | `UI\|UI_trait_woodworker` | `2459400130/DynamicTraits` = Carpenter _(json)_<br>`2840805724/SimpleOverhaulTraitsAndOccupations` = Woodworker _(json)_ | 首次裁決, 並更正現值. 2459400130/DynamicTraits 'Carpenter' 與 2840805724/SimpleOverhaulTraitsAndOccupations 'Woodworker' 同指木作／木工技能特質. 現行出貨值『伐木工人／伐木工人』對兩個 owner 都不成立: 伐木工人＝lumberjack／伐木者, 是砍樹的職業, 與 Carpenter (木匠) 和 Woodworker (木工) 都不是同一件事, 且會與本體既有的 Lumberjack 職業在玩家眼中混淆. 佐證: DynamicTraits 本批把自己的舊鍵 UI_trait_amcarpenter (own_translations 既有 en 錨點 'Carpenter', 我方譯『木匠』) 改名成與 SOTO 同名的 UI_trait_woodworker, 可確認兩邊是同一個木作特質. 採『木工』是兩者的中性交集: 它同時涵蓋 Carpenter 的木匠與 Woodworker 的木作, 不偏向任一 owner 的字面; 若改採『木匠』則偏向 DynamicTraits 一方. **落地提醒**: 現值來自 As1 lane, 改值須在 sources/cn_overrides.json 登記 CN 新值 (帶 as1_value 錨點) 並同步 sources/… | — |
 
-## 尚未裁決的衝突（0）
+## 尚未裁決的衝突（21）
 
 這些鍵被多個 MOD 定義成不同的英文，還沒查證出對每個 MOD 都成立的譯名。「目前出貨的繁中」通常是照其中一個 MOD 的英文翻的，不一定符合你裝的那一個。
 
 | 鍵 | owner 與上游英文 | 目前出貨的繁中 |
 |---|---|---|
+| `Recipes\|DryThistle` | `3487128902/DryThatFood` = Dry Thistle _(json)_<br>`3487128902/DryThatFood_Multiplayer` = Dry Thistle _(json)_<br>`3597673472/LongTermPreservationExtended` = Dry Thistles _(json)_ | 曬乾洋薊 |
+| `Sandbox\|Sandbox_LTP_AvocadoSpreadSpoilageMultiplier` | `3597673472/LongTermPreservationExtended` = Avocado Spread _(json)_<br>`3789287166/LongTermPreservationExtendedSE` = Spoilage: Avocado Spread _(json)_ | 變質: 酪梨醬 |
+| `Sandbox\|Sandbox_LTP_BeveragesLootRarity` | `3597673472/LongTermPreservationExtended` = Beverages _(json)_<br>`3789287166/LongTermPreservationExtendedSE` = Loot Rarity: Beverages _(json)_ | 物資稀有度: 飲料 |
+| `Sandbox\|Sandbox_LTP_BoulderChiselTimeMultiplier` | `3597673472/LongTermPreservationExtended` = Boulder Chiselling Harvest Time _(json)_<br>`3789287166/LongTermPreservationExtendedSE` = Harvest Time: Boulder Chiselling _(json)_ | 採集時間: 鑿開巨石 |
+| `Sandbox\|Sandbox_LTP_BoulderMineTimeMultiplier` | `3597673472/LongTermPreservationExtended` = Boulder Mining Harvest Time _(json)_<br>`3789287166/LongTermPreservationExtendedSE` = Harvest Time: Boulder Mining _(json)_ | 採集時間: 敲碎巨石 |
+| `Sandbox\|Sandbox_LTP_CannedPemmicanSpoilageMultiplier` | `3597673472/LongTermPreservationExtended` = Canned Pemmican _(json)_<br>`3789287166/LongTermPreservationExtendedSE` = Spoilage: Canned Pemmican _(json)_ | 變質: 乾肉餅 (罐裝) |
+| `Sandbox\|Sandbox_LTP_CuredMeatSpoilageMultiplier` | `3597673472/LongTermPreservationExtended` = Cured Meat _(json)_<br>`3789287166/LongTermPreservationExtendedSE` = Spoilage: Cured Meat _(json)_ | 變質: 醃肉 |
+| `Sandbox\|Sandbox_LTP_EnableHarvestBoulder` | `3597673472/LongTermPreservationExtended` = Boulder Harvesting _(json)_<br>`3789287166/LongTermPreservationExtendedSE` = Harvest: Boulders _(json)_ | 採集: 巨石 |
+| `Sandbox\|Sandbox_LTP_EnableHarvestSaltLick` | `3597673472/LongTermPreservationExtended` = Salt Lick Harvesting _(json)_<br>`3789287166/LongTermPreservationExtendedSE` = Harvest: Salt Lick _(json)_ | 採集: 鹽磚 |
+| `Sandbox\|Sandbox_LTP_EnableSaltRockFromBoulders` | `3597673472/LongTermPreservationExtended` = Get Salt Rock from Boulders _(json)_<br>`3789287166/LongTermPreservationExtendedSE` = Harvest: Salt Rock from Boulders _(json)_ | 採集: 從巨石取得岩鹽 |
+| `Sandbox\|Sandbox_LTP_JamSpreadSpoilageMultiplier` | `3597673472/LongTermPreservationExtended` = Jam Spread _(json)_<br>`3789287166/LongTermPreservationExtendedSE` = Spoilage: Jam Spread _(json)_ | 變質: 果醬 |
+| `Sandbox\|Sandbox_LTP_MincedGarlicSpoilageMultiplier` | `3597673472/LongTermPreservationExtended` = Minced Garlic _(json)_<br>`3789287166/LongTermPreservationExtendedSE` = Spoilage: Minced Garlic _(json)_ | 變質: 蒜末 |
+| `Sandbox\|Sandbox_LTP_NutSpreadSpoilageMultiplier` | `3597673472/LongTermPreservationExtended` = Nut Spread _(json)_<br>`3789287166/LongTermPreservationExtendedSE` = Spoilage: Nut Spread _(json)_ | 變質: 堅果醬 |
+| `Sandbox\|Sandbox_LTP_PemmicanSpoilageMultiplier` | `3597673472/LongTermPreservationExtended` = Pemmican _(json)_<br>`3789287166/LongTermPreservationExtendedSE` = Spoilage: Pemmican _(json)_ | 變質: 乾肉餅 |
+| `Sandbox\|Sandbox_LTP_PreservationIngredientsLootRarity` | `3597673472/LongTermPreservationExtended` = Preservation Ingredients _(json)_<br>`3789287166/LongTermPreservationExtendedSE` = Loot Rarity: Preservation Ingredients _(json)_ | 物資稀有度: 保存原料 |
+| `Sandbox\|Sandbox_LTP_PreservedFoodsLootRarity` | `3597673472/LongTermPreservationExtended` = Preserved Foods _(json)_<br>`3789287166/LongTermPreservationExtendedSE` = Loot Rarity: Preserved Foods _(json)_ | 物資稀有度: 保存食品 |
+| `Sandbox\|Sandbox_LTP_SaltLickChiselTimeMultiplier` | `3597673472/LongTermPreservationExtended` = Salt Lick Chiselling Harvest Time _(json)_<br>`3789287166/LongTermPreservationExtendedSE` = Harvest Time: Salt Lick Chiselling _(json)_ | 採集時間: 鑿開鹽磚 |
+| `Sandbox\|Sandbox_LTP_SaltLickMineTimeMultiplier` | `3597673472/LongTermPreservationExtended` = Salt Lick Mining Harvest Time _(json)_<br>`3789287166/LongTermPreservationExtendedSE` = Harvest Time: Salt Lick Mining _(json)_ | 採集時間: 敲碎鹽磚 |
+| `Sandbox\|Sandbox_LTP_SaltRockFromBouldersPercent` | `3597673472/LongTermPreservationExtended` = Salt Rock %% Harvested From Boulders _(json)_<br>`3789287166/LongTermPreservationExtendedSE` = Harvest: Salt Rock %% _(json)_ | 採集: 岩鹽比例 (%%) |
+| `Sandbox\|Sandbox_LTP_SeedsAgriculturalProductsLootRarity` | `3597673472/LongTermPreservationExtended` = Seeds & Agricultural Products _(json)_<br>`3789287166/LongTermPreservationExtendedSE` = Loot Rarity: Seeds & Agricultural Products _(json)_ | 物資稀有度: 種子與農產品 |
+| `UI\|UI_trait_Fishing2Desc` | `2840805724/SimpleOverhaulTraitsAndOccupations` = Has skills in Fishing. _(json)_<br>`3256482412/HephasOccupationsAndTraits` = Survivor with advanced fishing proficiency. &lt;br&gt;Adept… _(json)_<br>`3256482412/HephasOccupationsAndTraits_WithVanillaProfessions` = Survivor with advanced fishing proficiency. &lt;br&gt;Adept… _(json)_ | 釣魚造詣進階的倖存者. &lt;br&gt;擅長運用專門的技巧與裝備捕獲各種魚類. |
