@@ -26777,8 +26777,8 @@
   },
   "UI.json|UI_trait_AllThumbsDesc2": {
     "as1_value": "缓慢转移物品. <br> (+50%%物品转移时间. 动作更慢.)",
-    "reason": "現行 EN 有四項（轉移慢 50%、拔武器慢、爬繩慢且更易摔、行走時不能製作），CH 對應舊版只剩轉移速度。保留 %% 雙寫與 <br>。",
-    "value": "转移物品速度慢 50%%. 拔出武器较慢. <br>爬绳较慢, 且更容易摔落. <br>行走时无法制作物品."
+    "value": "转移物品速度慢 100%%. 拔出武器较慢. <br>爬绳较慢, 且更容易摔落. <br>行走时无法制作物品.",
+    "reason": "2026-12-25 #1885–#1899 批次：上游改英文：Transfers inventory items 100% slower. Draws weapons slower."
   },
   "UI.json|UI_trait_DexterousDesc2": {
     "as1_value": "快速转移物品. <br> (-50%%物品转移时间. 动作更快.)",
@@ -26797,8 +26797,8 @@
   },
   "UI.json|UI_trait_allergicdesc": {
     "as1_value": "会不由自主地打喷嚏. <br> (可能会吸引不速之客. <br>可以用纸巾或卫生纸捂住喷嚏.)",
-    "reason": "現行 EN 為 a tissue, handkerchief, or toilet paper 三項，CH／CN 對應舊版少了手帕。",
-    "value": "会不由自主地打喷嚏. <br> (可能会吸引不速之客. <br>可以用纸巾、手帕或卫生纸捂住喷嚏.)"
+    "value": "会不由自主地打喷嚏, 可能会吸引不速之客. <br> (可以用口罩、纸巾或卫生纸压低喷嚏声.)",
+    "reason": "2026-12-25 #1885–#1899 批次：上游改英文：Sneezes involuntarily, attracting unwanted attention.<br>(Sn"
   },
   "UI.json|UI_trait_asceticdesc": {
     "as1_value": "你更愿意放弃身体上不必要的享受, 从简单的事物中寻找精神的满足. <br>你不喜欢烹饪的食物. <br>罐装食物不会提供心情增加. <br>未烹饪的肉食不会有负面作用. <br>很容易会烧焦食物.",
@@ -94477,8 +94477,8 @@
   },
   "Sandbox.json|Sandbox_FasterActions_OtherMultiplier_tooltip": {
     "as1_value": "未归入其他类别的定时动作的倍率. 设为-1即为瞬间完成.",
-    "value": "未归入其他类别的定时动作的倍率. 阅读速度保持不变. 设为-1时, 支持的动作会瞬间完成.",
-    "reason": "2026-12-16 #1775：依英文更新動作範圍、安全屋獨立設定、多人相依與速度例外。"
+    "value": "未归入其他类别的定时动作的倍率, 例如枪支装填和撬门. 阅读速度保持不变. 设为-1时, 支持的动作会瞬间完成.",
+    "reason": "2026-12-25 #1885–#1899 批次：上游改英文：Set how fast you perform other actions, such as reloading gu"
   },
   "Sandbox.json|Sandbox_FasterActions_SafehouseEquipMultiplier_tooltip": {
     "as1_value": "安全屋内定时装备, 穿戴, 挂载和卸下动作的倍率. 设为-1即为瞬间完成.",
@@ -94507,8 +94507,8 @@
   },
   "Sandbox.json|Sandbox_FasterActions_SafehouseOtherMultiplier_tooltip": {
     "as1_value": "安全屋内未归入其他类别的定时动作的倍率. 设为-1即为瞬间完成.",
-    "value": "安全屋内未归入其他类别的定时动作的倍率. 阅读速度保持不变. 设为-1时, 支持的动作会瞬间完成.",
-    "reason": "2026-12-16 #1775：依英文更新動作範圍、安全屋獨立設定、多人相依與速度例外。"
+    "value": "安全屋内未归入其他类别的定时动作的倍率, 例如枪支装填和撬门. 阅读速度保持不变. 设为-1时, 支持的动作会瞬间完成.",
+    "reason": "2026-12-25 #1885–#1899 批次：上游改英文：Set how fast you perform other actions inside safehouses, su"
   },
   "Sandbox.json|Sandbox_FasterActions_MechanicMultiplier": {
     "as1_value": "汽修速度",
@@ -96959,5 +96959,115 @@
     "as1_value": "技能更熟练的攻击者更有可能造成普通或致命伤,而非擦伤.实际手持武器的技能才真正起作用——例如,短刃技能6/瞄准技能1的角色使用小刀时获得短刃技能6的加值,而使用手枪时仅获得瞄准技能1的加值.",
     "value": "技能更熟练的攻击者更有可能造成普通或致命伤,而非擦伤.\n实际手持武器的技能才真正起作用——例如,短刃技能6/瞄准技能1的角色使用小刀时获得短刃技能6的加值,而使用手枪时仅获得瞄准技能1的加值.",
     "reason": "2026-12-24 1.107.0：只加換行、不改字。原文整段沒有空格，說明框不會斷行，玩家看不到句尾（verify_mod 第 10b 項）"
+  },
+  "UI.json|UI_RadioTraders_AirdropCollected": {
+    "as1_value": "包裹已空投. 就在你脚下.",
+    "value": "包裹已空投.",
+    "reason": "2026-12-25 #1885–#1899 批次：上游改英文：Package dropped."
+  },
+  "UI.json|UI_RadioTraders_AirdropCollectedMore": {
+    "as1_value": "包裹已空投. 就在你脚下. 还有更多在路上.",
+    "value": "包裹已空投. 还有更多在路上.",
+    "reason": "2026-12-25 #1885–#1899 批次：上游改英文：Package dropped. More is still on the way."
+  },
+  "UI.json|UI_RadioTraders_TooltipRequestAirdrop": {
+    "as1_value": "付 $%1费用, 让订单直接空投到你脚下, 不用去信箱取.",
+    "value": "付 $%1费用, 让订单直接空投到你附近, 不用去信箱取.",
+    "reason": "2026-12-25 #1885–#1899 批次：上游改英文：Have your order dropped near you instead of at a mailbox, fo"
+  },
+  "UI.json|UI_TWF_QOL_MELEE_RELOAD_HOTBAR_ENABLE_TT": {
+    "as1_value": "启用后, 装填键可以将携带的备用近战武器挂载到空闲武器槽, 并装备新挂载的武器. 短按执行快速近战装填. 长按装填键打开仅限近战的武器轮盘菜单. 枪械、鱼竿和原版武器打磨功能不受影响.",
+    "value": "启用后, 装填键也适用于近战武器. 短按: 从物品栏取出同类型武器, 替换腰带、背部或手上损坏的武器, 并挂载及装备. 如果没有武器损坏, 则用手持武器的同类备用武器填补空闲的腰带槽位. 长按装填键: 打开包含所有备用近战武器的轮盘菜单, 即使所有槽位都已占满也能使用. 最近损坏的类型始终排在最上方. 如果背包还有空间, 被替换下来的武器会放进背包. 枪械和鱼竿不受影响. 如果“打磨武器”使用同一个按键, 短按会执行打磨.",
+    "reason": "2026-12-25 #1885–#1899 批次：上游改英文：When enabled, the Reload key also works for melee weapons. S"
+  },
+  "UI.json|UI_trait_cuttingtoolsdesc": {
+    "as1_value": "主手使用斧头, 短刀或长刀时获得+20%%经验.",
+    "value": "主手使用斧头, 短刀或长刀时获得+20%%经验. <br>屠宰动物更快. <br> (每级屠宰技能-3%%屠宰时间, 10级时最多-30%%.)",
+    "reason": "2026-12-25 #1885–#1899 批次：上游改英文：Gains +20% XP when using Axes, Short Blades, or Long Blades "
+  },
+  "UI.json|UI_trait_lifelonglearnerdesc": {
+    "as1_value": "阅读教育文献时不会感到无聊.",
+    "value": "阅读书刊时不会感到无聊.",
+    "reason": "2026-12-25 #1885–#1899 批次：上游改英文：Does not get bored while reading literature."
+  },
+  "UI.json|UI_trait_optimisticdesc": {
+    "as1_value": "不易无聊. 能长时间不抑郁. <br> (-50%%被动无聊积累. <br>48小时内不快乐上限不超过50%%.)",
+    "value": "不易无聊. 能长时间不抑郁. <br> (-50%%被动无聊积累. <br>32小时内不快乐上限不超过50%%.)",
+    "reason": "2026-12-25 #1885–#1899 批次：上游改英文：Less bored. May not be depressed for a long time.<br>(-50% p"
+  },
+  "UI.json|UI_trait_pronetoillnessDesc2": {
+    "as1_value": "更容易生病. 可能会意外感冒. <br>僵尸化速度更快. <br> (+25%%僵尸化速度, +70%%感冒几率, <br>+20%%感冒强度, +50%%感冒进展速度, <br>在户外时也有极小几率感冒.)",
+    "value": "更容易生病. 可能会意外感冒. <br>僵尸化速度更快. <br> (+25%%僵尸化速度, +70%%感冒几率, <br>+20%%感冒强度, +50%%感冒进展速度, <br>在户外时也有极小几率感冒. <br>身体潮湿和低温会增加感冒几率.)",
+    "reason": "2026-12-25 #1885–#1899 批次：上游改英文：More prone to disease. May accidentally catch a cold.<br>Fas"
+  },
+  "UI.json|UI_trait_refuellerdesc": {
+    "as1_value": "更快转移物品, 为车辆加油和抽取汽油更快. <br> (-25%%物品转移, 车辆加油和抽取汽油时间. <br>配合眼疾手快特质时, 物品转移时间最多-60%%.)",
+    "value": "为车辆加油和抽取汽油更快. <br> (-25%%车辆加油和抽取汽油时间.)",
+    "reason": "2026-12-25 #1885–#1899 批次：上游改英文：Refuels vehicles and drains gasoline faster.<br>(-25% time f"
+  },
+  "UI.json|UI_trait_stronggripdesc": {
+    "as1_value": "挥动重型武器时消耗更少耐力. <br> (影响拥有重击的武器, 将其额外耐力消耗改为基础值.)",
+    "value": "挥动重型武器时消耗更少耐力. <br> (影响重击缓慢的武器, 例如破墙大锤或伐木斧.)",
+    "reason": "2026-12-25 #1885–#1899 批次：上游改英文：Heavy weapons consume less endurance when swinging.<br>(Affe"
+  },
+  "UI.json|UI_KCMAIN_NPC_LORE_MARTIN_WEBB_SUMMARY": {
+    "as1_value": "诺克斯网络电台技师",
+    "value": "业余无线电操作员. 他搭建了马尔德劳与西点镇之间最早的通信链路之一. 他认为所有重要信息都应该共享. 他制造、维修并交易电台、元件和发射机, 维持诺克斯网络基础设施的运转. 崩溃之后, 马尔德劳与西点镇之间最早的稳定链路之一就是由他负责建立的. 即使其他阵营想限制某个频率, 或将某份报告扣留作为战略优势, 他仍支持重要信息公开流通.",
+    "reason": "2026-12-25 #1885–#1899 批次：原譯只有一行職稱，漏譯其餘五句"
+  },
+  "UI.json|UI_KCMAIN_NPC_LORE_CALVIN_DORSEY_SUMMARY": {
+    "as1_value": "新诺克斯社区的自治派领袖",
+    "value": "河畔镇附近一处定居点的领袖. 他拒绝一切外来权威, 并认为诺克斯当局正试图重建当初抛弃民众的同一批机构. 他治理着河畔镇附近的一处定居点, 极力守护定居点的土地、物资和自主决策的自由. 他愿意与邻近社区合作, 但拒绝强制登记、征用, 以及任何自称能代表其居民发言的权威. 他对诺克斯当局的反对, 既源于政治信念, 也源于对那些机构在危机期间失灵的记忆.",
+    "reason": "2026-12-25 #1885–#1899 批次：原譯只有一行職稱，漏譯其餘四句"
+  },
+  "ItemName.json|P4MySoCalledSnack.P4AnimalBiscuit18": {
+    "as1_value": "动物饼干 (盒马)",
+    "value": "动物饼干 (马)",
+    "reason": "2026-12-25 #1885–#1899 批次：HORSE 原譯「盒马」誤植"
+  },
+  "ItemName.json|P4MySoCalledSnack.P4AnimalBiscuit36": {
+    "as1_value": "动物饼干 (渡鸦)",
+    "value": "动物饼干 (浣熊)",
+    "reason": "2026-12-25 #1885–#1899 批次：RACCOON 原譯「渡鸦」誤譯"
+  },
+  "ItemName.json|P4MySoCalledSnack.P4AnimalBiscuit38": {
+    "as1_value": "动物饼干 (攻击)",
+    "value": "动物饼干 (公鸡)",
+    "reason": "2026-12-25 #1885–#1899 批次：ROOSTER 原譯「攻击」誤植"
+  },
+  "ItemName.json|P4MySoCalledSnack.P4AnimalBiscuit48": {
+    "as1_value": "动物饼干 (小浣熊)",
+    "value": "动物饼干 (斯皮福)",
+    "reason": "2026-12-25 #1885–#1899 批次：SPIFFO 照本體譯名「斯皮福」"
+  },
+  "ItemName.json|P4MySoCalledSnack.P4AnimalBiscuit49": {
+    "as1_value": "动物饼干 (小浣熊的---)",
+    "value": "动物饼干 (斯皮福餐厅)",
+    "reason": "2026-12-25 #1885–#1899 批次：SPIFFO'S 照本體譯名「斯皮福餐厅」，原譯未完"
+  },
+  "ItemName.json|P4ThiefExpansion.P4StealthBook1": {
+    "as1_value": "盗贼女王-偷窃技能 Vol. 1",
+    "value": "盗贼女王-潜行技能 Vol. 1",
+    "reason": "2026-12-25 #1885–#1899 批次：Stealth 誤譯成偷窃，與 P4StealingBook 同名"
+  },
+  "ItemName.json|P4ThiefExpansion.P4StealthBook2": {
+    "as1_value": "盗贼女王-偷窃技能 Vol. 2",
+    "value": "盗贼女王-潜行技能 Vol. 2",
+    "reason": "2026-12-25 #1885–#1899 批次：Stealth 誤譯成偷窃，與 P4StealingBook 同名"
+  },
+  "ItemName.json|P4ThiefExpansion.P4StealthBook3": {
+    "as1_value": "盗贼女王-偷窃技能 Vol. 3",
+    "value": "盗贼女王-潜行技能 Vol. 3",
+    "reason": "2026-12-25 #1885–#1899 批次：Stealth 誤譯成偷窃，與 P4StealingBook 同名"
+  },
+  "ItemName.json|P4ThiefExpansion.P4StealthBook4": {
+    "as1_value": "盗贼女王-偷窃技能 Vol. 4",
+    "value": "盗贼女王-潜行技能 Vol. 4",
+    "reason": "2026-12-25 #1885–#1899 批次：Stealth 誤譯成偷窃，與 P4StealingBook 同名"
+  },
+  "ItemName.json|P4ThiefExpansion.P4StealthBook5": {
+    "as1_value": "盗贼女王-偷窃技能 Vol. 5",
+    "value": "盗贼女王-潜行技能 Vol. 5",
+    "reason": "2026-12-25 #1885–#1899 批次：Stealth 誤譯成偷窃，與 P4StealingBook 同名"
   }
 }

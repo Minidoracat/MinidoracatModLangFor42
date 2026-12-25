@@ -1539,7 +1539,7 @@
 | [Living World [NPC] [B42]〔原創翻譯〕](https://steamcommunity.com/sharedfiles/filedetails/?id=3837614147) | — | — | `LivingWorld` | 2656 | — | — |
 | [天地任我行（联机未测试）〔原創翻譯〕](https://steamcommunity.com/sharedfiles/filedetails/?id=3839474970) | — | — | `TianDiRenWoXing` | 363 | — | — |
 | [Kentucky Hottie Z - Collectible Magazines & Addiction System [B42]〔原創翻譯〕](https://steamcommunity.com/sharedfiles/filedetails/?id=3845829372) | Kentucky Hottie Z：雜誌收藏與成癮系統 | 收集四期雜誌與人物日誌，閱讀能改善心情、帶來技能加成，也可能產生依賴與戒斷症狀。 | `KentuckyHottieZ` | 482 | — | 雜誌圖片與閱讀介面內寫死的英文不在翻譯範圍。 |
-| [Container Space - Kits Worth Carrying [B42]〔原創翻譯〕](https://steamcommunity.com/sharedfiles/filedetails/?id=3847330452) | Container Space：小容器減重 | 用急救包、工具箱、便當盒等小容器分類收納，減輕隨身攜帶的重量。 | `ContainerSpace` | 188 | — | — |
+| [Container Space - Kits Worth Carrying [B42]〔原創翻譯〕](https://steamcommunity.com/sharedfiles/filedetails/?id=3847330452) | Container Space：小容器減重 | 用急救包、工具箱、便當盒等小容器分類收納，減輕隨身攜帶的重量。 | `ContainerSpace` | 189 | — | — |
 | [Clip Space - Hang Gear on Your Pack [B42]〔原創翻譯〕](https://steamcommunity.com/sharedfiles/filedetails/?id=3849401991) | Clip Space：背包掛載裝備 | 把水壺、急救包和提燈掛在框架背包側邊，或將睡袋、工具捲包與備用鞋綁在底部，不占包內空間。需要 Container Space。 | `ClipSpace` | 87 | — | — |
 | [Project Crossed [Early Beta]〔原創翻譯〕](https://steamcommunity.com/sharedfiles/filedetails/?id=3850167515) | Project Crossed 感染者大改版 [早期測試版] | 以漫畫《Crossed》為靈感的高難度大改版：感染者會持武器、開車、攀爬、循血跡追蹤，並加入多種感染途徑、難度與開局選單。 | `Crossed` | 220 | ⚠️ ≥1020 | — |
 | [Vanilla Expanded: Gas Masks〔原創翻譯〕](https://steamcommunity.com/sharedfiles/filedetails/?id=3850374332) | 原版擴展：防毒面具 | 新增四款防毒面具，裝上或取下濾芯時外觀會改變，可調整物資生成倍率與軍人殭屍佩戴的機率。 | `VanillaExpandedGasMasks`, `VanillaExpandedGasMasks_OpaqueLens` | 19 | — | — |

@@ -8102,8 +8102,8 @@
     },
     "UI|UI_trait_thickblooddesc": {
       "action": "translate",
-      "signature": "c564878f9b77cf0f",
-      "reason": "2026-09-27 裁決：More Traits 寫「傷口流血較慢」，SOTO 寫「傷口流血較少 (流血傷害 -50%)」，同一特質的同一效果，只差詳略。現值「你的傷口流血更慢.」對兩邊都成立，沿用現值。",
+      "signature": "7641a08336c3abc7",
+      "reason": "2026-09-27 裁決：More Traits 寫「傷口流血較慢」，SOTO 寫「傷口流血較少 (流血傷害 -50%)」，同一特質的同一效果，只差詳略。現值「你的傷口流血更慢.」對兩邊都成立，沿用現值。 2026-12-25 #1885：SOTO 只改英文文法（bleeds→bleed），裁決不變，重簽。",
       "ch": "你的傷口流血更慢.",
       "cn": "你的伤口流血更慢."
     },
@@ -15021,6 +15021,153 @@
       "reason": "2026-12-22 #1855：The Only Cure 寫 Craft Prosthetic Hook、The Only Cure+ 寫 Build Hook Arm，產物同為 Prosthetic Arm - Hook（鉤狀手臂假肢），兩邊都成立。",
       "ch": "製作鉤狀手臂假肢",
       "cn": "制作钩状手臂假肢"
+    },
+    "UI|UI_trait_Fishing2Desc": {
+      "action": "translate",
+      "signature": "8ae67594429fd809",
+      "reason": "2026-12-25 #1886：Hepha 寫長說明、SOTO 新增的同名鍵只寫「擁有釣魚技能」。共用值沿用 Hepha 的長說明，SOTO 的短說明由條件譯文帶。",
+      "ch": "釣魚造詣進階的倖存者. <br>擅長運用專門的技巧與裝備捕獲各種魚類.",
+      "cn": "钓鱼造诣颇深的幸存者. <br>擅长运用专业技巧和装备捕捉各种鱼类."
+    },
+    "Recipes|DryThistle": {
+      "action": "translate",
+      "signature": "894676f9c2a610ab",
+      "reason": "2026-12-25 #1890：Dry That Food 寫 Dry Thistle、LTPE 寫 Dry Thistles，只差單複數，中文同一句；繁中材料名照本體「薊草」。",
+      "ch": "曬乾薊草",
+      "cn": "晒干洋蓟"
+    },
+    "Sandbox|Sandbox_LTP_AvocadoSpreadSpoilageMultiplier": {
+      "action": "translate",
+      "signature": "489b3809bfe53017",
+      "reason": "2026-12-25 #1890：LTPE 新版沙盒頁有分類標題列，選項名拿掉「變質:」「物資稀有度:」這類前綴；LTPE SE 仍是舊寫法、沒有分類標題。共用值保留前綴，兩邊都看得懂；LTPE 的無前綴寫法由條件譯文帶。",
+      "ch": "變質: 酪梨醬",
+      "cn": "变质: 牛油果酱"
+    },
+    "Sandbox|Sandbox_LTP_BeveragesLootRarity": {
+      "action": "translate",
+      "signature": "063ae75e1c154c2d",
+      "reason": "2026-12-25 #1890：LTPE 新版沙盒頁有分類標題列，選項名拿掉「變質:」「物資稀有度:」這類前綴；LTPE SE 仍是舊寫法、沒有分類標題。共用值保留前綴，兩邊都看得懂；LTPE 的無前綴寫法由條件譯文帶。",
+      "ch": "物資稀有度: 飲料",
+      "cn": "战利品稀有度: 饮料"
+    },
+    "Sandbox|Sandbox_LTP_BoulderChiselTimeMultiplier": {
+      "action": "translate",
+      "signature": "5f13d67a63669102",
+      "reason": "2026-12-25 #1890：LTPE 新版沙盒頁有分類標題列，選項名拿掉「變質:」「物資稀有度:」這類前綴；LTPE SE 仍是舊寫法、沒有分類標題。共用值保留前綴，兩邊都看得懂；LTPE 的無前綴寫法由條件譯文帶。",
+      "ch": "採集時間: 鑿開巨石",
+      "cn": "采集时间: 凿开巨石"
+    },
+    "Sandbox|Sandbox_LTP_BoulderMineTimeMultiplier": {
+      "action": "translate",
+      "signature": "5c5e332f04dc5bb4",
+      "reason": "2026-12-25 #1890：LTPE 新版沙盒頁有分類標題列，選項名拿掉「變質:」「物資稀有度:」這類前綴；LTPE SE 仍是舊寫法、沒有分類標題。共用值保留前綴，兩邊都看得懂；LTPE 的無前綴寫法由條件譯文帶。",
+      "ch": "採集時間: 敲碎巨石",
+      "cn": "采集时间: 开采巨石"
+    },
+    "Sandbox|Sandbox_LTP_CannedPemmicanSpoilageMultiplier": {
+      "action": "translate",
+      "signature": "ac7dbd1bde3e2efc",
+      "reason": "2026-12-25 #1890：LTPE 新版沙盒頁有分類標題列，選項名拿掉「變質:」「物資稀有度:」這類前綴；LTPE SE 仍是舊寫法、沒有分類標題。共用值保留前綴，兩邊都看得懂；LTPE 的無前綴寫法由條件譯文帶。",
+      "ch": "變質: 乾肉餅 (罐裝)",
+      "cn": "变质: 干肉饼 (罐装)"
+    },
+    "Sandbox|Sandbox_LTP_CuredMeatSpoilageMultiplier": {
+      "action": "translate",
+      "signature": "0d79e36090f5b2ff",
+      "reason": "2026-12-25 #1890：LTPE 新版沙盒頁有分類標題列，選項名拿掉「變質:」「物資稀有度:」這類前綴；LTPE SE 仍是舊寫法、沒有分類標題。共用值保留前綴，兩邊都看得懂；LTPE 的無前綴寫法由條件譯文帶。",
+      "ch": "變質: 醃肉",
+      "cn": "变质: 腌肉"
+    },
+    "Sandbox|Sandbox_LTP_EnableHarvestBoulder": {
+      "action": "translate",
+      "signature": "16715c7d656dfa40",
+      "reason": "2026-12-25 #1890：LTPE 新版沙盒頁有分類標題列，選項名拿掉「變質:」「物資稀有度:」這類前綴；LTPE SE 仍是舊寫法、沒有分類標題。共用值保留前綴，兩邊都看得懂；LTPE 的無前綴寫法由條件譯文帶。",
+      "ch": "採集: 巨石",
+      "cn": "采集: 巨石"
+    },
+    "Sandbox|Sandbox_LTP_EnableHarvestSaltLick": {
+      "action": "translate",
+      "signature": "cde26aa25216eb1d",
+      "reason": "2026-12-25 #1890：LTPE 新版沙盒頁有分類標題列，選項名拿掉「變質:」「物資稀有度:」這類前綴；LTPE SE 仍是舊寫法、沒有分類標題。共用值保留前綴，兩邊都看得懂；LTPE 的無前綴寫法由條件譯文帶。",
+      "ch": "採集: 鹽磚",
+      "cn": "采集: 盐砖"
+    },
+    "Sandbox|Sandbox_LTP_EnableSaltRockFromBoulders": {
+      "action": "translate",
+      "signature": "6bf611be16373bce",
+      "reason": "2026-12-25 #1890：LTPE 新版沙盒頁有分類標題列，選項名拿掉「變質:」「物資稀有度:」這類前綴；LTPE SE 仍是舊寫法、沒有分類標題。共用值保留前綴，兩邊都看得懂；LTPE 的無前綴寫法由條件譯文帶。",
+      "ch": "採集: 從巨石取得岩鹽",
+      "cn": "采集: 岩盐 (来自巨石)"
+    },
+    "Sandbox|Sandbox_LTP_JamSpreadSpoilageMultiplier": {
+      "action": "translate",
+      "signature": "45280305c404b200",
+      "reason": "2026-12-25 #1890：LTPE 新版沙盒頁有分類標題列，選項名拿掉「變質:」「物資稀有度:」這類前綴；LTPE SE 仍是舊寫法、沒有分類標題。共用值保留前綴，兩邊都看得懂；LTPE 的無前綴寫法由條件譯文帶。",
+      "ch": "變質: 果醬",
+      "cn": "变质: 果酱"
+    },
+    "Sandbox|Sandbox_LTP_MincedGarlicSpoilageMultiplier": {
+      "action": "translate",
+      "signature": "f15798de7d304060",
+      "reason": "2026-12-25 #1890：LTPE 新版沙盒頁有分類標題列，選項名拿掉「變質:」「物資稀有度:」這類前綴；LTPE SE 仍是舊寫法、沒有分類標題。共用值保留前綴，兩邊都看得懂；LTPE 的無前綴寫法由條件譯文帶。",
+      "ch": "變質: 蒜末",
+      "cn": "变质: 蒜末"
+    },
+    "Sandbox|Sandbox_LTP_NutSpreadSpoilageMultiplier": {
+      "action": "translate",
+      "signature": "54eae8ee8c1a621b",
+      "reason": "2026-12-25 #1890：LTPE 新版沙盒頁有分類標題列，選項名拿掉「變質:」「物資稀有度:」這類前綴；LTPE SE 仍是舊寫法、沒有分類標題。共用值保留前綴，兩邊都看得懂；LTPE 的無前綴寫法由條件譯文帶。",
+      "ch": "變質: 堅果醬",
+      "cn": "变质: 坚果酱"
+    },
+    "Sandbox|Sandbox_LTP_PemmicanSpoilageMultiplier": {
+      "action": "translate",
+      "signature": "9e89961ccccf3903",
+      "reason": "2026-12-25 #1890：LTPE 新版沙盒頁有分類標題列，選項名拿掉「變質:」「物資稀有度:」這類前綴；LTPE SE 仍是舊寫法、沒有分類標題。共用值保留前綴，兩邊都看得懂；LTPE 的無前綴寫法由條件譯文帶。",
+      "ch": "變質: 乾肉餅",
+      "cn": "变质: 干肉饼"
+    },
+    "Sandbox|Sandbox_LTP_PreservationIngredientsLootRarity": {
+      "action": "translate",
+      "signature": "55d32d4e82f740e5",
+      "reason": "2026-12-25 #1890：LTPE 新版沙盒頁有分類標題列，選項名拿掉「變質:」「物資稀有度:」這類前綴；LTPE SE 仍是舊寫法、沒有分類標題。共用值保留前綴，兩邊都看得懂；LTPE 的無前綴寫法由條件譯文帶。",
+      "ch": "物資稀有度: 保存原料",
+      "cn": "战利品稀有度: 保存用原料"
+    },
+    "Sandbox|Sandbox_LTP_PreservedFoodsLootRarity": {
+      "action": "translate",
+      "signature": "9278f50a13045a3e",
+      "reason": "2026-12-25 #1890：LTPE 新版沙盒頁有分類標題列，選項名拿掉「變質:」「物資稀有度:」這類前綴；LTPE SE 仍是舊寫法、沒有分類標題。共用值保留前綴，兩邊都看得懂；LTPE 的無前綴寫法由條件譯文帶。",
+      "ch": "物資稀有度: 保存食品",
+      "cn": "战利品稀有度: 保存食品"
+    },
+    "Sandbox|Sandbox_LTP_SaltLickChiselTimeMultiplier": {
+      "action": "translate",
+      "signature": "256d58d0c6a12321",
+      "reason": "2026-12-25 #1890：LTPE 新版沙盒頁有分類標題列，選項名拿掉「變質:」「物資稀有度:」這類前綴；LTPE SE 仍是舊寫法、沒有分類標題。共用值保留前綴，兩邊都看得懂；LTPE 的無前綴寫法由條件譯文帶。",
+      "ch": "採集時間: 鑿開鹽磚",
+      "cn": "采集时间: 凿开盐砖"
+    },
+    "Sandbox|Sandbox_LTP_SaltLickMineTimeMultiplier": {
+      "action": "translate",
+      "signature": "913dd05b00de3334",
+      "reason": "2026-12-25 #1890：LTPE 新版沙盒頁有分類標題列，選項名拿掉「變質:」「物資稀有度:」這類前綴；LTPE SE 仍是舊寫法、沒有分類標題。共用值保留前綴，兩邊都看得懂；LTPE 的無前綴寫法由條件譯文帶。",
+      "ch": "採集時間: 敲碎鹽磚",
+      "cn": "采集时间: 开采盐砖"
+    },
+    "Sandbox|Sandbox_LTP_SaltRockFromBouldersPercent": {
+      "action": "translate",
+      "signature": "c316680591edfcc5",
+      "reason": "2026-12-25 #1890：LTPE 新版沙盒頁有分類標題列，選項名拿掉「變質:」「物資稀有度:」這類前綴；LTPE SE 仍是舊寫法、沒有分類標題。共用值保留前綴，兩邊都看得懂；LTPE 的無前綴寫法由條件譯文帶。",
+      "ch": "採集: 岩鹽比例 (%%)",
+      "cn": "采集: 岩盐%%"
+    },
+    "Sandbox|Sandbox_LTP_SeedsAgriculturalProductsLootRarity": {
+      "action": "translate",
+      "signature": "970e3fceb72c18b4",
+      "reason": "2026-12-25 #1890：LTPE 新版沙盒頁有分類標題列，選項名拿掉「變質:」「物資稀有度:」這類前綴；LTPE SE 仍是舊寫法、沒有分類標題。共用值保留前綴，兩邊都看得懂；LTPE 的無前綴寫法由條件譯文帶。",
+      "ch": "物資稀有度: 種子與農產品",
+      "cn": "战利品稀有度: 种子与农产品"
     }
   }
 }
