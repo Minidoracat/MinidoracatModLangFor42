@@ -7976,6 +7976,31 @@
     "en": "Water with Refill",
     "ch": "澆灌並補水",
     "cn": "浇灌并补水"
+   },
+   "ContextMenu_TOC_Place_Shin": {
+    "en": "On the shin",
+    "ch": "貼在小腿上",
+    "cn": "贴在小腿上"
+   },
+   "ContextMenu_TOC_Place_Socket": {
+    "en": "On the socket",
+    "ch": "貼在承筒上",
+    "cn": "贴在接受腔上"
+   },
+   "ContextMenu_TOC_Place_Thigh": {
+    "en": "On the thigh",
+    "ch": "貼在大腿上",
+    "cn": "贴在大腿上"
+   },
+   "ContextMenu_TOC_ShowFoot": {
+    "en": "With shoes on: show the prosthetic foot",
+    "ch": "穿鞋時: 顯示假肢的腳",
+    "cn": "穿鞋时: 显示义足"
+   },
+   "ContextMenu_TOC_ShowShoe": {
+    "en": "With shoes on: show the shoe",
+    "ch": "穿鞋時: 顯示鞋子",
+    "cn": "穿鞋时: 显示鞋子"
    }
   },
   "Fluids.json": {
@@ -180696,6 +180721,231 @@
     "ch": "培養肌細胞牛排 (熱) + 辣醬",
     "cn": "培养肌细胞牛排 (热) + 辣酱",
     "_note": "上游 Translate 沒有這個鍵；MGsMRE_FRH_Core.lua 的 mgsText(key, fallback) 以 getText 查它、查不到用 Lua 的英文 fallback（en 欄即此 fallback）。譯文取加熱後物品 MGsMRE.MyocyteSteakHot 的 ItemName＋辣醬後綴。2026-12-25 #1894"
+   },
+   "IGUI_CSZ_AddMemberOnlyOwner": {
+    "en": "Only the safehouse owner can add members.",
+    "ch": "只有安全屋擁有者才能新增成員.",
+    "cn": "只有安全屋主人才能添加成员."
+   },
+   "IGUI_CSZ_BaseConfig": {
+    "en": "Configure",
+    "ch": "設定",
+    "cn": "配置"
+   },
+   "IGUI_CSZ_BaseEquipped": {
+    "en": "in use",
+    "ch": "使用中",
+    "cn": "使用中"
+   },
+   "IGUI_CSZ_BaseHintBags": {
+    "en": "Click to toggle: what says Keep does not leave the player when organizing with inventory.",
+    "ch": "點選可切換: 整理容器與物品欄時, 標示「保留」的項目會留在你身上.",
+    "cn": "点击可切换: 整理容器和物品栏时, 标示“保留”的项目会留在你身上."
+   },
+   "IGUI_CSZ_BaseHintBoxes": {
+    "en": "Click to see where it is (green arrow). Double click or Configure to choose what goes in.",
+    "ch": "點選可顯示容器位置 (綠色箭頭). 雙擊或按「設定」可選擇要放入的物品.",
+    "cn": "点击可显示容器位置 (绿色箭头). 双击或点击“配置”可选择要放入的物品."
+   },
+   "IGUI_CSZ_BaseKeep": {
+    "en": "Keep",
+    "ch": "保留",
+    "cn": "保留"
+   },
+   "IGUI_CSZ_BaseKeepHead": {
+    "en": "Never leave the inventory (right-click the item > Keep in inventory):",
+    "ch": "一律留在物品欄 (對物品按右鍵 > 整理時保留在物品欄):",
+    "cn": "始终留在物品栏 (右键点击物品 > 整理时保留在物品栏):"
+   },
+   "IGUI_CSZ_BaseKeepRemove": {
+    "en": "Click to remove",
+    "ch": "點選以移除",
+    "cn": "点击移除"
+   },
+   "IGUI_CSZ_BaseMainInv": {
+    "en": "Main inventory (loose items)",
+    "ch": "主物品欄 (零散物品)",
+    "cn": "主物品栏 (零散物品)"
+   },
+   "IGUI_CSZ_BaseNoBoxes": {
+    "en": "No container loaded in the base. Get closer and click Refresh.",
+    "ch": "基地內沒有已載入的容器. 請走近一點, 再按「重新載入」.",
+    "cn": "基地内没有已加载的容器. 请走近一点, 再点击“刷新”."
+   },
+   "IGUI_CSZ_BasePanel": {
+    "en": "Organizer panel",
+    "ch": "整理面板",
+    "cn": "整理面板"
+   },
+   "IGUI_CSZ_BasePlaced": {
+    "en": "Take items out of bags placed on the floor (they never receive items)",
+    "ch": "從放在地上的背包取出物品 (不會有物品放入這些背包)",
+    "cn": "从放在地上的背包中取出物品 (不会有物品放入这些背包)"
+   },
+   "IGUI_CSZ_BaseRefresh": {
+    "en": "Refresh",
+    "ch": "重新載入",
+    "cn": "刷新"
+   },
+   "IGUI_CSZ_BaseSend": {
+    "en": "Send",
+    "ch": "送出",
+    "cn": "送出"
+   },
+   "IGUI_CSZ_BaseSuggestApply": {
+    "en": "Apply suggestion (%1 containers)",
+    "ch": "套用建議 (%1 個容器)",
+    "cn": "应用建议 (%1 个容器)"
+   },
+   "IGUI_CSZ_BaseSuggestDone": {
+    "en": "Suggestion applied to %1 containers",
+    "ch": "已對 %1 個容器套用建議",
+    "cn": "已对 %1 个容器应用建议"
+   },
+   "IGUI_CSZ_BaseSuggestDrop": {
+    "en": "Discard",
+    "ch": "捨棄",
+    "cn": "放弃"
+   },
+   "IGUI_CSZ_BaseSuggestHint": {
+    "en": "No container marked: suggestion by room (yellow). Review and apply.",
+    "ch": "尚未標記任何容器: 已依房間提供建議 (黃色). 請確認後套用.",
+    "cn": "尚未标记任何容器: 已按房间提供建议 (黄色). 请确认后应用."
+   },
+   "IGUI_CSZ_BaseSuggestTag": {
+    "en": "Suggestion: %1",
+    "ch": "建議: %1",
+    "cn": "建议: %1"
+   },
+   "IGUI_CSZ_BaseTabBags": {
+    "en": "Bags and inventory",
+    "ch": "背包與物品欄",
+    "cn": "背包和物品栏"
+   },
+   "IGUI_CSZ_BaseTabBoxes": {
+    "en": "Base containers",
+    "ch": "基地容器",
+    "cn": "基地容器"
+   },
+   "IGUI_CSZ_BaseTitle": {
+    "en": "Organize the base",
+    "ch": "整理基地",
+    "cn": "整理基地"
+   },
+   "IGUI_CSZ_BaseUnmarked": {
+    "en": "unmarked",
+    "ch": "未標記",
+    "cn": "未标记"
+   },
+   "IGUI_CSZ_KeepFull": {
+    "en": "Limit of %1 kept item types.",
+    "ch": "最多只能保留 %1 種物品.",
+    "cn": "最多只能保留 %1 种物品."
+   },
+   "IGUI_CSZ_KeepOff": {
+    "en": "Keep in inventory when organizing (on)",
+    "ch": "整理時保留在物品欄 (已開啟)",
+    "cn": "整理时保留在物品栏 (已开启)"
+   },
+   "IGUI_CSZ_KeepOn": {
+    "en": "Keep in inventory when organizing",
+    "ch": "整理時保留在物品欄",
+    "cn": "整理时保留在物品栏"
+   },
+   "IGUI_CSZ_OnlyTag": {
+    "en": "Fixed",
+    "ch": "指定",
+    "cn": "指定"
+   },
+   "IGUI_CSZ_OnlyTooltip": {
+    "en": "%1 fixed items",
+    "ch": "%1 種指定物品",
+    "cn": "%1 种指定物品"
+   },
+   "IGUI_CSZ_OpenInPanel": {
+    "en": "Open in the organizer panel",
+    "ch": "在整理面板中開啟",
+    "cn": "在整理面板中打开"
+   },
+   "IGUI_CSZ_OrganizeThese": {
+    "en": "Organize these %1 items in the base",
+    "ch": "將這 %1 件物品整理到基地",
+    "cn": "将这 %1 件物品整理到基地"
+   },
+   "IGUI_CSZ_OrganizeThis": {
+    "en": "Organize this item in the base",
+    "ch": "將此物品整理到基地",
+    "cn": "将此物品整理到基地"
+   },
+   "IGUI_CSZ_PanelCancel": {
+    "en": "Cancel",
+    "ch": "取消",
+    "cn": "取消"
+   },
+   "IGUI_CSZ_PanelCats": {
+    "en": "Categories and subcategories",
+    "ch": "分類與子分類",
+    "cn": "分类和子分类"
+   },
+   "IGUI_CSZ_PanelClose": {
+    "en": "Close",
+    "ch": "關閉",
+    "cn": "关闭"
+   },
+   "IGUI_CSZ_PanelOnly": {
+    "en": "Fixed items: always come here, above categories (combined with the ticked categories)",
+    "ch": "指定物品: 一律放入此容器, 優先於分類 (可與勾選的分類並用)",
+    "cn": "指定物品: 始终放入此容器, 优先于分类 (可与勾选的分类并用)"
+   },
+   "IGUI_CSZ_PanelOnlyFull": {
+    "en": "The list holds at most %1 items",
+    "ch": "清單最多只能放 %1 種物品",
+    "cn": "列表最多只能放 %1 种物品"
+   },
+   "IGUI_CSZ_PanelRemove": {
+    "en": "Remove",
+    "ch": "移除",
+    "cn": "移除"
+   },
+   "IGUI_CSZ_PanelSave": {
+    "en": "Save",
+    "ch": "儲存",
+    "cn": "保存"
+   },
+   "IGUI_CSZ_PanelSaved": {
+    "en": "Container saved",
+    "ch": "已儲存容器設定",
+    "cn": "已保存容器配置"
+   },
+   "IGUI_CSZ_PanelSearch": {
+    "en": "Search an item to add (click to add it)",
+    "ch": "搜尋要加入的物品 (點選即可加入)",
+    "cn": "搜索要添加的物品 (点击即可添加)"
+   },
+   "IGUI_CSZ_PanelSkip": {
+    "en": "Do not organize this container (nothing in or out)",
+    "ch": "不整理此容器 (物品不會放入也不會取出)",
+    "cn": "不整理此容器 (物品不会放入也不会取出)"
+   },
+   "IGUI_CSZ_PanelTitle": {
+    "en": "Store in this container: %1",
+    "ch": "存放於此容器: %1",
+    "cn": "存放到此容器: %1"
+   },
+   "IGUI_CSZ_VPConfig": {
+    "en": "Configure container",
+    "ch": "設定容器",
+    "cn": "配置容器"
+   },
+   "IGUI_Knox_WaterHint": {
+    "en": "Boil tainted water before drinking it.",
+    "ch": "受汙染的水請先煮沸再飲用.",
+    "cn": "受污染的水请先煮沸再饮用."
+   },
+   "IGUI_ContainerTitle_rrh2_gas_heater": {
+    "en": "Portable Gas Heater",
+    "ch": "可攜式瓦斯暖爐",
+    "cn": "便携式燃气取暖器"
    }
   },
   "ItemName.json": {
@@ -369051,6 +369301,61 @@
     "ch": "福特野馬改裝引擎罩 4",
     "cn": "福特野马改装发动机盖 4",
     "_note": "物品模組是 ATA2，上游只有 B42 不載入的 ItemName_EN.txt 前綴鍵，裸鍵與 DisplayName 都缺，玩家看到物品 id。2026-12-25 #1887"
+   },
+   "LTPE.Powder_Basil": {
+    "en": "Basil (Powder)",
+    "ch": "羅勒 (粉末)",
+    "cn": "罗勒 (粉末)"
+   },
+   "LTPE.Powder_Chives": {
+    "en": "Chives (Powder)",
+    "ch": "細香蔥 (粉末)",
+    "cn": "细香葱 (粉末)"
+   },
+   "LTPE.Powder_Cilantro": {
+    "en": "Cilantro (Powder)",
+    "ch": "香菜 (粉末)",
+    "cn": "香菜 (粉末)"
+   },
+   "LTPE.Powder_Garlic": {
+    "en": "Garlic (Powder)",
+    "ch": "大蒜 (粉末)",
+    "cn": "大蒜 (粉末)"
+   },
+   "LTPE.Powder_Onion": {
+    "en": "Onion (Powder)",
+    "ch": "洋蔥 (粉末)",
+    "cn": "洋葱 (粉末)"
+   },
+   "LTPE.Powder_Oregano": {
+    "en": "Oregano (Powder)",
+    "ch": "牛至 (粉末)",
+    "cn": "牛至 (粉末)"
+   },
+   "LTPE.Powder_Parsley": {
+    "en": "Parsley (Powder)",
+    "ch": "歐芹 (粉末)",
+    "cn": "欧芹 (粉末)"
+   },
+   "LTPE.Powder_Rosemary": {
+    "en": "Rosemary (Powder)",
+    "ch": "迷迭香 (粉末)",
+    "cn": "迷迭香 (粉末)"
+   },
+   "LTPE.Powder_Sage": {
+    "en": "Sage (Powder)",
+    "ch": "鼠尾草 (粉末)",
+    "cn": "鼠尾草 (粉末)"
+   },
+   "LTPE.Powder_Thyme": {
+    "en": "Thyme (Powder)",
+    "ch": "百里香 (粉末)",
+    "cn": "百里香 (粉末)"
+   },
+   "RealRoomHeat2.PortableGasHeater": {
+    "en": "Portable Gas Heater",
+    "ch": "可攜式瓦斯暖爐",
+    "cn": "便携式燃气取暖器"
    }
   },
   "Print_Media.json": {
@@ -395588,6 +395893,106 @@
     "en": "Slice Fruit For Drying",
     "ch": "將水果切片以供風乾",
     "cn": "将水果切片以供风干"
+   },
+   "Grind_Basil": {
+    "en": "Grind Dried Basil into Powder",
+    "ch": "將乾燥羅勒磨成粉末",
+    "cn": "将干燥罗勒磨成粉末"
+   },
+   "Grind_Chives": {
+    "en": "Grind Dried Chives into Powder",
+    "ch": "將乾燥細香蔥磨成粉末",
+    "cn": "将干燥细香葱磨成粉末"
+   },
+   "Grind_Cilantro": {
+    "en": "Grind Dried Cilantro into Powder",
+    "ch": "將乾燥香菜磨成粉末",
+    "cn": "将干燥香菜磨成粉末"
+   },
+   "Grind_Garlic": {
+    "en": "Grind Garlic into Powder",
+    "ch": "將大蒜磨成粉末",
+    "cn": "将大蒜磨成粉末"
+   },
+   "Grind_Onion": {
+    "en": "Grind Dried Onion into Powder",
+    "ch": "將乾燥洋蔥磨成粉末",
+    "cn": "将干燥洋葱磨成粉末"
+   },
+   "Grind_Oregano": {
+    "en": "Grind Dried Oregano into Powder",
+    "ch": "將乾燥牛至磨成粉末",
+    "cn": "将干燥牛至磨成粉末"
+   },
+   "Grind_Parsley": {
+    "en": "Grind Dried Parsley into Powder",
+    "ch": "將乾燥歐芹磨成粉末",
+    "cn": "将干燥欧芹磨成粉末"
+   },
+   "Grind_Rosemary": {
+    "en": "Grind Dried Rosemary into Powder",
+    "ch": "將乾燥迷迭香磨成粉末",
+    "cn": "将干燥迷迭香磨成粉末"
+   },
+   "Grind_Sage": {
+    "en": "Grind Dried Sage into Powder",
+    "ch": "將乾燥鼠尾草磨成粉末",
+    "cn": "将干燥鼠尾草磨成粉末"
+   },
+   "Grind_Thyme": {
+    "en": "Grind Dried Thyme into Powder",
+    "ch": "將乾燥百里香磨成粉末",
+    "cn": "将干燥百里香磨成粉末"
+   },
+   "RefillPowderedGarlic": {
+    "en": "Refill Powdered Garlic (Shaker)",
+    "ch": "補充大蒜粉 (調味罐)",
+    "cn": "补充大蒜粉 (调味瓶)"
+   },
+   "RefillPowderedOnion": {
+    "en": "Refill Powdered Onion (Shaker)",
+    "ch": "補充洋蔥粉 (調味罐)",
+    "cn": "补充洋葱粉 (调味瓶)"
+   },
+   "RefillSeasoning_Basil": {
+    "en": "Refill Basil (Shaker)",
+    "ch": "補充羅勒粉 (調味罐)",
+    "cn": "补充罗勒粉 (调味瓶)"
+   },
+   "RefillSeasoning_Chives": {
+    "en": "Refill Chives (Shaker)",
+    "ch": "補充細香蔥粉 (調味罐)",
+    "cn": "补充细香葱粉 (调味瓶)"
+   },
+   "RefillSeasoning_Cilantro": {
+    "en": "Refill Cilantro (Shaker)",
+    "ch": "補充香菜粉 (調味罐)",
+    "cn": "补充香菜粉 (调味瓶)"
+   },
+   "RefillSeasoning_Oregano": {
+    "en": "Refill Oregano (Shaker)",
+    "ch": "補充牛至粉 (調味罐)",
+    "cn": "补充牛至粉 (调味瓶)"
+   },
+   "RefillSeasoning_Parsley": {
+    "en": "Refill Parsley (Shaker)",
+    "ch": "補充歐芹粉 (調味罐)",
+    "cn": "补充欧芹粉 (调味瓶)"
+   },
+   "RefillSeasoning_Rosemary": {
+    "en": "Refill Rosemary (Shaker)",
+    "ch": "補充迷迭香粉 (調味罐)",
+    "cn": "补充迷迭香粉 (调味瓶)"
+   },
+   "RefillSeasoning_Sage": {
+    "en": "Refill Sage (Shaker)",
+    "ch": "補充鼠尾草粉 (調味罐)",
+    "cn": "补充鼠尾草粉 (调味瓶)"
+   },
+   "RefillSeasoning_Thyme": {
+    "en": "Refill Thyme (Shaker)",
+    "ch": "補充百里香粉 (調味罐)",
+    "cn": "补充百里香粉 (调味瓶)"
    }
   },
   "Sandbox.json": {
@@ -455699,6 +456104,26 @@
     "en": "MGs MRE Settings",
     "ch": "MGs MRE 設定",
     "cn": "MGs单兵口粮设置"
+   },
+   "Sandbox_TOC_ChainsawProsthesis": {
+    "en": "Chainsaw prosthesis",
+    "ch": "電鋸假肢",
+    "cn": "电锯义肢"
+   },
+   "Sandbox_TOC_ChainsawProsthesis_tooltip": {
+    "en": "The chainsaw attachment for a prosthetic arm can be crafted. Turn it off for a realistic 1993 setting. Pieces that already exist keep working.",
+    "ch": "可製作手臂假肢用的電鋸接頭. 若想貼近 1993 年的寫實背景, 可關閉此選項. 已存在的部件仍可正常使用.",
+    "cn": "可制作义臂用的电锯接头. 若想贴近 1993 年的写实背景, 可关闭此选项. 已存在的部件仍可正常使用."
+   },
+   "Sandbox_TOC_CyberProstheses": {
+    "en": "Cybernetic prostheses",
+    "ch": "仿生假肢",
+    "cn": "赛博义肢"
+   },
+   "Sandbox_TOC_CyberProstheses_tooltip": {
+    "en": "Cybernetic arms, hands and legs can be crafted. Turn it off for a realistic 1993 setting. Pieces that already exist keep working.",
+    "ch": "可製作仿生手臂、仿生手與仿生腿. 若想貼近 1993 年的寫實背景, 可關閉此選項. 已存在的部件仍可正常使用.",
+    "cn": "可制作赛博义臂、义手和义腿. 若想贴近 1993 年的写实背景, 可关闭此选项. 已存在的部件仍可正常使用."
    }
   },
   "Tooltip.json": {
@@ -476388,6 +476813,16 @@
     "en": "Collapsible black foil tube of Iridescent bioluminescent yellow Gel that tastes of bitter Elderflower\nIt leaves a faint Glowing smear on the fingers long After the package is emptied",
     "ch": "可擠壓的黑色鋁箔軟管, 裝著虹彩黃色的生物發光凝膠, 嚐起來像苦澀的接骨木花\n即使包裝早已擠空, 手指上仍會留下淡淡的發光汙痕",
     "cn": "可挤压的黑色铝箔软管, 装着虹彩黄色的生物发光凝胶, 尝起来像苦涩的接骨木花\n即使包装早已挤空, 手指上仍会留下淡淡的发光污痕"
+   },
+   "Tooltip_RRH2GasEmpty": {
+    "en": "Propane: 0.00 / 0.40 kg (0%%)",
+    "ch": "丙烷: 0.00 / 0.40 kg (0%%)",
+    "cn": "丙烷: 0.00 / 0.40 kg (0%%)"
+   },
+   "Tooltip_TOC_ShoeLook": {
+    "en": "Only changes how it looks. Sandals, slippers and other open footwear always leave the foot in view.",
+    "ch": "只會改變外觀. 涼鞋、拖鞋等露腳的鞋子一律會露出腳部.",
+    "cn": "只会改变外观. 凉鞋、拖鞋等露脚的鞋子始终会露出脚部."
    }
   },
   "UI.json": {
