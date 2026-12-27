@@ -1361,7 +1361,7 @@
 | [Kentucky Occupations and Traits](https://steamcommunity.com/sharedfiles/filedetails/?id=3792437164) | 肯塔基職業與特質 | 新增 12 種附專屬特質的職業，以及 9 種任何角色皆可選的技能加成特質。 | `KentuckyOccupationsAndTraits` | 30 | — | — |
 | [ZED+ - A Zombie Evolution Overhaul [W.I.P]](https://steamcommunity.com/sharedfiles/filedetails/?id=3792733238) | — | — | `SZedPlus` | 111 | — | — |
 | [[42.20.+] True Line of Sight [SP/MP]](https://steamcommunity.com/sharedfiles/filedetails/?id=3792740760) | — | — | `TrueLineOfSight` | 22 | — | — |
-| [Mustang's Traits〔原創翻譯〕](https://steamcommunity.com/sharedfiles/filedetails/?id=3793114395) | Mustang 特質擴充 | 新增大量特質、職業與技能，並附帶養蜂、罐藏、草藥、釀酒、捲菸、自製釣具和義肢等玩法，特質還能在遊戲中慢慢獲得或失去。 | `MustangsTraits` | 3728 | — | 沙盒設定頁的標題「Mustang's Traits」保留英文。 |
+| [Mustang's Traits〔原創翻譯〕](https://steamcommunity.com/sharedfiles/filedetails/?id=3793114395) | Mustang 特質擴充 | 新增大量特質、職業與技能，並附帶養蜂、罐藏、草藥、釀酒、捲菸、自製釣具和義肢等玩法，特質還能在遊戲中慢慢獲得或失去。 | `MustangsTraits` | 3731 | — | 沙盒設定頁的標題「Mustang's Traits」保留英文。 |
 | [Area Tasks - Select an area for vanilla tasks [B42]](https://steamcommunity.com/sharedfiles/filedetails/?id=3793163745) | 區域任務 | 框選一塊區域，讓角色用原版動作批次割草、翻土、播種、澆水、收成、封窗、拆家具、搬屍體與收拾地上物品，不瞬移、不直接改動地圖。 | `AreaTasks` | 144 | — | — |
 | [Mattnetic's Exotic Dancer Profession [B42]](https://steamcommunity.com/sharedfiles/filedetails/?id=3793226732) | Mattnetic 的豔舞舞者職業 | 新增豔舞舞者職業與舞台魅力特質，可跳舞減輕壓力與不快樂，並提振附近倖存者士氣。 | `ExoticDancerProfession` | 170 | — | — |
 | [Instant Scratchers B42](https://steamcommunity.com/sharedfiles/filedetails/?id=3793332872) | 即時刮刮樂 B42 | 新增 10 元與 20 元刮刮樂，中大獎時獎金裝在公事包裡，中獎機率可在沙盒設定調整。 | `InstantScratchers` | ? | — | — |
@@ -1547,8 +1547,8 @@
 | [Clip Space - Hang Gear on Your Pack [B42]〔原創翻譯〕](https://steamcommunity.com/sharedfiles/filedetails/?id=3849401991) | Clip Space：背包掛載裝備 | 把水壺、急救包和提燈掛在框架背包側邊，或將睡袋、工具捲包與備用鞋綁在底部，不占包內空間。需要 Container Space。 | `ClipSpace` | 87 | — | — |
 | [Project Crossed [Early Beta]〔原創翻譯〕](https://steamcommunity.com/sharedfiles/filedetails/?id=3850167515) | Project Crossed 感染者大改版 [早期測試版] | 以漫畫《Crossed》為靈感的高難度大改版：感染者會持武器、開車、攀爬、循血跡追蹤，並加入多種感染途徑、難度與開局選單。 | `Crossed` | 220 | ⚠️ ≥1020 | — |
 | [Vanilla Expanded: Gas Masks〔原創翻譯〕](https://steamcommunity.com/sharedfiles/filedetails/?id=3850374332) | 原版擴展：防毒面具 | 新增四款防毒面具，裝上或取下濾芯時外觀會改變，可調整物資生成倍率與軍人殭屍佩戴的機率。 | `VanillaExpandedGasMasks`, `VanillaExpandedGasMasks_OpaqueLens` | 19 | — | — |
-| [Bunker Gate - Indestructible Blast Door & Checkpoint [B42]〔原創翻譯〕](https://steamcommunity.com/sharedfiles/filedetails/?id=3857356123) | 地堡大門 | 可建造或駭入的自動鋼製大門，另有瞭望塔、碉堡、裝甲牆、探照燈與門禁卡，城鎮入口也會出現大門。 | `BunkerGate` | 196 | — | — |
-| [Resident Evil B.O.W. NPCs〔原創翻譯〕](https://steamcommunity.com/sharedfiles/filedetails/?id=3860548217) | 惡靈古堡生化武器 NPC | 加入《惡靈古堡》系列的怪物與首領，例如利卡、獵人、追跡者、暴君與 X 先生，可在沙盒分別開關與調整生成。 | `ResidentEvilBOWs` | 125 | — | — |
+| [Bunker Gate - Indestructible Blast Door & Checkpoint [B42]〔原創翻譯〕](https://steamcommunity.com/sharedfiles/filedetails/?id=3857356123) | 地堡大門 | 可建造或駭入的自動鋼製大門，另有瞭望塔、碉堡、裝甲牆、探照燈與門禁卡，城鎮入口也會出現大門。 | `BunkerGate` | 235 | — | — |
+| [Resident Evil B.O.W. NPCs〔原創翻譯〕](https://steamcommunity.com/sharedfiles/filedetails/?id=3860548217) | 惡靈古堡生化武器 NPC | 加入《惡靈古堡》系列的怪物與首領，例如利卡、獵人、追跡者、暴君與 X 先生，可在沙盒分別開關與調整生成。 | `ResidentEvilBOWs` | 543 | — | — |
 | [More Builds (B42)〔原創翻譯〕](https://steamcommunity.com/sharedfiles/filedetails/?id=515555911) | 更多建築 | 新增大量原版風格家具、家電、牆面、門窗、地板與戶外物件的建造介面. | `MoreBuilds` | 1403 | — | — |
 | [US Military Pack [B 41\|42.12\|42.13]](https://steamcommunity.com/sharedfiles/filedetails/?id=612100872) | 美軍裝備包 | 新增 OCP 與 UCP 迷彩的美軍制服與多款軍用背包，殭屍生成機率可調。 | `USMilitaryPack` | 9 | — | — |
 

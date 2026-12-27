@@ -6879,8 +6879,8 @@
     },
     "UI|UI_trait_alcoholicdesc": {
       "action": "translate",
-      "signature": "0f9cc0ed6f13ff92",
-      "reason": "SimpleOverhaulTraitsAndOccupations(2840805724) 是戒酒增無聊／不快樂／口渴、長期增疲勞等，jiggasGreenFire42(3414697768) 是缺酒壓力、酒精耐受高；舊譯是 SOTO 全文，對 GreenFire 錯。只留兩者皆真的交集。",
+      "signature": "f99b5689a4d090c8",
+      "reason": "SimpleOverhaulTraitsAndOccupations(2840805724) 是戒酒增無聊／不快樂／口渴、長期增疲勞等，jiggasGreenFire42(3414697768) 是缺酒壓力、酒精耐受高；舊譯是 SOTO 全文，對 GreenFire 錯。只留兩者皆真的交集。 2026-12-27 #1907：SOTO 多一句「常喝酒會更快又想喝、戒越久酒癮越弱」，交集不變，沿用。",
       "ch": "有酒癮. 長時間不喝酒會感到不適.",
       "cn": "有酒瘾. 长时间不喝酒会感到不适."
     },
@@ -15024,10 +15024,10 @@
     },
     "UI|UI_trait_Fishing2Desc": {
       "action": "translate",
-      "signature": "8ae67594429fd809",
-      "reason": "2026-12-25 #1886：Hepha 寫長說明、SOTO 新增的同名鍵只寫「擁有釣魚技能」。共用值沿用 Hepha 的長說明，SOTO 的短說明由條件譯文帶。",
-      "ch": "釣魚造詣進階的倖存者. <br>擅長運用專門的技巧與裝備捕獲各種魚類.",
-      "cn": "钓鱼造诣颇深的幸存者. <br>擅长运用专业技巧和装备捕捉各种鱼类."
+      "signature": "d43544d36c3fde5a",
+      "reason": "2026-12-27 #1907：SOTO 改成「擁有釣魚技能，此職業已包含」，Hepha 是長說明。共用值原本沿用 Hepha 的長說明，對 SOTO 不成立；改成兩邊都成立的短句，各自的完整說明由條件譯文帶（Claude Opus 5.6 與 GPT-6.3 Astra 同意）。",
+      "ch": "擁有釣魚技能.",
+      "cn": "拥有钓鱼技能."
     },
     "Recipes|DryThistle": {
       "action": "translate",
@@ -15168,6 +15168,20 @@
       "reason": "2026-12-25 #1890：LTPE 新版沙盒頁有分類標題列，選項名拿掉「變質:」「物資稀有度:」這類前綴；LTPE SE 仍是舊寫法、沒有分類標題。共用值保留前綴，兩邊都看得懂；LTPE 的無前綴寫法由條件譯文帶。",
       "ch": "物資稀有度: 種子與農產品",
       "cn": "战利品稀有度: 种子与农产品"
+    },
+    "Sandbox|Sandbox_BanditsWeekOne.InhabitantsPistolChance": {
+      "action": "translate",
+      "signature": "9fcc2ca06c6515c1",
+      "reason": "2026-12-27 #1914：BanditsWeekOne 與 YANMCWeekOneEvents 的英文都是「居民持有手槍的機率（百分比）」，只差措辭，現行譯文對兩邊都成立。",
+      "ch": "NPC居民持有手槍的機率 [%%]",
+      "cn": "NPC 居民持有手枪几率 [%%]"
+    },
+    "Sandbox|Sandbox_BanditsWeekOne.StreetsPistolChance": {
+      "action": "translate",
+      "signature": "7455a116b0260977",
+      "reason": "2026-12-27 #1914：BanditsWeekOne 與 YANMCWeekOneEvents 的英文都是「街上 NPC持有手槍的機率（百分比）」，只差措辭，現行譯文對兩邊都成立。",
+      "ch": "NPC路人持有手槍的機率 [%%]",
+      "cn": "NPC 街道行人持有手枪几率 [%%]"
     }
   }
 }
