@@ -1001,7 +1001,7 @@
 | [Braven's Camouflage Reworked](https://steamcommunity.com/sharedfiles/filedetails/?id=3739612285) | — | — | `VB_Cammo` | 27 | — | — |
 | [Jeeve's Zones](https://steamcommunity.com/sharedfiles/filedetails/?id=3739941052) | — | — | `JeevesZones` | 69 | — | — |
 | [Companion Dogs [ALPHA]](https://steamcommunity.com/sharedfiles/filedetails/?id=3740052292) | — | — | `CompanionDogs` | 368 | — | — |
-| [Private bunker](https://steamcommunity.com/sharedfiles/filedetails/?id=3740552108) | — | — | `Bunker` | 88 | — | — |
+| [Private bunker](https://steamcommunity.com/sharedfiles/filedetails/?id=3740552108) | — | — | `bunker_extended` | 88 | — | — |
 | [Signature Weapons](https://steamcommunity.com/sharedfiles/filedetails/?id=3740745510) | — | — | `SignatureWeapons` | 9 | — | — |
 | [Last Cup Coffee](https://steamcommunity.com/sharedfiles/filedetails/?id=3740865682) | — | — | `LastCupCoffee` | 274 | — | — |
 | [Real Room Heat 2.0 - B42 SP&MP](https://steamcommunity.com/sharedfiles/filedetails/?id=3741066319) | Real Room Heat 2.0 室內溫度模擬 | 模擬室內房間溫度，整合暖爐、手錶、車廂溫度與晾曬架。 | `RealRoomHeat` | 1502 | — | — |
