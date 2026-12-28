@@ -737,7 +737,7 @@
 | [Radio Frequency Manager [B42]](https://steamcommunity.com/sharedfiles/filedetails/?id=3659543622) | 無線電頻道管理器 | 可儲存已知的無線電頻道，並一鍵加入或調到任何收音機與車用無線電。 | `Kaldo_RadioFrequencyManagerB42` | 15 | — | — |
 | [Project Thiccener - PZ realistic body shapes](https://steamcommunity.com/sharedfiles/filedetails/?id=3659585445) | — | — | `Project_Thiccener` | 16 | — | — |
 | [Goose's Kentucky National Guard Professions [B42.19.0] [MP]](https://steamcommunity.com/sharedfiles/filedetails/?id=3659605156) | — | — | `kentuckynationalguardprofessionsgoose` | 31 | — | — |
-| [AnruisiTown (Military Bastion)〔原創翻譯〕](https://steamcommunity.com/sharedfiles/filedetails/?id=3659676359) | 安瑞斯鎮（軍事堡壘） | 軍事化的小鎮地圖，鎮雖小但居民相處融洽，生活步調緩慢、景色優美。 | `AnruisiTown` | 73 | — | — |
+| [AnruisiTown (Military Bastion)〔原創翻譯〕](https://steamcommunity.com/sharedfiles/filedetails/?id=3659676359) | 安瑞斯鎮（軍事堡壘） | 軍事化的小鎮地圖，鎮雖小但居民相處融洽，生活步調緩慢、景色優美。 | `AnruisiTown` | 2146 | — | — |
 | [Body Count Rewards](https://steamcommunity.com/sharedfiles/filedetails/?id=3660382016) | 擊殺數獎勵 | 累積殭屍擊殺數達里程碑即可獲得正面特質或移除負面特質，獎勵池與門檻可調。 | `BCR` | 66 | — | — |
 | [Jeeve's Integration](https://steamcommunity.com/sharedfiles/filedetails/?id=3660924327) | Jeeve's 整合 | 伺服器管理輔助模組，在重啟或模組更新前播放警告提示音。 | `JeevesIntegration` | 32 | — | — |
 | [[B42.15+] Medieval Z [Beta]](https://steamcommunity.com/sharedfiles/filedetails/?id=3661164291) | 中世紀 Z | 新增中世紀武器與盔甲，如裝甲劍與各式頭盔等裝備。 | `MedievalZ` | 268 | ⚠️ ≥1 | — |

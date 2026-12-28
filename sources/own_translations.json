@@ -181158,9 +181158,9 @@
     "cn": "手工作业: 加快 %1"
    },
    "IGUI_KRSolarMenu_ARC_B_Charge": {
-    "en": "A full charge lasts about %1 hits. The weapon's tooltip shows it, and it beeps when it drops below 15%% and 5%%. Charge it like a SolarOS battery: in the bay of a solar panel or the Industrial Battery, or right-click it to charge it from a SolarOS M or L battery or with batteries (5 fill it).",
-    "ch": "充飽電約可命中 %1 次. 武器的提示會顯示電量, 低於 15%% 與 5%% 時會發出嗶聲. 充電方式與 SolarOS 電池相同: 放入太陽能板或工業電池的電池艙, 或對它按右鍵, 用 SolarOS 電池 M 或 L, 或用電池充電 (5 顆可充飽).",
-    "cn": "充满电约可命中 %1 次. 武器的提示会显示电量, 低于 15%% 和 5%% 时会发出哔声. 充电方式与 SolarOS 电池相同: 放入太阳能板或工业电池的电池舱, 或右键点击它, 用 SolarOS M型或L型电池, 或用电池充电 (5 节可充满)."
+    "en": "A full charge lasts about %1 hits. The weapon's tooltip shows it, and it beeps when it drops below 15%% and 5%%. Charge it like a SolarOS battery: in the bay of a solar panel, the Fuel Charger (SolarOS Fuel) or the Industrial Battery, or right-click it to charge it from a SolarOS M or L battery or with batteries (5 fill it).",
+    "ch": "充飽電約可命中 %1 次. 武器的提示會顯示電量, 低於 15%% 與 5%% 時會發出嗶聲. 充電方式與 SolarOS 電池相同: 放入太陽能板、燃料充電器 (SolarOS Fuel) 或工業電池的電池艙, 或對它按右鍵, 用 SolarOS 電池 M 或 L, 或用電池充電 (5 顆可充飽).",
+    "cn": "充满电约可命中 %1 次. 武器的提示会显示电量, 低于 15%% 和 5%% 时会发出哔声. 充电方式与 SolarOS 电池相同: 放入太阳能板、燃料充电器 (SolarOS Fuel) 或工业电池的电池舱, 或右键点击它, 用 SolarOS M型或L型电池, 或用电池充电 (5 节可充满)."
    },
    "IGUI_KRSolarMenu_ARC_B_Combat": {
     "en": "With charge, every hit deals %1%% more damage and throws a blue spark. %2%% of hits stun: most push the target back, some knock it down. %3%% come out Scorched: an orange discharge that deals double damage to zombies and burns people. Without charge it is the vanilla weapon.",
@@ -182411,6 +182411,191 @@
     "en": "ARC Module",
     "ch": "ARC 模組",
     "cn": "ARC 模块"
+   },
+   "IGUI_DynamicGearRattling_BackpackSoundBox_Rustling": {
+    "en": "Rustling",
+    "ch": "沙沙聲",
+    "cn": "沙沙声"
+   },
+   "IGUI_DynamicGearRattling_BackpackSoundBox_Title": {
+    "en": "Backpack Sound",
+    "ch": "背包音效",
+    "cn": "背包音效"
+   },
+   "IGUI_DynamicGearRattling_BackpackSoundBox_Tooltip": {
+    "en": "The sound backpacks make. By default, it is Rustling.",
+    "ch": "背包發出的聲音. 預設為「沙沙聲」.",
+    "cn": "背包发出的声音. 默认为“沙沙声”."
+   },
+   "IGUI_DynamicGearRattling_BackpackSoundBox_Zippers": {
+    "en": "Zippers",
+    "ch": "拉鍊聲",
+    "cn": "拉链声"
+   },
+   "IGUI_DynamicGearRattling_BackpackVolume_Title": {
+    "en": "Volume - Backpack",
+    "ch": "音量 - 背包",
+    "cn": "音量 - 背包"
+   },
+   "IGUI_DynamicGearRattling_ClothesVolume_Title": {
+    "en": "Volume - Clothes",
+    "ch": "音量 - 衣物",
+    "cn": "音量 - 衣物"
+   },
+   "IGUI_DynamicGearRattling_ExtraTicks_Title": {
+    "en": "Extra Time Between Noises",
+    "ch": "音效之間的額外間隔",
+    "cn": "音效之间的额外间隔"
+   },
+   "IGUI_DynamicGearRattling_ExtraTicks_Tooltip": {
+    "en": "Add extra time between all sounds. 0 is default, which is what the mod is balanced around normally.",
+    "ch": "延長所有音效的播放間隔. 預設值為 0, 本模組以此為基準調整遊戲平衡.",
+    "cn": "延长所有音效的播放间隔. 默认值为 0, 本模组以此为基准调整游戏平衡."
+   },
+   "IGUI_DynamicGearRattling_GunRattleVolume_Title": {
+    "en": "Volume - Gun Rattling",
+    "ch": "音量 - 槍械碰撞聲",
+    "cn": "音量 - 枪械晃动声"
+   },
+   "IGUI_DynamicGearRattling_MasterVolume_Title": {
+    "en": "Master Volume",
+    "ch": "主音量",
+    "cn": "主音量"
+   },
+   "IGUI_DynamicGearRattling_MetalArmorVolume_Title": {
+    "en": "Volume - Metal Armor",
+    "ch": "音量 - 金屬護甲",
+    "cn": "音量 - 金属护甲"
+   },
+   "IGUI_DynamicGearRattling_OldGunRattling_Title": {
+    "en": "Use Old Gun Rattling",
+    "ch": "使用舊版槍械碰撞聲",
+    "cn": "使用旧版枪械晃动声"
+   },
+   "IGUI_DynamicGearRattling_OldGunRattling_Tooltip": {
+    "en": "When checked, this will restore the equipment rattling found in older versions, replacing the gun rattling. Disabled by default.",
+    "ch": "勾選後, 會恢復舊版本的裝備碰撞聲, 取代槍械碰撞聲. 預設停用.",
+    "cn": "勾选后, 会恢复旧版本的装备晃动声, 取代枪械晃动声. 默认禁用."
+   },
+   "IGUI_DynamicGearRattling_RandomizeVolume_Title": {
+    "en": "Randomize Volume",
+    "ch": "隨機音量",
+    "cn": "随机音量"
+   },
+   "IGUI_DynamicGearRattling_RandomizeVolume_Tooltip": {
+    "en": "When checked, the game will make gear sound volume slightly fluctuate. Enabled by default.",
+    "ch": "勾選後, 裝備音效的音量會略微浮動. 預設啟用.",
+    "cn": "勾选后, 装备音效的音量会略微浮动. 默认启用."
+   },
+   "IGUI_DynamicGearRattling_SoundOptions_Title": {
+    "en": "Sound Options",
+    "ch": "音效選項",
+    "cn": "音效选项"
+   },
+   "IGUI_DynamicGearRattling_SoundOptions_Tooltip": {
+    "en": "Options to control how the sound is managed.",
+    "ch": "控制音效處理方式的選項.",
+    "cn": "控制音效处理方式的选项."
+   },
+   "IGUI_DynamicGearRattling_TimingOptions_Title": {
+    "en": "Timing Options",
+    "ch": "時間間隔選項",
+    "cn": "时间间隔选项"
+   },
+   "IGUI_DynamicGearRattling_TimingOptions_Tooltip": {
+    "en": "Control the timing of the sounds.",
+    "ch": "控制音效的播放間隔.",
+    "cn": "控制音效的播放间隔."
+   },
+   "IGUI_DynamicGearRattling_Title": {
+    "en": "Dynamic Gear Rattling",
+    "ch": "動態裝備碰撞聲",
+    "cn": "动态装备晃动声"
+   },
+   "IGUI_DynamicGearRattling_VolumeControls_Title": {
+    "en": "Volume Controls",
+    "ch": "音量控制",
+    "cn": "音量控制"
+   },
+   "IGUI_DynamicGearRattling_VolumeControls_Tooltip": {
+    "en": "Volume from 0 - 100, default is 100.",
+    "ch": "音量範圍 0 - 100, 預設為 100.",
+    "cn": "音量范围 0 - 100, 默认为 100."
+   },
+   "IGUI_DynamicGearRattling_ZoomOutVolume_Title": {
+    "en": "Zoom Out Volume Decrease",
+    "ch": "拉遠鏡頭時降低音量",
+    "cn": "拉远镜头时降低音量"
+   },
+   "IGUI_DynamicGearRattling_ZoomOutVolume_Tooltip": {
+    "en": "When checked, sound of gear gets quieter as you zoom out. Enabled by default.",
+    "ch": "勾選後, 鏡頭拉得越遠, 裝備的聲音越小. 預設啟用.",
+    "cn": "勾选后, 镜头拉得越远, 装备的声音越小. 默认启用."
+   },
+   "IGUI_HDF_RB_AllYear": {
+    "en": "All year round",
+    "ch": "全年",
+    "cn": "全年"
+   },
+   "IGUI_HDF_RB_FromLevel": {
+    "en": "%1 (level %2+)",
+    "ch": "%1 (等級 %2+)",
+    "cn": "%1 (等级 %2+)"
+   },
+   "IGUI_HDF_RB_Lake": {
+    "en": "Lake",
+    "ch": "湖泊",
+    "cn": "湖泊"
+   },
+   "IGUI_HDF_RB_MonthMid": {
+    "en": "%1",
+    "ch": "%1",
+    "cn": "%1"
+   },
+   "IGUI_HDF_RB_MonthOne": {
+    "en": "%1",
+    "ch": "%1",
+    "cn": "%1"
+   },
+   "IGUI_HDF_RB_MonthRange": {
+    "en": "%1 - %2",
+    "ch": "%1 - %2",
+    "cn": "%1 - %2"
+   },
+   "IGUI_HDF_RB_ObtainBait": {
+    "en": "Best bait",
+    "ch": "最佳魚餌",
+    "cn": "最佳鱼饵"
+   },
+   "IGUI_HDF_RB_ObtainBest": {
+    "en": "Best months",
+    "ch": "最佳月份",
+    "cn": "最佳月份"
+   },
+   "IGUI_HDF_RB_ObtainPlace": {
+    "en": "Where",
+    "ch": "地點",
+    "cn": "地点"
+   },
+   "IGUI_HDF_RB_ObtainRare": {
+    "en": "Scarce months",
+    "ch": "稀少月份",
+    "cn": "稀少月份"
+   },
+   "IGUI_HDF_RB_ObtainSeason": {
+    "en": "Season",
+    "ch": "季節",
+    "cn": "季节"
+   },
+   "IGUI_HDF_RB_River": {
+    "en": "River",
+    "ch": "河流",
+    "cn": "河流"
+   },
+   "IGUI_HDF_RB_SecObtain": {
+    "en": "How to get it",
+    "ch": "取得方式",
+    "cn": "获取方式"
    }
   },
   "ItemName.json": {
@@ -371153,6 +371338,16 @@
     "ch": "木器著色劑 (深栗)",
     "cn": "木料染色剂 (深栗)",
     "_note": "上游 2999595757 的 ItemName.json 把鍵名寫成 `Base.WoodStainВChestnut`（В 是西里爾字母），物品腳本是 `Base.WoodStainDChestnut` 且沒有 DisplayName，遊戲查不到名稱會顯示 fullType；依同檔英文補正確的裸鍵（2026-12-27 #1908）。"
+   },
+   "HDF.StrawberryChocolateCake": {
+    "en": "Strawberry Chocolate Cake",
+    "ch": "草莓巧克力蛋糕",
+    "cn": "草莓巧克力蛋糕"
+   },
+   "HDF.StrawberryChocolateCakeSlice": {
+    "en": "Strawberry Chocolate Cake Slice",
+    "ch": "草莓巧克力蛋糕切片",
+    "cn": "草莓巧克力蛋糕切片"
    }
   },
   "Print_Media.json": {
@@ -397845,6 +398040,11 @@
     "en": "Cut Up KR Industrial Fuel Drum",
     "ch": "切割 KR 工業燃料桶",
     "cn": "切割KR工业燃料桶"
+   },
+   "HDF_MakeStrawberryChocolateCake": {
+    "en": "Make Strawberry Chocolate Cake",
+    "ch": "製作草莓巧克力蛋糕",
+    "cn": "制作草莓巧克力蛋糕"
    }
   },
   "Sandbox.json": {
@@ -400834,9 +401034,9 @@
     "cn": "移除麻木不仁特质"
    },
    "Sandbox_NumbTrait_B42_V2_RemoveDesensitized_tooltip": {
-    "en": "Remove Desensitized when Numb is awarded.",
-    "ch": "解鎖無感特質時移除麻木不仁特質.",
-    "cn": "解锁麻木特质时移除麻木不仁特质."
+    "en": "Remove Desensitized when a different tier's trait is awarded. Veterans keep it until Numb.",
+    "ch": "解鎖其他階段的特質時, 會移除麻木不仁特質. 退伍軍人會保留此特質, 直到解鎖無感特質為止.",
+    "cn": "解锁其他阶段的特质时, 会移除麻木不仁特质. 退伍军人会保留此特质, 直到解锁麻木特质为止."
    },
    "Sandbox_NumbTrait_B42_V2_RemovePacifist": {
     "en": "Remove Reluctant Fighter (Pacifist)",
@@ -458001,6 +458201,21 @@
     "en": "On: Oil Change Hands On Immersive opens the\nwindow where every step is done by hand.\nOff: it opens the older bench with a button\nfor each step. No hands, no window sounds.\nThe job counts once its last part is back on.",
     "ch": "開啟: 「換機油 (沉浸式實作)」會開啟\n每個步驟都親手操作的視窗.\n關閉: 改為開啟舊版工作台,\n每個步驟各有一個按鈕. 沒有手部動作, 也沒有視窗音效.\n最後一個零件裝回後才算完成作業.",
     "cn": "开启: “换机油 (沉浸式实操)”会打开\n每个步骤都亲手操作的窗口.\n关闭: 改为打开旧版工作台,\n每个步骤各有一个按钮. 没有手部动作, 也没有窗口音效.\n最后一个零件装回后才算完成作业."
+   },
+   "Sandbox_TrapManager": {
+    "en": "Trap Manager",
+    "ch": "陷阱管理器",
+    "cn": "陷阱管理器"
+   },
+   "Sandbox_TrapManager_ShowOtherTraps": {
+    "en": "Show traps placed by other characters",
+    "ch": "顯示其他角色放置的陷阱",
+    "cn": "显示其他角色放置的陷阱"
+   },
+   "Sandbox_TrapManager_ShowOtherTraps_tooltip": {
+    "en": "Include traps placed by other players or with unknown owners (including world-spawned traps). Disable to show only traps placed by this character.",
+    "ch": "包含其他玩家放置或放置者不明的陷阱 (包括世界自動生成的陷阱). 停用後只顯示此角色放置的陷阱.",
+    "cn": "包含其他玩家放置或放置者不明的陷阱 (包括世界自动生成的陷阱). 禁用后只显示此角色放置的陷阱."
    }
   },
   "Tooltip.json": {
@@ -589096,6 +589311,246 @@
     "en": "Inspect Lubrication takes a proper look under the car.",
     "ch": "「檢查潤滑系統」會仔細檢視車底.",
     "cn": "“检查润滑系统”会仔细查看车底."
+   },
+   "UI_SMA_KarateSpecial_airSideKick": {
+    "en": "Flying side kick",
+    "ch": "飛身側踢",
+    "cn": "腾空侧踢"
+   },
+   "UI_SMA_Move_karate_airSideKick": {
+    "en": "Flying side kick",
+    "ch": "飛身側踢",
+    "cn": "腾空侧踢"
+   },
+   "UI_SMA_KarateSpecial_karateChain": {
+    "en": "Five-stage rush",
+    "ch": "五段猛攻",
+    "cn": "五段猛攻"
+   },
+   "UI_SMA_KarateSpecial_lungePunch": {
+    "en": "Driving reverse punch",
+    "ch": "突進逆突",
+    "cn": "推进后手拳"
+   },
+   "UI_SMA_KarateSpecial_risingStrike": {
+    "en": "Double jumping knee",
+    "ch": "雙跳膝",
+    "cn": "双段腾空膝撞"
+   },
+   "UI_SMA_KarateSpecial_sideKick": {
+    "en": "Forward-directed side kick",
+    "ch": "正前方側踢",
+    "cn": "前向侧踢"
+   },
+   "UI_SMA_Move_karate_kata_B1": {
+    "en": "Lead body punch",
+    "ch": "前手腹部拳",
+    "cn": "前手击腹拳"
+   },
+   "UI_SMA_Move_karate_kata_B2": {
+    "en": "Rear body punch",
+    "ch": "後手腹部拳",
+    "cn": "后手击腹拳"
+   },
+   "UI_SMA_Move_karate_kata_C1": {
+    "en": "Knife-hand",
+    "ch": "手刀",
+    "cn": "手刀"
+   },
+   "UI_SMA_Move_karate_kata_C2": {
+    "en": "Driving knife-hand",
+    "ch": "突進手刀",
+    "cn": "推进手刀"
+   },
+   "UI_SMA_Move_karate_kata_D1": {
+    "en": "Forward kick",
+    "ch": "向前踢",
+    "cn": "前踢"
+   },
+   "UI_SMA_Move_karate_kata_D2": {
+    "en": "Lead straight",
+    "ch": "前手直拳",
+    "cn": "前手直拳"
+   },
+   "UI_SMA_Move_karate_kata_P1": {
+    "en": "Lead straight",
+    "ch": "前手直拳",
+    "cn": "前手直拳"
+   },
+   "UI_SMA_Move_karate_kata_D3": {
+    "en": "Reverse straight",
+    "ch": "後手直拳",
+    "cn": "后手直拳"
+   },
+   "UI_SMA_Move_karate_kata_P2": {
+    "en": "Reverse straight",
+    "ch": "後手直拳",
+    "cn": "后手直拳"
+   },
+   "UI_SMA_Move_karate_kata_D4": {
+    "en": "High kick",
+    "ch": "高踢",
+    "cn": "高踢"
+   },
+   "UI_SMA_Move_karate_kata_D5": {
+    "en": "Finishing hand strike",
+    "ch": "終結手擊",
+    "cn": "终结手击"
+   },
+   "UI_SMA_Move_karate_kata_F3": {
+    "en": "Finishing hand strike",
+    "ch": "終結手擊",
+    "cn": "终结手击"
+   },
+   "UI_SMA_Move_karate_kata_E1": {
+    "en": "Driving elbow",
+    "ch": "頂肘",
+    "cn": "推进肘击"
+   },
+   "UI_SMA_Move_karate_kata_E2": {
+    "en": "Sweeping hand strike",
+    "ch": "橫掃手擊",
+    "cn": "横扫手击"
+   },
+   "UI_SMA_Move_karate_kata_F1": {
+    "en": "Front kick",
+    "ch": "前踢",
+    "cn": "前踢"
+   },
+   "UI_SMA_Move_karate_kata_L2": {
+    "en": "Front kick",
+    "ch": "前踢",
+    "cn": "前踢"
+   },
+   "UI_SMA_Move_karate_kata_Q2": {
+    "en": "Front kick",
+    "ch": "前踢",
+    "cn": "前踢"
+   },
+   "UI_SMA_Move_karate_kata_F2": {
+    "en": "Driving straight",
+    "ch": "突進直拳",
+    "cn": "推进直拳"
+   },
+   "UI_SMA_Move_karate_kata_I1": {
+    "en": "Inward crescent kick",
+    "ch": "內擺踢",
+    "cn": "内合月牙踢"
+   },
+   "UI_SMA_Move_karate_kata_I2": {
+    "en": "Forward backfist",
+    "ch": "向前背拳",
+    "cn": "前进翻背拳"
+   },
+   "UI_SMA_Move_karate_kata_PF": {
+    "en": "Forward backfist",
+    "ch": "向前背拳",
+    "cn": "前进翻背拳"
+   },
+   "UI_SMA_Move_karate_kata_L1": {
+    "en": "Low round kick",
+    "ch": "低掃踢",
+    "cn": "低位回旋踢"
+   },
+   "UI_SMA_Move_karate_kata_M1": {
+    "en": "Body round kick",
+    "ch": "中段掃踢",
+    "cn": "击腹回旋踢"
+   },
+   "UI_SMA_Move_karate_kata_M2": {
+    "en": "High round kick",
+    "ch": "高掃踢",
+    "cn": "高位回旋踢"
+   },
+   "UI_SMA_Move_karate_kata_N2": {
+    "en": "High round kick",
+    "ch": "高掃踢",
+    "cn": "高位回旋踢"
+   },
+   "UI_SMA_Move_karate_kata_PK": {
+    "en": "High round kick",
+    "ch": "高掃踢",
+    "cn": "高位回旋踢"
+   },
+   "UI_SMA_Move_karate_kata_N1": {
+    "en": "Rising knee",
+    "ch": "上頂膝",
+    "cn": "上挑膝撞"
+   },
+   "UI_SMA_Move_karate_kata_N3K": {
+    "en": "Low kick",
+    "ch": "低踢",
+    "cn": "低踢"
+   },
+   "UI_SMA_Move_karate_kata_N3P": {
+    "en": "Driving hand strike",
+    "ch": "突進手擊",
+    "cn": "推进手击"
+   },
+   "UI_SMA_Move_karate_kata_NP": {
+    "en": "Rising straight",
+    "ch": "上衝直拳",
+    "cn": "上挑直拳"
+   },
+   "UI_SMA_Move_karate_kata_PB": {
+    "en": "Body punch",
+    "ch": "腹部拳",
+    "cn": "击腹拳"
+   },
+   "UI_SMA_Move_karate_kata_PH": {
+    "en": "Finishing hook",
+    "ch": "終結勾拳",
+    "cn": "终结勾拳"
+   },
+   "UI_SMA_Move_karate_kata_PL": {
+    "en": "Low sweeping kick",
+    "ch": "低位掃腿",
+    "cn": "低位横扫踢"
+   },
+   "UI_SMA_Move_karate_kata_Z2": {
+    "en": "Low sweeping kick",
+    "ch": "低位掃腿",
+    "cn": "低位横扫踢"
+   },
+   "UI_SMA_Move_karate_kata_POWER": {
+    "en": "Deep lunge punch",
+    "ch": "大步突進拳",
+    "cn": "深弓步拳"
+   },
+   "UI_SMA_Move_karate_kata_Q1": {
+    "en": "Driving punch",
+    "ch": "突進拳",
+    "cn": "推进拳"
+   },
+   "UI_SMA_Move_karate_kata_SIDE": {
+    "en": "Forward side kick",
+    "ch": "向前側踢",
+    "cn": "前进侧踢"
+   },
+   "UI_SMA_Move_karate_kata_Z1": {
+    "en": "Brazilian high kick",
+    "ch": "巴西高踢",
+    "cn": "巴西式高踢"
+   },
+   "UI_TM_DistanceRule_423": {
+    "en": "Minimum straight-line distance from every player: %1 tiles.",
+    "ch": "與每位玩家的最小直線距離: %1 格.",
+    "cn": "与每位玩家的最小直线距离: %1 格."
+   },
+   "UI_TM_DistanceRule_423_Generic": {
+    "en": "B42.23+: minimum distance to every player depends on trap type (15, 30 or 80 tiles for vanilla traps).",
+    "ch": "B42.23+: 與每位玩家的最小距離依陷阱類型而定 (原版陷阱為 15、30 或 80 格).",
+    "cn": "B42.23+: 与每位玩家的最小距离取决于陷阱类型 (原版陷阱为 15、30 或 80 格)."
+   },
+   "UI_TM_DistanceRule_TT": {
+    "en": "Trapping Tuner: nearby catches enabled; no player-distance restriction.",
+    "ch": "Trapping Tuner: 已啟用近距離捕獲; 沒有玩家距離限制.",
+    "cn": "Trapping Tuner: 已启用近距离捕获; 没有玩家距离限制."
+   },
+   "UI_TM_OtherPreconditions": {
+    "en": "Also requires suitable fresh bait and a valid animal zone.",
+    "ch": "還需要合適的新鮮誘餌與有效的動物區域.",
+    "cn": "还需要合适的新鲜诱饵和有效的动物区域."
    }
   },
   "MakeUp.json": {
