@@ -737,7 +737,7 @@
 | [Radio Frequency Manager [B42]](https://steamcommunity.com/sharedfiles/filedetails/?id=3659543622) | 無線電頻道管理器 | 可儲存已知的無線電頻道，並一鍵加入或調到任何收音機與車用無線電。 | `Kaldo_RadioFrequencyManagerB42` | 15 | — | — |
 | [Project Thiccener - PZ realistic body shapes](https://steamcommunity.com/sharedfiles/filedetails/?id=3659585445) | — | — | `Project_Thiccener` | 16 | — | — |
 | [Goose's Kentucky National Guard Professions [B42.19.0] [MP]](https://steamcommunity.com/sharedfiles/filedetails/?id=3659605156) | — | — | `kentuckynationalguardprofessionsgoose` | 31 | — | — |
-| [AnruisiTown (Military Bastion)〔原創翻譯〕](https://steamcommunity.com/sharedfiles/filedetails/?id=3659676359) | 安瑞斯鎮（軍事堡壘） | 軍事化的小鎮地圖，鎮雖小但居民相處融洽，生活步調緩慢、景色優美。 | `AnruisiTown` | 2146 | — | — |
+| [AnruisiTown (Military Bastion)〔原創翻譯〕](https://steamcommunity.com/sharedfiles/filedetails/?id=3659676359) | 安瑞斯鎮（軍事堡壘） | 軍事化的小鎮地圖，鎮雖小但居民相處融洽，生活步調緩慢、景色優美。 | `AnruisiTown` | 2147 | — | — |
 | [Body Count Rewards](https://steamcommunity.com/sharedfiles/filedetails/?id=3660382016) | 擊殺數獎勵 | 累積殭屍擊殺數達里程碑即可獲得正面特質或移除負面特質，獎勵池與門檻可調。 | `BCR` | 66 | — | — |
 | [Jeeve's Integration](https://steamcommunity.com/sharedfiles/filedetails/?id=3660924327) | Jeeve's 整合 | 伺服器管理輔助模組，在重啟或模組更新前播放警告提示音。 | `JeevesIntegration` | 32 | — | — |
 | [[B42.15+] Medieval Z [Beta]](https://steamcommunity.com/sharedfiles/filedetails/?id=3661164291) | 中世紀 Z | 新增中世紀武器與盔甲，如裝甲劍與各式頭盔等裝備。 | `MedievalZ` | 268 | ⚠️ ≥1 | — |
@@ -1547,7 +1547,7 @@
 | [Clip Space - Hang Gear on Your Pack [B42]〔原創翻譯〕](https://steamcommunity.com/sharedfiles/filedetails/?id=3849401991) | Clip Space：背包掛載裝備 | 把水壺、急救包和提燈掛在框架背包側邊，或將睡袋、工具捲包與備用鞋綁在底部，不占包內空間。需要 Container Space。 | `ClipSpace` | 87 | — | — |
 | [Project Crossed [Early Beta]〔原創翻譯〕](https://steamcommunity.com/sharedfiles/filedetails/?id=3850167515) | Project Crossed 感染者大改版 [早期測試版] | 以漫畫《Crossed》為靈感的高難度大改版：感染者會持武器、開車、攀爬、循血跡追蹤，並加入多種感染途徑、難度與開局選單。 | `Crossed` | 220 | ⚠️ ≥1020 | — |
 | [Vanilla Expanded: Gas Masks〔原創翻譯〕](https://steamcommunity.com/sharedfiles/filedetails/?id=3850374332) | 原版擴展：防毒面具 | 新增四款防毒面具，裝上或取下濾芯時外觀會改變，可調整物資生成倍率與軍人殭屍佩戴的機率。 | `VanillaExpandedGasMasks`, `VanillaExpandedGasMasks_OpaqueLens` | 19 | — | — |
-| [Bunker Gate - Indestructible Blast Door & Checkpoint [B42]〔原創翻譯〕](https://steamcommunity.com/sharedfiles/filedetails/?id=3857356123) | 地堡大門 | 可建造或駭入的自動鋼製大門，另有瞭望塔、碉堡、裝甲牆、探照燈與門禁卡，城鎮入口也會出現大門。 | `BunkerGate` | 235 | — | — |
+| [Bunker Gate - Indestructible Blast Door & Checkpoint [B42]〔原創翻譯〕](https://steamcommunity.com/sharedfiles/filedetails/?id=3857356123) | 地堡大門 | 可建造或駭入的自動鋼製大門，另有瞭望塔、碉堡、裝甲牆、探照燈與門禁卡，城鎮入口也會出現大門。 | `BunkerGate` | 263 | — | — |
 | [Resident Evil B.O.W. NPCs〔原創翻譯〕](https://steamcommunity.com/sharedfiles/filedetails/?id=3860548217) | 惡靈古堡生化武器 NPC | 加入《惡靈古堡》系列的怪物與首領，例如利卡、獵人、追跡者、暴君與 X 先生，可在沙盒分別開關與調整生成。 | `ResidentEvilBOWs` | 543 | — | — |
 | [More Builds (B42)〔原創翻譯〕](https://steamcommunity.com/sharedfiles/filedetails/?id=515555911) | 更多建築 | 新增大量原版風格家具、家電、牆面、門窗、地板與戶外物件的建造介面. | `MoreBuilds` | 1403 | — | — |
 | [US Military Pack [B 41\|42.12\|42.13]](https://steamcommunity.com/sharedfiles/filedetails/?id=612100872) | 美軍裝備包 | 新增 OCP 與 UCP 迷彩的美軍制服與多款軍用背包，殭屍生成機率可調。 | `USMilitaryPack` | 9 | — | — |
