@@ -10,7 +10,7 @@
 > 「涵蓋範圍」欄若有 ⚠️，代表該 MOD 有部分文字沒有走遊戲的翻譯機制（Lua 寫死、自有文字系統等），本包（以及任何翻譯包）都無法覆蓋，該部分會維持英文。
 > 此欄為**遇到才查證**的登記，並非全庫普查；空白只代表未發現或未查證，不保證完全涵蓋。
 
-共支援 **1537 個 Workshop 模組**（2233 個 mod ID）；另 **21 個已下架**（翻譯保留，見文末）。
+共支援 **1539 個 Workshop 模組**（2235 個 mod ID）；另 **21 個已下架**（翻譯保留，見文末）。
 
 | MOD | 中文名稱 | 摘要 | Mod IDs | 鍵數 | 覆寫本體 | 涵蓋範圍 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1549,6 +1549,8 @@
 | [Vanilla Expanded: Gas Masks〔原創翻譯〕](https://steamcommunity.com/sharedfiles/filedetails/?id=3850374332) | 原版擴展：防毒面具 | 新增四款防毒面具，裝上或取下濾芯時外觀會改變，可調整物資生成倍率與軍人殭屍佩戴的機率。 | `VanillaExpandedGasMasks`, `VanillaExpandedGasMasks_OpaqueLens` | 19 | — | — |
 | [Bunker Gate - Indestructible Blast Door & Checkpoint [B42]〔原創翻譯〕](https://steamcommunity.com/sharedfiles/filedetails/?id=3857356123) | 地堡大門 | 可建造或駭入的自動鋼製大門，另有瞭望塔、碉堡、裝甲牆、探照燈與門禁卡，城鎮入口也會出現大門。 | `BunkerGate` | 263 | — | — |
 | [Resident Evil B.O.W. NPCs〔原創翻譯〕](https://steamcommunity.com/sharedfiles/filedetails/?id=3860548217) | 惡靈古堡生化武器 NPC | 加入《惡靈古堡》系列的怪物與首領，例如利卡、獵人、追跡者、暴君與 X 先生，可在沙盒分別開關與調整生成。 | `ResidentEvilBOWs` | 543 | — | — |
+| [Homely Bedding〔原創翻譯〕](https://steamcommunity.com/sharedfiles/filedetails/?id=3864748218) | 居家寢具 | 替幾乎所有床鋪加上毯子、床單、枕頭與枕套，睡過會變亂，可以整理、清洗；毯子能披在身上保暖，也可自行縫製，還有電熱毯與可更換的床墊。 | `HomelyBedding` | 324 | — | — |
+| [Homely Bedding-Lite](https://steamcommunity.com/sharedfiles/filedetails/?id=3865494204) | 居家寢具（精簡版） | Homely Bedding 的精簡版，有毯子、枕頭、床墊與電熱毯，沒有可以披在身上的毯子；和完整版擇一安裝。 | `HomelyBeddingLite` | ? | — | — |
 | [More Builds (B42)〔原創翻譯〕](https://steamcommunity.com/sharedfiles/filedetails/?id=515555911) | 更多建築 | 新增大量原版風格家具、家電、牆面、門窗、地板與戶外物件的建造介面. | `MoreBuilds` | 1403 | — | — |
 | [US Military Pack [B 41\|42.12\|42.13]](https://steamcommunity.com/sharedfiles/filedetails/?id=612100872) | 美軍裝備包 | 新增 OCP 與 UCP 迷彩的美軍制服與多款軍用背包，殭屍生成機率可調。 | `USMilitaryPack` | 9 | — | — |
 
