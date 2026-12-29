@@ -10,7 +10,7 @@
 > 「涵蓋範圍」欄若有 ⚠️，代表該 MOD 有部分文字沒有走遊戲的翻譯機制（Lua 寫死、自有文字系統等），本包（以及任何翻譯包）都無法覆蓋，該部分會維持英文。
 > 此欄為**遇到才查證**的登記，並非全庫普查；空白只代表未發現或未查證，不保證完全涵蓋。
 
-共支援 **1539 個 Workshop 模組**（2235 個 mod ID）；另 **21 個已下架**（翻譯保留，見文末）。
+共支援 **1550 個 Workshop 模組**（2246 個 mod ID）；另 **21 個已下架**（翻譯保留，見文末）。
 
 | MOD | 中文名稱 | 摘要 | Mod IDs | 鍵數 | 覆寫本體 | 涵蓋範圍 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1525,6 +1525,7 @@
 | [Build Your Own Kayak [B42]](https://steamcommunity.com/sharedfiles/filedetails/?id=3824459820) | 自製獨木舟 | 從零打造單人獨木舟：用樹苗彎肋材、木板做縱桁、油布或皮革蒙皮，之後就能在河湖上划船、釣魚或射擊。 | `BuildYourOwnKayak` | 78 | — | — |
 | [Escape From Zomboid Firearms](https://steamcommunity.com/sharedfiles/filedetails/?id=3824755284) | Escape From Zomboid 槍械 | 加入《逃離塔科夫》的 149 把槍械、相容零件、各口徑彈藥與戰術裝置。 | `EscapeFromZomboidFirearms`, `EscapeFromZomboidFirearmsServer` | 8513 | ⚠️ ≥1 | — |
 | [Smart Animal Care [B42+]〔原創翻譯〕](https://steamcommunity.com/sharedfiles/filedetails/?id=3825737928) | 智慧牲畜照料 | 把木箱改造成牲畜箱，自動補滿飼料槽與水槽、清理畜欄，並擠奶、剪羊毛、撿蛋。 | `SmartAnimalCare` | 2234 | — | — |
+| [Survivor PDA - RPG Skill Tree, Traders & Missions [B42]](https://steamcommunity.com/sharedfiles/filedetails/?id=3826426915) | Survivor PDA：RPG 技能樹、商人與任務 | 一台 PDA 整合技能樹、八位商人、書信任務、銀行與股市、賭場、武器衣物強化和神秘箱，另有逐日升高的世界危險。 | `ProjectRPGExpanded` | ? | — | — |
 | [KI5 Engine Sounds](https://steamcommunity.com/sharedfiles/filedetails/?id=3826650541) | KI5 引擎聲 | 讓每輛 KI5 車輛都有符合真實引擎的聲音，共 24 種引擎類型。 | `KI5EngineSounds` | 11 | — | — |
 | [GarageWorks [B42]](https://steamcommunity.com/sharedfiles/filedetails/?id=3827271522) | GarageWorks 車庫收納 | 新增可焊接建造的車庫貨架，輪胎、電池、消聲器、油桶與丙烷罐放在上面大幅減重。 | `GarageWorks`, `GarageWorksSafeRemoval` | 50 | — | — |
 | [It's Quiet, Too quiet.](https://steamcommunity.com/sharedfiles/filedetails/?id=3827348913) | It's Quiet, Too quiet. 晝靜夜湧 | 白天街道空無一人，入夜後殭屍湧上街頭聚集成屍潮；殭屍視力差、聽覺敏銳。 | `QuietDark` | ? | — | — |
@@ -1534,21 +1535,31 @@
 | [Vehicle Kit Library (VSK) - Framework for Vehicle Mods [B42]〔原創翻譯〕](https://steamcommunity.com/sharedfiles/filedetails/?id=3828607335) | Vehicle Kit Library 車輛框架 | Roadworthy 等車輛 MOD 共用的框架，提供儀表板、燈號與修正功能；玩家平常只會看到儀表板上的遠光燈提示，其餘是開發者面板。 | `VehicleSwissKnife` | 15 | — | ⚠️ 儀表上的刻度字母（水溫 C／H、油壓 L／H、里程 km／mi）寫死在 Lua（VSK_DashboardCluster.lua），任何翻譯包都補不了；和實車儀表一樣維持英文。 |
 | [Roadworthy [BETA] - Realistic Driving & Car Maintenance [B42]〔原創翻譯〕](https://steamcommunity.com/sharedfiles/filedetails/?id=3828608843) | Roadworthy 寫實駕駛與保養 | 讓開車與養車更寫實：手排換檔與離合器、燃料種類與加錯油、儀表板燈號、發動流程與失敗原因、機油與冷卻液的液位與油質、火星塞與濾清器等零件磨損，以及安全帶；難度與各項機制可在沙盒設定調整。需要 Vehicle Kit Library。 | `RealisticDrivingOverhaul` | 357 | — | — |
 | [Theodore](https://steamcommunity.com/sharedfiles/filedetails/?id=3830500541) | Theodore 兒子同伴 | 你的 10 歲兒子 Theodore：會跟著你、會餓會怕、講冷笑話還畫畫給你，要照顧他吃飽、平安長大。 | `Theodore` | ? | — | — |
+| [Extraction Mode PDA Integration](https://steamcommunity.com/sharedfiles/filedetails/?id=3831366933) | Extraction Mode 的 PDA 整合 | 在 Survivor PDA 加入撤離分頁，可看藏身點、交付任務物資、治療傷口與交易。 | `ExtractionModePDA` | ? | — | — |
 | [Readable HottieZ - 1992 & 1993 Collectible Magazines (27 Issues) [B42]](https://steamcommunity.com/sharedfiles/filedetails/?id=3831390901) | 可閱讀的 HottieZ 雜誌 | 讓原版 HottieZ 雜誌可以翻閱，收錄 1992 與 1993 年共 27 期收藏刊。 | `ReadableHottieZ` | 95 | — | — |
 | [[42] Ithaca Melee Anims](https://steamcommunity.com/sharedfiles/filedetails/?id=3831633833) | Ithaca 近戰動作 | 球棒、撬棍、消防斧、開山刀、長刀與小刀各有專屬揮擊動作，隨機變化，大多也有專屬爆擊與倒地攻擊。 | `ithacaMeleeAnims` | 7 | — | — |
 | [Real Water (NOT Viewpoint)](https://steamcommunity.com/sharedfiles/filedetails/?id=3832474484) | Real Water 真實水體 | 大改遊戲中的水：加入游泳與水體物理等功能，幾乎每項都能在模組或沙盒設定開關。 | `RealWater` | 93 | — | — |
+| [Survivor PDA Orchestrator](https://steamcommunity.com/sharedfiles/filedetails/?id=3833288237) | Survivor PDA 事件導演 | 依倖存者的處境自動安排經驗值活動、神秘箱狩獵與屍潮，可用沙盒選項調整節奏。 | `SurvivorPDAOrchestrator` | ? | — | — |
+| [Survivor PDA - Knox & Vaccine Integration〔原創翻譯〕](https://steamcommunity.com/sharedfiles/filedetails/?id=3833400728) | Survivor PDA 的 Knox NPC 與疫苗聯動 | 讓真正的 NPC 當面給 PDA 委託、買賣、搜救與護送，並加入疫苗製作材料的徵集。 | `KnoxPDABridge` | 413 | — | — |
 | [Project RunwayZ [B42] Transmog Mod〔原創翻譯〕](https://steamcommunity.com/sharedfiles/filedetails/?id=3835847314) | RunwayZ 更衣間 | 在衣櫃旁打開更衣間，免材料更換衣物外觀、髮型、臉型與膚色，保留原本裝備的數值。 | `DressUpMode` | 7 | — | 更衣間視窗裡的按鈕與說明是作者寫死在程式裡的，翻譯包改不到，會維持英文；中文的部分是手鏡、手鏡的製作配方和沙盒設定。 |
 | [Johnson's Motorcycles](https://steamcommunity.com/sharedfiles/filedetails/?id=3836840972) | 約翰遜摩托車 | 新增 20 多款可騎乘的摩托車與載車拖車，附完整的零件、貨架與側箱、刷漆、翹孤輪和撞車傷勢系統，並有摩托車駕駛技能。 | `JohnsonsBikes` | ? | — | 國旗視窗依英文字首分頁，所以國名前面會保留一個英文字母，例如「J 日本」。儀表板上的英文是圖片，不會變成中文。 |
 | [Living World [NPC] [B42]〔原創翻譯〕](https://steamcommunity.com/sharedfiles/filedetails/?id=3837614147) | — | — | `LivingWorld` | 2656 | — | — |
+| [Survivor PDA - Extraction Operations〔原創翻譯〕](https://steamcommunity.com/sharedfiles/filedetails/?id=3837881337) | Survivor PDA 聯合搜打撤 | 2 到 16 人合作的撤離行動：接任務、搶物資箱、擋住屍潮，再一起撤離領獎勵。 | `PDAExtractionOps` | 594 | — | — |
 | [Tomb_Stockings_2k_Collection [B42]〔原創翻譯〕](https://steamcommunity.com/sharedfiles/filedetails/?id=3838460229) | Tomb 絲襪 2K 合集 | 新增褲襪、高腰褲襪、開襠褲襪、及膝與大腿絲襪，各有多種顏色、亮面與撕破款，並可自行製作。 | `Tomb_Stockings_Easy_B42`, `Tomb_Stockings_Hard_B42` | 507 | — | — |
 | [天地任我行（联机未测试）〔原創翻譯〕](https://steamcommunity.com/sharedfiles/filedetails/?id=3839474970) | — | — | `TianDiRenWoXing` | 363 | — | — |
+| [Rival Colonies - Survivor PDA Integration](https://steamcommunity.com/sharedfiles/filedetails/?id=3844240793) | Rival Colonies 的 PDA 整合 | 在 Survivor PDA 加入敵對勢力分頁，顯示威脅、突襲倒數、幫派與警報紀錄。 | `RivalColoniesPDA` | ? | — | — |
 | [Kentucky Hottie Z - Collectible Magazines & Addiction System [B42]〔原創翻譯〕](https://steamcommunity.com/sharedfiles/filedetails/?id=3845829372) | Kentucky Hottie Z：雜誌收藏與成癮系統 | 收集四期雜誌與人物日誌，閱讀能改善心情、帶來技能加成，也可能產生依賴與戒斷症狀。 | `KentuckyHottieZ` | 482 | — | 雜誌圖片與閱讀介面內寫死的英文不在翻譯範圍。 |
+| [幸存者 PDA × 橙子社区经济〔原創翻譯〕](https://steamcommunity.com/sharedfiles/filedetails/?id=3847125828) | Survivor PDA × 橙子社區經濟 | 把橙子社區經濟接進 Survivor PDA，銀行、商人、郵件與任務都改用橙幣。 | `PDAEconomyLink` | 7 | — | — |
 | [Container Space - Kits Worth Carrying [B42]〔原創翻譯〕](https://steamcommunity.com/sharedfiles/filedetails/?id=3847330452) | Container Space：小容器減重 | 用急救包、工具箱、便當盒等小容器分類收納，減輕隨身攜帶的重量。 | `ContainerSpace` | 189 | — | — |
+| [Umbrella PDA - Survivor PDA Redesign [B42]](https://steamcommunity.com/sharedfiles/filedetails/?id=3848809191) | Umbrella PDA（Survivor PDA 外觀改版） | 把 Survivor PDA 改成《惡靈古堡》保護傘公司風格的電腦桌面，另加草藥、鑰匙卡、文件與暴君追擊事件。 | `UmbrellaOS_PDA` | ? | — | — |
 | [Clip Space - Hang Gear on Your Pack [B42]〔原創翻譯〕](https://steamcommunity.com/sharedfiles/filedetails/?id=3849401991) | Clip Space：背包掛載裝備 | 把水壺、急救包和提燈掛在框架背包側邊，或將睡袋、工具捲包與備用鞋綁在底部，不占包內空間。需要 Container Space。 | `ClipSpace` | 87 | — | — |
 | [Project Crossed [Early Beta]〔原創翻譯〕](https://steamcommunity.com/sharedfiles/filedetails/?id=3850167515) | Project Crossed 感染者大改版 [早期測試版] | 以漫畫《Crossed》為靈感的高難度大改版：感染者會持武器、開車、攀爬、循血跡追蹤，並加入多種感染途徑、難度與開局選單。 | `Crossed` | 220 | ⚠️ ≥1020 | — |
 | [Vanilla Expanded: Gas Masks〔原創翻譯〕](https://steamcommunity.com/sharedfiles/filedetails/?id=3850374332) | 原版擴展：防毒面具 | 新增四款防毒面具，裝上或取下濾芯時外觀會改變，可調整物資生成倍率與軍人殭屍佩戴的機率。 | `VanillaExpandedGasMasks`, `VanillaExpandedGasMasks_OpaqueLens` | 19 | — | — |
+| [Survivor PDA - Cell Network & Radio Relay](https://steamcommunity.com/sharedfiles/filedetails/?id=3850886007) | Survivor PDA 行動網路與無線電中繼 | PDA 要有基地台訊號才能連線，可架設基地台、中繼器與干擾器，並用無線電備援。 | `PRPGE_CellNet` | ? | — | — |
+| [PZLinux to Survivor PDA Bridge [B42]](https://steamcommunity.com/sharedfiles/filedetails/?id=3855952632) | PZLinux 轉帳到 Survivor PDA | 從通電的 PZLinux 電腦把存款轉進 Survivor PDA 的銀行帳戶。 | `PZLinuxToPDA` | ? | — | — |
 | [Bunker Gate - Indestructible Blast Door & Checkpoint [B42]〔原創翻譯〕](https://steamcommunity.com/sharedfiles/filedetails/?id=3857356123) | 地堡大門 | 可建造或駭入的自動鋼製大門，另有瞭望塔、碉堡、裝甲牆、探照燈與門禁卡，城鎮入口也會出現大門。 | `BunkerGate` | 263 | — | — |
 | [Resident Evil B.O.W. NPCs〔原創翻譯〕](https://steamcommunity.com/sharedfiles/filedetails/?id=3860548217) | 惡靈古堡生化武器 NPC | 加入《惡靈古堡》系列的怪物與首領，例如利卡、獵人、追跡者、暴君與 X 先生，可在沙盒分別開關與調整生成。 | `ResidentEvilBOWs` | 543 | — | — |
+| [Survivor PDA - 海克斯附魔〔原創翻譯〕](https://steamcommunity.com/sharedfiles/filedetails/?id=3864123227) | Survivor PDA 海克斯附魔 | 替武器附上不同品質的海克斯詞條，並一路升級到神話；目前只支援單人遊戲。 | `SurvivorPDAHextech` | 261 | — | — |
 | [Homely Bedding〔原創翻譯〕](https://steamcommunity.com/sharedfiles/filedetails/?id=3864748218) | 居家寢具 | 替幾乎所有床鋪加上毯子、床單、枕頭與枕套，睡過會變亂，可以整理、清洗；毯子能披在身上保暖，也可自行縫製，還有電熱毯與可更換的床墊。 | `HomelyBedding` | 324 | — | — |
 | [Homely Bedding-Lite](https://steamcommunity.com/sharedfiles/filedetails/?id=3865494204) | 居家寢具（精簡版） | Homely Bedding 的精簡版，有毯子、枕頭、床墊與電熱毯，沒有可以披在身上的毯子；和完整版擇一安裝。 | `HomelyBeddingLite` | ? | — | — |
 | [More Builds (B42)〔原創翻譯〕](https://steamcommunity.com/sharedfiles/filedetails/?id=515555911) | 更多建築 | 新增大量原版風格家具、家電、牆面、門窗、地板與戶外物件的建造介面. | `MoreBuilds` | 1403 | — | — |

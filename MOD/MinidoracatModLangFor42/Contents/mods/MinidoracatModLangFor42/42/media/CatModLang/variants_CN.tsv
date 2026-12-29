@@ -3506,6 +3506,8 @@ c	ItemName	Base.PPSHDrum	3773858287	B42 Rain's Firearms & Gun Parts Expanded	波
 c	ItemName	Base.PPSHDrum	3820580321	ExtendedVanillaWeapons	PPSh-41弹鼓
 c	ItemName	Base.PP_Bizon	3616176188	GaelGunStore	PP-19野牛冲锋枪
 c	ItemName	Base.PP_Bizon	3623297453	GaelGunStore_Legacy	PP野牛冲锋枪 (.22 LR)
+c	ItemName	Base.PRPGE_SurvivorPDA	3826426915	ProjectRPGExpanded	幸存者 PDA
+c	ItemName	Base.PRPGE_SurvivorPDA	3848809191	UmbrellaOS_PDA	保护伞 PDA
 c	ItemName	Base.PanguAxe	3633421539	BladesmithSystem	盘古斧
 c	ItemName	Base.PanguAxe	3780151182	MFS_BladesmithSystem_fix	盘古斧
 c	ItemName	Base.PirateCaptain	3633421539	BladesmithSystem	海盗船长
@@ -5293,6 +5295,10 @@ c	Sandbox	Sandbox_MultiplierConfig_Lockpicking	3783535220	NeatLockpicking	开锁
 c	Sandbox	Sandbox_MultiplierConfig_Lockpicking_tooltip	3440867775	TheBestLockpicking	开锁技能升级的速度. 仅在「使用全局经验倍率」关闭时生效.
 c	Sandbox	Sandbox_MultiplierConfig_Lockpicking_tooltip	3745815281	TheBestLockpickingB4219	开锁技能升级的速率. (仅在「使用全局经验倍率」关闭时生效)
 c	Sandbox	Sandbox_MultiplierConfig_Lockpicking_tooltip	3783535220	NeatLockpicking	开锁技能升级的速率. 默认 1. 与其他技能倍率的范围相同 (0 至 1000).
+c	Sandbox	Sandbox_PRPGE_BankAccountFee_tooltip	3826426915	ProjectRPGExpanded	幸存者开立 SURVIVOR.NET 银行账户时, 从身上的钱里一次性支付的费用 (0 = 免费).
+c	Sandbox	Sandbox_PRPGE_BankAccountFee_tooltip	3848809191	UmbrellaOS_PDA	幸存者在浣熊市银行开户时, 需要从身上的现金一次付清的费用 (0 = 免费).
+c	Sandbox	Sandbox_PRPGE_BankEnabled	3826426915	ProjectRPGExpanded	SURVIVOR.NET 银行
+c	Sandbox	Sandbox_PRPGE_BankEnabled	3848809191	UmbrellaOS_PDA	浣熊市银行
 c	Sandbox	Sandbox_PZLinux_StartingBalanceMax	3414468585	B42 PZLinux	初始银行余额 (最大值)
 c	Sandbox	Sandbox_PZLinux_StartingBalanceMax	3700371875	B42 PZLinux	初始余额 (最大值)
 c	Sandbox	Sandbox_PZLinux_StartingBalanceMin	3414468585	B42 PZLinux	初始银行余额 (最小值)
@@ -5713,66 +5719,298 @@ c	Tooltip	Tooltip_NunChucks	3777433827	BritaCombinedB42	旧版GunFighter功能. 
 c	Tooltip	Tooltip_NunChucks	3801670664	BritaGunworksLocal	近战武器. 此移植版未实现 GunFighter 的特殊握持模式.
 c	Tooltip	Tooltip_OralRehydrationKit	3638633196	ExtensiveHealthReworkB42	医用补液溶液套装. <LINE> 治愈基于脱水的疾病 (痢疾, 热衰竭). <LINE> 治疗时间: 48 小时.
 c	Tooltip	Tooltip_OralRehydrationKit	3726328119	ExtensiveHealthReworkB42	医用补液溶液套装. <LINE> 治愈基于脱水的疾病 (痢疾, 热衰竭). <LINE> 治疗时间: 48 小时, 8 剂疗程.
+c	Tooltip	Tooltip_PRPGE_SurvivorPDA	3826426915	ProjectRPGExpanded	SURVIVOR.NET PDA, MK-II 型. 接入幸存者网络的坚固野外设备.
+c	Tooltip	Tooltip_PRPGE_SurvivorPDA	3848809191	UmbrellaOS_PDA	保护伞公司 U-5000 便携终端, 搭载 UmbrellaOS. 已接入 SURVIVOR.NET 网络.
 c	Tooltip	Tooltip_PhalanxPills	3638633196	ExtensiveHealthReworkB42	诺克斯病毒抑制药物. <LINE> <RGB:1,0.5,0> 不能治愈-重置感染进度 <LINE> <LINE> 每次使用效果递减: <LINE> 第 1 次: 完全重置 | 第 2 次: 重置至 25%% <LINE> 第 3 次: 重置至 50%% | 第 4 次: 重置至 75%% <LINE> 第 5 次及以上: 无效 (身体已适应) <LINE> <LINE> <RGB:1,0.5,0> 副作用: <LINE> 严重恶心 (6 小时), 发烧 (12 小时), <LINE> 免疫力减弱 (48 小时)
 c	Tooltip	Tooltip_PhalanxPills	3726328119	ExtensiveHealthReworkB42	诺克斯病毒抑制药物. <LINE> <RGB:1,0.5,0> 不能治愈-重置感染进度 <LINE> <LINE> 每次使用效果递减: <LINE> 第 1 次: 完全重置 | 第 2 次: 重置至 25%% <LINE> 第 3 次: 重置至 50%% | 第 4 次: 重置至 75%% <LINE> 第 5 次及以上: 无效 (身体已适应) <LINE> <LINE> <RGB:1,0.5,0> 副作用: <LINE> 严重恶心 (6 小时), 发烧 (12 小时), <LINE> 免疫力减弱 (48 小时)
+c	Tooltip	Tooltip_RPGSkillTree_BloodCollector_1	3628753926	RPGSkillTree MP	[鲜血收集者]
+c	Tooltip	Tooltip_RPGSkillTree_BloodCollector_1	3826426915	ProjectRPGExpanded	鲜血锻造
+c	Tooltip	Tooltip_RPGSkillTree_BloodCollector_2	3628753926	RPGSkillTree MP	解锁能力: 有低概率从僵尸身上收集到邪恶之血.
+c	Tooltip	Tooltip_RPGSkillTree_BloodCollector_2	3826426915	ProjectRPGExpanded	启用邪恶之血掉落: 默认每击杀一只僵尸有 5%% 基础概率.
+c	Tooltip	Tooltip_RPGSkillTree_BloodCollector_3	3628753926	RPGSkillTree MP	邪恶之血可以注入武器来强化武器.
+c	Tooltip	Tooltip_RPGSkillTree_BloodCollector_3	3826426915	ProjectRPGExpanded	用于武器强化. 每启用一个邪恶素材收集者, 就增加 10%% 基础饥饿系数.
+c	Tooltip	Tooltip_RPGSkillTree_BloodCollector_4	3628753926	RPGSkillTree MP	饥饿 +10%%
+c	Tooltip	Tooltip_RPGSkillTree_BloodCollector_4	3826426915	ProjectRPGExpanded	升级后, 基础掉落概率依次提高到 6%% 与 7%%.
+c	Tooltip	Tooltip_RPGSkillTree_Boredom1	3628753926	RPGSkillTree MP	无聊缓解 +2.5%%
+c	Tooltip	Tooltip_RPGSkillTree_Boredom1	3826426915	ProjectRPGExpanded	无聊缓解 +2.5%%
+c	Tooltip	Tooltip_RPGSkillTree_Boredom2	3628753926	RPGSkillTree MP	无聊缓解 +2.5%%
+c	Tooltip	Tooltip_RPGSkillTree_Boredom2	3826426915	ProjectRPGExpanded	无聊缓解 +2.5%%
+c	Tooltip	Tooltip_RPGSkillTree_Boredom3	3628753926	RPGSkillTree MP	无聊缓解 +2.5%%
+c	Tooltip	Tooltip_RPGSkillTree_Boredom3	3826426915	ProjectRPGExpanded	无聊缓解 +2.5%%
+c	Tooltip	Tooltip_RPGSkillTree_Boredom4	3628753926	RPGSkillTree MP	无聊缓解 +2.5%%
+c	Tooltip	Tooltip_RPGSkillTree_Boredom4	3826426915	ProjectRPGExpanded	无聊缓解 +2.5%%
+c	Tooltip	Tooltip_RPGSkillTree_BoredomBig	3628753926	RPGSkillTree MP	无聊缓解 +10%%
+c	Tooltip	Tooltip_RPGSkillTree_BoredomBig	3826426915	ProjectRPGExpanded	无聊缓解 +10%%
 c	Tooltip	Tooltip_RPGSkillTree_Dew_Beaded_Ring_Legendary	3621388762	RPGSkillTree	[传说]<br>这件神器缀满露珠.<br>口渴 - 50%%
 c	Tooltip	Tooltip_RPGSkillTree_Dew_Beaded_Ring_Legendary	3628753926	RPGSkillTree MP	[稀有]<br>这件神器缀满露珠.<br>口渴 - 10%%
+c	Tooltip	Tooltip_RPGSkillTree_Dew_Beaded_Ring_Legendary	3826426915	ProjectRPGExpanded	[神话]<br>装备时减少 30%% 口渴累积.
 c	Tooltip	Tooltip_RPGSkillTree_Dew_Beaded_Ring_Rare	3621388762	RPGSkillTree	[稀有]<br>这件神器缀满露珠.<br>口渴 - 20%%
-c	Tooltip	Tooltip_RPGSkillTree_Dew_Beaded_Ring_Rare	3628753926	RPGSkillTree MP	[稀有]<br>这件神器缀满露珠.<br>口渴 - 3%%
+c	Tooltip	Tooltip_RPGSkillTree_Dew_Beaded_Ring_Rare	3628753926	RPGSkillTree MP	[稀有]<br>这件神器缀满露珠.<br>口渴 -3%%
+c	Tooltip	Tooltip_RPGSkillTree_Dew_Beaded_Ring_Rare	3826426915	ProjectRPGExpanded	[稀有]<br>这件神器缀满露珠.<br>口渴 -3%%
+c	Tooltip	Tooltip_RPGSkillTree_FoodSickness1	3628753926	RPGSkillTree MP	食物中毒抗性 +2.5%%
+c	Tooltip	Tooltip_RPGSkillTree_FoodSickness1	3826426915	ProjectRPGExpanded	食物中毒抗性 +2.5%%
+c	Tooltip	Tooltip_RPGSkillTree_FoodSickness2	3628753926	RPGSkillTree MP	食物中毒抗性 +2.5%%
+c	Tooltip	Tooltip_RPGSkillTree_FoodSickness2	3826426915	ProjectRPGExpanded	食物中毒抗性 +2.5%%
+c	Tooltip	Tooltip_RPGSkillTree_FoodSickness3	3628753926	RPGSkillTree MP	食物中毒抗性 +2.5%%
+c	Tooltip	Tooltip_RPGSkillTree_FoodSickness3	3826426915	ProjectRPGExpanded	食物中毒抗性 +2.5%%
+c	Tooltip	Tooltip_RPGSkillTree_FoodSickness4	3628753926	RPGSkillTree MP	食物中毒抗性 +2.5%%
+c	Tooltip	Tooltip_RPGSkillTree_FoodSickness4	3826426915	ProjectRPGExpanded	食物中毒抗性 +2.5%%
+c	Tooltip	Tooltip_RPGSkillTree_FoodSicknessBig	3628753926	RPGSkillTree MP	食物中毒抗性 +10%%
+c	Tooltip	Tooltip_RPGSkillTree_FoodSicknessBig	3826426915	ProjectRPGExpanded	食物中毒抗性 +10%%
 c	Tooltip	Tooltip_RPGSkillTree_Forest_Earrings_Legendary	3621388762	RPGSkillTree	[传说]<br>这对耳环散发着森林的气息.<br>饥饿 - 50%%
 c	Tooltip	Tooltip_RPGSkillTree_Forest_Earrings_Legendary	3628753926	RPGSkillTree MP	[传说]<br>这对耳环散发着森林的气息.<br>饥饿 - 10%%
+c	Tooltip	Tooltip_RPGSkillTree_Forest_Earrings_Legendary	3826426915	ProjectRPGExpanded	[神话]<br>装备时减少 30%% 饥饿累积.
 c	Tooltip	Tooltip_RPGSkillTree_Forest_Earrings_Rare	3621388762	RPGSkillTree	[稀有]<br>这对耳环散发着森林的气息.<br>饥饿 - 20%%
-c	Tooltip	Tooltip_RPGSkillTree_Forest_Earrings_Rare	3628753926	RPGSkillTree MP	[稀有]<br>这对耳环散发着森林的气息.<br>饥饿 - 3%%
+c	Tooltip	Tooltip_RPGSkillTree_Forest_Earrings_Rare	3628753926	RPGSkillTree MP	[稀有]<br>这对耳环闻起来有森林的气息.<br>饥饿 -3%%
+c	Tooltip	Tooltip_RPGSkillTree_Forest_Earrings_Rare	3826426915	ProjectRPGExpanded	[稀有]<br>这对耳环闻起来有森林的气息.<br>饥饿 -3%%
+c	Tooltip	Tooltip_RPGSkillTree_GravityAdaptation_1	3621388762	RPGSkillTree	[重力适应]
+c	Tooltip	Tooltip_RPGSkillTree_GravityAdaptation_1	3628753926	RPGSkillTree MP	[重力适应]
+c	Tooltip	Tooltip_RPGSkillTree_GravityAdaptation_1	3826426915	ProjectRPGExpanded	重力锚
 c	Tooltip	Tooltip_RPGSkillTree_GravityAdaptation_2	3621388762	RPGSkillTree	负重 +50%%
 c	Tooltip	Tooltip_RPGSkillTree_GravityAdaptation_2	3628753926	RPGSkillTree MP	负重 +30%%
+c	Tooltip	Tooltip_RPGSkillTree_GravityAdaptation_2	3826426915	ProjectRPGExpanded	学会后, 负重倍率 +0.30. 需要先启用次元仓库.
 c	Tooltip	Tooltip_RPGSkillTree_Hunger1	3621388762	RPGSkillTree	饥饿 -5%%
 c	Tooltip	Tooltip_RPGSkillTree_Hunger1	3628753926	RPGSkillTree MP	饥饿 -2.5%%
+c	Tooltip	Tooltip_RPGSkillTree_Hunger1	3826426915	ProjectRPGExpanded	饥饿 -2.5%%
 c	Tooltip	Tooltip_RPGSkillTree_Hunger2	3621388762	RPGSkillTree	饥饿 -5%%
 c	Tooltip	Tooltip_RPGSkillTree_Hunger2	3628753926	RPGSkillTree MP	饥饿 -2.5%%
+c	Tooltip	Tooltip_RPGSkillTree_Hunger2	3826426915	ProjectRPGExpanded	饥饿 -2.5%%
 c	Tooltip	Tooltip_RPGSkillTree_Hunger3	3621388762	RPGSkillTree	饥饿 -5%%
 c	Tooltip	Tooltip_RPGSkillTree_Hunger3	3628753926	RPGSkillTree MP	饥饿 -2.5%%
+c	Tooltip	Tooltip_RPGSkillTree_Hunger3	3826426915	ProjectRPGExpanded	饥饿 -2.5%%
 c	Tooltip	Tooltip_RPGSkillTree_Hunger4	3621388762	RPGSkillTree	饥饿 -5%%
 c	Tooltip	Tooltip_RPGSkillTree_Hunger4	3628753926	RPGSkillTree MP	饥饿 -2.5%%
+c	Tooltip	Tooltip_RPGSkillTree_Hunger4	3826426915	ProjectRPGExpanded	饥饿 -2.5%%
+c	Tooltip	Tooltip_RPGSkillTree_HungerBig	3628753926	RPGSkillTree MP	饥饿 -10%%
+c	Tooltip	Tooltip_RPGSkillTree_HungerBig	3826426915	ProjectRPGExpanded	饥饿 -10%%
+c	Tooltip	Tooltip_RPGSkillTree_MemoryStone_1	3628753926	RPGSkillTree MP	[记忆石]
+c	Tooltip	Tooltip_RPGSkillTree_MemoryStone_1	3826426915	ProjectRPGExpanded	记忆回响
+c	Tooltip	Tooltip_RPGSkillTree_MemoryStone_2	3628753926	RPGSkillTree MP	解锁记忆石, 让你可以存储与恢复经验值.
+c	Tooltip	Tooltip_RPGSkillTree_MemoryStone_2	3826426915	ProjectRPGExpanded	启用记忆石掉落: 每击杀一只僵尸, 总计有 0.18%% 基础概率.
+c	Tooltip	Tooltip_RPGSkillTree_MemoryStone_3	3628753926	RPGSkillTree MP	可以从僵尸身上以极低的掉落率获得.
+c	Tooltip	Tooltip_RPGSkillTree_MemoryStone_3	3826426915	ProjectRPGExpanded	可储存 PDA 与技能经验值; 还原时按记忆石稀有度取回 50%%、70%% 或 100%% 的经验值.
+c	Tooltip	Tooltip_RPGSkillTree_MemoryStone_4	3628753926	RPGSkillTree MP	等级超过 30 之后就无法使用记忆恢复.
+c	Tooltip	Tooltip_RPGSkillTree_MemoryStone_4	3826426915	ProjectRPGExpanded	PDA 等级 30 级以前都能使用还原; 记忆石会消耗掉.
+c	Tooltip	Tooltip_RPGSkillTree_Moonlit_Earring_Legendary	3628753926	RPGSkillTree MP	[传说]<br>这件神器注入了月光.<br>耐力消耗 -10%%
+c	Tooltip	Tooltip_RPGSkillTree_Moonlit_Earring_Legendary	3826426915	ProjectRPGExpanded	[神话]<br>装备时减少 25%% 耐力消耗.
+c	Tooltip	Tooltip_RPGSkillTree_Necklace_of_Memories_Legendary	3621388762	RPGSkillTree	[传说]<br>这条项链充满了智慧.<br>经验 +50%%
+c	Tooltip	Tooltip_RPGSkillTree_Necklace_of_Memories_Legendary	3628753926	RPGSkillTree MP	[传说]<br>这条项链充满了智慧.<br>经验 +50%%
+c	Tooltip	Tooltip_RPGSkillTree_Necklace_of_Memories_Legendary	3826426915	ProjectRPGExpanded	[神话]<br>装备时多获得 50%% PDA 经验值.
+c	Tooltip	Tooltip_RPGSkillTree_Necklace_of_Memories_Normal	3621388762	RPGSkillTree	[普通]<br>这条项链充满了回忆.<br>经验值 +5%%
+c	Tooltip	Tooltip_RPGSkillTree_Necklace_of_Memories_Normal	3628753926	RPGSkillTree MP	[普通]<br>这条项链充满了回忆.<br>经验值 +5%%
+c	Tooltip	Tooltip_RPGSkillTree_Necklace_of_Memories_Normal	3826426915	ProjectRPGExpanded	[普通]<br>这条项链充满了回忆.<br>经验值 +5%%
 c	Tooltip	Tooltip_RPGSkillTree_Necklace_of_Memories_Rare	3621388762	RPGSkillTree	[稀有]<br>这条项链充满了智慧.<br>经验 +15%%
-c	Tooltip	Tooltip_RPGSkillTree_Necklace_of_Memories_Rare	3628753926	RPGSkillTree MP	[普通]<br>这条项链充满了智慧.<br>经验 +15%%
+c	Tooltip	Tooltip_RPGSkillTree_Necklace_of_Memories_Rare	3628753926	RPGSkillTree MP	[稀有]<br>这条项链充满了回忆.<br>经验值 +15%%
+c	Tooltip	Tooltip_RPGSkillTree_Necklace_of_Memories_Rare	3826426915	ProjectRPGExpanded	[稀有]<br>这条项链充满了回忆.<br>经验值 +15%%
+c	Tooltip	Tooltip_RPGSkillTree_Necklace_of_Strength_Legendary	3621388762	RPGSkillTree	[传说]<br>这条项链洋溢着力量.<br>负重 +30%%
+c	Tooltip	Tooltip_RPGSkillTree_Necklace_of_Strength_Legendary	3628753926	RPGSkillTree MP	[传说]<br>这条项链洋溢着力量.<br>负重 +30%%
+c	Tooltip	Tooltip_RPGSkillTree_Necklace_of_Strength_Legendary	3826426915	ProjectRPGExpanded	[神话]<br>装备时增加 30%% 负重.
+c	Tooltip	Tooltip_RPGSkillTree_Necklace_of_Strength_Normal	3621388762	RPGSkillTree	[普通]<br>这条项链满溢着力量.<br>负重 +5%%
+c	Tooltip	Tooltip_RPGSkillTree_Necklace_of_Strength_Normal	3628753926	RPGSkillTree MP	[普通]<br>这条项链满溢着力量.<br>负重 +5%%
+c	Tooltip	Tooltip_RPGSkillTree_Necklace_of_Strength_Normal	3826426915	ProjectRPGExpanded	[普通]<br>这条项链满溢着力量.<br>负重 +5%%
 c	Tooltip	Tooltip_RPGSkillTree_Necklace_of_Strength_Rare	3621388762	RPGSkillTree	[稀有]<br>这条项链洋溢着力量.<br>负重 +15%%
-c	Tooltip	Tooltip_RPGSkillTree_Necklace_of_Strength_Rare	3628753926	RPGSkillTree MP	[普通]<br>这条项链洋溢着力量.<br>负重 +15%%
+c	Tooltip	Tooltip_RPGSkillTree_Necklace_of_Strength_Rare	3628753926	RPGSkillTree MP	[稀有]<br>这条项链满溢着力量.<br>负重 +15%%
+c	Tooltip	Tooltip_RPGSkillTree_Necklace_of_Strength_Rare	3826426915	ProjectRPGExpanded	[稀有]<br>这条项链满溢着力量.<br>负重 +15%%
+c	Tooltip	Tooltip_RPGSkillTree_Pain1	3628753926	RPGSkillTree MP	疼痛 -2.5%%
+c	Tooltip	Tooltip_RPGSkillTree_Pain1	3826426915	ProjectRPGExpanded	疼痛 -2.5%%
+c	Tooltip	Tooltip_RPGSkillTree_Pain2	3628753926	RPGSkillTree MP	疼痛 -2.5%%
+c	Tooltip	Tooltip_RPGSkillTree_Pain2	3826426915	ProjectRPGExpanded	疼痛 -2.5%%
+c	Tooltip	Tooltip_RPGSkillTree_Pain3	3628753926	RPGSkillTree MP	疼痛 -2.5%%
+c	Tooltip	Tooltip_RPGSkillTree_Pain3	3826426915	ProjectRPGExpanded	疼痛 -2.5%%
+c	Tooltip	Tooltip_RPGSkillTree_Pain4	3628753926	RPGSkillTree MP	疼痛 -2.5%%
+c	Tooltip	Tooltip_RPGSkillTree_Pain4	3826426915	ProjectRPGExpanded	疼痛 -2.5%%
+c	Tooltip	Tooltip_RPGSkillTree_PainBig	3628753926	RPGSkillTree MP	疼痛 -10%%
+c	Tooltip	Tooltip_RPGSkillTree_PainBig	3826426915	ProjectRPGExpanded	疼痛 -10%%
 c	Tooltip	Tooltip_RPGSkillTree_Panic1	3621388762	RPGSkillTree	恐慌 -5%%
 c	Tooltip	Tooltip_RPGSkillTree_Panic1	3628753926	RPGSkillTree MP	恐慌 -2.5%%
+c	Tooltip	Tooltip_RPGSkillTree_Panic1	3826426915	ProjectRPGExpanded	恐慌 -2.5%%
 c	Tooltip	Tooltip_RPGSkillTree_Panic2	3621388762	RPGSkillTree	恐慌 -5%%
 c	Tooltip	Tooltip_RPGSkillTree_Panic2	3628753926	RPGSkillTree MP	恐慌 -2.5%%
+c	Tooltip	Tooltip_RPGSkillTree_Panic2	3826426915	ProjectRPGExpanded	恐慌 -2.5%%
 c	Tooltip	Tooltip_RPGSkillTree_Panic3	3621388762	RPGSkillTree	恐慌 -5%%
 c	Tooltip	Tooltip_RPGSkillTree_Panic3	3628753926	RPGSkillTree MP	恐慌 -2.5%%
+c	Tooltip	Tooltip_RPGSkillTree_Panic3	3826426915	ProjectRPGExpanded	恐慌 -2.5%%
 c	Tooltip	Tooltip_RPGSkillTree_Panic4	3621388762	RPGSkillTree	恐慌 -5%%
 c	Tooltip	Tooltip_RPGSkillTree_Panic4	3628753926	RPGSkillTree MP	恐慌 -2.5%%
-c	Tooltip	Tooltip_RPGSkillTree_Stamina1	3621388762	RPGSkillTree	体力消耗 -5%%
+c	Tooltip	Tooltip_RPGSkillTree_Panic4	3826426915	ProjectRPGExpanded	恐慌 -2.5%%
+c	Tooltip	Tooltip_RPGSkillTree_PanicBig	3628753926	RPGSkillTree MP	恐慌 -10%%
+c	Tooltip	Tooltip_RPGSkillTree_PanicBig	3826426915	ProjectRPGExpanded	恐慌 -10%%
+c	Tooltip	Tooltip_RPGSkillTree_SacrificeCollector_1	3628753926	RPGSkillTree MP	[祭品收集者]
+c	Tooltip	Tooltip_RPGSkillTree_SacrificeCollector_1	3826426915	ProjectRPGExpanded	战争契约
+c	Tooltip	Tooltip_RPGSkillTree_SacrificeCollector_2	3628753926	RPGSkillTree MP	你有极低的概率从僵尸身上收集到邪恶祭品.
+c	Tooltip	Tooltip_RPGSkillTree_SacrificeCollector_2	3826426915	ProjectRPGExpanded	启用邪恶祭品掉落: 默认每击杀一只僵尸有 0.05%% 基础概率.
+c	Tooltip	Tooltip_RPGSkillTree_SacrificeCollector_3	3628753926	RPGSkillTree MP	这些邪恶祭品可以用来辅助武器强化.
+c	Tooltip	Tooltip_RPGSkillTree_SacrificeCollector_3	3826426915	ProjectRPGExpanded	强化时与邪恶之血一起消耗, 让这次强化即使失败也不会掉级.
+c	Tooltip	Tooltip_RPGSkillTree_SacrificeCollector_4	3628753926	RPGSkillTree MP	饥饿 +10%%
+c	Tooltip	Tooltip_RPGSkillTree_SacrificeCollector_4	3826426915	ProjectRPGExpanded	每启用一个邪恶素材收集者, 就增加 10%% 基础饥饿系数. 升级后: 0.075%% / 0.1%%.
+c	Tooltip	Tooltip_RPGSkillTree_Salvation_BraceletLeft_Legendary	3628753926	RPGSkillTree MP	[传说]<br>疼痛即是救赎.<br>疼痛 -10%%
+c	Tooltip	Tooltip_RPGSkillTree_Salvation_BraceletLeft_Legendary	3826426915	ProjectRPGExpanded	[传说]<br>疼痛即是救赎.<br>疼痛 -10%%
+c	Tooltip	Tooltip_RPGSkillTree_Salvation_BraceletLeft_Rare	3628753926	RPGSkillTree MP	[稀有]<br>疼痛即是救赎.<br>疼痛 -3%%
+c	Tooltip	Tooltip_RPGSkillTree_Salvation_BraceletLeft_Rare	3826426915	ProjectRPGExpanded	[稀有]<br>疼痛即是救赎.<br>疼痛 -3%%
+c	Tooltip	Tooltip_RPGSkillTree_Salvation_BraceletRight_Legendary	3628753926	RPGSkillTree MP	[传说]<br>疼痛即是救赎.<br>疼痛 - 10%%
+c	Tooltip	Tooltip_RPGSkillTree_Salvation_BraceletRight_Legendary	3826426915	ProjectRPGExpanded	[神话]<br>装备时减少 30%% 疼痛累积. 无法与另一个救赎手环叠加.
+c	Tooltip	Tooltip_RPGSkillTree_Salvation_BraceletRight_Rare	3628753926	RPGSkillTree MP	[稀有]<br>疼痛即是救赎.<br>疼痛 -3%%
+c	Tooltip	Tooltip_RPGSkillTree_Salvation_BraceletRight_Rare	3826426915	ProjectRPGExpanded	[稀有]<br>疼痛即是救赎.<br>疼痛 -3%%
+c	Tooltip	Tooltip_RPGSkillTree_SoulCollector_1	3628753926	RPGSkillTree MP	[灵魂收集者]
+c	Tooltip	Tooltip_RPGSkillTree_SoulCollector_1	3826426915	ProjectRPGExpanded	灵魂工坊
+c	Tooltip	Tooltip_RPGSkillTree_SoulCollector_2	3628753926	RPGSkillTree MP	解锁以极低概率从僵尸身上收集邪恶灵魂的能力.
+c	Tooltip	Tooltip_RPGSkillTree_SoulCollector_2	3826426915	ProjectRPGExpanded	启用邪恶之魂掉落: 默认每击杀一只僵尸有 0.1%% 基础概率.
+c	Tooltip	Tooltip_RPGSkillTree_SoulCollector_3	3628753926	RPGSkillTree MP	这些邪恶灵魂可以用来修复武器.
+c	Tooltip	Tooltip_RPGSkillTree_SoulCollector_3	3826426915	ProjectRPGExpanded	一个邪恶之魂可修理一把适用的武器. 每启用一个邪恶素材收集者, 就增加 10%% 基础饥饿系数.
+c	Tooltip	Tooltip_RPGSkillTree_SoulCollector_4	3628753926	RPGSkillTree MP	饥饿 +10%%
+c	Tooltip	Tooltip_RPGSkillTree_SoulCollector_4	3826426915	ProjectRPGExpanded	升级后, 基础掉落概率依次提高到 0.2%% 与 0.3%%.
+c	Tooltip	Tooltip_RPGSkillTree_StaPain1	3628753926	RPGSkillTree MP	耐力消耗 / 疼痛 -1%%
+c	Tooltip	Tooltip_RPGSkillTree_StaPain1	3826426915	ProjectRPGExpanded	耐力消耗 / 疼痛 -1%%
+c	Tooltip	Tooltip_RPGSkillTree_StaPain2	3628753926	RPGSkillTree MP	耐力消耗 / 疼痛 -1%%
+c	Tooltip	Tooltip_RPGSkillTree_StaPain2	3826426915	ProjectRPGExpanded	耐力消耗 / 疼痛 -1%%
+c	Tooltip	Tooltip_RPGSkillTree_StaPain3	3628753926	RPGSkillTree MP	耐力消耗 / 疼痛 -1%%
+c	Tooltip	Tooltip_RPGSkillTree_StaPain3	3826426915	ProjectRPGExpanded	耐力消耗 / 疼痛 -1%%
+c	Tooltip	Tooltip_RPGSkillTree_StaPain4	3628753926	RPGSkillTree MP	耐力消耗 / 疼痛 -1%%
+c	Tooltip	Tooltip_RPGSkillTree_StaPain4	3826426915	ProjectRPGExpanded	耐力消耗 / 疼痛 -1%%
+c	Tooltip	Tooltip_RPGSkillTree_StaPainBig	3628753926	RPGSkillTree MP	耐力消耗 / 疼痛 -6%%
+c	Tooltip	Tooltip_RPGSkillTree_StaPainBig	3826426915	ProjectRPGExpanded	耐力消耗 / 疼痛 -6%%
+c	Tooltip	Tooltip_RPGSkillTree_Stamina1	3621388762	RPGSkillTree	耐力消耗 -5%%
 c	Tooltip	Tooltip_RPGSkillTree_Stamina1	3628753926	RPGSkillTree MP	耐力消耗 -2.5%%
-c	Tooltip	Tooltip_RPGSkillTree_Stamina2	3621388762	RPGSkillTree	体力消耗 -5%%
+c	Tooltip	Tooltip_RPGSkillTree_Stamina1	3826426915	ProjectRPGExpanded	耐力消耗 -2.5%%
+c	Tooltip	Tooltip_RPGSkillTree_Stamina2	3621388762	RPGSkillTree	耐力消耗 -5%%
 c	Tooltip	Tooltip_RPGSkillTree_Stamina2	3628753926	RPGSkillTree MP	耐力消耗 -2.5%%
-c	Tooltip	Tooltip_RPGSkillTree_Stamina3	3621388762	RPGSkillTree	体力消耗 -5%%
+c	Tooltip	Tooltip_RPGSkillTree_Stamina2	3826426915	ProjectRPGExpanded	耐力消耗 -2.5%%
+c	Tooltip	Tooltip_RPGSkillTree_Stamina3	3621388762	RPGSkillTree	耐力消耗 -5%%
 c	Tooltip	Tooltip_RPGSkillTree_Stamina3	3628753926	RPGSkillTree MP	耐力消耗 -2.5%%
-c	Tooltip	Tooltip_RPGSkillTree_Stamina4	3621388762	RPGSkillTree	体力消耗 -5%%
+c	Tooltip	Tooltip_RPGSkillTree_Stamina3	3826426915	ProjectRPGExpanded	耐力消耗 -2.5%%
+c	Tooltip	Tooltip_RPGSkillTree_Stamina4	3621388762	RPGSkillTree	耐力消耗 -5%%
 c	Tooltip	Tooltip_RPGSkillTree_Stamina4	3628753926	RPGSkillTree MP	耐力消耗 -2.5%%
+c	Tooltip	Tooltip_RPGSkillTree_Stamina4	3826426915	ProjectRPGExpanded	耐力消耗 -2.5%%
+c	Tooltip	Tooltip_RPGSkillTree_StaminaBig	3628753926	RPGSkillTree MP	耐力消耗 -10%%
+c	Tooltip	Tooltip_RPGSkillTree_StaminaBig	3826426915	ProjectRPGExpanded	耐力消耗 -10%%
+c	Tooltip	Tooltip_RPGSkillTree_StaminaRegen1	3621388762	RPGSkillTree	耐力恢复 +10%%
+c	Tooltip	Tooltip_RPGSkillTree_StaminaRegen1	3628753926	RPGSkillTree MP	耐力恢复 +10%%
+c	Tooltip	Tooltip_RPGSkillTree_StaminaRegen1	3826426915	ProjectRPGExpanded	耐力恢复 +10%%
+c	Tooltip	Tooltip_RPGSkillTree_StaminaRegen2	3621388762	RPGSkillTree	耐力恢复 +10%%
+c	Tooltip	Tooltip_RPGSkillTree_StaminaRegen2	3628753926	RPGSkillTree MP	耐力恢复 +10%%
+c	Tooltip	Tooltip_RPGSkillTree_StaminaRegen2	3826426915	ProjectRPGExpanded	耐力恢复 +10%%
+c	Tooltip	Tooltip_RPGSkillTree_StaminaRegen3	3621388762	RPGSkillTree	耐力恢复 +10%%
+c	Tooltip	Tooltip_RPGSkillTree_StaminaRegen3	3628753926	RPGSkillTree MP	耐力恢复 +10%%
+c	Tooltip	Tooltip_RPGSkillTree_StaminaRegen3	3826426915	ProjectRPGExpanded	耐力恢复 +10%%
+c	Tooltip	Tooltip_RPGSkillTree_StaminaRegen4	3621388762	RPGSkillTree	耐力恢复 +10%%
+c	Tooltip	Tooltip_RPGSkillTree_StaminaRegen4	3628753926	RPGSkillTree MP	耐力恢复 +10%%
+c	Tooltip	Tooltip_RPGSkillTree_StaminaRegen4	3826426915	ProjectRPGExpanded	耐力恢复 +10%%
+c	Tooltip	Tooltip_RPGSkillTree_StaminaRegenBig	3628753926	RPGSkillTree MP	耐力恢复 +60%%
+c	Tooltip	Tooltip_RPGSkillTree_StaminaRegenBig	3826426915	ProjectRPGExpanded	耐力恢复 +60%%
+c	Tooltip	Tooltip_RPGSkillTree_Start_1	3621388762	RPGSkillTree	[起点]
+c	Tooltip	Tooltip_RPGSkillTree_Start_1	3628753926	RPGSkillTree MP	[起点]
+c	Tooltip	Tooltip_RPGSkillTree_Start_1	3826426915	ProjectRPGExpanded	起点
+c	Tooltip	Tooltip_RPGSkillTree_Start_2	3621388762	RPGSkillTree	技能树的核心. 所有路线都从这里开始.
+c	Tooltip	Tooltip_RPGSkillTree_Start_2	3628753926	RPGSkillTree MP	技能树的核心. 所有路线都从这里开始.
+c	Tooltip	Tooltip_RPGSkillTree_Start_2	3826426915	ProjectRPGExpanded	拖拽移动 · 滚轮缩放
 c	Tooltip	Tooltip_RPGSkillTree_Stress1	3621388762	RPGSkillTree	压力 -5%%
 c	Tooltip	Tooltip_RPGSkillTree_Stress1	3628753926	RPGSkillTree MP	压力 -2.5%%
+c	Tooltip	Tooltip_RPGSkillTree_Stress1	3826426915	ProjectRPGExpanded	压力 -2.5%%
 c	Tooltip	Tooltip_RPGSkillTree_Stress2	3621388762	RPGSkillTree	压力 -5%%
 c	Tooltip	Tooltip_RPGSkillTree_Stress2	3628753926	RPGSkillTree MP	压力 -2.5%%
+c	Tooltip	Tooltip_RPGSkillTree_Stress2	3826426915	ProjectRPGExpanded	压力 -2.5%%
 c	Tooltip	Tooltip_RPGSkillTree_Stress3	3621388762	RPGSkillTree	压力 -5%%
 c	Tooltip	Tooltip_RPGSkillTree_Stress3	3628753926	RPGSkillTree MP	压力 -2.5%%
+c	Tooltip	Tooltip_RPGSkillTree_Stress3	3826426915	ProjectRPGExpanded	压力 -2.5%%
 c	Tooltip	Tooltip_RPGSkillTree_Stress4	3621388762	RPGSkillTree	压力 -5%%
 c	Tooltip	Tooltip_RPGSkillTree_Stress4	3628753926	RPGSkillTree MP	压力 -2.5%%
-c	Tooltip	Tooltip_RPGSkillTree_XPVer21	3621388762	RPGSkillTree	追加获得 经验值*25 的机会 (1%% 几率)
-c	Tooltip	Tooltip_RPGSkillTree_XPVer21	3628753926	RPGSkillTree MP	追加获得 经验值*5 的机会 (1%% 概率)
-c	Tooltip	Tooltip_RPGSkillTree_XPVer22	3621388762	RPGSkillTree	追加获得 经验值*25 的机会 (1%% 几率)
-c	Tooltip	Tooltip_RPGSkillTree_XPVer22	3628753926	RPGSkillTree MP	追加获得 经验值*5 的机会 (1%% 概率)
+c	Tooltip	Tooltip_RPGSkillTree_Stress4	3826426915	ProjectRPGExpanded	压力 -2.5%%
+c	Tooltip	Tooltip_RPGSkillTree_StressBig	3628753926	RPGSkillTree MP	压力 -10%%
+c	Tooltip	Tooltip_RPGSkillTree_StressBig	3826426915	ProjectRPGExpanded	压力 -10%%
+c	Tooltip	Tooltip_RPGSkillTree_Thirst1	3628753926	RPGSkillTree MP	口渴 -2.5%%
+c	Tooltip	Tooltip_RPGSkillTree_Thirst1	3826426915	ProjectRPGExpanded	口渴 -2.5%%
+c	Tooltip	Tooltip_RPGSkillTree_Thirst2	3628753926	RPGSkillTree MP	口渴 -2.5%%
+c	Tooltip	Tooltip_RPGSkillTree_Thirst2	3826426915	ProjectRPGExpanded	口渴 -2.5%%
+c	Tooltip	Tooltip_RPGSkillTree_Thirst3	3628753926	RPGSkillTree MP	口渴 -2.5%%
+c	Tooltip	Tooltip_RPGSkillTree_Thirst3	3826426915	ProjectRPGExpanded	口渴 -2.5%%
+c	Tooltip	Tooltip_RPGSkillTree_Thirst4	3628753926	RPGSkillTree MP	口渴 -2.5%%
+c	Tooltip	Tooltip_RPGSkillTree_Thirst4	3826426915	ProjectRPGExpanded	口渴 -2.5%%
+c	Tooltip	Tooltip_RPGSkillTree_ThirstBig	3628753926	RPGSkillTree MP	口渴 -20%%
+c	Tooltip	Tooltip_RPGSkillTree_ThirstBig	3826426915	ProjectRPGExpanded	口渴 -20%%
+c	Tooltip	Tooltip_RPGSkillTree_Unhappy1	3628753926	RPGSkillTree MP	忧郁缓解 +2.5%%
+c	Tooltip	Tooltip_RPGSkillTree_Unhappy1	3826426915	ProjectRPGExpanded	忧郁缓解 +2.5%%
+c	Tooltip	Tooltip_RPGSkillTree_Unhappy2	3628753926	RPGSkillTree MP	忧郁缓解 +2.5%%
+c	Tooltip	Tooltip_RPGSkillTree_Unhappy2	3826426915	ProjectRPGExpanded	忧郁缓解 +2.5%%
+c	Tooltip	Tooltip_RPGSkillTree_Unhappy3	3628753926	RPGSkillTree MP	忧郁缓解 +2.5%%
+c	Tooltip	Tooltip_RPGSkillTree_Unhappy3	3826426915	ProjectRPGExpanded	忧郁缓解 +2.5%%
+c	Tooltip	Tooltip_RPGSkillTree_Unhappy4	3628753926	RPGSkillTree MP	忧郁缓解 +2.5%%
+c	Tooltip	Tooltip_RPGSkillTree_Unhappy4	3826426915	ProjectRPGExpanded	忧郁缓解 +2.5%%
+c	Tooltip	Tooltip_RPGSkillTree_UnhappyBig	3628753926	RPGSkillTree MP	忧郁缓解 +10%%
+c	Tooltip	Tooltip_RPGSkillTree_UnhappyBig	3826426915	ProjectRPGExpanded	忧郁缓解 +10%%
+c	Tooltip	Tooltip_RPGSkillTree_Weight1	3621388762	RPGSkillTree	负重 +2.5%%
+c	Tooltip	Tooltip_RPGSkillTree_Weight1	3628753926	RPGSkillTree MP	负重 +2.5%%
+c	Tooltip	Tooltip_RPGSkillTree_Weight1	3826426915	ProjectRPGExpanded	负重 +2.5%%
+c	Tooltip	Tooltip_RPGSkillTree_Weight2	3621388762	RPGSkillTree	负重 +2.5%%
+c	Tooltip	Tooltip_RPGSkillTree_Weight2	3628753926	RPGSkillTree MP	负重 +2.5%%
+c	Tooltip	Tooltip_RPGSkillTree_Weight2	3826426915	ProjectRPGExpanded	负重 +2.5%%
+c	Tooltip	Tooltip_RPGSkillTree_Weight3	3621388762	RPGSkillTree	负重 +2.5%%
+c	Tooltip	Tooltip_RPGSkillTree_Weight3	3628753926	RPGSkillTree MP	负重 +2.5%%
+c	Tooltip	Tooltip_RPGSkillTree_Weight3	3826426915	ProjectRPGExpanded	负重 +2.5%%
+c	Tooltip	Tooltip_RPGSkillTree_Weight4	3621388762	RPGSkillTree	负重 +2.5%%
+c	Tooltip	Tooltip_RPGSkillTree_Weight4	3628753926	RPGSkillTree MP	负重 +2.5%%
+c	Tooltip	Tooltip_RPGSkillTree_Weight4	3826426915	ProjectRPGExpanded	负重 +2.5%%
+c	Tooltip	Tooltip_RPGSkillTree_WeightBig1	3628753926	RPGSkillTree MP	负重 +10%%
+c	Tooltip	Tooltip_RPGSkillTree_WeightBig1	3826426915	ProjectRPGExpanded	负重 +10%%
+c	Tooltip	Tooltip_RPGSkillTree_WeightBig2	3628753926	RPGSkillTree MP	负重 +10%%
+c	Tooltip	Tooltip_RPGSkillTree_WeightBig2	3826426915	ProjectRPGExpanded	负重 +10%%
+c	Tooltip	Tooltip_RPGSkillTree_WeightBig3	3628753926	RPGSkillTree MP	负重 +10%%
+c	Tooltip	Tooltip_RPGSkillTree_WeightBig3	3826426915	ProjectRPGExpanded	负重 +10%%
+c	Tooltip	Tooltip_RPGSkillTree_Wet1	3628753926	RPGSkillTree MP	潮湿 -2.5%%
+c	Tooltip	Tooltip_RPGSkillTree_Wet1	3826426915	ProjectRPGExpanded	潮湿 -2.5%%
+c	Tooltip	Tooltip_RPGSkillTree_Wet2	3628753926	RPGSkillTree MP	潮湿 -2.5%%
+c	Tooltip	Tooltip_RPGSkillTree_Wet2	3826426915	ProjectRPGExpanded	潮湿 -2.5%%
+c	Tooltip	Tooltip_RPGSkillTree_Wet3	3628753926	RPGSkillTree MP	潮湿 -2.5%%
+c	Tooltip	Tooltip_RPGSkillTree_Wet3	3826426915	ProjectRPGExpanded	潮湿 -2.5%%
+c	Tooltip	Tooltip_RPGSkillTree_Wet4	3628753926	RPGSkillTree MP	潮湿 -2.5%%
+c	Tooltip	Tooltip_RPGSkillTree_Wet4	3826426915	ProjectRPGExpanded	潮湿 -2.5%%
+c	Tooltip	Tooltip_RPGSkillTree_WetBig	3628753926	RPGSkillTree MP	潮湿 -10%%
+c	Tooltip	Tooltip_RPGSkillTree_WetBig	3826426915	ProjectRPGExpanded	潮湿 -10%%
+c	Tooltip	Tooltip_RPGSkillTree_XPMixedBig	3628753926	RPGSkillTree MP	经验值 +15%% / 经验值 x15 (1%% 概率)
+c	Tooltip	Tooltip_RPGSkillTree_XPMixedBig	3826426915	ProjectRPGExpanded	经验值 +15%% / 经验值 x15 (1%% 概率)
+c	Tooltip	Tooltip_RPGSkillTree_XPVer21	3621388762	RPGSkillTree	新增获得 25 倍经验值的机会 (1%% 概率)
+c	Tooltip	Tooltip_RPGSkillTree_XPVer21	3628753926	RPGSkillTree MP	新增获得 5 倍经验值的机会 (1%% 概率)
+c	Tooltip	Tooltip_RPGSkillTree_XPVer21	3826426915	ProjectRPGExpanded	新增获得 5 倍经验值的机会 (1%% 概率)
+c	Tooltip	Tooltip_RPGSkillTree_XPVer22	3621388762	RPGSkillTree	新增获得 25 倍经验值的机会 (1%% 概率)
+c	Tooltip	Tooltip_RPGSkillTree_XPVer22	3628753926	RPGSkillTree MP	新增获得 5 倍经验值的机会 (1%% 概率)
+c	Tooltip	Tooltip_RPGSkillTree_XPVer22	3826426915	ProjectRPGExpanded	新增获得 5 倍经验值的机会 (1%% 概率)
+c	Tooltip	Tooltip_RPGSkillTree_XPVer23	3628753926	RPGSkillTree MP	新增获得 5 倍经验值的机会 (1%% 概率)
+c	Tooltip	Tooltip_RPGSkillTree_XPVer23	3826426915	ProjectRPGExpanded	新增获得 5 倍经验值的机会 (1%% 概率)
+c	Tooltip	Tooltip_RPGSkillTree_XPVer24	3628753926	RPGSkillTree MP	新增获得 5 倍经验值的机会 (1%% 概率)
+c	Tooltip	Tooltip_RPGSkillTree_XPVer24	3826426915	ProjectRPGExpanded	新增获得 5 倍经验值的机会 (1%% 概率)
+c	Tooltip	Tooltip_RPGSkillTree_XPVer2Big1	3628753926	RPGSkillTree MP	新增获得 30 倍经验值的机会 (1%% 概率)
+c	Tooltip	Tooltip_RPGSkillTree_XPVer2Big1	3826426915	ProjectRPGExpanded	新增获得 30 倍经验值的机会 (1%% 概率)
+c	Tooltip	Tooltip_RPGSkillTree_XPVer2Big2	3628753926	RPGSkillTree MP	新增获得 30 倍经验值的机会 (1%% 概率)
+c	Tooltip	Tooltip_RPGSkillTree_XPVer2Big2	3826426915	ProjectRPGExpanded	新增获得 30 倍经验值的机会 (1%% 概率)
+c	Tooltip	Tooltip_RPGSkillTree_XPVer2Big3	3628753926	RPGSkillTree MP	新增获得 30 倍经验值的机会 (1%% 概率)
+c	Tooltip	Tooltip_RPGSkillTree_XPVer2Big3	3826426915	ProjectRPGExpanded	新增获得 30 倍经验值的机会 (1%% 概率)
+c	Tooltip	Tooltip_RPGSkillTree_XPVer2Big4	3628753926	RPGSkillTree MP	新增获得 30 倍经验值的机会 (1%% 概率)
+c	Tooltip	Tooltip_RPGSkillTree_XPVer2Big4	3826426915	ProjectRPGExpanded	新增获得 30 倍经验值的机会 (1%% 概率)
+c	Tooltip	Tooltip_RPGSkillTree_XPVer2Big5	3628753926	RPGSkillTree MP	新增获得 30 倍经验值的机会 (1%% 概率)
+c	Tooltip	Tooltip_RPGSkillTree_XPVer2Big5	3826426915	ProjectRPGExpanded	新增获得 30 倍经验值的机会 (1%% 概率)
+c	Tooltip	Tooltip_RPGSkillTree_XPWeightBig	3628753926	RPGSkillTree MP	经验值 +15%% / 负重 +5%%
+c	Tooltip	Tooltip_RPGSkillTree_XPWeightBig	3826426915	ProjectRPGExpanded	经验值 +15%% / 负重 +5%%
 c	Tooltip	Tooltip_RPGSkillTree_XPgain1	3621388762	RPGSkillTree	经验值 +25%%
 c	Tooltip	Tooltip_RPGSkillTree_XPgain1	3628753926	RPGSkillTree MP	经验值 +5%%
+c	Tooltip	Tooltip_RPGSkillTree_XPgain1	3826426915	ProjectRPGExpanded	经验值 +5%%
 c	Tooltip	Tooltip_RPGSkillTree_XPgain2	3621388762	RPGSkillTree	经验值 +25%%
 c	Tooltip	Tooltip_RPGSkillTree_XPgain2	3628753926	RPGSkillTree MP	经验值 +5%%
+c	Tooltip	Tooltip_RPGSkillTree_XPgain2	3826426915	ProjectRPGExpanded	经验值 +5%%
 c	Tooltip	Tooltip_RPGSkillTree_XPgain3	3621388762	RPGSkillTree	经验值 +25%%
 c	Tooltip	Tooltip_RPGSkillTree_XPgain3	3628753926	RPGSkillTree MP	经验值 +5%%
+c	Tooltip	Tooltip_RPGSkillTree_XPgain3	3826426915	ProjectRPGExpanded	经验值 +5%%
 c	Tooltip	Tooltip_RPGSkillTree_XPgain4	3621388762	RPGSkillTree	经验值 +25%%
 c	Tooltip	Tooltip_RPGSkillTree_XPgain4	3628753926	RPGSkillTree MP	经验值 +5%%
+c	Tooltip	Tooltip_RPGSkillTree_XPgain4	3826426915	ProjectRPGExpanded	经验值 +5%%
+c	Tooltip	Tooltip_RPGSkillTree_XPgainBig1	3628753926	RPGSkillTree MP	经验值 +30%%
+c	Tooltip	Tooltip_RPGSkillTree_XPgainBig1	3826426915	ProjectRPGExpanded	经验值 +30%%
+c	Tooltip	Tooltip_RPGSkillTree_XPgainBig2	3628753926	RPGSkillTree MP	经验值 +30%%
+c	Tooltip	Tooltip_RPGSkillTree_XPgainBig2	3826426915	ProjectRPGExpanded	经验值 +30%%
+c	Tooltip	Tooltip_RPGSkillTree_XPgainBig3	3628753926	RPGSkillTree MP	经验值 +30%%
+c	Tooltip	Tooltip_RPGSkillTree_XPgainBig3	3826426915	ProjectRPGExpanded	经验值 +30%%
+c	Tooltip	Tooltip_RPGSkillTree_XPgainBig4	3628753926	RPGSkillTree MP	经验值 +30%%
+c	Tooltip	Tooltip_RPGSkillTree_XPgainBig4	3826426915	ProjectRPGExpanded	经验值 +30%%
+c	Tooltip	Tooltip_RPGSkillTree_XPgainBig5	3628753926	RPGSkillTree MP	经验值 +30%%
+c	Tooltip	Tooltip_RPGSkillTree_XPgainBig5	3826426915	ProjectRPGExpanded	经验值 +30%%
 c	Tooltip	Tooltip_Recipe_KeyBlank	3640448510	Fluffy's Key Blank	使用任意钥匙和10件金银首饰制作钥匙坯
 c	Tooltip	Tooltip_Recipe_KeyBlank	3640448510	Fluffy's Key Blank - Easy	使用任意钥匙制作钥匙坯
 c	Tooltip	Tooltip_Recipe_KeyBlank	3640448510	Fluffy's Key Blank - Realistic	使用任意钥匙和任意小锉刀制作钥匙坯
@@ -6046,28 +6284,62 @@ c	UI	UI_MM_opt_restAt	3781941980	AutoAllBETA	耐力降至该值时休息
 c	UI	UI_MM_opt_resumeAt	3775968752	MuscleManager	耐力恢复至该值时继续 (%%)
 c	UI	UI_MM_opt_resumeAt	3777237134	AutoAll	耐力恢复至该值时继续
 c	UI	UI_MM_opt_resumeAt	3781941980	AutoAllBETA	耐力恢复至该值时继续
+c	UI	UI_RPG_Cancle	3628753926	RPGSkillTree MP	取消
+c	UI	UI_RPG_Cancle	3826426915	ProjectRPGExpanded	取消
+c	UI	UI_RPG_Enhance_BroadcastSuccess	3628753926	RPGSkillTree MP	有人成功强化到 +%d.
+c	UI	UI_RPG_Enhance_BroadcastSuccess	3826426915	ProjectRPGExpanded	有人成功强化到 +%s.
+c	UI	UI_RPG_Enhance_Success_Normal	3628753926	RPGSkillTree MP	强化成功! +%d
+c	UI	UI_RPG_Enhance_Success_Normal	3826426915	ProjectRPGExpanded	强化成功! +%s
+c	UI	UI_RPG_Enhance_Success_Sacrifice	3628753926	RPGSkillTree MP	强化成功 (祭品)! +%d
+c	UI	UI_RPG_Enhance_Success_Sacrifice	3826426915	ProjectRPGExpanded	强化成功 (祭品)! +%s
 c	UI	UI_RPG_Status_AccumulatedRemain	3621388762	RPGSkillTree	蓄力: %.1f 小时
 c	UI	UI_RPG_Status_AccumulatedRemain	3628753926	RPGSkillTree MP	蓄力: %.1f 小时
-c	UI	UI_RPG_Status_BoxRareChance	3621388762	RPGSkillTree	随机箱稀有几率
-c	UI	UI_RPG_Status_BoxRareChance	3628753926	RPGSkillTree MP	随机箱稀有几率
+c	UI	UI_RPG_Status_AccumulatedRemain	3826426915	ProjectRPGExpanded	蓄力: %%.1f 小时
+c	UI	UI_RPG_Status_BoxRareChance	3621388762	RPGSkillTree	随机箱稀有概率
+c	UI	UI_RPG_Status_BoxRareChance	3628753926	RPGSkillTree MP	随机箱稀有概率
+c	UI	UI_RPG_Status_BoxRareChance	3826426915	ProjectRPGExpanded	随机箱稀有概率
 c	UI	UI_RPG_Status_CarryWeight	3621388762	RPGSkillTree	负重
 c	UI	UI_RPG_Status_CarryWeight	3628753926	RPGSkillTree MP	负重
-c	UI	UI_RPG_Status_ExtraLootChance	3621388762	RPGSkillTree	额外搜索几率
-c	UI	UI_RPG_Status_ExtraLootChance	3628753926	RPGSkillTree MP	额外搜索几率
-c	UI	UI_RPG_Status_InfectionImmune	3621388762	RPGSkillTree	僵尸感染免疫
-c	UI	UI_RPG_Status_InfectionImmune	3628753926	RPGSkillTree MP	僵尸感染免疫
-c	UI	UI_RPG_Status_LootChance	3621388762	RPGSkillTree	搜索几率
-c	UI	UI_RPG_Status_LootChance	3628753926	RPGSkillTree MP	搜索几率
-c	UI	UI_RPG_Status_SprintKnockdown	3621388762	RPGSkillTree	冲刺击倒 : 就绪
-c	UI	UI_RPG_Status_SprintKnockdown	3628753926	RPGSkillTree MP	冲刺击倒 : 就绪
-c	UI	UI_RPG_Status_StaminaDrain	3621388762	RPGSkillTree	体力消耗
-c	UI	UI_RPG_Status_StaminaDrain	3628753926	RPGSkillTree MP	体力消耗
-c	UI	UI_RPG_Status_StaminaRegen	3621388762	RPGSkillTree	体力恢复
-c	UI	UI_RPG_Status_StaminaRegen	3628753926	RPGSkillTree MP	体力恢复
+c	UI	UI_RPG_Status_CarryWeight	3826426915	ProjectRPGExpanded	负重
+c	UI	UI_RPG_Status_ExtraLootChance	3621388762	RPGSkillTree	额外搜刮概率
+c	UI	UI_RPG_Status_ExtraLootChance	3628753926	RPGSkillTree MP	额外搜刮概率
+c	UI	UI_RPG_Status_ExtraLootChance	3826426915	ProjectRPGExpanded	额外搜刮概率
+c	UI	UI_RPG_Status_InfectionImmune	3621388762	RPGSkillTree	免疫僵尸感染
+c	UI	UI_RPG_Status_InfectionImmune	3628753926	RPGSkillTree MP	免疫僵尸感染
+c	UI	UI_RPG_Status_InfectionImmune	3826426915	ProjectRPGExpanded	免疫僵尸感染
+c	UI	UI_RPG_Status_LootChance	3621388762	RPGSkillTree	搜刮概率
+c	UI	UI_RPG_Status_LootChance	3628753926	RPGSkillTree MP	搜刮概率
+c	UI	UI_RPG_Status_LootChance	3826426915	ProjectRPGExpanded	搜刮概率
+c	UI	UI_RPG_Status_RandomboxPrice	3621388762	RPGSkillTree	随机箱价格 -%s 经验
+c	UI	UI_RPG_Status_RandomboxPrice	3826426915	ProjectRPGExpanded	随机箱费用 -%%s XP
+c	UI	UI_RPG_Status_SprintKnockdown	3621388762	RPGSkillTree	冲刺撞倒: 就绪
+c	UI	UI_RPG_Status_SprintKnockdown	3628753926	RPGSkillTree MP	冲刺撞倒: 就绪
+c	UI	UI_RPG_Status_SprintKnockdown	3826426915	ProjectRPGExpanded	冲刺撞倒: 就绪
+c	UI	UI_RPG_Status_StaminaDrain	3621388762	RPGSkillTree	耐力消耗
+c	UI	UI_RPG_Status_StaminaDrain	3628753926	RPGSkillTree MP	耐力消耗
+c	UI	UI_RPG_Status_StaminaDrain	3826426915	ProjectRPGExpanded	耐力消耗
+c	UI	UI_RPG_Status_StaminaRegen	3621388762	RPGSkillTree	耐力恢复
+c	UI	UI_RPG_Status_StaminaRegen	3628753926	RPGSkillTree MP	耐力恢复
+c	UI	UI_RPG_Status_StaminaRegen	3826426915	ProjectRPGExpanded	耐力恢复
+c	UI	UI_RPG_Status_StompDamage	3621388762	RPGSkillTree	践踏伤害 +100%%
+c	UI	UI_RPG_Status_StompDamage	3628753926	RPGSkillTree MP	践踏伤害 +100%%
+c	UI	UI_RPG_Status_StompDamage	3826426915	ProjectRPGExpanded	践踏伤害 +100%%
+c	UI	UI_RPG_Status_UnhappyDecrease	3621388762	RPGSkillTree	忧郁自动减轻
+c	UI	UI_RPG_Status_UnhappyDecrease	3826426915	ProjectRPGExpanded	忧郁减轻
+c	UI	UI_RPG_Status_VehicleCollision	3621388762	RPGSkillTree	车辆碰撞伤害
+c	UI	UI_RPG_Status_VehicleCollision	3826426915	ProjectRPGExpanded	车辆碰撞
+c	UI	UI_RPG_Status_VehicleDurability	3621388762	RPGSkillTree	车辆耐久损耗
+c	UI	UI_RPG_Status_VehicleDurability	3826426915	ProjectRPGExpanded	车辆耐用度
+c	UI	UI_RPG_Status_VehicleHP	3621388762	RPGSkillTree	车辆马力
+c	UI	UI_RPG_Status_VehicleHP	3826426915	ProjectRPGExpanded	车辆耐久度
+c	UI	UI_RPG_Status_WorkSpeed	3621388762	RPGSkillTree	工作速度
+c	UI	UI_RPG_Status_WorkSpeed	3826426915	ProjectRPGExpanded	工作速度
 c	UI	UI_RPG_Status_XPBonus2	3621388762	RPGSkillTree	经验加成
-c	UI	UI_RPG_Status_XPBonus2	3628753926	RPGSkillTree MP	经验
+c	UI	UI_RPG_Status_XPBonus2	3628753926	RPGSkillTree MP	经验值
+c	UI	UI_RPG_Status_XPBonus2	3826426915	ProjectRPGExpanded	经验值
 c	UI	UI_RPG_Status_XPGain	3621388762	RPGSkillTree	经验
-c	UI	UI_RPG_Status_XPGain	3628753926	RPGSkillTree MP	经验获取
+c	UI	UI_RPG_Status_XPGain	3628753926	RPGSkillTree MP	经验值获得量
+c	UI	UI_RPG_Status_XPGain	3826426915	ProjectRPGExpanded	经验值获得量
 c	UI	UI_Saying_1	3494803855	HephasVitamines	我已经能感觉到维生素开始起作用了.
 c	UI	UI_Saying_1	3580511016	SCP Pack	...妈的. 这不对劲.
 c	UI	UI_Saying_10	3494803855	HephasVitamines	维生素来救场了!

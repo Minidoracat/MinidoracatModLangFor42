@@ -13,7 +13,7 @@ tracker.py — MinidoracatModLangFor42 雙上游追蹤器（PZ B42 如一模組�
   * 純標準函式庫（urllib / subprocess / hashlib）→ 供 `uv run scripts/tracker.py` 直接執行，CI 免裝依賴。
   * API client 免 key 為主（研究實證端點無 key 參數）；STEAM_API_KEY 為設定選項、非 429 解藥（附加而已）。
   * 交易順序：取數 → diff → 開/更 issue → 最後 commit 成功子集 state；--dry-run 保證零 issue 零 commit。
-  * 核心邏輯（diff / issue 冪等 / git 重試）皆以可注入依賴實作，供內建 self-test 二十三情境 mock 驗證。
+  * 核心邏輯（diff / issue 冪等 / git 重試）皆以可注入依賴實作，供內建 self-test 二十四情境 mock 驗證。
 
 命令（uv run scripts/tracker.py <命令>）：
   as1-list       擷取 As1 網站模組清單 → sources/as1_modlist.json（參考快照），並把標「正常」與 split 已歸屬、
@@ -26,7 +26,7 @@ tracker.py — MinidoracatModLangFor42 雙上游追蹤器（PZ B42 如一模組�
   check          僅打 API 查時間戳，寫 changed 清單 artifact（workflow check job；無寫權限）
   diff           讀 changed，下載+裁剪+抽取+diff，寫 diffs artifact（workflow download job；無 GitHub 權限）
   issue          讀 diffs，列 open issue 冪等開/更，commit 成功子集 state（workflow issue+state job）
-  self-test      內建二十三情境 mock 測試
+  self-test      內建二十四情境 mock 測試
 """
 from __future__ import annotations
 
@@ -1211,6 +1211,25 @@ def extract_corpus(mod_dir: Path, lang: str = "EN") -> list[tuple[str, str, str,
     return _iter_translate_records(mod_dir, lang) + _iter_script_records(mod_dir)
 
 
+# MOD 的 Lua 直接讀自家 Translate 檔來回答的鍵前綴：本包的 JSON 蓋不進去，不進語料。
+SELF_READ_KEYS = {
+    # Umbrella PDA：整份複製 Survivor PDA 的文字再改人名（`zzz_UmbrellaOS_Lang.lua` 的 `isOurs`／
+    # `getText`），照收會多出約 3,450 筆與 3826426915 的假 owner 衝突。
+    "3848809191": ("UI_PRPGE_", "UI_RPG_", "Tooltip_RPGSkillTree_"),
+    # Survivor PDA Orchestrator：`SPDO/Locale.lua` 的 `L.Code()` 只回 PTBR 或 EN。
+    "3833288237": ("UI_PRPGE_SPDO_", "UI_PRPGE_Config_SPDO_", "UI_PRPGE_ConfigTip_SPDO_"),
+}
+
+
+def drop_self_read(
+    wid: str, records: list[tuple[str, str, str, str]]
+) -> list[tuple[str, str, str, str]]:
+    prefixes = SELF_READ_KEYS.get(wid)
+    if not prefixes:
+        return records
+    return [r for r in records if r[0] != "translate_en" or not r[2].startswith(prefixes)]
+
+
 def extract_mod_ids(mod_dir: Path) -> list[str]:
     """下載內容中引擎可見的 mod ID（`mods/<root>/<分支>/mod.info` 的 `id=`）。
 
@@ -2317,7 +2336,7 @@ def _diff_changed(changed, watchlist, steamcmd, install_dir, corpus_state, attri
                 if plan:
                     plans.append(plan)
             else:
-                new_records = extract_corpus(item_dir, "EN")
+                new_records = drop_self_read(wid, extract_corpus(item_dir, "EN"))
                 mod_ids = items.get(wid, {}).get("mod_ids", [])
                 old_recs = (corpus_state.get("mods", {}).get(wid) or {}).get("records")
                 if not new_records and isinstance(old_recs, dict) and old_recs:
@@ -3207,7 +3226,7 @@ def cmd_backfill_en(args) -> int:
                 print(f"  ⚠️ 下載失敗，跳過（可重跑）：{wid}", file=sys.stderr)
                 failed.append(wid)
                 continue
-            records = extract_corpus(item_dir)
+            records = drop_self_read(wid, extract_corpus(item_dir))
             plan, new_state = build_layer_a_plan(
                 wid, mod_ids, records, corpus_state, attribution)
             found_ids = extract_mod_ids(item_dir)
@@ -3276,11 +3295,11 @@ def cmd_backfill_en(args) -> int:
 
 
 # ============================================================
-# 命令：self-test（二十三情境 mock 測試，assert-based）
+# 命令：self-test（二十四情境 mock 測試，assert-based）
 # ============================================================
 def cmd_self_test() -> int:
     print("=" * 60)
-    print("self-test：二十三情境 mock 測試")
+    print("self-test：二十四情境 mock 測試")
     print("=" * 60)
 
     def rec(kind, rel, key, val):
@@ -4411,7 +4430,16 @@ def cmd_self_test() -> int:
     assert p23 is None, "情境23：11→13 只多 script_key 且只差大小寫卻開 issue"
     print("  ✅ 情境23 rid 路徑大小寫正規化：owner／檔名不變、12→13 與 11→13 不開假 issue、真變更照開")
 
-    print("\n✅ self-test 二十三情境全通過。")
+    # 情境 24：MOD 自己讀檔回答的鍵不進語料；同 MOD 的其他鍵、別的 MOD 的同名鍵照收。
+    recs24 = [rec("translate_en", json22, "UI_PRPGE_A", "A"),
+              rec("translate_en", json22, "Tooltip_RPGSkillTree_A", "A"),
+              rec("translate_en", json22, "Sandbox_UOS_A", "A"),
+              rec("script_key", rel22, "Tooltip_RPGSkillTree_A", "Tooltip_RPGSkillTree_A")]
+    assert drop_self_read("3848809191", recs24) == recs24[2:], "情境24：自讀鍵沒濾掉，或濾過頭"
+    assert drop_self_read("3826426915", recs24) == recs24, "情境24：濾到別的 MOD"
+    print("  ✅ 情境24 自讀鍵：Umbrella PDA 等 MOD 自己讀檔的文字不進語料，其他鍵與其他 MOD 不受影響")
+
+    print("\n✅ self-test 二十四情境全通過。")
     return 0
 
 
@@ -4427,7 +4455,7 @@ def main() -> None:
   uv run scripts/tracker.py as1-list               # 擷取 As1 網站名單（參考快照），As1 支援的 MOD 補登進名冊
   uv run scripts/tracker.py gen-watchlist          # metadata ∪ registry active → watchlist.json（含 As1）
   uv run scripts/tracker.py --dry-run --limit 5    # 真打 API 查 5 個時間戳，不下載/不開 issue
-  uv run scripts/tracker.py self-test              # 二十三情境 mock 測試
+  uv run scripts/tracker.py self-test              # 二十四情境 mock 測試
   uv run scripts/tracker.py check  --out c.json    # workflow check job
   uv run scripts/tracker.py diff   --in c.json --out d.json --steamcmd <path>
   uv run scripts/tracker.py issue  --in d.json     # workflow issue+state job

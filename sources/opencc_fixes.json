@@ -3770,6 +3770,48 @@
       ],
       "reason": "2026-12-25 #1890 條件譯文裁決 keep：食物保存（preservation），非資料儲存",
       "ch_value": "c496de800d1ea342"
+    },
+    "UI.json|UI_PRPGE_Surv_n_chef_B": {
+      "patterns": [
+        "菜(\\s*)單"
+      ],
+      "reason": "2026-12-30 卡 #838 裁決 keep：餐飲菜單（廚師列今天的菜），不是介面選單",
+      "ch_value": "24afc68a3c4f6cc6"
+    },
+    "UI.json|UI_PRPGE_Surv_n_chef_S": {
+      "patterns": [
+        "菜(\\s*)單"
+      ],
+      "reason": "2026-12-30 卡 #838 裁決 keep：餐飲菜單（廚師列今天的菜），不是介面選單",
+      "ch_value": "3a8d9cf0b6fd23fd"
+    },
+    "UI.json|UI_PRPGE_ZombieRule_Eagle": {
+      "patterns": [
+        "^鷹眼$|['「]鷹眼['」]|鷹眼特[質性]|特質雜誌-鷹眼"
+      ],
+      "reason": "2026-12-30 卡 #838 裁決 keep：殭屍視覺設定值，照本體翻譯包沙盒 Sandbox_ZSight_option1「鷹眼」，不是特質",
+      "ch_value": "7f5bb4a44be1448a"
+    },
+    "UI.json|UI_PRPGE_ZombieRule_StrengthWeak": {
+      "patterns": [
+        "^虛弱$|['「]虛弱['」]|(?<!脾胃)(?<!身體)虛弱特[質性]|特質雜誌-虛弱"
+      ],
+      "reason": "2026-12-30 卡 #838 裁決 keep：殭屍力量設定值，照本體翻譯包沙盒 Sandbox_ZStrength_option3「虛弱」，不是特質",
+      "ch_value": "c096ac098284336c"
+    },
+    "UI.json|UI_PRPGE_Class_MK": {
+      "patterns": [
+        "^神射手$|['「]神射手['」]|神射手特[質性]|特質雜誌-神射手"
+      ],
+      "reason": "2026-12-30 卡 #838 裁決 keep：Survivor PDA 自己的職業名（共 28 處「神射手」），不是本體特質",
+      "ch_value": "a0b822152e5bf5f0"
+    },
+    "UI.json|UI_PRPGE_TraderFarmer": {
+      "patterns": [
+        "^農夫$|['「]農夫['」]|農夫特[質性]|特質雜誌-農夫"
+      ],
+      "reason": "2026-12-30 卡 #838 裁決 keep：商人 Hank 的頭銜，不是本體職業",
+      "ch_value": "df8a2ec130a4f71e"
     }
   }
 }

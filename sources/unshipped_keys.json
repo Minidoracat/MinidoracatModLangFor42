@@ -1402,19 +1402,19 @@
    "reason": "2026-08-29 #303：AmmoConverter 多個可獨立啟用的 owner 以同鍵表示不同口徑（Convert to Box of 7.62 Rounds vs Convert to Box of 7.62x39mm Rounds vs Convert to Box of 7.62x51 Rounds），口徑是承重資訊，不能用模糊「彈藥」掩蓋，沒有誠實中性譯名。各方均有可載入 JSON EN，抑制後顯示各自正確英文。"
   },
   "Tooltip.json|Tooltip_RPGSkillTree_Dew_Beaded_Ring_Legendary": {
-   "as1_value": "[Rare]<br>This artifact is beaded with dew.<br>Thirst - 10%",
-   "owner_signature": "d45e7449d2bed637",
-   "reason": "RPGSkillTree 單人版(3621388762)與 MP 版(3628753926)同鍵不同數值；As1 收的是單人版的值，MP 玩家看到的數字是錯的。刪去數值只留效果方向，對兩版皆真。 且單人版 [Legendary]、MP 版 [Rare]，稀有度標籤本身就分歧，刪掉會讓 <br> 段落開頭留空，無誠實交集。兩版皆為 _EN.txt 死檔，抑制後顯示字面鍵名（已接受的殘留）。"
+   "as1_value": "[神话]<br>装备时减少 30%% 口渴累积.",
+   "owner_signature": "6369caa71d8ae794",
+   "reason": "2026-12-30 卡 #838：Survivor PDA（3826426915）沿用舊技能樹 MOD 的鍵名，內容改寫成另一個效果（例如「鮮血收集者」變「鮮血鍛造」、[Legendary] 變 [Mythic] 且數值不同），沒有對每個 MOD 都成立的中性譯文，不出貨；各 MOD 的譯文走條件譯文。（先前：RPGSkillTree 單人版(3621388762)與 MP 版(3628753926)同鍵不同數值；As1 收的是單人版的值，MP 玩家看到的數字是錯的。刪去數值只留效果方向，對兩版皆真。 且單人版 [Legendary]、MP 版 [Rare]，稀有度標籤本身就分歧，刪掉會讓 <br> 段落開頭留空，無誠實交集。兩版皆為 _EN.txt 死檔，抑制後顯示字面鍵名（已接受的殘留）。）"
   },
   "Tooltip.json|Tooltip_RPGSkillTree_Necklace_of_Memories_Rare": {
    "as1_value": "[稀有]<br>这条项链充满了智慧.<br>经验 +15%%",
-   "owner_signature": "d45ad76d270ad8c6",
-   "reason": "單人版 [Rare] vs MP 版 [Normal]，數值同為 XP +15%% 但稀有度標籤分歧；刪標籤會讓 <br> 段落開頭留空，無誠實交集。兩版皆為 _EN.txt 死檔，抑制後顯示字面鍵名（已接受的殘留）。"
+   "owner_signature": "90ce4bfc732ee2a4",
+   "reason": "2026-12-30 卡 #838：Survivor PDA（3826426915）沿用舊技能樹 MOD 的鍵名，內容改寫成另一個效果（例如「鮮血收集者」變「鮮血鍛造」、[Legendary] 變 [Mythic] 且數值不同），沒有對每個 MOD 都成立的中性譯文，不出貨；各 MOD 的譯文走條件譯文。（先前：單人版 [Rare] vs MP 版 [Normal]，數值同為 XP +15%% 但稀有度標籤分歧；刪標籤會讓 <br> 段落開頭留空，無誠實交集。兩版皆為 _EN.txt 死檔，抑制後顯示字面鍵名（已接受的殘留）。）"
   },
   "Tooltip.json|Tooltip_RPGSkillTree_Necklace_of_Strength_Rare": {
-   "as1_value": "[Normal]<br>This necklace overflows with strength.<br>Weight + 15%",
-   "owner_signature": "bdc233134fac60ab",
-   "reason": "單人版 [Rare] vs MP 版 [Normal]，數值同為 Weight +15%% 但稀有度標籤分歧；刪標籤會讓 <br> 段落開頭留空，無誠實交集。兩版皆為 _EN.txt 死檔，抑制後顯示字面鍵名（已接受的殘留）。"
+   "as1_value": "[稀有]<br>这条项链满溢着力量.<br>负重 +15%%",
+   "owner_signature": "f0a2fc8242c5d62a",
+   "reason": "2026-12-30 卡 #838：Survivor PDA（3826426915）沿用舊技能樹 MOD 的鍵名，內容改寫成另一個效果（例如「鮮血收集者」變「鮮血鍛造」、[Legendary] 變 [Mythic] 且數值不同），沒有對每個 MOD 都成立的中性譯文，不出貨；各 MOD 的譯文走條件譯文。（先前：單人版 [Rare] vs MP 版 [Normal]，數值同為 Weight +15%% 但稀有度標籤分歧；刪標籤會讓 <br> 段落開頭留空，無誠實交集。兩版皆為 _EN.txt 死檔，抑制後顯示字面鍵名（已接受的殘留）。）"
   },
   "IG_UI.json|IGUI_VehicleNamefhq85Vanagon": {
    "as1_value": "",
@@ -6105,6 +6105,126 @@
   "IG_UI.json|IGUI_KnoxTB_w_bar_tab_Want": {
    "as1_value": "画面变暗并打开另一场景: 酒吧, 营地, 再回到酒吧.",
    "reason": "2026-10-22 使用者裁定（#996）測試台鍵不翻、不出貨（第六類：讀鍵的程式不隨 Workshop 版發布）：Knox Inventory 的 KnoxTestBench.lua 不在 Workshop 內容。2026-12-04 As1 v3.15.0 新收此鍵，照裁定登記。"
+  },
+  "Tooltip.json|Tooltip_RPGSkillTree_Forest_Earrings_Legendary": {
+   "as1_value": "[传说]<br>这对耳环散发着森林的气息.<br>降低饥饿",
+   "owner_signature": "badb52e33b9deb85",
+   "reason": "2026-12-30 卡 #838：Survivor PDA（3826426915）沿用舊技能樹 MOD 的鍵名，內容改寫成另一個效果（例如「鮮血收集者」變「鮮血鍛造」、[Legendary] 變 [Mythic] 且數值不同），沒有對每個 MOD 都成立的中性譯文，不出貨；各 MOD 的譯文走條件譯文。"
+  },
+  "Tooltip.json|Tooltip_RPGSkillTree_GravityAdaptation_1": {
+   "as1_value": "[重力适应]",
+   "owner_signature": "c7405942962ddc90",
+   "reason": "2026-12-30 卡 #838：Survivor PDA（3826426915）沿用舊技能樹 MOD 的鍵名，內容改寫成另一個效果（例如「鮮血收集者」變「鮮血鍛造」、[Legendary] 變 [Mythic] 且數值不同），沒有對每個 MOD 都成立的中性譯文，不出貨；各 MOD 的譯文走條件譯文。"
+  },
+  "Tooltip.json|Tooltip_RPGSkillTree_Necklace_of_Memories_Legendary": {
+   "as1_value": "[传说]<br>这条项链充满了智慧.<br>经验 +50%%",
+   "owner_signature": "e00144dbfbe21ee9",
+   "reason": "2026-12-30 卡 #838：Survivor PDA（3826426915）沿用舊技能樹 MOD 的鍵名，內容改寫成另一個效果（例如「鮮血收集者」變「鮮血鍛造」、[Legendary] 變 [Mythic] 且數值不同），沒有對每個 MOD 都成立的中性譯文，不出貨；各 MOD 的譯文走條件譯文。"
+  },
+  "Tooltip.json|Tooltip_RPGSkillTree_Necklace_of_Strength_Legendary": {
+   "as1_value": "[传说]<br>这条项链洋溢着力量.<br>负重 +30%%",
+   "owner_signature": "45a89c3e8c82b686",
+   "reason": "2026-12-30 卡 #838：Survivor PDA（3826426915）沿用舊技能樹 MOD 的鍵名，內容改寫成另一個效果（例如「鮮血收集者」變「鮮血鍛造」、[Legendary] 變 [Mythic] 且數值不同），沒有對每個 MOD 都成立的中性譯文，不出貨；各 MOD 的譯文走條件譯文。"
+  },
+  "Tooltip.json|Tooltip_RPGSkillTree_Start_2": {
+   "as1_value": "技能树的核心. 所有路线都从这里开始.",
+   "owner_signature": "9ee22b9ba7c843e6",
+   "reason": "2026-12-30 卡 #838：Survivor PDA（3826426915）沿用舊技能樹 MOD 的鍵名，內容改寫成另一個效果（例如「鮮血收集者」變「鮮血鍛造」、[Legendary] 變 [Mythic] 且數值不同），沒有對每個 MOD 都成立的中性譯文，不出貨；各 MOD 的譯文走條件譯文。"
+  },
+  "UI.json|UI_RPG_Status_VehicleHP": {
+   "as1_value": "车辆马力",
+   "owner_signature": "492f7a9e643b93f1",
+   "reason": "2026-12-30 卡 #838：Survivor PDA（3826426915）沿用舊技能樹 MOD 的鍵名，內容改寫成另一個效果（例如「鮮血收集者」變「鮮血鍛造」、[Legendary] 變 [Mythic] 且數值不同），沒有對每個 MOD 都成立的中性譯文，不出貨；各 MOD 的譯文走條件譯文。"
+  },
+  "Tooltip.json|Tooltip_RPGSkillTree_BloodCollector_1": {
+   "as1_value": "[鲜血收集者]",
+   "owner_signature": "10306de496a4f847",
+   "reason": "2026-12-30 卡 #838：Survivor PDA（3826426915）沿用舊技能樹 MOD 的鍵名，內容改寫成另一個效果（例如「鮮血收集者」變「鮮血鍛造」、[Legendary] 變 [Mythic] 且數值不同），沒有對每個 MOD 都成立的中性譯文，不出貨；各 MOD 的譯文走條件譯文。"
+  },
+  "Tooltip.json|Tooltip_RPGSkillTree_BloodCollector_2": {
+   "as1_value": "解锁能力: 有低概率从僵尸身上收集到邪恶之血.",
+   "owner_signature": "f26e9a323a37f63f",
+   "reason": "2026-12-30 卡 #838：Survivor PDA（3826426915）沿用舊技能樹 MOD 的鍵名，內容改寫成另一個效果（例如「鮮血收集者」變「鮮血鍛造」、[Legendary] 變 [Mythic] 且數值不同），沒有對每個 MOD 都成立的中性譯文，不出貨；各 MOD 的譯文走條件譯文。"
+  },
+  "Tooltip.json|Tooltip_RPGSkillTree_BloodCollector_3": {
+   "as1_value": "邪恶之血可以注入武器来强化武器.",
+   "owner_signature": "2b6a0929b3623565",
+   "reason": "2026-12-30 卡 #838：Survivor PDA（3826426915）沿用舊技能樹 MOD 的鍵名，內容改寫成另一個效果（例如「鮮血收集者」變「鮮血鍛造」、[Legendary] 變 [Mythic] 且數值不同），沒有對每個 MOD 都成立的中性譯文，不出貨；各 MOD 的譯文走條件譯文。"
+  },
+  "Tooltip.json|Tooltip_RPGSkillTree_BloodCollector_4": {
+   "as1_value": "饥饿 +10%%",
+   "owner_signature": "c304bdffff4f0ff8",
+   "reason": "2026-12-30 卡 #838：Survivor PDA（3826426915）沿用舊技能樹 MOD 的鍵名，內容改寫成另一個效果（例如「鮮血收集者」變「鮮血鍛造」、[Legendary] 變 [Mythic] 且數值不同），沒有對每個 MOD 都成立的中性譯文，不出貨；各 MOD 的譯文走條件譯文。"
+  },
+  "Tooltip.json|Tooltip_RPGSkillTree_MemoryStone_1": {
+   "as1_value": "[记忆石]",
+   "owner_signature": "aea90c8728e5603b",
+   "reason": "2026-12-30 卡 #838：Survivor PDA（3826426915）沿用舊技能樹 MOD 的鍵名，內容改寫成另一個效果（例如「鮮血收集者」變「鮮血鍛造」、[Legendary] 變 [Mythic] 且數值不同），沒有對每個 MOD 都成立的中性譯文，不出貨；各 MOD 的譯文走條件譯文。"
+  },
+  "Tooltip.json|Tooltip_RPGSkillTree_MemoryStone_2": {
+   "as1_value": "解锁记忆石, 让你可以存储与恢复经验值.",
+   "owner_signature": "712402a64ffeaeed",
+   "reason": "2026-12-30 卡 #838：Survivor PDA（3826426915）沿用舊技能樹 MOD 的鍵名，內容改寫成另一個效果（例如「鮮血收集者」變「鮮血鍛造」、[Legendary] 變 [Mythic] 且數值不同），沒有對每個 MOD 都成立的中性譯文，不出貨；各 MOD 的譯文走條件譯文。"
+  },
+  "Tooltip.json|Tooltip_RPGSkillTree_MemoryStone_3": {
+   "as1_value": "可以从僵尸身上以极低的掉落率获得.",
+   "owner_signature": "711d0f11eea16185",
+   "reason": "2026-12-30 卡 #838：Survivor PDA（3826426915）沿用舊技能樹 MOD 的鍵名，內容改寫成另一個效果（例如「鮮血收集者」變「鮮血鍛造」、[Legendary] 變 [Mythic] 且數值不同），沒有對每個 MOD 都成立的中性譯文，不出貨；各 MOD 的譯文走條件譯文。"
+  },
+  "Tooltip.json|Tooltip_RPGSkillTree_MemoryStone_4": {
+   "as1_value": "等级超过 30 之后就无法使用记忆恢复.",
+   "owner_signature": "adba9f054c89ce57",
+   "reason": "2026-12-30 卡 #838：Survivor PDA（3826426915）沿用舊技能樹 MOD 的鍵名，內容改寫成另一個效果（例如「鮮血收集者」變「鮮血鍛造」、[Legendary] 變 [Mythic] 且數值不同），沒有對每個 MOD 都成立的中性譯文，不出貨；各 MOD 的譯文走條件譯文。"
+  },
+  "Tooltip.json|Tooltip_RPGSkillTree_Moonlit_Earring_Legendary": {
+   "as1_value": "[传说]<br>这件神器注入了月光.<br>耐力消耗 -10%%",
+   "owner_signature": "f94bfe800f18a5b6",
+   "reason": "2026-12-30 卡 #838：Survivor PDA（3826426915）沿用舊技能樹 MOD 的鍵名，內容改寫成另一個效果（例如「鮮血收集者」變「鮮血鍛造」、[Legendary] 變 [Mythic] 且數值不同），沒有對每個 MOD 都成立的中性譯文，不出貨；各 MOD 的譯文走條件譯文。"
+  },
+  "Tooltip.json|Tooltip_RPGSkillTree_SacrificeCollector_1": {
+   "as1_value": "[祭品收集者]",
+   "owner_signature": "5cdfe343c286ed5d",
+   "reason": "2026-12-30 卡 #838：Survivor PDA（3826426915）沿用舊技能樹 MOD 的鍵名，內容改寫成另一個效果（例如「鮮血收集者」變「鮮血鍛造」、[Legendary] 變 [Mythic] 且數值不同），沒有對每個 MOD 都成立的中性譯文，不出貨；各 MOD 的譯文走條件譯文。"
+  },
+  "Tooltip.json|Tooltip_RPGSkillTree_SacrificeCollector_2": {
+   "as1_value": "你有极低的概率从僵尸身上收集到邪恶祭品.",
+   "owner_signature": "cc90cdcee7287152",
+   "reason": "2026-12-30 卡 #838：Survivor PDA（3826426915）沿用舊技能樹 MOD 的鍵名，內容改寫成另一個效果（例如「鮮血收集者」變「鮮血鍛造」、[Legendary] 變 [Mythic] 且數值不同），沒有對每個 MOD 都成立的中性譯文，不出貨；各 MOD 的譯文走條件譯文。"
+  },
+  "Tooltip.json|Tooltip_RPGSkillTree_SacrificeCollector_3": {
+   "as1_value": "这些邪恶祭品可以用来辅助武器强化.",
+   "owner_signature": "3e611bff6c32d788",
+   "reason": "2026-12-30 卡 #838：Survivor PDA（3826426915）沿用舊技能樹 MOD 的鍵名，內容改寫成另一個效果（例如「鮮血收集者」變「鮮血鍛造」、[Legendary] 變 [Mythic] 且數值不同），沒有對每個 MOD 都成立的中性譯文，不出貨；各 MOD 的譯文走條件譯文。"
+  },
+  "Tooltip.json|Tooltip_RPGSkillTree_SacrificeCollector_4": {
+   "as1_value": "饥饿 +10%%",
+   "owner_signature": "8df8ee790f6f762b",
+   "reason": "2026-12-30 卡 #838：Survivor PDA（3826426915）沿用舊技能樹 MOD 的鍵名，內容改寫成另一個效果（例如「鮮血收集者」變「鮮血鍛造」、[Legendary] 變 [Mythic] 且數值不同），沒有對每個 MOD 都成立的中性譯文，不出貨；各 MOD 的譯文走條件譯文。"
+  },
+  "Tooltip.json|Tooltip_RPGSkillTree_Salvation_BraceletRight_Legendary": {
+   "as1_value": "[传说]<br>疼痛即是救赎.<br>疼痛 - 10%%",
+   "owner_signature": "b1f8106cc3d45861",
+   "reason": "2026-12-30 卡 #838：Survivor PDA（3826426915）沿用舊技能樹 MOD 的鍵名，內容改寫成另一個效果（例如「鮮血收集者」變「鮮血鍛造」、[Legendary] 變 [Mythic] 且數值不同），沒有對每個 MOD 都成立的中性譯文，不出貨；各 MOD 的譯文走條件譯文。"
+  },
+  "Tooltip.json|Tooltip_RPGSkillTree_SoulCollector_1": {
+   "as1_value": "[灵魂收集者]",
+   "owner_signature": "255229222a830024",
+   "reason": "2026-12-30 卡 #838：Survivor PDA（3826426915）沿用舊技能樹 MOD 的鍵名，內容改寫成另一個效果（例如「鮮血收集者」變「鮮血鍛造」、[Legendary] 變 [Mythic] 且數值不同），沒有對每個 MOD 都成立的中性譯文，不出貨；各 MOD 的譯文走條件譯文。"
+  },
+  "Tooltip.json|Tooltip_RPGSkillTree_SoulCollector_2": {
+   "as1_value": "解锁以极低概率从僵尸身上收集邪恶灵魂的能力.",
+   "owner_signature": "801e9346d22146b4",
+   "reason": "2026-12-30 卡 #838：Survivor PDA（3826426915）沿用舊技能樹 MOD 的鍵名，內容改寫成另一個效果（例如「鮮血收集者」變「鮮血鍛造」、[Legendary] 變 [Mythic] 且數值不同），沒有對每個 MOD 都成立的中性譯文，不出貨；各 MOD 的譯文走條件譯文。"
+  },
+  "Tooltip.json|Tooltip_RPGSkillTree_SoulCollector_3": {
+   "as1_value": "这些邪恶灵魂可以用来修复武器.",
+   "owner_signature": "782efcd36967f8d1",
+   "reason": "2026-12-30 卡 #838：Survivor PDA（3826426915）沿用舊技能樹 MOD 的鍵名，內容改寫成另一個效果（例如「鮮血收集者」變「鮮血鍛造」、[Legendary] 變 [Mythic] 且數值不同），沒有對每個 MOD 都成立的中性譯文，不出貨；各 MOD 的譯文走條件譯文。"
+  },
+  "Tooltip.json|Tooltip_RPGSkillTree_SoulCollector_4": {
+   "as1_value": "饥饿 +10%%",
+   "owner_signature": "d5b9031e9c4e57f5",
+   "reason": "2026-12-30 卡 #838：Survivor PDA（3826426915）沿用舊技能樹 MOD 的鍵名，內容改寫成另一個效果（例如「鮮血收集者」變「鮮血鍛造」、[Legendary] 變 [Mythic] 且數值不同），沒有對每個 MOD 都成立的中性譯文，不出貨；各 MOD 的譯文走條件譯文。"
   }
  }
 }
