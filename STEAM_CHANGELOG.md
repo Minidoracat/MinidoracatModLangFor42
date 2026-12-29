@@ -1,36 +1,34 @@
-[h1][B42]繁體簡體模組翻譯 By Minidoracat 如一漢化組 42.23.0-1.111.0[/h1]
-[i]2026-12-28[/i]
+[h1][B42]繁體簡體模組翻譯 By Minidoracat 如一漢化組 42.23.0-1.112.0[/h1]
+[i]2026-12-29[/i]
 
 [b]English summary[/b]
 [list]
-[*] 2,164 new lines in Traditional and Simplified Chinese for 5 mods, and 13 lines updated after their authors changed the English text.
-[*] Anruisi Town: the in-game computer (news, flyers, tapes, shop and minigames), sandbox options, map labels and new items are translated.
-[*] SenatorMartialArtsCore: 44 new move names are translated, and Dojima Dragon is renamed to Brawler: Dragon.
-[*] DynamicGearRattling, HDs Food Recipes and TrapManager: new settings, recipes and hints are translated.
+[*] 89 new lines in Traditional and Simplified Chinese for 9 mods, and 5 lines updated after their authors changed the English text.
+[*] Bunker Gate: armoured walls with a door or a firing slit, gate names and airlocks are translated.
+[*] Bicycle!, Immersive Snow, Better Building Plus, Better Item Info and others: new options and messages are translated.
 [/list]
 
 [h3]✨ Added[/h3]
 [list]
-[*] [b]補上安瑞斯鎮（Anruisi Town）這次大改版的全部新文字[/b]（2,073 項）。
-[list]
-[*] 電腦：新聞、傳單、錄影帶、電視節目與留言，還有網路商城的商品與說明。
-[*] 電腦小遊戲：Sans 對戰、太空射擊、貪食蛇、踩地雷、撲克牌、問答的規則與按鈕。
-[*] 沙盒選項、地圖上的地名、新武器與彈藥、直升機操作說明。
-[*] 電鋸的右鍵選單會維持英文，作者把這些文字放在遊戲不會讀的位置。
-[/list]
-[*] 補上 SenatorMartialArtsCore 的新招式名稱（44 項）：前踢、側踢、手刀、頂肘、膝擊與連段。
-[*] 補上 DynamicGearRattling 的聲音設定頁（24 項）：背包與裝備晃動聲、音量變化、播放間隔。
-[*] 補上 HDs Food Recipes 的草莓巧克力蛋糕與食譜書的釣魚說明（16 項）、TrapManager 的陷阱距離說明（7 項）。
+[*] [b]補上 Bunker Gate 的新建築與大門新功能[/b]（28 項）：附門或附射擊孔的裝甲牆、替大門取名、兩座大門組成氣閘（一次只開一座）。
+[*] 補上 Bicycle! 的新操作與設定（19 項）：手煞車、翹孤輪、像開車一樣的操控方式、搬運時的重量。
+[*] 補上 Immersive Snow 的堆雪人（15 項）：右鍵選單、裝扮雪人的視窗、沙盒開關。
+[*] 補上 Better Building Plus 的新提示（8 項）：規劃裡有沒人能建造的構件、翻修和現況對不上、玻璃牆分類。
+[*] 補上 Better Item Info 的新資訊（8 項）：食材與調味料能用在哪些料理、看過的書還要多久才能再讀。
+[*] 補上 Vehicle Fluid Logistics Library 的儲槽提示與沙盒設定（5 項）、Dear, Safehouse 的專屬區域提示（3 項）、技能恢復日記的製作分類（1 項）。
 [/list]
 
 [h3]🔄 Changed[/h3]
 [list]
-[*] 4 個模組的作者改了英文，13 項舊譯跟著更新。
+[*] 5 個模組的作者改了英文，5 項舊譯跟著更新。
 [list]
-[*] SenatorMartialArtsCore 的「堂島之龍」改名「鬥毆: 龍」。
-[*] 安瑞斯鎮的直升機教學改成新的操作方式，自動駕駛要離地超過 10 公尺才能啟動。
+[*] 技能恢復日記的自訂資料說明加上「相加」與「合併」兩種寫法，換行處也不再多出反斜線。
+[*] Vehicle Fluid Logistics Library 說明儲槽解除鎖定後，裝錯混合液會失效，要排空並清洗才能再用。
 [/list]
-[*] 安瑞斯鎮軍用背包的「背包槍位」改叫「背包武器欄位」，近戰武器也能掛。
-[*] KR SolarOS 的「攜帶式發電機」改叫「可攜式發電機」，和其他模組的用詞一致。
-[*] 安瑞斯鎮也有 M60，只裝它時會顯示「M60重型機槍」。
+[*] 安瑞斯鎮的 M60 機槍與彈鏈盒換了物品編號，中文名稱跟著移過去（2 項）。
+[/list]
+
+[h3]🔧 Fixed[/h3]
+[list]
+[*] 技能恢復日記的簡中選項名把「ModData」漏寫成「ModDat」。
 [/list]
