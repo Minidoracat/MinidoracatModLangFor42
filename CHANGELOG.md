@@ -4,6 +4,13 @@
 
 格式基於 [Keep a Changelog](https://keepachangelog.com/zh-TW/1.1.0/)，版本號遵循 `{PZ版本}-{Mod主版本}.{次版本}.{修訂}` 格式。
 
+## [Unreleased]
+
+### Changed
+
+- Last Ones Standing: Enhanced [NPC] 指南裡講 24 小時作息表的那一段恢復中文：作者改寫英文後，那段變回了英文。
+  - 補上新的鍛鍊時段與晨練班範本說明。
+
 ## [42.23.0-1.114.0] - 2026-12-30
 
 ### Added
