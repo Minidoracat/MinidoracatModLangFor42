@@ -1,32 +1,35 @@
-[h1][B42]繁體簡體模組翻譯 By Minidoracat 如一漢化組 42.23.0-1.114.0[/h1]
-[i]2026-12-30[/i]
+[h1][B42]繁體簡體模組翻譯 By Minidoracat 如一漢化組 42.23.0-1.115.0[/h1]
+[i]2026-12-31[/i]
 
 [b]English summary[/b]
 [list]
-[*] New: Survivor PDA is now in Traditional and Simplified Chinese (20,925 lines), along with 9 of its add-ons and parts of Umbrella PDA.
-[*] New: Last Ones Standing: Enhanced [NPC] is translated, including its in-game guide (970 lines).
-[*] Radio Trader 4.0 is covered: the new radio window, the PWR-01 rifle and the admin menus.
-[*] New text in six other mods is translated, including Knox Inventory, Upgradeable Storage and Dead Magic.
-[*] 74 older lines were updated because their authors changed the English.
+[*] New: 115 more mods are now in Traditional and Simplified Chinese (41,570 lines), including BADLANDS Media, ZAMAZON TRADING, Kalyndra Vale, Living Hordes and two Last Ones Standing add-ons.
+[*] 17 mods already covered got new text after their updates (1,053 lines), such as Mustang's Traits, KR FriOS Redux and The Only Cure+.
+[*] Simplified Chinese now follows the newer As1 v3.16.0 wording for about 6,370 lines. Traditional Chinese is not affected.
+[*] When several mods share one name for different items, the text now follows the mod you have enabled (440 more names).
+[*] 70 older lines were updated because their authors changed the English.
 [/list]
 
 [h3]✨ Added[/h3]
 [list]
-[*] [b]新收錄 Survivor PDA，整個掌上電腦都有繁簡中文[/b]（20,925 項）。少數寫在程式裡的文字會維持英文。
-[*] [b]新收錄 9 個 Survivor PDA 的附加模組[/b]（2,242 項），以及 Umbrella PDA 能翻的部分（78 項）。
-[*] [b]新收錄 Last Ones Standing: Enhanced [NPC]，介面和遊戲內指南都有繁簡中文[/b]（970 項）。要先裝 Last Ones Standing 本體。
-[*] [b]補上 Radio Trader 4.0 的新內容[/b]（104 項）：新的無線電視窗、PWR-01 能量步槍、武裝外星人、管理員選單。
-[*] 補上 Knox Inventory 的準星提示與試穿預覽（21 項）、Upgradeable Storage 的新設定（20 項）。
-[*] 補上 Vehicle Fluid Logistics Library 的丙烷設定（16 項）、Dead Magic 的家園與標記視窗（13 項）。
-[*] 補上 Project Zomboid Optimiser 的效能分析器新功能（13 項）、Johnson's Motorcycles 的手動換檔（10 項）。
+[*] [b]新收錄 115 個模組的繁簡中文[/b]（41,570 項）：
+[list]
+[*] 影音與劇情：BADLANDS 影音媒體、Kalyndra Vale 魔法戰役、最後的醫院、殭屍大改：生前往事
+[*] 倖存者與殭屍：Last Ones Standing 的 Project Crossed 附加包與 Better Chores、Living Hordes 活屍潮、Project Real Limbs
+[*] 交易與建造：ZAMAZON 網購交易、生存建造模式、裁縫工作臺、遊牧民蒙古包
+[*] 健康與技能：健康系統全面重製、驗屍官、Fallout 4 天賦樹、Vital Signs 隨身筆記本
+[*] 服飾與武器：GOTHLOLA、Brita 護甲包 B42 版、Basic Bitch、炸彈與無人機、FTZ 爆破裝置
+[*] 車輛與飲食：統一推車、[RKC] HMMWV、1973 Winnebago 露營車、Alcohol+ 世界名酒、汽水罐與整箱飲料
+[/list]
+[*] [b]17 個已支援的模組補上更新後的新文字[/b]（1,053 項）：Mustang 特質擴充、KR FriOS Redux、長期保存擴充、The Only Cure+、動態交易等。
+[*] 少數模組把文字寫死在程式或圖片裡，那些會維持英文。完整清單見支援清單。
 [/list]
 
 [h3]🔄 Changed[/h3]
 [list]
-[*] 兩個 RPG 技能樹模組和 Survivor PDA 共用的文字統一名稱（約 100 項），例如「智慧項鍊」改「記憶項鍊」。
-[*] 10 個模組的作者改了英文，74 項舊譯跟著更新。
-[list]
-[*] Radio Trader 的管理員選單拿掉「[除錯]」字樣；針線手下的跑腿改叫「女郎」。
-[*] Second Back Slot 的快捷欄欄位改叫「背部 (額外)」。
-[/list]
+[*] 簡中約 6,370 項改用如一漢化組 v3.16.0 的新版譯文，繁中不受影響。
+[*] 多個模組共用同一個名稱時，會照你啟用的那個模組顯示（新增 440 項），例如兩個技能書模組的書名。
+[*] 7 個模組的作者改了英文，70 項舊譯跟著更新。
+[*] Last Ones Standing: Enhanced 指南裡的作息表段落恢復中文。
+[*] 「右鍵選單清理」設定頁 10 句過時的說明改好，照著字就找得到選單上的選項。
 [/list]
