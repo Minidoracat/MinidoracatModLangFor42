@@ -1,35 +1,34 @@
-[h1][B42]繁體簡體模組翻譯 By Minidoracat 如一漢化組 42.23.0-1.115.0[/h1]
-[i]2026-12-31[/i]
+[h1][B42]繁體簡體模組翻譯 By Minidoracat 如一漢化組 42.23.0-1.116.0[/h1]
+[i]2027-01-01[/i]
 
 [b]English summary[/b]
 [list]
-[*] New: 115 more mods are now in Traditional and Simplified Chinese (41,570 lines), including BADLANDS Media, ZAMAZON TRADING, Kalyndra Vale, Living Hordes and two Last Ones Standing add-ons.
-[*] 17 mods already covered got new text after their updates (1,053 lines), such as Mustang's Traits, KR FriOS Redux and The Only Cure+.
-[*] Simplified Chinese now follows the newer As1 v3.16.0 wording for about 6,370 lines. Traditional Chinese is not affected.
-[*] When several mods share one name for different items, the text now follows the mod you have enabled (440 more names).
-[*] 70 older lines were updated because their authors changed the English.
+[*] New: Knox Event Expanded and NPC Crew are now in Traditional and Simplified Chinese (7,889 lines).
+[*] Last Ones Standing now has full Chinese text (12,038 lines): menus, the in-game guide, sandbox options and what your people say.
+[*] Fixed: Last Ones Standing showed the Project Crossed add-on's rewritten lines even when you did not use that add-on.
+[*] Last Ones Standing: Enhanced now uses the same button names as the main mod.
 [/list]
 
 [h3]✨ Added[/h3]
 [list]
-[*] [b]新收錄 115 個模組的繁簡中文[/b]（41,570 項）：
+[*] [b]新收錄 2 個 NPC 模組的繁簡中文[/b]：
 [list]
-[*] 影音與劇情：BADLANDS 影音媒體、Kalyndra Vale 魔法戰役、最後的醫院、殭屍大改：生前往事
-[*] 倖存者與殭屍：Last Ones Standing 的 Project Crossed 附加包與 Better Chores、Living Hordes 活屍潮、Project Real Limbs
-[*] 交易與建造：ZAMAZON 網購交易、生存建造模式、裁縫工作臺、遊牧民蒙古包
-[*] 健康與技能：健康系統全面重製、驗屍官、Fallout 4 天賦樹、Vital Signs 隨身筆記本
-[*] 服飾與武器：GOTHLOLA、Brita 護甲包 B42 版、Basic Bitch、炸彈與無人機、FTZ 爆破裝置
-[*] 車輛與飲食：統一推車、[RKC] HMMWV、1973 Winnebago 露營車、Alcohol+ 世界名酒、汽水罐與整箱飲料
+[*] Knox Event Expanded 諾克斯事件擴充 NPC（1,224 項）：介面、任務、背景故事與台詞
+[*] NPC Crew（6,665 項）：信標與基地視窗、隊員工作、農牧、生產、砲塔與沙盒說明
 [/list]
-[*] [b]17 個已支援的模組補上更新後的新文字[/b]（1,053 項）：Mustang 特質擴充、KR FriOS Redux、長期保存擴充、The Only Cure+、動態交易等。
-[*] 少數模組把文字寫死在程式或圖片裡，那些會維持英文。完整清單見支援清單。
+[*] [b]Last Ones Standing（1993 倖存者）補齊繁簡中文[/b]（12,038 項），包含介面、遊戲內指南、沙盒選項和隊員說的話。
+[*] Last Ones Standing 的聊天視窗只認得英文命令，所以指南保留英文指令，後面附上中文意思。
+[*] NPC Crew 內建的語言選單如果強制指定語言，會改讀它自己的檔案，那時看不到本包的中文。
+[*] 少數句子寫死在模組程式裡，會維持英文。
 [/list]
 
 [h3]🔄 Changed[/h3]
 [list]
-[*] 簡中約 6,370 項改用如一漢化組 v3.16.0 的新版譯文，繁中不受影響。
-[*] 多個模組共用同一個名稱時，會照你啟用的那個模組顯示（新增 440 項），例如兩個技能書模組的書名。
-[*] 7 個模組的作者改了英文，70 項舊譯跟著更新。
-[*] Last Ones Standing: Enhanced 指南裡的作息表段落恢復中文。
-[*] 「右鍵選單清理」設定頁 10 句過時的說明改好，照著字就找得到選單上的選項。
+[*] Last Ones Standing: Enhanced 的 35 項用詞改成和本體按鈕一致，並補上「製造動靜」「守住這裡」兩個選項的中文。
+[/list]
+
+[h3]🔧 Fixed[/h3]
+[list]
+[*] 只裝 Last Ones Standing、沒裝 Project Crossed 附加包時，1,537 句台詞會顯示成附加包改寫過的版本。現在顯示原句。
+[*] NPC Crew 與 True Companions 共用的 69 個名稱與說明，改成依你啟用的那個模組顯示。
 [/list]
