@@ -86,7 +86,7 @@
 | [[42.20MP] Albion's Literacy Mod](https://steamcommunity.com/sharedfiles/filedetails/?id=2812583527) | Albion 的識字模組 | 閱讀速度隨識字等級提升，讀書就能練；文盲角色找到《學習閱讀！》雜誌後也能慢慢學會閱讀。 | `Literacy` | 17 | ⚠️ ≥2 | — |
 | [My So-Called Bag](https://steamcommunity.com/sharedfiles/filedetails/?id=2823166698) | My So-Called Bag | 新增多種樣式的行李包，可製作與改造成不同顏色版本。 | `P4MySoCalledBag` | 14 | — | — |
 | [Video Game Consoles](https://steamcommunity.com/sharedfiles/filedetails/?id=2831786301) | — | — | `Video_Game_Consoles` | 126 | — | — |
-| [[B41/B42/B42.13+] Simple Overhaul: Traits and Occupations (SOTO)](https://steamcommunity.com/sharedfiles/filedetails/?id=2840805724) | 簡易大修：特質與職業 (SOTO) | 全面調整特質與職業系統，特質可透過遊玩動態獲得或移除。 | `SimpleOverhaulTraitsAndOccupations` | 293 | ⚠️ ≥10 | — |
+| [[B41/B42/B42.13+] Simple Overhaul: Traits and Occupations (SOTO)](https://steamcommunity.com/sharedfiles/filedetails/?id=2840805724) | 簡易大修：特質與職業 (SOTO) | 全面調整特質與職業系統，特質可透過遊玩動態獲得或移除。 | `SimpleOverhaulTraitsAndOccupations` | 293 | ⚠️ ≥13 | — |
 | ['92 NISSAN Skyline GT-R (R32)](https://steamcommunity.com/sharedfiles/filedetails/?id=2846036306) | '92 NISSAN Skyline GT-R (R32) | 新增 1992 年 Nissan Skyline GT-R (R32) 跑車，含裝甲與外觀改裝件。 | `92nissanGTR` | 26 | — | — |
 | [Proximity Inventory [B41/Broken on 42.13]](https://steamcommunity.com/sharedfiles/filedetails/?id=2847184718) | 附近物品欄（Proximity Inventory） | 將角色周圍容器與屍體物品整合為附近物品欄，方便一次搜刮。 | `ProximityInventory` | 19 | — | — |
 | [ClothesBox Redux](https://steamcommunity.com/sharedfiles/filedetails/?id=2847911733) | 衣物穿搭選項 Redux（ClothesBox Redux） | 新增衣物穿搭方式選項，如敞開外套、繫在腰間、塞入褲管等。 | `ClothesBoxRedux` | 226 | — | — |
