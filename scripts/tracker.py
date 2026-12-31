@@ -1206,9 +1206,58 @@ def _iter_script_records(mod_dir: Path) -> list[tuple[str, str, str, str]]:
 
 
 
+_LOS_KEY = "IGUI_LOS_L_"
+_LUA_STRING_RE = re.compile(r'"((?:[^"\\\n]|\\.)*)"|\'((?:[^\'\\\n]|\\.)*)\'')
+_LUA_ESCAPE_RE = re.compile(r"\\(\d{1,3}|.)")
+
+
+def _los_hash_key(text: str) -> str:
+    """`LOS.T(英文)` 查的鍵（Last Ones Standing `LOS_Core.lua`）；Kahlua 把字面值逐字截成低位元組。"""
+    h = 5381
+    for c in bytes(ord(c) & 0xFF for c in text).decode("utf-8", "replace"):
+        h = (h * 33 + ord(c)) % 2147483648
+    return f"{_LOS_KEY}{h}"
+
+
+def _iter_los_hash_records(mod_dir: Path) -> list[tuple[str, str, str, str]]:
+    """Last Ones Standing 的台詞：上游只在非英文檔寫 `IGUI_LOS_L_<雜湊>`，英文留在 Lua 當雜湊來源。
+
+    只認「上游自己的翻譯檔有這個鍵、EN 檔沒有、Lua 字面值算得出同一個雜湊」三者都成立的，
+    記成同一夾 EN/IG_UI.json 的 `translate_en`，讓 owner 衝突與上游改字都看得到。台詞開頭的
+    `!`（粗話）`~`（文雅）是挑句用的標記，查表前會去掉。
+    只有自帶這種鍵的 MOD 多出 record，故不 bump EXTRACTOR_SCHEMA（該 wid 已重抽基準）。
+    """
+    esc = {"n": "\n", "t": "\t", "r": "\r"}
+    records: list[tuple[str, str, str, str]] = []
+    for shared in sorted(mod_dir.rglob("Translate")):
+        if shared.is_symlink() or not shared.is_dir():
+            continue
+        by_lang = {p.parent.name: p for p in shared.glob("*/IG_UI.json")}
+        en = by_lang.pop("EN", None)
+        want = {k for p in by_lang.values() if _LOS_KEY.encode() in p.read_bytes()
+                for k in load_upstream_json(p)[0] if k.startswith(_LOS_KEY)}
+        if en is not None:
+            want -= set(load_upstream_json(en)[0])
+        if not want:
+            continue
+        found: dict[str, str] = {}
+        for lua in sorted(p for p in shared.parent.parent.rglob("*.lua") if p.is_file()):  # media/lua
+            for m in _LUA_STRING_RE.finditer(lua.read_text(encoding="utf-8", errors="replace")):
+                text = _LUA_ESCAPE_RE.sub(
+                    lambda e: chr(int(e[1])) if e[1].isdecimal() else esc.get(e[1], e[1]),
+                    m[1] if m[1] is not None else m[2])
+                for t in (text, text[1:]) if text[:1] in ("!", "~") else (text,):
+                    if (k := _los_hash_key(t)) in want:
+                        found.setdefault(k, t)
+        rel = canon_relpath((shared / "EN" / "IG_UI.json").relative_to(mod_dir).as_posix())
+        records += [("translate_en", rel, k, found[k]) for k in sorted(found)]
+    return records
+
+
 def extract_corpus(mod_dir: Path, lang: str = "EN") -> list[tuple[str, str, str, str]]:
-    """layer-A 語料：Translate/<lang> JSON/TXT + media/scripts 顯示名；不追蹤 MOD Lua。"""
-    return _iter_translate_records(mod_dir, lang) + _iter_script_records(mod_dir)
+    """layer-A 語料：Translate/<lang> JSON/TXT + media/scripts 顯示名；MOD Lua 只取 LOS 雜湊鍵的英文。"""
+    return (_iter_translate_records(mod_dir, lang) + _iter_script_records(mod_dir)
+            + (_iter_los_hash_records(mod_dir) if lang == "EN" else []))
 
 
 # MOD 的 Lua 直接讀自家 Translate 檔來回答的鍵前綴：本包的 JSON 蓋不進去，不進語料。
@@ -1496,8 +1545,8 @@ def steamcmd_download(
 def trim_download(item_dir: Path) -> None:
     """裁剪：保留 Translate、media/scripts、mod.info 與既有 Lua 路徑，其餘刪除。
 
-    schema 10 不抽取 Lua；保留 `*.lua` 只是沿用下載裁剪行為，不形成持久取證、
-    corpus record 或變更訊號。`mod.info` 供 `extract_mod_ids` 取 mod ID。
+    `*.lua` 只供 `_iter_los_hash_records` 對回 LOS 雜湊鍵的英文，其餘 Lua 不形成 corpus
+    record 或變更訊號（schema 10）。`mod.info` 供 `extract_mod_ids` 取 mod ID。
     """
 
     def keep(path: Path) -> bool:
@@ -4439,7 +4488,27 @@ def cmd_self_test() -> int:
     assert drop_self_read("3826426915", recs24) == recs24, "情境24：濾到別的 MOD"
     print("  ✅ 情境24 自讀鍵：Umbrella PDA 等 MOD 自己讀檔的文字不進語料，其他鍵與其他 MOD 不受影響")
 
-    print("\n✅ self-test 二十四情境全通過。")
+    # 情境 25：LOS 雜湊鍵的英文從 Lua 字面值對回；EN 檔已寫的鍵、沒有任何語言用到的字面值不收。
+    with tempfile.TemporaryDirectory() as td25:
+        media25 = Path(td25) / "mods/L/42/media/lua"
+        tr25 = media25 / "shared/Translate"
+        for lang25, body25 in {
+            "CN": {_los_hash_key(t): "譯" for t in ("Stay down.", "It's \"ok\" — %d", "Hi", "In EN")},
+            "EN": {_los_hash_key("In EN"): "In EN"},
+        }.items():
+            (tr25 / lang25).mkdir(parents=True)
+            (tr25 / lang25 / "IG_UI.json").write_text(json.dumps(body25), encoding="utf-8")
+        (media25 / "server").mkdir()
+        (media25 / "server/a.lua").write_text(
+            'x = { "!Stay down.", "It\'s \\"ok\\" — %d", \'~Hi\', "In EN", "Unused", "\\²" }', encoding="utf-8")
+        got25 = {v for _, _, k, v in extract_corpus(Path(td25)) if k.startswith(_LOS_KEY)}
+        rows25 = _iter_los_hash_records(Path(td25))
+    assert got25 == {"Stay down.", "It's \"ok\" — %d", "Hi", "In EN"}, f"情境25：LOS 雜湊鍵抽錯 {got25}"
+    assert len(rows25) == 3 and {r[1] for r in rows25} == {
+        "mods/L/42/media/lua/shared/Translate/EN/IG_UI.json"}, "情境25：EN 檔已有的鍵重複收，或 relpath 不對"
+    print("  ✅ 情境25 LOS 雜湊鍵：英文從 Lua 對回，標記字元、跳脫與非 ASCII 正確，不重複收")
+
+    print("\n✅ self-test 二十五情境全通過。")
     return 0
 
 

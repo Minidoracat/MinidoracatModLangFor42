@@ -10,7 +10,7 @@
 > 「涵蓋範圍」欄若有 ⚠️，代表該 MOD 有部分文字沒有走遊戲的翻譯機制（Lua 寫死、自有文字系統等），本包（以及任何翻譯包）都無法覆蓋，該部分會維持英文。
 > 此欄為**遇到才查證**的登記，並非全庫普查；空白只代表未發現或未查證，不保證完全涵蓋。
 
-共支援 **1669 個 Workshop 模組**（2388 個 mod ID）；另 **23 個已下架**（翻譯保留，見文末）。
+共支援 **1671 個 Workshop 模組**（2390 個 mod ID）；另 **23 個已下架**（翻譯保留，見文末）。
 
 | MOD | 中文名稱 | 摘要 | Mod IDs | 鍵數 | 覆寫本體 | 涵蓋範圍 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -308,6 +308,7 @@
 | [Starving Zombies [B42]](https://steamcommunity.com/sharedfiles/filedetails/?id=3396867685) | 飢餓殭屍 | 殭屍會循氣味啃食屍體，屍體腐爛與風向影響偵測，設定豐富可調。 | `StarvingZombies`, `StarvingZombiesWIP` | 55 | — | — |
 | [Random Clothing [B41/B42]](https://steamcommunity.com/sharedfiles/filedetails/?id=3397182976) | 隨機服裝 | 新增多款隨機服裝，如毛帽、長夾克、連帽衫與比基尼等造型。 | `RandomClothing` | 117 | ⚠️ ≥2 | — |
 | [True Music B42](https://steamcommunity.com/sharedfiles/filedetails/?id=3397198968) | True Music | 新增手提音響、隨身聽、黑膠唱片機等音樂播放裝置與磁帶唱片。 | `truemusic` | 8 | — | — |
+| [Knox Event Expanded [B42]〔原創翻譯〕](https://steamcommunity.com/sharedfiles/filedetails/?id=3397396843) | Knox Event Expanded：諾克斯事件擴充 NPC | 加入會說話、有背景故事與技能的倖存者 NPC，可招募、分派工作、守安全屋、接任務，也會遇到搶匪與敵對陣營。 | `KnoxEventExpandedNpc` | 1224 | ⚠️ ≥1 | — |
 | [True Music Jukebox B42](https://steamcommunity.com/sharedfiles/filedetails/?id=3398874593) | True Music 自動點唱機 | 新增自動點唱機，可遙控播放音樂，並提供點唱機療法等趣味選項。 | `TrueMusicJukebox` | 178 | — | — |
 | [Factory Pieces](https://steamcommunity.com/sharedfiles/filedetails/?id=3399263137) | 工廠零件 | 新增傳送帶、自動屠宰機、鋸木機等工廠自動化建造設施與教學雜誌。 | `FactoryPieces` | 90 | — | — |
 | [Serving Plates: Make your plates useful for Build 42](https://steamcommunity.com/sharedfiles/filedetails/?id=3399320470) | 餐盤上菜：讓盤子派上用場 | 可將鍋中食物分裝到多個盤子或陶瓷盤，讓餐盤實際可用。 | `ServingPlatesB42`, `ServingPlatesB42MP` | 8 | — | — |
@@ -1420,6 +1421,7 @@
 | [Visible Door Damage [B42 MP] - Viewpoint compatible〔原創翻譯〕](https://steamcommunity.com/sharedfiles/filedetails/?id=3799596085) | 看得見的門板損傷 | 門板外觀隨損壞程度改變，支援多人遊戲與 Viewpoint。 | `VisibleDoorDamagebyYurik` | 3 | — | 只翻譯沙盒分頁、測試選單開關和說明。畫質設定、右鍵選單與通知仍為外文。 |
 | [ProjectHoomans WIP](https://steamcommunity.com/sharedfiles/filedetails/?id=3799685526) | — | — | `ProjectHoomans` | 184 | — | — |
 | ['83 GMC G-Series Vans](https://steamcommunity.com/sharedfiles/filedetails/?id=3799732653) | — | — | `83gmcGseriesVans`, `83gmcVanduraATeam` | 22 | — | — |
+| [NPC Crew](https://steamcommunity.com/sharedfiles/filedetails/?id=3800132623) | NPC Crew：NPC 隊伍 | 以信標建立基地，招募隊員負責農牧、釣魚、伐木、搜刮、生產與防守，也能操作砲塔、開車同行；要先裝 Bandits NPC。 | `NPCCrew` | ? | — | — |
 | [Snake's ModPack Build 42](https://steamcommunity.com/sharedfiles/filedetails/?id=3800233932) | Snake 模組包 Build 42 | 整合料理、農漁業、彈藥製作、汽車維修、服飾、工具與多張地圖的模組包。 | `SMP_AmmoMaker`, `SMP_AquaFarm`, `SMP_AquaFarmResources`, `SMP_BarcoAbandonado`, `SMP_BatesMetalicos`, `SMP_CustomMapBridge`, `SMP_Factory`, `SMP_LeGourmetUltimate`, `SMP_LootZetaEnhancedEdition`, `SMP_MilitaryComplex`, `SMP_NumarkComplex`, `SMP_ROxygenTank`, `SMP_RPropaneTank`, `SMP_SkillsMag`, `SMP_SnakeMechanicalOverhaul`, `SMP_SnakeUtilsPack`, `SMP_SnakeClothingMod`, `SMP_SnakeMansion`, `SMP_SnakeVille`, `SMP_TableSaw`, `SMP_ZStreamersCars` | 4574 | ⚠️ ≥22 | — |
 | [Corpse Leaf Blower](https://steamcommunity.com/sharedfiles/filedetails/?id=3800561719) | 屍體吹葉機 | 新增汽油吹葉機，可把成堆屍體吹開或切換吸力拉回腳邊，引擎聲會吸引殭屍。 | `LeafBlower` | ? | — | — |
 | [RPG Inventory - NeatUI [SP/MP]](https://steamcommunity.com/sharedfiles/filedetails/?id=3800660445) | — | — | `RPGInventory` | 364 | — | — |
@@ -1585,7 +1587,7 @@
 | [Vehicle Kit Library (VSK) - Framework for Vehicle Mods [B42]〔原創翻譯〕](https://steamcommunity.com/sharedfiles/filedetails/?id=3828607335) | Vehicle Kit Library 車輛框架 | Roadworthy 等車輛 MOD 共用的框架，提供儀表板、燈號與修正功能；玩家平常只會看到儀表板上的遠光燈提示，其餘是開發者面板。 | `VehicleSwissKnife` | 15 | — | ⚠️ 儀表上的刻度字母（水溫 C／H、油壓 L／H、里程 km／mi）寫死在 Lua（VSK_DashboardCluster.lua），任何翻譯包都補不了；和實車儀表一樣維持英文。 |
 | [Roadworthy [BETA] - Realistic Driving & Car Maintenance [B42]](https://steamcommunity.com/sharedfiles/filedetails/?id=3828608843) | Roadworthy 寫實駕駛與保養 | 讓開車與養車更寫實：手排換檔與離合器、燃料種類與加錯油、儀表板燈號、發動流程與失敗原因、機油與冷卻液的液位與油質、火星塞與濾清器等零件磨損，以及安全帶；難度與各項機制可在沙盒設定調整。需要 Vehicle Kit Library。 | `RealisticDrivingOverhaul` | 335 | — | — |
 | [Fold Those Rear Seats! (Vanilla Vehicles + KI5 + Motorious Zone)](https://steamcommunity.com/sharedfiles/filedetails/?id=3830233194) | 摺疊後座！ | 可把原版、KI5 等車輛的後座摺下來擴大後車廂容量，需要載人時再立起來。 | `FoldThoseRearSeats` | ? | — | — |
-| [Last Ones Standing - The 1993 Survivors](https://steamcommunity.com/sharedfiles/filedetails/?id=3830310103) | Last Ones Standing：1993 倖存者 | 讓諾克斯縣住進其他倖存者與掠奪者，可結夥建基地、交易或交戰，他們也會自行生活。 | `LastOnesStanding1993`, `LastOnesStanding1993Java` | 504 | — | 這個模組自己附了簡體中文；本包目前沒有提供它的譯文（繁中要不要由本包做還在決定），附加模組才有。 |
+| [Last Ones Standing - The 1993 Survivors](https://steamcommunity.com/sharedfiles/filedetails/?id=3830310103) | Last Ones Standing：1993 倖存者 | 讓諾克斯縣住進其他倖存者與掠奪者，可結夥建基地、交易或交戰，他們也會自行生活。 | `LastOnesStanding1993`, `LastOnesStanding1993Java` | 504 | — | 用聊天視窗打字下命令時，模組只認得英文；遊戲內指南因此保留英文指令並附上中文意思。 |
 | [Theodore](https://steamcommunity.com/sharedfiles/filedetails/?id=3830500541) | Theodore 兒子同伴 | 你的 10 歲兒子 Theodore：會跟著你、會餓會怕、講冷笑話還畫畫給你，要照顧他吃飽、平安長大。 | `Theodore` | 40 | — | — |
 | [Real Body Shape](https://steamcommunity.com/sharedfiles/filedetails/?id=3830730496) | 真實體型 | 可用滑桿調整角色各部位體型與身高，衣物、背包與護具會貼合身形，需安裝修補檔。 | `RealBodyShape`, `RealBodyShapeLimbs`, `RealBodyShapeOtherClothes`, `RealBodyShapeSitPoses`, `RealBodyShapeZB`, `RealBodyShapeZombies`, `sbj_Fireworks`, `sbj_RealHair` | ? | — | — |
 | [Heelpocalypse](https://steamcommunity.com/sharedfiles/filedetails/?id=3830920791) | Heelpocalypse 末日高跟鞋 | 新增 40 款高跟鞋與過膝靴，跑步不減速、踩踏傷害為全遊戲最高。 | `Heelpocalypse` | ? | — | — |

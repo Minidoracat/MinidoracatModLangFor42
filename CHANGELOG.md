@@ -4,6 +4,29 @@
 
 格式基於 [Keep a Changelog](https://keepachangelog.com/zh-TW/1.1.0/)，版本號遵循 `{PZ版本}-{Mod主版本}.{次版本}.{修訂}` 格式。
 
+## [Unreleased]
+
+### Added
+
+- **新收錄 2 個 NPC 模組的繁簡中文。**
+  - Knox Event Expanded 諾克斯事件擴充 NPC（1,224 項）：介面、任務、背景故事與台詞。
+  - NPC Crew（6,665 項）：信標與基地視窗、隊員工作、農牧、生產、砲塔與沙盒說明。其中 1,033 項先前已隨 True Companions 等模組出過。
+  - NPC Crew 內建的語言選單如果強制指定語言，它會改讀自己的檔案，那時看不到本包的中文。
+- **Last Ones Standing（1993 倖存者）補齊繁簡中文（12,038 項）**，包含介面、遊戲內指南、沙盒選項和隊員說的話。先前只有附加模組有中文。
+  - 用聊天視窗打字下命令時，模組只認得英文，所以指南保留英文指令，後面附上中文意思。
+  - 少數句子寫死在程式裡，會維持英文。
+  > 技術要點：MOD 助手卡 #841。三個模組的繁簡都對照英文直寫，Claude Opus 5.6 與 Gemini 4 Neon 各擬一份，意思不同的由 GPT-6.3 Astra 裁定。
+  > 技術要點：LOS 的英文只在 Lua，追蹤器新增抽取，上游改台詞會通知；上游收進翻譯檔的 96 個內部識別字登記 `untranslatable_keys.json`。
+
+### Fixed
+
+- 只裝 Last Ones Standing、沒裝 Project Crossed 附加包時，1,537 句台詞會顯示成附加包改寫過的版本。現在顯示原句，裝了附加包才換成它的句子。
+- NPC Crew 與 True Companions 共用的 69 個名稱與說明，改成依你啟用的那個模組顯示。
+
+### Changed
+
+- Last Ones Standing: Enhanced 的 35 項用詞改成和本體按鈕一致（儲物處、掠奪者、撤退等），並補上「製造動靜」「守住這裡」兩個選項的中文。
+
 ## [42.23.0-1.115.0] - 2026-12-31
 
 ### Added

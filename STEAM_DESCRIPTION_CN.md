@@ -5,7 +5,7 @@
 
 [h2]✨ 三个重点[/h2]
 [list]
-[*] 1690+ 个 Workshop 模组（2380+ 个模组 ID）有中文，含已下架的。[url=https://github.com/Minidoracat/MinidoracatModLangFor42/blob/main/SUPPORTED_MODS.md]先查你的模组在不在清单[/url]。
+[*] 1690+ 个 Workshop 模组（2390+ 个模组 ID）有中文，含已下架的。[url=https://github.com/Minidoracat/MinidoracatModLangFor42/blob/main/SUPPORTED_MODS.md]先查你的模组在不在清单[/url]。
 [*] [b]模组更新，翻译也跟上：[/b]每天追踪支持模组的更新，新文本持续补译。
 [*] [b]没装的模组不影响游戏：[/b]会改写原版文本的模组，只在你启用它时才显示它的中文版本。
 [/list]
