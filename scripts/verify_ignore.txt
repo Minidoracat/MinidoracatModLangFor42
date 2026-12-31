@@ -4,6 +4,10 @@
 # %+.3f 是帶 + 旗標的 printf 指令，由該 MOD 以 string.format 消費；
 # 檢查器刻意不認旗標字元（避免「% d」漏抓），故此鍵永久豁免。保留原樣才正確。
 UI_EHR_Line_05F6EF83
+# Extensive health redone（3824731938）的兩句除錯字串，英文同樣是 %+.0f／%+.3f（2026-12-31 #1956）。
+# 現行版的 Lua 查不到這兩個鍵的呼叫（翻譯檔留下的舊字串），記號照英文保留。
+UI_EHR_Text_BloodModifyBloodVolumeByMLNowML
+UI_EHR_Text_BodyTempCCTargetCChange
 
 # verify_mod 第 14 項「翻譯字元：原版字型能顯示」——CH 裡正確的繁體字或專有名詞，原版字型沒有這個字
 # （原版 CH／CN 字型 zomboid*Chinese.fnt 共 15,862 字，2026-11-26 用模板 font_glyphs 查）。

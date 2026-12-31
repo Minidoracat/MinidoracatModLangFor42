@@ -2473,13 +2473,6 @@
       "reason": "書名中的應用為學術application／applied（電路用途、應用偽裝），不是UI套用動作。",
       "ch_value": "6969f205837fb197"
     },
-    "ItemName.json|MissingSkillBooks.BookSneaking5": {
-      "patterns": [
-        "應(\\s*)用(?!\\s*程)"
-      ],
-      "reason": "書名中的應用為學術application／applied（電路用途、應用偽裝），不是UI套用動作。",
-      "ch_value": "2bcb14b4c456d4a3"
-    },
     "Sandbox.json|Sandbox_NightSprintersDyn_debugLogging_tooltip": {
       "patterns": [
         "用(\\s*)戶"
@@ -3743,34 +3736,6 @@
       "reason": "「藥物交互作用」是台灣藥學與健保用語（drug interactions），不是介面的「互動」；保留並豁免。",
       "ch_value": "5f5a4874d51d58e7"
     },
-    "owner_variants|Sandbox|Sandbox_LTP_PreservationIngredientsLootRarity#1": {
-      "patterns": [
-        "保存"
-      ],
-      "reason": "2026-12-25 #1890 條件譯文裁決 keep：食物保存（preservation），非資料儲存",
-      "ch_value": "fcf8d4e15d96f4dc"
-    },
-    "owner_variants|Sandbox|Sandbox_LTP_PreservationIngredientsLootRarity#2": {
-      "patterns": [
-        "保存"
-      ],
-      "reason": "2026-12-25 #1890 條件譯文裁決 keep：食物保存（preservation），非資料儲存",
-      "ch_value": "c896240bf4e6279c"
-    },
-    "owner_variants|Sandbox|Sandbox_LTP_PreservedFoodsLootRarity#1": {
-      "patterns": [
-        "保存"
-      ],
-      "reason": "2026-12-25 #1890 條件譯文裁決 keep：食物保存（preservation），非資料儲存",
-      "ch_value": "bee9d42c0214449a"
-    },
-    "owner_variants|Sandbox|Sandbox_LTP_PreservedFoodsLootRarity#2": {
-      "patterns": [
-        "保存"
-      ],
-      "reason": "2026-12-25 #1890 條件譯文裁決 keep：食物保存（preservation），非資料儲存",
-      "ch_value": "c496de800d1ea342"
-    },
     "UI.json|UI_PRPGE_Surv_n_chef_B": {
       "patterns": [
         "菜(\\s*)單"
@@ -3812,6 +3777,258 @@
       ],
       "reason": "2026-12-30 卡 #838 裁決 keep：商人 Hank 的頭銜，不是本體職業",
       "ch_value": "df8a2ec130a4f71e"
+    },
+    "UI.json|UI_Zamazon_D_95": {
+      "patterns": [
+        "髮電"
+      ],
+      "reason": "2026-12-31 #1953–#1971 裁決 keep：「美髮／護髮」＋「電器」跨詞，不是發電",
+      "ch_value": "6978fde17c6ff4f6"
+    },
+    "UI.json|UI_Zamazon_D_739": {
+      "patterns": [
+        "髮電"
+      ],
+      "reason": "2026-12-31 #1953–#1971 裁決 keep：「美髮／護髮」＋「電器」跨詞，不是發電",
+      "ch_value": "443f5c0215531156"
+    },
+    "Recorded_Media.json|RM_bl_sk_processing_l22": {
+      "patterns": [
+        "面包"
+      ],
+      "reason": "2026-12-31 #1953–#1971 裁決 keep：「外面」＋「包紙」跨詞，不是麵包",
+      "ch_value": "fe20c35436c15671"
+    },
+    "Tooltip.json|Tooltip_ArcheologyJonesDressTrousers": {
+      "patterns": [
+        "面條"
+      ],
+      "reason": "2026-12-31 #1953–#1971 裁決 keep：「緞面」＋「條紋」跨詞，不是麵條",
+      "ch_value": "9d24fb213e131644"
+    },
+    "UI.json|UI_EHR_Text_DrugInteractions": {
+      "patterns": [
+        "交(\\s*)互"
+      ],
+      "reason": "2026-12-31 #1953–#1971 裁決 keep：藥物交互作用是醫學固定用語",
+      "ch_value": "9c1e6e06dbb2da94"
+    },
+    "ItemName.json|ikag_badlands_media.bl_comm_menu": {
+      "patterns": [
+        "菜(\\s*)單"
+      ],
+      "reason": "2026-12-31 #1953–#1971 裁決 keep：實物餐廳菜單",
+      "ch_value": "1959d08d0411dd02"
+    },
+    "Print_Media.json|Print_Media_bl_comm_menu_info": {
+      "patterns": [
+        "菜(\\s*)單"
+      ],
+      "reason": "2026-12-31 #1953–#1971 裁決 keep：實物餐廳菜單",
+      "ch_value": "94802ee8959bc93f"
+    },
+    "Print_Media.json|Print_Media_bl_comm_menu_title": {
+      "patterns": [
+        "菜(\\s*)單"
+      ],
+      "reason": "2026-12-31 #1953–#1971 裁決 keep：實物餐廳菜單",
+      "ch_value": "8327f9bf503cdf63"
+    },
+    "IG_UI.json|IGUI_LH1993_TurnPass": {
+      "patterns": [
+        "通(\\s*)過(?!\\s*[測考審檢])"
+      ],
+      "reason": "2026-12-31 #1953–#1971 裁決 keep：實體穿越或過關，不是 via",
+      "ch_value": "bd995863f110161f"
+    },
+    "IG_UI.json|IGUI_LH1993_V_A_Roof": {
+      "patterns": [
+        "通(\\s*)過(?!\\s*[測考審檢])"
+      ],
+      "reason": "2026-12-31 #1953–#1971 裁決 keep：實體穿越或過關，不是 via",
+      "ch_value": "5512474e589e2b2a"
+    },
+    "IG_UI.json|IGUI_LH1993_W_H2": {
+      "patterns": [
+        "通(\\s*)過(?!\\s*[測考審檢])"
+      ],
+      "reason": "2026-12-31 #1953–#1971 裁決 keep：實體穿越或過關，不是 via",
+      "ch_value": "bb277419e6c77d52"
+    },
+    "Recorded_Media.json|RM_bl_almanac_on_tape_l19": {
+      "patterns": [
+        "通(\\s*)過(?!\\s*[測考審檢])"
+      ],
+      "reason": "2026-12-31 #1953–#1971 裁決 keep：實體穿越或過關，不是 via",
+      "ch_value": "50c60ec54a9fcc38"
+    },
+    "Recorded_Media.json|RM_bl_hv_postmaster_retire_l21": {
+      "patterns": [
+        "通(\\s*)過(?!\\s*[測考審檢])"
+      ],
+      "reason": "2026-12-31 #1953–#1971 裁決 keep：實體穿越或過關，不是 via",
+      "ch_value": "db846666ae43612d"
+    },
+    "Recorded_Media.json|RM_bl_mv_meltdown_flood_l27": {
+      "patterns": [
+        "通(\\s*)過(?!\\s*[測考審檢])"
+      ],
+      "reason": "2026-12-31 #1953–#1971 裁決 keep：實體穿越或過關，不是 via",
+      "ch_value": "af894be2369aaa0d"
+    },
+    "Recorded_Media.json|RM_bl_tornado_watch_l23": {
+      "patterns": [
+        "通(\\s*)過(?!\\s*[測考審檢])"
+      ],
+      "reason": "2026-12-31 #1953–#1971 裁決 keep：實體穿越或過關，不是 via",
+      "ch_value": "a2b389996f1afed2"
+    },
+    "Sandbox.json|Sandbox_RealLimbs.riseFlow_tooltip": {
+      "patterns": [
+        "通(\\s*)過(?!\\s*[測考審檢])"
+      ],
+      "reason": "2026-12-31 #1953–#1971 裁決 keep：實體穿越或過關，不是 via",
+      "ch_value": "3e1ff86360e59b79"
+    },
+    "Sandbox.json|Sandbox_RiotAftermath.Roadblocks_tooltip": {
+      "patterns": [
+        "通(\\s*)過(?!\\s*[測考審檢])"
+      ],
+      "reason": "2026-12-31 #1953–#1971 裁決 keep：實體穿越或過關，不是 via",
+      "ch_value": "baa3f7e1cf4b9d20"
+    },
+    "Sandbox.json|Sandbox_Bombs_FlashLowObstacleHeightMeters_tooltip": {
+      "patterns": [
+        "通(\\s*)過(?!\\s*[測考審檢])"
+      ],
+      "reason": "2026-12-31 #1953–#1971 裁決 keep：實體穿越或過關，不是 via",
+      "ch_value": "52a42268ce56d8d3"
+    },
+    "Sandbox.json|Sandbox_Bombs_FlashVehicleHeightMeters_tooltip": {
+      "patterns": [
+        "通(\\s*)過(?!\\s*[測考審檢])"
+      ],
+      "reason": "2026-12-31 #1953–#1971 裁決 keep：實體穿越或過關，不是 via",
+      "ch_value": "8a93b1648910450c"
+    },
+    "Sandbox.json|Sandbox_Bombs_FlashWindowBreakEnabled_tooltip": {
+      "patterns": [
+        "通(\\s*)過(?!\\s*[測考審檢])"
+      ],
+      "reason": "2026-12-31 #1953–#1971 裁決 keep：實體穿越或過關，不是 via",
+      "ch_value": "d713b46a60352a7c"
+    },
+    "Sandbox.json|Sandbox_Bombs_SmokeDoorPermeability_tooltip": {
+      "patterns": [
+        "通(\\s*)過(?!\\s*[測考審檢])"
+      ],
+      "reason": "2026-12-31 #1953–#1971 裁決 keep：實體穿越或過關，不是 via",
+      "ch_value": "01ec31180f056c0f"
+    },
+    "Sandbox.json|Sandbox_Bombs_SmokeWindowPermeability_tooltip": {
+      "patterns": [
+        "通(\\s*)過(?!\\s*[測考審檢])"
+      ],
+      "reason": "2026-12-31 #1953–#1971 裁決 keep：實體穿越或過關，不是 via",
+      "ch_value": "a8779fa1afbb0f8f"
+    },
+    "UI.json|UI_RPG_Jump_Complete": {
+      "patterns": [
+        "通(\\s*)過(?!\\s*[測考審檢])"
+      ],
+      "reason": "2026-12-31 #1953–#1971 裁決 keep：實體穿越或過關，不是 via",
+      "ch_value": "c13e37835430ad64"
+    },
+    "UI.json|UI_RPG_Jump_Success": {
+      "patterns": [
+        "通(\\s*)過(?!\\s*[測考審檢])"
+      ],
+      "reason": "2026-12-31 #1953–#1971 裁決 keep：實體穿越或過關，不是 via",
+      "ch_value": "7800fa3d9462461c"
+    },
+    "UI.json|UI_RPG_Jump_SuccessSuffix": {
+      "patterns": [
+        "通(\\s*)過(?!\\s*[測考審檢])"
+      ],
+      "reason": "2026-12-31 #1953–#1971 裁決 keep：實體穿越或過關，不是 via",
+      "ch_value": "a24987d526e8f083"
+    },
+    "owner_variants|ItemName|MissingSkillBooks.BookFitness4#1": {
+      "patterns": [
+        "應(\\s*)用(?!\\s*程)"
+      ],
+      "reason": "2026-12-31 #1953–#1971 裁決 keep：書名中的應用為 applied，不是 UI 套用動作",
+      "ch_value": "82a36bbecace3cb9"
+    },
+    "owner_variants|ItemName|MissingSkillBooks.BookSneaking5#2": {
+      "patterns": [
+        "應(\\s*)用(?!\\s*程)"
+      ],
+      "reason": "2026-12-31 #1953–#1971 裁決 keep：書名中的應用為 applied，不是 UI 套用動作",
+      "ch_value": "2bcb14b4c456d4a3"
+    },
+    "UI.json|UI_PL_RJ_4": {
+      "patterns": [
+        "^無業$|['「]無業['」]|無業特[質性]|特質雜誌-無業"
+      ],
+      "reason": "2026-12-31 #1953–#1971 裁決 keep：電話求援裡陌生人的就業狀態（Unemployed），不是本體職業",
+      "ch_value": "c52dc413dabfcb6c"
+    },
+    "UI.json|UI_st_val_iron_stomach": {
+      "patterns": [
+        "^鐵胃$|['「]鐵胃['」]|(?<!鋼腸)鐵胃特[質性]|特質雜誌-鐵胃"
+      ],
+      "reason": "2026-12-31 #1953–#1971 裁決 keep：該 MOD 自己的能力名 Iron Stomach，不是本體特質 Iron Gut",
+      "ch_value": "79b1dd2348379675"
+    },
+    "owner_variants|IG_UI|IGUI_RadArcheryHandbook_Body_SkillBooksMagazines#1": {
+      "patterns": [
+        "項目"
+      ],
+      "reason": "2026-12-31 #1953–#1971 裁決 keep：製作清單裡的項目",
+      "ch_value": "eaf0cd896fa03d14"
+    },
+    "owner_variants|IG_UI|IGUI_RadArcheryHandbook_Body_SkillBooksMagazines#2": {
+      "patterns": [
+        "項目"
+      ],
+      "reason": "2026-12-31 #1953–#1971 裁決 keep：製作清單裡的項目",
+      "ch_value": "04a0b6249addeb58"
+    },
+    "owner_variants|Tooltip|Tooltip_KalyndraPreparedToxicMushroom_Prepare#1": {
+      "patterns": [
+        "保存"
+      ],
+      "reason": "2026-12-31 #1953–#1971 裁決 keep：食材長期保存",
+      "ch_value": "b029b0f46925d1ac"
+    },
+    "owner_variants|Tooltip|Tooltip_KalyndraPreparedToxicMushroom_Prepare#2": {
+      "patterns": [
+        "保存"
+      ],
+      "reason": "2026-12-31 #1953–#1971 裁決 keep：食材長期保存",
+      "ch_value": "580b85f72a0ecaab"
+    },
+    "owner_variants|UI|UI_KalyndraAlchemyNotes_PrepareBody#2": {
+      "patterns": [
+        "保存"
+      ],
+      "reason": "2026-12-31 #1953–#1971 裁決 keep：食材長期保存",
+      "ch_value": "ad78d3b472e76d87"
+    },
+    "owner_variants|Tooltip|Tooltip_RPGSkillTree_SkeletonKey_Normal#1": {
+      "patterns": [
+        "打開"
+      ],
+      "reason": "2026-12-31 #1953–#1971 裁決 keep：打開上鎖的門",
+      "ch_value": "4afcc72d48e22342"
+    },
+    "owner_variants|Tooltip|Tooltip_RPGSkillTree_SkeletonKey_Normal#2": {
+      "patterns": [
+        "打開"
+      ],
+      "reason": "2026-12-31 #1953–#1971 裁決 keep：打開上鎖的門",
+      "ch_value": "d4af63e70711ffe5"
     }
   }
 }
