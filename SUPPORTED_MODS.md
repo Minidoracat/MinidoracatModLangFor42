@@ -1003,7 +1003,7 @@
 | [Project Remnants](https://steamcommunity.com/sharedfiles/filedetails/?id=3738362476) | — | — | `ProjectRemnants` | 2833 | — | — |
 | [Airdrop (SP/MP)](https://steamcommunity.com/sharedfiles/filedetails/?id=3738819163) | — | — | `AirdropMod` | 89 | — | — |
 | [Plysken Irrigation Pipes](https://steamcommunity.com/sharedfiles/filedetails/?id=3739173520) | — | — | `PIP` | 32 | — | — |
-| [New Music [42+]](https://steamcommunity.com/sharedfiles/filedetails/?id=3739256725) | — | — | `NewMumble`, `NewMusic` | 22 | — | — |
+| [New Music [42+]](https://steamcommunity.com/sharedfiles/filedetails/?id=3739256725) | — | — | `NewMusic` | 22 | — | — |
 | [Playable UNO: The Card Game](https://steamcommunity.com/sharedfiles/filedetails/?id=3739382095) | — | — | `playable_uno_cards` | 49 | — | — |
 | [[B42] Undead Survivor](https://steamcommunity.com/sharedfiles/filedetails/?id=3739427877) | — | — | `UndeadSurvivor42` | 117 | ⚠️ ≥3 | — |
 | [Water Pipes](https://steamcommunity.com/sharedfiles/filedetails/?id=3739595559) | — | — | `waterpipes`, `waterpipesviewpoint` | 19 | ⚠️ ≥1 | — |
@@ -1249,7 +1249,7 @@
 | [Cats Mod](https://steamcommunity.com/sharedfiles/filedetails/?id=3779907776) | 貓咪模組 | 加入可飼養的貓，含多種品種（橘貓、短毛貓等）、幼貓與公母之分，並提供貓食盆、貓糧與牛奶等液體。 | `CatsMod` | 223 | — | — |
 | [Machinery](https://steamcommunity.com/sharedfiles/filedetails/?id=3780027195) | Machinery（機械設備） | 新增台鋸、台式砂輪機、液壓機等可用機械與帶鋸條、鑽頭組等耗材，操作時可能發生手部割傷等事故。 | `Machinery` | 412 | ⚠️ ≥2 | — |
 | [Reading Reworked - Faster Reading & Walking [B42]〔原創翻譯〕](https://steamcommunity.com/sharedfiles/filedetails/?id=3780124271) | 閱讀機制重做 | 坐著閱讀更快、可邊走邊讀，並依書本頁數、閱讀快／閱讀慢特質與老花眼鏡調整閱讀時間。 | `ReadingReworked` | 17 | — | — |
-| [[On hold] Modern Firearms System Community Fix Patch [On hold]](https://steamcommunity.com/sharedfiles/filedetails/?id=3780151182) | — | — | `MFSCP_PSA_ammoconversion`, `MFSCP_range_extension_parts`, `MFS_BackpackSystem_fix`, `MFS_BladesmithSystem_fix`, `MFS_community_fix`, `MFS_community_fix_low_RPM` | 1228 | ⚠️ ≥64 | — |
+| [[On hold] Modern Firearms System Community Fix Patch [On hold]](https://steamcommunity.com/sharedfiles/filedetails/?id=3780151182) | — | — | `MFSCP_PSA_ammoconversion`, `MFSCP_range_extension_parts`, `MFS_BackpackSystem_fix`, `MFS_BladesmithSystem_fix`, `MFS_community_fix`, `MFS_community_fix_low_RPM` | 1228 | ⚠️ ≥65 | — |
 | [Elevators](https://steamcommunity.com/sharedfiles/filedetails/?id=3780306632) | 可運作的電梯 | 建築內的電梯可以實際搭乘並選擇樓層，可設定是否需要電力。 | `Elevators` | 13 | — | — |
 | [Beyond The Infection](https://steamcommunity.com/sharedfiles/filedetails/?id=3780539123) | Beyond The Infection 感染之外 | 重做感染系統，新增即時感染分頁顯示病程階段與效果，以及可延緩感染的實驗藥物。 | `beyondTheInfection` | 229 | — | — |
 | [[B42.20+ MP] - Push Vehicle](https://steamcommunity.com/sharedfiles/filedetails/?id=3780639614) | — | — | `PushVehicle` | 5 | — | — |
@@ -1452,7 +1452,7 @@
 | [Hug the Plushie!](https://steamcommunity.com/sharedfiles/filedetails/?id=3807099610) | 擁抱玩偶！ | 可擁抱玩偶以緩慢降低不快樂與壓力，持有玩偶也有小幅心情加成，支援多個玩偶模組。 | `HugThePlushie` | 14 | — | — |
 | [Visible Vehicle Coupling](https://steamcommunity.com/sharedfiles/filedetails/?id=3807182783) | 看得見的拖車繩 | 拖車時車輛之間會顯示 3D 的繩索、鐵鍊或床單繩，可依需求選用，繩索受力過久會斷。 | `VisibleVehicleCouplingB42` | ? | — | — |
 | [Blackout Predators Extended](https://steamcommunity.com/sharedfiles/filedetails/?id=3807510799) | 黑暗捕食者擴充（Blackout Predators Extended） | 黑暗捕食者附加模組，為巢穴加入繁殖體、補給箱與巢穴地圖，並新增多種特殊夜魔，讓夜晚更凶險。 | `BlackoutPredatorsExtended` | 365 | — | — |
-| [Radio Trader B42](https://steamcommunity.com/sharedfiles/filedetails/?id=3807707103) | Radio Trader 電臺商人 | 用對講機或業餘無線電呼叫各類商人買賣物資，含營業時間、訊號強弱，以及可選的聲望、議價與委託任務。 | `DLZViewpointLights`, `RadioTraders`, `RadioTraders_DrugTime89`, `RadioTraders_Drugs93`, `RadioTraders_EFZ`, `RadioTraders_GOM`, `RadioTraders_Gael`, `RadioTraders_Guns93`, `RadioTraders_HGO`, `RadioTraders_MFS`, `RadioTraders_MarzVanillaGuns`, `RadioTraders_NCNarcotics`, `RadioTraders_SmartWatch`, `RadioTraders_VFE`, `RadioTraders_VFEP93`, `RadioTraders_VFES`, `RadioTraders_Viewpoint`, `RadioTraders_Xanny`, `RunnerHD` | 2285 | — | — |
+| [Radio Trader B42](https://steamcommunity.com/sharedfiles/filedetails/?id=3807707103) | Radio Trader 電臺商人 | 用對講機或業餘無線電呼叫各類商人買賣物資，含營業時間、訊號強弱，以及可選的聲望、議價與委託任務。 | `DLZViewpointLights`, `RadioTraders`, `RadioTraders_CVFE`, `RadioTraders_DrugTime89`, `RadioTraders_Drugs93`, `RadioTraders_EFZ`, `RadioTraders_GOM`, `RadioTraders_Gael`, `RadioTraders_Guns93`, `RadioTraders_HGO`, `RadioTraders_MFS`, `RadioTraders_MarzVanillaGuns`, `RadioTraders_NCNarcotics`, `RadioTraders_SmartWatch`, `RadioTraders_VFE`, `RadioTraders_VFEP93`, `RadioTraders_VFES`, `RadioTraders_Viewpoint`, `RadioTraders_Xanny`, `RunnerHD` | 2285 | — | — |
 | [Project A-Life & Companion Dogs Compatibility Patch](https://steamcommunity.com/sharedfiles/filedetails/?id=3807738026) | A-Life 與同伴犬相容補丁 | 修正同伴犬攻擊 Project A-Life 非敵對 NPC 的問題。 | `CDALifePatch` | 53 | — | — |
 | [Project JoJo (MP/SP)](https://steamcommunity.com/sharedfiles/filedetails/?id=3807750510) | Project JoJo | 新增《JoJo》風格的替身系統，以箭覺醒替身並使用時停等能力對抗殭屍。 | `JoJoStandSystem0183Standalone` | 23 | — | — |
 | [HydeCo. Squirrels! 42.21.0](https://steamcommunity.com/sharedfiles/filedetails/?id=3808150913) | HydeCo. 松鼠！ | 新增棲息在樹上巢穴的活體松鼠，會覓食與逃竄，砍倒巢樹可捕捉並取得儲藏的橡實。 | `HydeCoSquirrels` | 29 | — | — |
