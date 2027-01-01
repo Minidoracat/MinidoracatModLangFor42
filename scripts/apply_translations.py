@@ -23,6 +23,8 @@ import re
 import sys
 from pathlib import Path
 
+import tracker
+
 ROOT = Path(__file__).resolve().parent.parent
 BASE_GAME = Path("D:/SteamLibrary/steamapps/common/ProjectZomboid/media/lua/shared/Translate/EN")
 TOKEN = re.compile(r"%%|%[1-9]|%[sdi]|%\+?\.[0-9]{1,2}f")
@@ -84,7 +86,12 @@ def main() -> int:
     # 別張 MOD 地圖的 `<資料夾>.json|title` 不是本體鍵，按裸鍵名比會全數誤擋。
     map_pairs = set(v.get("vanilla_scoped_pairs", []))
 
-    errs: list[str] = []
+    errs: list[str] = [
+        f"{where}: 英文是只存雜湊的模組原句，不得寫進 own_translations.json"
+        "（譯文改走 sources/mods/<wid>/CN＋sources/ch）"
+        for where in tracker.hash_only_leaks(
+            (fname, k, spec["en"]) for fname, entries in incoming.items()
+            for k, spec in entries.items() if isinstance(spec.get("en"), str))]
     total = 0
     for fname, entries in incoming.items():
         for k, spec in entries.items():

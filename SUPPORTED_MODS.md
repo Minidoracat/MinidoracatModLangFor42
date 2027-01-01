@@ -10,7 +10,7 @@
 > 「涵蓋範圍」欄若有 ⚠️，代表該 MOD 有部分文字沒有走遊戲的翻譯機制（Lua 寫死、自有文字系統等），本包（以及任何翻譯包）都無法覆蓋，該部分會維持英文。
 > 此欄為**遇到才查證**的登記，並非全庫普查；空白只代表未發現或未查證，不保證完全涵蓋。
 
-共支援 **1671 個 Workshop 模組**（2390 個 mod ID）；另 **23 個已下架**（翻譯保留，見文末）。
+共支援 **1672 個 Workshop 模組**（2391 個 mod ID）；另 **23 個已下架**（翻譯保留，見文末）。
 
 | MOD | 中文名稱 | 摘要 | Mod IDs | 鍵數 | 覆寫本體 | 涵蓋範圍 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1603,6 +1603,7 @@
 | [Batmobile Tumbler [B42]](https://steamcommunity.com/sharedfiles/filedetails/?id=3834458401) | 蝙蝠車 Tumbler | 加入《黑暗騎士》三部曲的裝甲蝙蝠車 Tumbler，兩種塗裝、專屬輪胎與儀表板。 | `Batmobil` | ? | — | — |
 | [Playable Zombie](https://steamcommunity.com/sharedfiles/filedetails/?id=3834898757) | 可操控殭屍 | 角色感染死亡後可接手操控自己變成的殭屍，也能開局直接扮演殭屍，需 ZombieBuddy。 | `PlayableZombie` | ? | — | — |
 | [Xanny Military Motors](https://steamcommunity.com/sharedfiles/filedetails/?id=3835087364) | Xanny 軍用車輛 | 新增 20 款軍用車款，含裝甲車、多用途車與軍用卡車，例如 Tigr、HMMWV 與 Typhoon-K。 | `xxanyWheelsBPM97` | 40 | — | — |
+| [Before The Fall [B42 NPC]〔原創翻譯〕](https://steamcommunity.com/sharedfiles/filedetails/?id=3835122133) | — | — | `BeforeTheFall` | 15184 | — | — |
 | [Xanny Weapon Hub](https://steamcommunity.com/sharedfiles/filedetails/?id=3835804288) | Xanny 槍械改裝臺 | 以 3D 選單檢視 Xanny Arms 槍械，可旋轉縮放、預覽配件並安裝拆卸。 | `XannyArmsInspection` | ? | — | — |
 | [Project RunwayZ [B42] Transmog Mod〔原創翻譯〕](https://steamcommunity.com/sharedfiles/filedetails/?id=3835847314) | RunwayZ 更衣間 | 在衣櫃旁打開更衣間，免材料更換衣物外觀、髮型、臉型與膚色，保留原本裝備的數值。 | `DressUpMode` | 7 | — | 更衣間視窗裡的按鈕與說明是作者寫死在程式裡的，翻譯包改不到，會維持英文；中文的部分是手鏡、手鏡的製作配方和沙盒設定。 |
 | [Guns of Yor (Guns of Marz Addon)](https://steamcommunity.com/sharedfiles/filedetails/?id=3836434826) | Guns of Yor（馬茲槍械附加包） | Guns of Marz 附加包，新增重型狙擊步槍、3 種彈藥系列及 Honey Badger SD 等槍械。 | `GunsOfYor` | ? | — | — |

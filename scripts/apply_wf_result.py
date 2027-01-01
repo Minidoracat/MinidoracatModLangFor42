@@ -22,6 +22,8 @@ import re
 import sys
 from pathlib import Path
 
+import mod_registry
+
 # 角括號在 PZ 有**兩種**用途，不可用同一條規則檢查：
 #   * 真標記 `<br> <LINE> <TEXT> <CENTRE> <SPACE> <RGB:..> <IMAGE:..>`——引擎解析，
 #     必須逐字存活，翻了就壞版面。
@@ -87,6 +89,13 @@ def main() -> int:
     if not isinstance(src, dict):
         print(f"❌ 來源 artifact 頂層應為物件，實得 {type(src).__name__}"
               "（請以現行 `prep_mod_strings.py` 重新產生）", file=sys.stderr)
+        return 1
+    # 只存雜湊的模組：本程式會把英文印出來、寫進 own_translations 用的批次檔，在碰內容之前就拒收
+    private = mod_registry.hash_only_wids() & {
+        w for r in src.get("strings") or [] if isinstance(r, dict) for w in r.get("wid") or []}
+    if private or src.get("_hash_only"):
+        print(f"❌ {'、'.join(sorted(private | set(src.get('_hash_only') or [])))} 只存雜湊，英文不得進公開檔："
+              "譯文改走 sources/mods/<wid>/CN＋sources/ch（見 references/own-lane.md）", file=sys.stderr)
         return 1
     schema: dict[str, type] = {"_unchecked": list, "_owner_conflicts": dict}
     bad = [f"{k}：{'缺欄位' if k not in src else f'型別為 {type(src[k]).__name__}，應為 {t.__name__}'}"

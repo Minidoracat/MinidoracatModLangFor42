@@ -199,6 +199,8 @@ def build_en_index() -> tuple[dict, dict[str, int]]:
     if not EN_DIR.is_dir():
         sys.exit(f"找不到上游 EN 目錄：{EN_DIR}")
     state = tracker.load_corpus_hashes(missing_ok=False)["mods"]
+    # 英文要送第三方：標記對不上，或少了哪個只存雜湊的基準，都不掃
+    tracker.check_hash_only({"mods": state}, tracker.hash_only_required(EN_DIR.parent / "mods"))
     # {索引鍵: {owner: EN}}；owner 帶 wid 前綴——同名 mod root 出現在兩個 wid 時
     # 併成一個 owner 會讓其中一邊靜默覆寫另一邊，那正是這裡要擋的 first-wins。
     census: dict = {}
@@ -212,7 +214,9 @@ def build_en_index() -> tuple[dict, dict[str, int]]:
             continue
         path = EN_DIR / f"{wid}.json"
         mirror: dict = {}
-        if path.is_file():
+        if entry.get(tracker.HASH_ONLY):
+            pass    # 授權不准外送：值一律當未知，下面全記成 None，共用的鍵也不送
+        elif path.is_file():
             try:
                 mirror = load_json(path)
             except (ValueError, OSError) as exc:
@@ -266,10 +270,14 @@ def build_en_index() -> tuple[dict, dict[str, int]]:
             census.setdefault(ikey, {})[f"{wid}/{owner}"] = value
 
     index: dict = {}
-    conflicts = gaps = 0
+    conflicts = gaps = private = 0
+    hash_only = {wid for wid, e in state.items() if isinstance(e, dict) and e.get(tracker.HASH_ONLY)}
     for ikey, by_owner in census.items():
         if None in by_owner.values():
-            gaps += 1
+            if all(v is not None or o.partition("/")[0] in hash_only for o, v in by_owner.items()):
+                private += 1
+            else:
+                gaps += 1
             continue
         if len({norm_en(v) for v in by_owner.values()}) > 1:
             conflicts += 1
@@ -278,7 +286,7 @@ def build_en_index() -> tuple[dict, dict[str, int]]:
         if value.strip():   # 全部 owner 都是空白＝執行期沒有可比對的英文，不是衝突
             index[ikey] = value
     return index, {"en_keys": len(index), "en_owner_conflicts": conflicts,
-                   "en_mirror_gaps": gaps, "en_unusable_wids": unusable}
+                   "en_mirror_gaps": gaps, "en_hash_only": private, "en_unusable_wids": unusable}
 
 
 def is_backfill_en(key: str, en: str) -> bool:
@@ -471,7 +479,8 @@ def main() -> int:
 
     print(f"EN 索引鍵數         {stats['en_keys']}"
           f"（跨 owner 英文不同而整鍵跳過 {stats['en_owner_conflicts']} 鍵、"
-          f"鏡像缺值 {stats['en_mirror_gaps']} 鍵）")
+          f"鏡像缺值 {stats['en_mirror_gaps']} 鍵、"
+          f"只存雜湊而不外送 {stats['en_hash_only']} 鍵）")
     if stats["en_unusable_wids"]:
         print(f"  ⚠️ EN 來源不可用    {stats['en_unusable_wids']} 個 wid"
               "（上方逐項列出；掃描前必須修好，否則那些 owner 的衝突判定整個消失）")

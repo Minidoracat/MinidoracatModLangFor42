@@ -1687,6 +1687,19 @@ def _closed_upstream_mirrors(repo: str) -> dict[str, dict[str, str]]:
         if isinstance(ts_items.get(wid), dict) and ts_items[wid].get("removed") is True
     }
 
+    # 只存雜湊的模組（授權不准散布原文）：名冊與 state 的標記要一致，而且任何狀態都不得有英文底稿
+    with open(os.path.join(repo, "sources", "mod_registry.json"), encoding="utf-8-sig") as f:
+        specs = json.load(f)["mods"]
+    hash_only = {wid for wid, spec in specs.items() if any(k.startswith("en_") for k in spec)}
+    marked = {wid for wid, st in states.items() if isinstance(st, dict) and "en_hash_only" in st}
+    for wid in sorted(hash_only | marked):
+        if glob.glob(os.path.join(en_dir, f"{wid}.json*")):
+            raise ValueError(f"{wid} 授權不准散布原文，sources/en 不得有它的英文底稿")
+        if (wid not in hash_only or specs[wid].get("en_hash_only") is not True
+                or (wid in marked and states[wid]["en_hash_only"] is not True)
+                or (wid in expected and wid not in marked)):
+            raise ValueError(f"{wid} 的 en_hash_only 標記在名冊與 state 不一致，或不是 true")
+
     mirrors: dict[str, dict[str, str]] = {}
     for name in sorted(n for n in os.listdir(en_dir) if n.endswith(".json")):
         wid = name[:-5]
@@ -1710,6 +1723,12 @@ def _closed_upstream_mirrors(repo: str) -> dict[str, dict[str, str]]:
     unknown = sorted(set(mirrors) - expected)
     if unknown:
         raise ValueError(f"sources/en 含不在現行 watchlist 的 wid：{unknown[:10]}")
+    for wid in sorted(hash_only & expected):  # 沒有英文，只給 rid（消費端只看鍵）
+        records = states[wid].get("records")
+        mirrors[wid] = {rid: "" for rid in records if rid.split("|", 1)[0] in _MIRROR_KINDS
+                        } if isinstance(records, dict) else {}
+        if not mirrors[wid]:
+            raise ValueError(f"{wid} 的只存雜湊基準不可用（沒有任何文字的雜湊）")
 
     for wid in sorted(expected - removed):
         st = states.get(wid)
@@ -1735,6 +1754,8 @@ def _closed_upstream_mirrors(repo: str) -> dict[str, dict[str, str]]:
             raise ValueError(f"live wid {wid} 有 text-bearing state 但缺 EN mirror")
         if set(mirror) != mirror_rids:
             raise ValueError(f"live wid {wid} state/mirror rid 集合不一致")
+        if wid in hash_only:
+            continue
         for rid in mirror_rids:
             got = hashlib.sha256(mirror[rid].encode("utf-8")).hexdigest()[:12]
             if got != records[rid]:

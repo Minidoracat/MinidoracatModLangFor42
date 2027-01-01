@@ -12855,14 +12855,15 @@
       "note": "作者 2027-01-01 在 MOD 助手卡 #841 第 3 題選「四個都補」（事件 e15625）。工坊說明歡迎附加模組、只禁止重傳原檔；作者留言同意另一位譯者發布免費翻譯附加包，條件是只放翻譯檔。As1 名單標不收录。作者自附簡中不照抄，繁簡中文皆依英文翻譯。"
     },
     "3835122133": {
-      "status": "retired",
+      "status": "active",
       "source": "https://steamcommunity.com/sharedfiles/filedetails/?id=3835122133",
       "verified": "2027-01-02",
       "name": "Before The Fall [B42 NPC]",
       "mod_ids": [
         "BeforeTheFall"
       ],
-      "note": "不是下架：上游仍在更新，本包照常出貨它的譯文。登記 retired 是為了不進追蹤清單，因為追蹤器會把上游英文原文存進公開 repo（sources/en），而上游授權不准散布它的文字（MOD 助手卡 #841，事件 e17639）。代價：不會自動開「可能過時」議題，也不列在支援清單；上游更新要人工比對。"
+      "en_hash_only": true,
+      "note": "上游授權不准散布它的文字（MOD 助手卡 #841，事件 e17639），所以只存雜湊（事件 e18020）：照常每天追蹤、開「可能過時」議題、自動補翻，但英文不寫進 sources/en，補翻時用 `tracker.py fetch-en` 抓到本機忽略目錄。"
     }
   }
 }

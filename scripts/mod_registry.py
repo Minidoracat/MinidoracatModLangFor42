@@ -31,7 +31,11 @@
   * name         — 選配字串（顯示名）
   * note         — 選配字串
   * mod_ids      — 選配 `list[str]`，每項非空
-未知欄位一律放行（日後小幅擴充不該讓舊版 reader 全炸）。
+  * en_hash_only — 選配，只能寫 `true`：授權不准散布原文的 MOD。照常追蹤，但英文只留雜湊
+                   （`tracker-state/en_corpus_hashes/<wid>.json`），不寫 `sources/en/<wid>.json`，
+                   也不進 issue 與 artifact；補翻時用 `tracker.py fetch-en` 在本機取英文。
+未知欄位一律放行（日後小幅擴充不該讓舊版 reader 全炸）；唯一例外是 `en_` 開頭的，寫錯字會讓
+英文被提交到公開 repo，故拒收。
 
 `retired` 條目照樣回傳，由 consumer 自行篩 `status == "active"`——loader 不替
 consumer 決定政策（tracker 只追 active、split 只吃 active 的 metadata，但兩者都
@@ -45,6 +49,7 @@ from pathlib import Path
 PROJECT_ROOT = Path(__file__).resolve().parent.parent
 REGISTRY_JSON = PROJECT_ROOT / "sources" / "mod_registry.json"
 
+HASH_ONLY = "en_hash_only"
 VALID_STATUS = ("active", "retired")
 _REQUIRED_STR = ("status", "source", "verified")
 _OPTIONAL_STR = ("name", "note")
@@ -164,8 +169,20 @@ def load_mod_registry(path: Path = REGISTRY_JSON) -> dict[str, dict]:
                     raise ValueError(
                         f"mod_registry: wid {wid} 的 `mod_ids` 含非字串／空項 {item!r}"
                     )
+        for field in entry:
+            if field != HASH_ONLY and str(field).startswith("en_"):
+                raise ValueError(f"mod_registry: wid {wid} 的 `{field}` 不是已知欄位"
+                                 f"（要寫的是 `{HASH_ONLY}`？）")
+        if HASH_ONLY in entry and entry[HASH_ONLY] is not True:
+            raise ValueError(f"mod_registry: wid {wid} 的 `{HASH_ONLY}` 只能是 true"
+                             f"（不需要就刪掉整欄），實得 {entry[HASH_ONLY]!r}")
         out[wid] = entry
     return out
+
+
+def hash_only_wids(path: Path = REGISTRY_JSON) -> set[str]:
+    """授權不准散布原文、英文只留雜湊的 wid（含 retired：退役不等於可以公開原文）。"""
+    return {wid for wid, entry in load_mod_registry(path).items() if entry.get(HASH_ONLY)}
 
 
 def write_mod_registry(path: Path, doc: dict) -> None:

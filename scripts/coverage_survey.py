@@ -133,8 +133,10 @@ def main() -> int:
         # 無鏡像的 mod 無從判斷，一律照計（寧可高估分母）。
         mirror_p = ROOT / "sources/en" / f"{wid}.json"
         blank: set[str] = set()
-        if mirror_p.is_file():
-            for rid, val in _jload(mirror_p).items():
+        hash_only = state[wid].get(tracker.HASH_ONLY)
+        if hash_only or mirror_p.is_file():
+            for rid, val in (tracker.hash_only_mirror(state[wid]) if hash_only
+                             else _jload(mirror_p)).items():
                 if rid.startswith("translate_en|") and not (isinstance(val, str) and val.strip()):
                     blank.add(rid.partition("|")[2].partition("|")[2])
         n_blank += len(blank)

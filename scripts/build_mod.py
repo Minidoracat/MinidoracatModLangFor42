@@ -993,6 +993,7 @@ def report_stale_as1_keys() -> None:
     那 280 鍵正落在此，見上）。缺鏡像的 mod 一律跳過（無從判斷≠已作廢）。
     """
     try:
+        import tracker  # 只存雜湊的模組沒有鏡像，鍵取自 state
         mods_dir = SOURCES / "mods"
         en_dir = SOURCES / "en"
         if not mods_dir.is_dir() or not en_dir.is_dir():
@@ -1000,13 +1001,16 @@ def report_stale_as1_keys() -> None:
         rows: list[tuple[str, int, int]] = []
         for mod_dir in sorted(p for p in mods_dir.iterdir() if p.is_dir()):
             mirror = en_dir / f"{mod_dir.name}.json"
-            if not mirror.is_file():
+            if mirror.is_file():
+                try:
+                    rids = json.loads(mirror.read_text(encoding="utf-8"))
+                except (OSError, json.JSONDecodeError):
+                    continue
+            elif state := tracker.load_hash_only(mod_dir.name):
+                rids = tracker.hash_only_mirror(state)
+            else:
                 continue                      # 未收錄的 mod：無從判斷
-            try:
-                upstream = {rid.rpartition("|")[2]
-                            for rid in json.loads(mirror.read_text(encoding="utf-8"))}
-            except (OSError, json.JSONDecodeError):
-                continue
+            upstream = {rid.rpartition("|")[2] for rid in rids}
             if not upstream:
                 continue
             have: set[str] = set()
@@ -1950,9 +1954,10 @@ def vanilla_override_counts() -> dict[str, int | None]:
         seen_any = False
 
         mirror = SOURCES / "en" / f"{wid}.json"
-        if mirror.is_file():
+        recs = (load_json(mirror) if mirror.is_file()
+                else (tracker.load_hash_only(wid) or {}).get("records"))  # 只存雜湊：只需要 rid
+        if recs is not None or mirror.is_file():
             seen_any = True
-            recs = load_json(mirror)
             eff = tracker.resolve_effective_branches(recs)
             for rid in recs:
                 if not rid.startswith("translate_en|") or not tracker.is_effective(rid, eff):

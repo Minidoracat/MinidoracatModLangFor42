@@ -13,7 +13,7 @@ tracker.py — MinidoracatModLangFor42 雙上游追蹤器（PZ B42 如一模組�
   * 純標準函式庫（urllib / subprocess / hashlib）→ 供 `uv run scripts/tracker.py` 直接執行，CI 免裝依賴。
   * API client 免 key 為主（研究實證端點無 key 參數）；STEAM_API_KEY 為設定選項、非 429 解藥（附加而已）。
   * 交易順序：取數 → diff → 開/更 issue → 最後 commit 成功子集 state；--dry-run 保證零 issue 零 commit。
-  * 核心邏輯（diff / issue 冪等 / git 重試）皆以可注入依賴實作，供內建 self-test 二十四情境 mock 驗證。
+  * 核心邏輯（diff / issue 冪等 / git 重試）皆以可注入依賴實作，供內建 self-test 二十六情境 mock 驗證。
 
 命令（uv run scripts/tracker.py <命令>）：
   as1-list       擷取 As1 網站模組清單 → sources/as1_modlist.json（參考快照），並把標「正常」與 split 已歸屬、
@@ -26,7 +26,9 @@ tracker.py — MinidoracatModLangFor42 雙上游追蹤器（PZ B42 如一模組�
   check          僅打 API 查時間戳，寫 changed 清單 artifact（workflow check job；無寫權限）
   diff           讀 changed，下載+裁剪+抽取+diff，寫 diffs artifact（workflow download job；無 GitHub 權限）
   issue          讀 diffs，列 open issue 冪等開/更，commit 成功子集 state（workflow issue+state job）
-  self-test      內建二十四情境 mock 測試
+  fetch-en       只存雜湊的模組（名冊 `en_hash_only`）：抓現行英文到本機忽略目錄，列出該補翻的鍵
+  check-leak     提交或外送前查有沒有夾帶那個模組的英文原句（只印位置）
+  self-test      內建二十六情境 mock 測試
 """
 from __future__ import annotations
 
@@ -54,8 +56,10 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from mod_registry import (  # noqa: E402
     AS1_MODLIST_URL,
     AS1_MOD_TYPES,
+    HASH_ONLY,
     REGISTRY_JSON,
     as1_supported,
+    hash_only_wids,
     load_mod_registry,
     parse_as1_api,
     write_mod_registry,
@@ -75,6 +79,7 @@ EN_CORPUS_HASHES_DIR = TRACKER_STATE / "en_corpus_hashes"
 EN_CORPUS_META = "_meta.json"
 EN_TEXT_DIR = PROJECT_ROOT / "sources" / "en"  # EN 全文落地（大同步翻譯對照；rid 與 hash 檔一致）
 BACKFILL_PLANS_JSON = PROJECT_ROOT / ".omc" / "tmp" / "backfill_plans.json"
+EN_PRIVATE_DIR = PROJECT_ROOT / ".omc" / "tmp" / "en_private"  # fetch-en 抓的英文，不進版控
 
 SOURCES = PROJECT_ROOT / "sources"
 ATTRIBUTION_INDEX_JSON = SOURCES / "attribution_index.json"
@@ -1340,6 +1345,203 @@ def corpus_hash(records: list[tuple[str, str, str, str]]) -> str:
     return hashlib.sha256("\n".join(lines).encode("utf-8")).hexdigest()
 
 
+# ============================================================
+# 只存雜湊的模組（名冊 `en_hash_only`：授權不准散布原文）
+# ============================================================
+# 公開的 repo、issue、artifact 只出現 rid 與雜湊。名冊與 per-wid state 各記一次 `en_hash_only`，
+# 對不上就停：只靠名冊的話，標記被誤刪那天排程會把全文寫進 sources/en 推上 GitHub。
+class HashOnlyPolicyError(Exception):
+    """刻意不繼承 ValueError：逐模組的容錯會接走 ValueError 後繼續，這類錯必須讓整輪失敗。"""
+
+
+_KEY_LIKE_RE = re.compile(r"[A-Za-z][A-Za-z0-9]*_[\w.\-]+", re.ASCII)
+_HASH12_RE = re.compile(r"[0-9a-f]{12}")
+_HASH_TOKEN = "⟨指紋 {}⟩"
+
+
+def hash_only_records(
+    records: list[tuple[str, str, str, str]]
+) -> list[tuple[str, str, str, str]]:
+    """把 `script_key` 裡不是翻譯鍵的 key（`Tooltip = 自由文字`）換成 `#<雜湊>`，rid 才能公開。"""
+    from coverage_survey import target_file  # lazy：coverage_survey 反向 import tracker
+    defined = {key for kind, _, key, _ in records if kind == "translate_en"}
+    return [(kind, rel, f"#{value_hash(key)}", value)
+            if kind == "script_key" and key not in defined
+            and not (_KEY_LIKE_RE.fullmatch(key) and target_file("", key))
+            else (kind, rel, key, value)
+            for kind, rel, key, value in records]
+
+
+def hash_only_shapes(records: list[tuple[str, str, str, str]]) -> dict[str, str]:
+    """雜湊認不出、但判定缺口要用的兩種形狀：純空白、夾帶換行的壞 DisplayName。"""
+    out: dict[str, str] = {}
+    for kind, rel, key, value in records:
+        if kind in TEXT_BEARING_KINDS and value and not value.strip():
+            out[f"{kind}|{rel}|{key}"] = "blank"
+        elif kind == "script_item_dn" and ("\n" in value or "\r" in value):
+            out[f"{kind}|{rel}|{key}"] = "malformed"
+    return out
+
+
+def is_hash_token(value: object) -> bool:
+    return isinstance(value, str) and value.startswith("⟨指紋 ")
+
+
+def as_hash_token(value: str) -> str:
+    """英文 → 只能比異同的代號；已是代號者原樣回（去掉壞形標記的換行）。"""
+    return value.strip() if is_hash_token(value) else _HASH_TOKEN.format(value_hash(value))
+
+
+def hash_only_mirror(state: dict) -> dict[str, str]:
+    """只存雜湊的模組的替代鏡像：`{rid: 代號}`，讓缺口與 owner 比對照常運作。
+
+    代號只能比異同，不是英文；會送譯或寫檔的地方要用 `is_hash_token` 擋掉。空字串、純空白、
+    DisplayName 等於 item id 與壞形照原義還原，缺口判定才和有鏡像的模組一致。
+    """
+    shapes = state.get("en_shape") or {}
+    empty = value_hash("")
+    out: dict[str, str] = {}
+    for rid, digest in state["records"].items():
+        kind = rid.partition("|")[0]
+        if kind not in TEXT_BEARING_KINDS:
+            continue
+        item_id = rid.rpartition("|")[2].rpartition(".")[2]
+        if digest == empty:
+            out[rid] = ""
+        elif shapes.get(rid) == "blank":
+            out[rid] = " "
+        elif kind == "script_item_dn" and digest == value_hash(item_id):
+            out[rid] = item_id
+        else:
+            out[rid] = _HASH_TOKEN.format(digest) + ("\n" if shapes.get(rid) == "malformed" else "")
+    return out
+
+
+_HASH_ONLY_FIELDS = {"corpus_hash", HASH_ONLY, "en_shape", "extractor_schema", "mod_ids", "records", "updated_at"}
+
+
+def hash_only_state_problem(state: object) -> str | None:
+    """state 不能當「只存雜湊」基準的理由；可用則 None。"""
+    if not isinstance(state, dict) or state.get(HASH_ONLY) is not True:
+        return f"state 沒有 `{HASH_ONLY}: true`"
+    # schema 對不上時一般模組會靜默重建基準；這裡沒有英文可回頭比，那樣會吞掉變更
+    if state.get("extractor_schema") != EXTRACTOR_SCHEMA:
+        return f"extractor_schema 不是現行的 {EXTRACTOR_SCHEMA}"
+    records, shapes = state.get("records"), state.get("en_shape", {})
+    if (not isinstance(records, dict) or not isinstance(shapes, dict)
+            or not re.fullmatch(r"[0-9a-f]{64}", str(state.get("corpus_hash")))):
+        return "state 缺 records、corpus_hash，或 en_shape 壞形"
+    if not shapes.keys() <= records.keys() or not set(shapes.values()) <= {"blank", "malformed"}:
+        return "en_shape 有認不得的項目"
+    if extra := state.keys() - _HASH_ONLY_FIELDS:  # 多出來的欄位可能夾帶英文
+        return f"有認不得的欄位（{len(extra)} 個）"
+    for rid, digest in records.items():
+        parts = rid.split("|", 2)
+        if (len(parts) != 3 or not all(parts) or parts[0] not in CURRENT_EXTRACTOR_KINDS
+                or not isinstance(digest, str) or not _HASH12_RE.fullmatch(digest)):
+            return "records 有壞損的 rid 或雜湊"
+    if not any(rid.partition("|")[0] in TEXT_BEARING_KINDS for rid in records):
+        return "records 沒有任何文字的雜湊"
+    return None
+
+
+def load_hash_only(wid: str) -> dict | None:
+    """該 wid 的 state，但只限可用的「只存雜湊」基準；其餘（一般模組、缺檔、壞檔）回 None。"""
+    try:
+        state = load_json(EN_CORPUS_HASHES_DIR / f"{wid}.json")
+    except (OSError, ValueError):
+        return None
+    return state if hash_only_state_problem(state) is None else None
+
+
+def hash_only_required(mods_dir: Path) -> set[str]:
+    """已經有譯文目錄的只存雜湊模組：全庫工具少了它們的基準，結果就不可信。"""
+    return {wid for wid, entry in load_mod_registry(REGISTRY_JSON).items()
+            if entry.get(HASH_ONLY) and entry["status"] == "active" and (mods_dir / wid).is_dir()}
+
+
+def check_hash_only(corpus_state: dict, tracked) -> set[str]:
+    """名冊 ↔ state ↔ `sources/en` 三方核對；不一致擲 HashOnlyPolicyError，通過回標了的 wid。
+
+    逐一看**全部** state，不只看本輪有變的：標記被刪、條目被刪、改成 retired 都要抓到。
+    `tracked`＝這一輪必須有基準的 wid；標了、在裡面、卻沒有 state 就是失敗，不靜默首建
+    （首建只走本機 `backfill-en --only <wid>`）。
+    """
+    mods = corpus_state.get("mods", {})
+    flagged = hash_only_wids(REGISTRY_JSON)
+    marked = {wid for wid, st in mods.items() if isinstance(st, dict) and HASH_ONLY in st}
+    problems: list[str] = []
+    for wid in sorted(flagged | marked):
+        leaked = sorted(p.name for p in EN_TEXT_DIR.glob(f"{wid}.json*"))
+        if leaked:
+            problems.append(f"{wid}：授權不准散布原文，不得有英文底稿 sources/en/{leaked[0]}（刪掉它）")
+        if wid not in flagged:
+            problems.append(f"{wid}：state 標了 `{HASH_ONLY}`，名冊卻沒有（補回名冊的標記；"
+                            "確定可以公開原文才刪掉這份 state 重建）")
+        elif wid == AS1_WORKSHOP_ID:
+            problems.append(f"{wid}：As1 包不適用 `{HASH_ONLY}`")
+        elif wid in mods:
+            if why := hash_only_state_problem(mods[wid]):
+                problems.append(f"{wid}：名冊標了 `{HASH_ONLY}`，但{why}"
+                                "（刪掉這份 state，再用 `backfill-en --only` 重建）")
+        elif wid in tracked:
+            problems.append(f"{wid}：名冊標了 `{HASH_ONLY}`，卻沒有雜湊基準"
+                            "（本機跑 `tracker.py backfill-en --only` 建立）")
+    if problems:
+        raise HashOnlyPolicyError("只存雜湊的模組設定不一致：\n  " + "\n  ".join(problems))
+    return flagged
+
+
+def guard_hash_only_updates(corpus_state: dict, corpus_updates: dict, en_texts: dict | None) -> None:
+    """寫 artifact、開 issue、落盤之前：英文不得夾帶，標記不得單邊增減。"""
+    flagged = hash_only_wids(REGISTRY_JSON)
+    mods = corpus_state.get("mods", {})
+    bad = flagged & set(en_texts or {})
+    for wid, state in corpus_updates.items():
+        old = mods.get(wid)
+        was = isinstance(old, dict) and HASH_ONLY in old
+        if ((HASH_ONLY in state) != (wid in flagged) or (was and wid not in flagged)
+                or (wid in flagged and hash_only_state_problem(state))):
+            bad.add(wid)
+    if bad:
+        raise HashOnlyPolicyError(
+            f"拒絕輸出：{'、'.join(sorted(bad))} 夾帶英文、基準壞形，或 `{HASH_ONLY}` 標記和名冊不一致")
+
+
+def hash_only_leaks(entries) -> list[str]:
+    """`(檔名, 鍵, 英文)` 之中，英文正好是只存雜湊的模組原句者，回 `檔名|鍵`（不含英文）。
+
+    擋的是把這類英文寫進 `own_translations.json`、`owner_variants.json` 這種公開真相檔。
+    別的公開模組也用同一鍵同一句時不算（那份英文本來就公開）。
+    """
+    from coverage_survey import target_file  # lazy：coverage_survey 反向 import tracker
+
+    def index(states) -> dict[tuple[str, str], set[str]]:
+        out: dict[tuple[str, str], set[str]] = {}
+        for state in states:
+            for rid, digest in state["records"].items():
+                kind, _, rest = rid.partition("|")
+                rel, _, key = rest.partition("|")
+                if kind in TEXT_BEARING_KINDS:
+                    stem = _key_stem(rel.rpartition("/")[2])
+                    tgt = "ItemName" if kind == "script_item_dn" else target_file(stem, key) or stem
+                    out.setdefault((tgt, key), set()).add(digest)
+        return out
+
+    corpus_state = load_corpus_hashes()
+    mods = corpus_state["mods"]
+    flagged = check_hash_only(corpus_state, {wid for wid, entry in load_mod_registry(REGISTRY_JSON).items()
+                                             if entry["status"] == "active"})
+    protected = index(mods[wid] for wid in flagged if wid in mods)
+    hits = [(fname, (fname.removesuffix(".json"), key), value_hash(en)) for fname, key, en in entries
+            if value_hash(en) in protected.get((fname.removesuffix(".json"), key), ())]
+    if hits:
+        public = index(st for st in mods.values()
+                       if HASH_ONLY not in st and isinstance(st.get("records"), dict))
+        hits = [h for h in hits if h[2] not in public.get(h[1], ())]
+    return [f"{fname}|{ident[1]}" for fname, ident, _ in hits]
+
+
 def diff_corpus(
     old_map: dict[str, str], new_records: list[tuple[str, str, str, str]]
 ) -> dict[str, list[str]]:
@@ -1996,8 +2198,11 @@ def build_layer_a_plan(
     new_records: list[tuple[str, str, str, str]],
     corpus_state: dict,
     attribution_keys: set[str],
+    hash_only: bool = False,
 ) -> tuple[dict | None, dict]:
     """layer-A：全語料 diff → 「可能過時」issue plan（首跑無基準則靜默建 baseline）。回傳 (plan|None, 新 mod 狀態)。"""
+    if hash_only:
+        new_records = hash_only_records(new_records)
     mods = corpus_state.get("mods", {})
     is_first_run = workshop_id not in mods  # 以 key 是否存在判首跑，勿用空 old_map（空 baseline 亦有效）
     old_mod = mods.get(workshop_id, {})
@@ -2018,6 +2223,10 @@ def build_layer_a_plan(
         "records": new_map,
         "updated_at": now_iso(),
     }
+    if hash_only:
+        new_state[HASH_ONLY] = True
+        if shapes := hash_only_shapes(new_records):
+            new_state["en_shape"] = shapes
     # 首跑（此 workshop_id 從未建 baseline）→ 靜默建 baseline、零 issue（避免 500+ 洪水）
     if is_first_run:
         return None, new_state
@@ -2045,7 +2254,7 @@ def build_layer_a_plan(
     diff = diff_corpus(old_map, cmp_records)
     if not (diff["added"] or diff["removed"] or diff["modified"]):
         return None, new_state
-    plan = _format_stale_plan(workshop_id, mod_ids, diff, new_hash, attribution_keys)
+    plan = _format_stale_plan(workshop_id, mod_ids, diff, new_hash, attribution_keys, hash_only)
     return plan, new_state
 
 
@@ -2055,6 +2264,7 @@ def _format_stale_plan(
     diff: dict[str, list[str]],
     content_hash: str,
     attribution_keys: set[str],
+    hash_only: bool = False,
 ) -> dict:
     """組『可能過時』issue plan（含新增鍵『As1 是否已翻譯』標註）。"""
     label = _neutralize_markers(mod_ids[0] if mod_ids else workshop_id)
@@ -2078,6 +2288,9 @@ def _format_stale_plan(
         f"- 刪除鍵：{len(diff['removed'])}",
         f"- 修改鍵：{len(diff['modified'])}",
     ]
+    if hash_only:
+        lines += ["", "**這個模組的授權不准散布原文，repo 只存雜湊。** 英文用 `tracker.py fetch-en` "
+                      "抓到本機處理，不得貼進 issue、commit 訊息或公開報告。"]
     for cat, header in (("added", "新增"), ("modified", "修改"), ("removed", "刪除")):
         rows = diff[cat]
         if rows:
@@ -2321,6 +2534,7 @@ def cmd_run(args) -> int:
     steamcmd = Path(args.steamcmd)
     install_dir = resolve_install_dir(args.install_dir)  # 限 tracker scratch root，外部路徑拒絕
     corpus_state = load_corpus_hashes()
+    check_hash_only(corpus_state, watchlist.get("items", {}))
     attribution = load_attribution_keys()
 
     plans, ok_ids, corpus_updates, failed_ids, en_texts = _diff_changed(
@@ -2367,6 +2581,7 @@ def _diff_changed(changed, watchlist, steamcmd, install_dir, corpus_state, attri
     en_texts: dict[str, dict[str, str]] = {}
     failed_ids: list[str] = []
     items = watchlist.get("items", {})
+    flagged = hash_only_wids(REGISTRY_JSON)
     for wid in changed:
         item_dir = steamcmd_download(wid, steamcmd, install_dir)
         if item_dir is None:
@@ -2396,7 +2611,10 @@ def _diff_changed(changed, watchlist, steamcmd, install_dir, corpus_state, attri
                           file=sys.stderr)
                     failed_ids.append(wid)
                     continue
-                plan, new_state = build_layer_a_plan(wid, mod_ids, new_records, corpus_state, attribution)
+                if wid in flagged and not any(r[0] in TEXT_BEARING_KINDS for r in new_records):
+                    raise ValueError("只存雜湊的模組抽不到任何文字")
+                plan, new_state = build_layer_a_plan(
+                    wid, mod_ids, new_records, corpus_state, attribution, wid in flagged)
                 found_ids = extract_mod_ids(item_dir)
                 if found_ids:
                     new_state["mod_ids"] = found_ids
@@ -2411,15 +2629,17 @@ def _diff_changed(changed, watchlist, steamcmd, install_dir, corpus_state, attri
                 # 避免 hash state 已空而全文檔殘留（兩個真相來源脫鉤）
                 # 只鏡像帶真英文的 kind（見 TEXT_BEARING_KINDS）：其餘 script_* 的 value
                 # 就是區塊 id 本身，鏡像它等於把檔案灌大一倍卻零翻譯價值。
-                en_texts[wid] = {
-                    f"{kind}|{relpath}|{key}": value
-                    for kind, relpath, key, value in sorted(new_records)
-                    if kind in TEXT_BEARING_KINDS
-                }
+                if wid not in flagged:  # 只存雜湊的模組連空字典都不放進 artifact
+                    en_texts[wid] = {
+                        f"{kind}|{relpath}|{key}": value
+                        for kind, relpath, key, value in sorted(new_records)
+                        if kind in TEXT_BEARING_KINDS
+                    }
                 if plan:
                     plans.append(plan)
         except ValueError as exc:  # 單一模組語料異常不炸全場（成功子集照常推進，失敗者下輪重試）
-            print(f"  ⚠️ 語料處理失敗，跳過（不推進狀態）：{wid}：{exc}", file=sys.stderr)
+            why = exc if wid not in flagged else f"{type(exc).__name__}（只存雜湊，不印細節）"
+            print(f"  ⚠️ 語料處理失敗，跳過（不推進狀態）：{wid}：{why}", file=sys.stderr)
             failed_ids.append(wid)
             continue
         ok_ids.append(wid)
@@ -2428,6 +2648,7 @@ def _diff_changed(changed, watchlist, steamcmd, install_dir, corpus_state, attri
 
 def _persist_state(ts, meta, ok_ids, removed, corpus_state, corpus_updates, en_texts=None):
     """把成功子集寫回狀態物件並落盤（含 sources/en/ EN 全文）。"""
+    guard_hash_only_updates(corpus_state, corpus_updates, en_texts)
     items = ts.setdefault("items", {})
     ok_set = set(ok_ids) | set(removed)
     for wid, entry in meta.items():
@@ -2460,6 +2681,7 @@ def cmd_check(args) -> int:
     """check job：只查 API 時間戳，寫 changed artifact（無 GitHub / 下載）。"""
     ci_baseline_guard(args.bootstrap)  # CI 缺 baseline fail-fast（非 --bootstrap）
     watchlist = load_watchlist()
+    check_hash_only(load_corpus_hashes(), watchlist.get("items", {}))
     ids = list(watchlist.get("items", {}).keys())
     if args.limit:
         ids = ids[: args.limit]
@@ -2494,6 +2716,7 @@ def cmd_diff(args) -> int:
     changed_data = load_json(Path(args.inp))
     watchlist = load_watchlist()
     corpus_state = load_corpus_hashes()
+    flagged = check_hash_only(corpus_state, watchlist.get("items", {}))
     attribution = load_attribution_keys()
     install_dir = resolve_install_dir(args.install_dir)  # 限 tracker scratch root，外部路徑拒絕
     changed_ids = changed_data.get("changed", [])
@@ -2515,12 +2738,40 @@ def cmd_diff(args) -> int:
         "meta": changed_data.get("meta", {}),
         "corpus_updates": corpus_updates,
         "en_texts": en_texts,
+        "hash_only_base": _hash_only_bases(corpus_state, corpus_updates, flagged),
         "failed_ids": failed_ids,
     }
+    guard_hash_only_updates(corpus_state, corpus_updates, en_texts)
     out_path = Path(args.out) if args.out else TRACKER_STATE / "_diffs.json"
     write_json(out_path, out)
     print(f"✅ diff：issue plan {len(plans)}、成功 {len(ok_ids)}、失敗 {len(failed_ids)} → {out_path}")
     return 0
+
+
+def _hash_only_bases(corpus_state: dict, corpus_updates: dict, flagged: set[str]) -> dict[str, str]:
+    """差異是拿哪一版基準算的；套用前核對（`_drop_stale_hash_only`）。"""
+    return {wid: corpus_state["mods"][wid]["corpus_hash"]
+            for wid in corpus_updates if wid in flagged and wid in corpus_state["mods"]}
+
+
+def _drop_stale_hash_only(diffs: dict, corpus_state: dict, flagged: set[str]) -> None:
+    """只存雜湊的模組：artifact 算出來之後基準已被補翻批次推進的，整筆不套用（下輪重算）。
+
+    補翻批次的 `fetch-en` 也會寫這份 state，diff 與 issue 兩個 job 又各自 checkout；不核對的話
+    舊 artifact 會把基準蓋回舊版，而且 git 不會有衝突。
+    """
+    bases, updates = diffs.get("hash_only_base", {}), diffs.get("corpus_updates", {})
+    planned = {p["workshop_id"] for p in diffs.get("plans", []) if p["type"] == "stale"}
+    stale = {wid for wid in flagged & (updates.keys() | planned) if wid not in updates
+             or bases.get(wid) != (corpus_state["mods"].get(wid) or {}).get("corpus_hash")}
+    if not stale:
+        return
+    print(f"  ⚠️ 基準已前進，本輪不套用（下輪重算）：{'、'.join(sorted(stale))}", file=sys.stderr)
+    diffs["plans"] = [p for p in diffs.get("plans", []) if p["workshop_id"] not in stale]
+    diffs["ok_ids"] = [wid for wid in diffs.get("ok_ids", []) if wid not in stale]
+    for wid in stale:
+        updates.pop(wid, None)
+        diffs.get("meta", {}).pop(wid, None)
 
 
 def cmd_issue(args) -> int:
@@ -2531,6 +2782,11 @@ def cmd_issue(args) -> int:
     if not args.dry_run:
         ci_baseline_guard(args.bootstrap)  # CI 缺 baseline fail-fast（非 --bootstrap）
     diffs = load_json(Path(args.inp))
+    corpus_state = load_corpus_hashes()
+    # 先核對再開 issue：issue 一送出就公開，不能等到寫 state 才發現不對
+    flagged = check_hash_only(corpus_state, load_json(WATCHLIST_JSON).get("items", {}))
+    _drop_stale_hash_only(diffs, corpus_state, flagged)
+    guard_hash_only_updates(corpus_state, diffs.get("corpus_updates", {}), diffs.get("en_texts"))
     plans = diffs.get("plans", [])
     gh = GhClient()
     if plans and not args.dry_run:
@@ -2543,7 +2799,6 @@ def cmd_issue(args) -> int:
         print("完成：dry-run 零 issue 零 commit。")
         return 0
     ts = load_timestamps()
-    corpus_state = load_corpus_hashes()
     _persist_state(
         ts, diffs.get("meta", {}), diffs.get("ok_ids", []), diffs.get("removed", []),
         corpus_state, diffs.get("corpus_updates", {}), diffs.get("en_texts", {}),
@@ -2964,7 +3219,10 @@ def cmd_coverage(args) -> int:
         stale_dn: set[str] = set()
         mirror = EN_TEXT_DIR / f"{wid}.json"
         mdata: dict = {}
-        if mirror.is_file():
+        if mods[wid].get(HASH_ONLY):
+            mdata = hash_only_mirror(mods[wid])
+            win = winning_dn_text(recs, mdata, eff)
+        elif mirror.is_file():
             mdata = load_json(mirror)
             # **先驗 state↔鏡像 coherence**：兩個口徑的宇宙都取自 state，state 落後或值
             # 不符時缺口會靜默低報成零。不能只在 `dn_keys` 非空時讀鏡像——state 落後的
@@ -3197,6 +3455,8 @@ def backfill_done(st: dict | None, mirror: Path) -> bool:
         relpath, s2, key = rest.partition("|")
         if kind not in CURRENT_EXTRACTOR_KINDS or not s1 or not s2 or not relpath or not key:
             return False
+    if HASH_ONLY in st:  # 沒有鏡像可比，完成＝基準可用而且沒有誤放的底稿
+        return hash_only_state_problem(st) is None and not mirror.exists()
     want = {r for r in recs if r.split("|", 1)[0] in TEXT_BEARING_KINDS}
     if not want:
         # 合法無檔的兩種情形，缺一即會每輪重抓（實測曾有 7 個 mod 卡在第二種）：
@@ -3211,15 +3471,14 @@ def backfill_done(st: dict | None, mirror: Path) -> bool:
         mir = load_json(mirror)
     except (ValueError, OSError):
         return False
-    # 合法 JSON 但頂層非 dict（例如 `null`）→ 下面的 `set(mir)`／`mir[r]` 會拋
-    # TypeError，同樣在 per-mod 失敗處理之前中止整批。
-    if not isinstance(mir, dict):
-        return False
-    return want == set(mir) and all(
-        isinstance(mir[r], str)
-        and value_hash(mir[r]) == recs[r]
-        for r in want
-    )
+    return texts_match(recs, mir)
+
+
+def texts_match(records: dict, texts: object) -> bool:
+    """`{rid: 英文}` 是否剛好是 state 裡每一筆帶文字的 record：不多、不少、值也對。"""
+    want = {r for r in records if r.split("|", 1)[0] in TEXT_BEARING_KINDS}
+    return isinstance(texts, dict) and want == set(texts) and all(
+        isinstance(texts[r], str) and value_hash(texts[r]) == records[r] for r in want)
 
 
 # ============================================================
@@ -3236,6 +3495,11 @@ def cmd_backfill_en(args) -> int:
     corpus_state = load_corpus_hashes()
     attribution = load_attribution_keys()
     items = watchlist.get("items", {})
+    only = {w.strip() for w in (args.only or "").split(",") if w.strip()}
+    # 只有點名的 wid 可以從零建基準
+    flagged = check_hash_only(corpus_state, set(items) - only)
+    if gone_only := (only & flagged) - set(items):
+        raise HashOnlyPolicyError(f"{'、'.join(sorted(gone_only))} 不在 watchlist（先跑 gen-watchlist）")
 
     wids = [w for w in items if w != AS1_WORKSHOP_ID]
     ts_items = load_timestamps().get("items", {})
@@ -3244,8 +3508,7 @@ def cmd_backfill_en(args) -> int:
         print(f"跳過已下架 {len(gone)} 個（Workshop 已移除，抓不到）：{','.join(gone)}")
         wids = [w for w in wids if w not in gone]
     if args.only:
-        wanted = {w.strip() for w in args.only.split(",") if w.strip()}
-        wids = [w for w in wids if w in wanted]
+        wids = [w for w in wids if w in only]
     if args.limit:
         wids = wids[:args.limit]
 
@@ -3276,14 +3539,16 @@ def cmd_backfill_en(args) -> int:
                 failed.append(wid)
                 continue
             records = drop_self_read(wid, extract_corpus(item_dir))
+            if wid in flagged and not any(r[0] in TEXT_BEARING_KINDS for r in records):
+                raise ValueError("只存雜湊的模組抽不到任何文字")
             plan, new_state = build_layer_a_plan(
-                wid, mod_ids, records, corpus_state, attribution)
+                wid, mod_ids, records, corpus_state, attribution, wid in flagged)
             found_ids = extract_mod_ids(item_dir)
             if found_ids:
                 new_state["mod_ids"] = found_ids
             if not records:
                 new_state["empty_corpus"] = True
-            texts = {
+            texts = {} if wid in flagged else {
                 f"{kind}|{relpath}|{key}": value
                 for kind, relpath, key, value in sorted(records)
                 if kind in TEXT_BEARING_KINDS
@@ -3293,7 +3558,8 @@ def cmd_backfill_en(args) -> int:
             if plan is not None:
                 pending_plans.append(plan)
                 pending_updates[wid] = new_state
-                pending_texts[wid] = texts
+                if wid not in flagged:
+                    pending_texts[wid] = texts
                 failed.append(wid)
                 print(
                     f"  ⚠️ {wid} 真正上游語料有變，已排入 {BACKFILL_PLANS_JSON}；"
@@ -3316,7 +3582,8 @@ def cmd_backfill_en(args) -> int:
             print(f"  ✓ {len(records)} 筆（鏡像 {len(texts)}）{kinds}")
             done += 1
         except (ValueError, OSError, subprocess.SubprocessError) as exc:
-            print(f"  ⚠️ 處理失敗，跳過：{wid}：{type(exc).__name__}: {exc}",
+            detail = "" if wid in flagged else f": {exc}"
+            print(f"  ⚠️ 處理失敗，跳過：{wid}：{type(exc).__name__}{detail}",
                   file=sys.stderr)
             failed.append(wid)
         finally:
@@ -3333,6 +3600,7 @@ def cmd_backfill_en(args) -> int:
             "meta": {},
             "corpus_updates": pending_updates,
             "en_texts": pending_texts,
+            "hash_only_base": _hash_only_bases(corpus_state, pending_updates, flagged),
             "failed_ids": [],
         })
         print(f"待套用 issue plan → {BACKFILL_PLANS_JSON}")
@@ -3344,11 +3612,250 @@ def cmd_backfill_en(args) -> int:
 
 
 # ============================================================
-# 命令：self-test（二十四情境 mock 測試，assert-based）
+# 命令：fetch-en／check-leak（只存雜湊的模組：補翻時在本機取英文、提交前查外洩）
+# ============================================================
+def _git_text(*args: str) -> str:
+    proc = subprocess.run(["git", "-c", "core.quotepath=off", *args], capture_output=True,
+                          encoding="utf-8", errors="replace", cwd=str(PROJECT_ROOT))
+    if proc.returncode != 0:
+        raise HashOnlyPolicyError(f"git {args[0]} 失敗（{' '.join(args[1:])}）：{proc.stderr.strip()}")
+    return proc.stdout
+
+
+def _effective_text(recs: dict, texts: dict) -> dict[str, dict[str, str]]:
+    """`{檔|鍵: {mod root: 引擎勝出的文字}}`：沿用 prep 的收斂，另加它不收的地圖名檔。
+
+    prep 的收斂也收遊戲不讀的位置（`UI_EN.txt`、放錯檔的鍵），同鍵時會蓋住遊戲真的顯示的那句；
+    兩者不同就另列一筆 `<mod root>（遊戲顯示）`，哪一句變了都看得到。
+    """
+    import prep_mod_strings as prep  # lazy：prep 反向 import tracker
+    eff = resolve_effective_branches(recs)
+    names: dict[str, dict[str, str]] = {}
+    for (owner, item), text in winning_dn_text(recs, texts, eff, is_eff=prep.branch_ok).items():
+        names.setdefault(owner, {})[item] = text
+    dn = {owner: _item_dn_stats(EXTRACTOR_SCHEMA, set(t), t, set(), set())["gap"]
+          for owner, t in names.items()}
+    out: dict[str, dict[str, str]] = {}
+    for rid in sorted(recs, key=lambda r: _branch_tag(r) != "common"):
+        kind, _, rest = rid.partition("|")
+        rel, _, key = rest.partition("|")
+        stem = _key_stem(rel.rpartition("/")[2])
+        if (kind == "translate_en" and key in ("title", "description") and rel.endswith(".json")
+                and prep.target_file(stem, key) is None and prep.branch_ok(rid, eff)):
+            owners = out.setdefault(f"{stem}|{key}", {})
+            if texts[rid].strip():
+                owners[owner_of(rid)] = texts[rid]
+            elif texts[rid]:
+                owners.pop(owner_of(rid), None)  # 純空白會蓋掉前一個，空字串不會
+    for (owner, fk), text in prep.converge_owner(
+            recs, texts, eff, vanilla=set(), dn_gap=dn).items():
+        out.setdefault(fk, {})[owner] = text
+
+    def runtime(rid: str) -> bool:
+        kind, rel, key = rid.split("|", 2)
+        name = rel.rpartition("/")[2]
+        stem = name.removesuffix(".json")
+        return kind == "script_item_dn" or prep.loadable_json(name) and prep.target_file(stem, key) == stem
+
+    shown = {rid: digest for rid, digest in recs.items() if runtime(rid)}
+    for (owner, fk), text in prep.converge_owner(shown, texts, eff, vanilla=set(), dn_gap=dn).items():
+        if out.setdefault(fk, {}).get(owner) != text:
+            out[fk][f"{owner}（遊戲顯示）"] = text
+    return {fk: owners for fk, owners in out.items() if owners}
+
+
+def _reviewed_commit(wid: str, rel_path: str) -> str:
+    """譯文已經對到的那版基準（own 目錄 metadata 的 `en_reviewed`）在哪個 commit。"""
+    want = load_json(SOURCES / "mods" / wid / "metadata.json").get("en_reviewed")
+    for sha in _git_text("log", "--format=%H", "--diff-filter=AM", "--", rel_path).split():
+        if want and json.loads(_git_text("show", f"{sha}:{rel_path}"))["corpus_hash"] == want:
+            return sha
+    raise HashOnlyPolicyError(f"{wid} 的 metadata.json 沒有 en_reviewed，或歷史裡找不到那版基準；"
+                              "用 --since 指定譯文對到的那個 commit")
+
+
+def cmd_fetch_en(args) -> int:
+    """抓只存雜湊的模組的現行英文到本機忽略目錄，列出譯文對到的那版到現在差了哪些鍵。
+
+    起算點＝own 目錄 metadata 的 `en_reviewed`（譯文已對到的 `corpus_hash`；追蹤器的基準只代表
+    看到過，不代表翻完），`--since` 可另外指定。寫 `.omc/tmp/en_private/<wid>/`：`en.json`（給
+    prep）、`work.json`（新增／改過附新英文與現有中文、刪掉；`other` 是其餘有變的 rid：物品、車輛，
+    或遊戲不讀的位置）、`seen.json`（這個工作區抓過的每一版的 5 字片段，給 check-leak）。
+    上游比 repo 的基準新時順手更新工作區的 state，prep 才驗得過；那份要和譯文同一個 commit。
+    舊英文不存在，所以「改過」只知道雜湊不同。
+    """
+    wid = (args.only or "").strip()
+    if not (args.steamcmd and wid.isdigit()):
+        print("❌ fetch-en 需 --only <一個 wid>、--steamcmd。", file=sys.stderr)
+        return 1
+    corpus_state = load_corpus_hashes()
+    if wid not in check_hash_only(corpus_state, {wid}):
+        print(f"❌ {wid} 不是只存雜湊的模組，英文直接看 sources/en/{wid}.json。", file=sys.stderr)
+        return 1
+    out_dir = EN_PRIVATE_DIR / wid
+    en_path, work_path, seen_path = (out_dir / f"{n}.json" for n in ("en", "work", "seen"))
+    for path in (en_path, work_path, seen_path):
+        _git_text("check-ignore", "-q", str(path))  # 沒被忽略或已受版控都不寫
+    for path in (en_path, work_path):  # 先清：這次失敗時不得留下上一次的工作檔被誤用
+        path.unlink(missing_ok=True)
+    state_path = EN_CORPUS_HASHES_DIR / f"{wid}.json"
+    state_rel = state_path.relative_to(PROJECT_ROOT).as_posix()
+    since = _git_text("rev-parse", "--verify",
+                      f"{args.since or _reviewed_commit(wid, state_rel)}^{{commit}}").strip()
+    _git_text("merge-base", "--is-ancestor", since, "HEAD")
+    old = json.loads(_git_text("show", f"{since}:{state_rel}"))
+    if why := hash_only_state_problem(old):
+        raise HashOnlyPolicyError(f"{since[:12]} 的 {wid} 基準不能用：{why}")
+
+    item_dir = steamcmd_download(wid, Path(args.steamcmd), resolve_install_dir(args.install_dir))
+    if item_dir is None:
+        print(f"❌ 下載失敗：{wid}", file=sys.stderr)
+        return 1
+    records = drop_self_read(wid, extract_corpus(item_dir))
+    _, new = build_layer_a_plan(wid, [], records, {"mods": {}}, set(), True)
+    if ids := extract_mod_ids(item_dir):
+        new["mod_ids"] = ids
+    if why := hash_only_state_problem(new):
+        raise HashOnlyPolicyError(f"{wid} 這次抓到的內容不能當基準：{why}")
+    texts = {f"{kind}|{rel}|{key}": value for kind, rel, key, value in records
+             if kind in TEXT_BEARING_KINDS}
+
+    before = _effective_text(old["records"], hash_only_mirror(old))
+    now = _effective_text(new["records"], texts)
+
+    def same(fk: str) -> bool:
+        # 上游只改資料夾名時 root 會換，所以比整組文字；兩邊都有的 root 再逐一比
+        a, b = ({o: as_hash_token(v) for o, v in side[fk].items()} for side in (before, now))
+        return set(a.values()) == set(b.values()) and all(a[o] == b[o] for o in a.keys() & b.keys())
+
+    shipped: dict[Path, dict] = {}
+
+    def rows(keys) -> list[dict]:
+        out = []
+        for fk in sorted(keys):
+            stem, _, key = fk.partition("|")
+            row = {"key": fk}
+            for lang, base in (("ch", SOURCES / "ch"), ("cn", SOURCES / "mods" / wid / "CN")):
+                path = base / f"{stem}.json"
+                if path not in shipped:
+                    shipped[path] = load_json(path) if path.is_file() else {}
+                row[lang] = shipped[path].get(key)
+            if fk in now:
+                row["en"] = now[fk]
+            out.append(row)
+        return out
+
+    work = {
+        "wid": wid, "since": since, "old_hash": old["corpus_hash"], "new_hash": new["corpus_hash"],
+        "added": rows(now.keys() - before.keys()),
+        "changed": rows(fk for fk in now.keys() & before.keys() if not same(fk)),
+        "removed": rows(before.keys() - now.keys()),
+    }
+    listed = {r["key"].partition("|")[2] for k in ("added", "changed", "removed") for r in work[k]}
+    work["other"] = sorted({rid for rid, _ in old["records"].items() ^ new["records"].items()
+                            if rid.split("|", 2)[2] not in listed})
+    seen = set(load_json(seen_path)) if seen_path.is_file() else set()
+    for path in item_dir.rglob("*"):  # 授權管的是全部文字：說明檔與 Lua 字串裡的英文也不得外流
+        if path.suffix.lower() in (".lua", ".json", ".txt", ".info", ".md", ".xml"):
+            text = path.read_text(encoding="utf-8", errors="replace")
+            if path.suffix.lower() == ".lua":  # 只取字串；程式碼的片段和本 repo 的程式會誤撞
+                text = "\u3000".join(m[0] for rx in (_LUA_STRING_RE, _LUA_LONG_STRING_RE) for m in rx.finditer(text))
+            seen |= {" ".join(g) for g in _leak_grams(text)}
+    write_json(seen_path, sorted(seen))
+    write_json(en_path, texts)
+    write_json(work_path, work)
+    print(f"{wid}：{since[:12]} 到現行版，新增 {len(work['added'])}、改過 {len(work['changed'])}、"
+          f"刪掉 {len(work['removed'])}；其餘有變的位置 {len(work['other'])} 筆（見 work.json `other`）\n"
+          f"  英文與工作檔在 {out_dir}，上游全文在 {item_dir}（都不進版控，不得外傳）")
+    if corpus_state["mods"][wid]["corpus_hash"] != new["corpus_hash"]:
+        write_json(state_path, new)
+        print(f"  上游比 repo 的基準新，已更新工作區的 {state_path.name}；必須和譯文同一個 commit 提交")
+    if old["corpus_hash"] != new["corpus_hash"]:
+        print(f"  全部處理完才把 sources/mods/{wid}/metadata.json 的 en_reviewed 改成 {new['corpus_hash']}")
+    return 0
+
+
+_LUA_LONG_STRING_RE = re.compile(r"\[(=*)\[.*?\]\1\]", re.DOTALL)
+
+
+def _leak_grams(text: str) -> set[tuple[str, ...]]:
+    """連續 5 個英文字的片段；中文字、JSON 鍵值交界隔開的不算同一句，數字多於字母詞的不算英文。"""
+    out: set[tuple[str, ...]] = set()
+    text = re.sub(r"\\u([0-9a-fA-F]{4})", lambda m: chr(int(m[1], 16)), html.unescape(text))
+    text = re.sub(r"[’‘']|https?://\S+", "", text)
+    for seg in re.split(r'[\u3000-\u9fff]+|":\s*"?', text):
+        # 只拿掉沒有空白的標記（`<LINE>`、`{sib.his}`）；HTML 屬性與程式碼大括號裡的字要留著比
+        seg = re.sub(r"<[^<>\s]*>|\{[^{}\s\"]*\}|%\d*\$?[a-zA-Z0-9]?|\\[nrt]", " ", seg)
+        # 路徑整串算一個字，不然每條 `media/lua/shared/…` 都會命中
+        words = [w.lower().strip(".-/") for w in re.findall(r"[A-Za-z0-9_][\w.\-/]*", seg, re.ASCII)]
+        out |= {g for g in zip(*(words[i:] for i in range(5))) if sum(w[:1].isalpha() for w in g) > 2}
+    return out
+
+
+def _added_lines(diff: str) -> dict[str, list[tuple[int, str]]]:
+    """unified diff → `{檔名: [(行號, 新增的那一行), …]}`。"""
+    out: dict[str, list[tuple[int, str]]] = {}
+    path, line_no, left = "", 0, 0
+    for line in diff.split("\n"):
+        if left and line.startswith("+"):  # 區塊內的 `+++ …` 是新增了 `++ …`，不是檔頭
+            out.setdefault(path, []).append((line_no, line[1:]))
+            line_no, left = line_no + 1, left - 1
+        elif line.startswith("+++ "):
+            path = line[6:]
+        elif m := re.match(r"@@ -\S+ \+(\d+)(?:,(\d+))? @@", line):
+            line_no, left = int(m[1]), int(m[2] or 1)
+    return out
+
+
+def cmd_check_leak(args) -> int:
+    """提交、推送、貼文之前：查有沒有夾帶只存雜湊的模組連續 5 個字以上的英文。
+
+    查已暫存的新增內容；給 `--since` 另查那之後每個 commit 的訊息與新增內容（先加後刪也算外洩）；
+    給檔名另查該檔（公開 HTML、關單留言）。只印位置，不印內容。四個字以下的短句、物品名比不到。
+    """
+    wid = (args.only or "").strip()
+    state = load_hash_only(wid) if wid.isdigit() else None
+    en_path, seen_path = EN_PRIVATE_DIR / wid / "en.json", EN_PRIVATE_DIR / wid / "seen.json"
+    texts = load_json(en_path) if state and en_path.is_file() else None
+    if state is None or not seen_path.is_file() or not texts_match(state["records"], texts):
+        print("❌ check-leak 需 --only <只存雜湊的 wid>，而且要有和現行基準相符的英文可比"
+              "（先跑 tracker.py fetch-en）。", file=sys.stderr)
+        return 1
+    grams = {tuple(g.split(" ")) for g in load_json(seen_path)}.union(*map(_leak_grams, texts.values()))
+    if not grams:
+        print(f"❌ {en_path} 沒有可比對的句子，無法判斷有沒有外洩。", file=sys.stderr)
+        return 1
+    plain = ("--no-color", "--no-ext-diff", "--unified=0")
+    places = [(f"已暫存 {path}", rows) for path, rows in _added_lines(
+        _git_text("diff", "--cached", *plain)).items()]
+    if args.since:
+        for sha in _git_text("rev-list", f"{args.since}..HEAD").split():
+            message = _git_text("log", "-1", "--format=%B", sha)
+            places.append((f"{sha[:12]} 的 commit 訊息", list(enumerate(message.split("\n"), 1))))
+            places += [(f"{sha[:12]} {path}", rows) for path, rows in _added_lines(
+                _git_text("show", "-m", "--format=", *plain, sha)).items()]
+    for name in args.files:
+        text = Path(name).read_text(encoding="utf-8", errors="replace")
+        places.append((name, list(enumerate(text.split("\n"), 1))))
+    hits: list[str] = []
+    for where, rows in places:
+        if _leak_grams("\n".join(line for _, line in rows)) & grams:  # 整段一起比，折行也抓得到
+            hits += [f"{where}:{n}" for n, line in rows if _leak_grams(line) & grams] or [f"{where}（跨行）"]
+    print(f"{'❌' if hits else '✅'} {wid} 的英文 5 字片段 {len(grams)} 種；檢查 "
+          f"{sum(len(rows) for _, rows in places)} 行，命中 {len(hits)} 處")
+    for where in hits[:50]:
+        print(f"   {where}")
+    if len(hits) > 50:
+        print(f"   …另有 {len(hits) - 50} 處")
+    return 1 if hits else 0
+
+
+# ============================================================
+# 命令：self-test（二十六情境 mock 測試，assert-based）
 # ============================================================
 def cmd_self_test() -> int:
     print("=" * 60)
-    print("self-test：二十四情境 mock 測試")
+    print("self-test：二十六情境 mock 測試")
     print("=" * 60)
 
     def rec(kind, rel, key, val):
@@ -4508,7 +5015,33 @@ def cmd_self_test() -> int:
         "mods/L/42/media/lua/shared/Translate/EN/IG_UI.json"}, "情境25：EN 檔已有的鍵重複收，或 relpath 不對"
     print("  ✅ 情境25 LOS 雜湊鍵：英文從 Lua 對回，標記字元、跳脫與非 ASCII 正確，不重複收")
 
-    print("\n✅ self-test 二十五情境全通過。")
+    # 情境 26：只存雜湊的模組——增改刪照樣發現，plan 與 state 都不得出現原文；替代鏡像只給代號，
+    # 但空字串／純空白／等於 item id／壞形要還原得出來（缺口判定靠它們）。
+    ui26, sc26 = "mods/H/42/media/lua/shared/Translate/EN/UI.json", "mods/H/42/media/scripts/a.txt"
+    old26 = [rec("translate_en", ui26, "UI_H_A", "Secret alpha line"),
+             rec("translate_en", ui26, "UI_H_B", "Secret beta line"),
+             rec("translate_en", ui26, "UI_H_Blank", " "), rec("translate_en", ui26, "UI_H_Empty", ""),
+             rec("script_item_dn", sc26, "Base.Rag", "Rag"),
+             rec("script_item_dn", sc26, "Base.Bad", "Secret name\nIcon = X"),
+             rec("script_key", sc26, "Secret free tooltip", "Secret free tooltip"),
+             rec("script_key", sc26, "Tooltip_H_Ok", "Tooltip_H_Ok")]
+    _, st26 = build_layer_a_plan("26", ["H"], old26, {"mods": {}}, set(), True)
+    new26 = [rec("translate_en", ui26, "UI_H_A", "Secret alpha changed"),
+             rec("translate_en", ui26, "UI_H_C", "Secret gamma line")] + old26[2:]
+    p26, _ = build_layer_a_plan("26", ["H"], new26, {"mods": {"26": st26}}, set(), True)
+    assert p26 is not None and all(f"- {k}鍵：1" in p26["body"] for k in ("新增", "刪除", "修改")), \
+        "情境26：新增、刪除、修改沒有各發現一筆"
+    assert "Secret" not in json.dumps([p26, st26], ensure_ascii=False), "情境26：issue 或 state 夾帶原文"
+    assert st26[HASH_ONLY] is True and hash_only_state_problem(st26) is None, "情境26：基準不合格"
+    assert f"script_key|{sc26}|Tooltip_H_Ok" in st26["records"], "情境26：真的翻譯鍵被遮掉"
+    mir26 = {rid.rpartition("|")[2]: v for rid, v in hash_only_mirror(st26).items()}
+    assert (mir26["UI_H_Blank"], mir26["UI_H_Empty"], mir26["Base.Rag"]) == (" ", "", "Rag"), \
+        "情境26：空白或 id-only 沒還原，會被當成缺口"
+    assert mir26["Base.Bad"].endswith("\n") and mir26["UI_H_A"] == as_hash_token("Secret alpha line"), \
+        "情境26：壞形或代號不對"
+    print("  ✅ 情境26 只存雜湊：增改刪都發現，issue 與 state 零原文，替代鏡像還原空白與壞形")
+
+    print("\n✅ self-test 二十六情境全通過。")
     return 0
 
 
@@ -4524,21 +5057,28 @@ def main() -> None:
   uv run scripts/tracker.py as1-list               # 擷取 As1 網站名單（參考快照），As1 支援的 MOD 補登進名冊
   uv run scripts/tracker.py gen-watchlist          # metadata ∪ registry active → watchlist.json（含 As1）
   uv run scripts/tracker.py --dry-run --limit 5    # 真打 API 查 5 個時間戳，不下載/不開 issue
-  uv run scripts/tracker.py self-test              # 二十四情境 mock 測試
+  uv run scripts/tracker.py self-test              # 二十六情境 mock 測試
   uv run scripts/tracker.py check  --out c.json    # workflow check job
   uv run scripts/tracker.py diff   --in c.json --out d.json --steamcmd <path>
   uv run scripts/tracker.py issue  --in d.json     # workflow issue+state job
+  uv run scripts/tracker.py fetch-en --only <wid> --steamcmd <path>
+  uv run scripts/tracker.py check-leak --only <wid> --since origin/main --files <要外送的檔…>
         """,
     )
     parser.add_argument(
         "command", nargs="?", default="run",
         choices=["as1-list", "gen-watchlist", "run", "check", "diff", "issue", "self-test",
-                 "backfill-en", "coverage"],
+                 "backfill-en", "fetch-en", "check-leak", "coverage"],
         help="執行的命令（預設：run）",
     )
+    parser.add_argument("--files", nargs="*", default=[], help="check-leak：另外要查的檔案")
+    parser.add_argument("--since", default=None,
+                        help="fetch-en：改拿哪個 commit 的雜湊基準比（預設 metadata 的 en_reviewed 那版）；"
+                             "check-leak：另查這之後的 commit")
     parser.add_argument(
         "--only", default=None,
-        help="backfill-en：只處理這些 workshop_id（逗號分隔），供抽查／重跑失敗清單",
+        help="backfill-en：只處理這些 workshop_id（逗號分隔），供抽查／重跑失敗清單；"
+             "fetch-en／check-leak：一個只存雜湊的 workshop_id",
     )
     parser.add_argument(
         "--force", action="store_true",
@@ -4557,24 +5097,31 @@ def main() -> None:
     parser.add_argument("--out", default=None, help="輸出 artifact 路徑（check/diff）")
     args = parser.parse_args()
 
-    if args.command == "as1-list":
-        sys.exit(cmd_as1_list())
-    elif args.command == "gen-watchlist":
-        sys.exit(cmd_gen_watchlist())
-    elif args.command == "run":
-        sys.exit(cmd_run(args))
-    elif args.command == "check":
-        sys.exit(cmd_check(args))
-    elif args.command == "diff":
-        sys.exit(cmd_diff(args))
-    elif args.command == "issue":
-        sys.exit(cmd_issue(args))
-    elif args.command == "self-test":
-        sys.exit(cmd_self_test())
-    elif args.command == "backfill-en":
-        sys.exit(cmd_backfill_en(args))
-    elif args.command == "coverage":
-        sys.exit(cmd_coverage(args))
+    try:
+        if args.command == "as1-list":
+            sys.exit(cmd_as1_list())
+        elif args.command == "gen-watchlist":
+            sys.exit(cmd_gen_watchlist())
+        elif args.command == "run":
+            sys.exit(cmd_run(args))
+        elif args.command == "check":
+            sys.exit(cmd_check(args))
+        elif args.command == "diff":
+            sys.exit(cmd_diff(args))
+        elif args.command == "issue":
+            sys.exit(cmd_issue(args))
+        elif args.command == "self-test":
+            sys.exit(cmd_self_test())
+        elif args.command == "backfill-en":
+            sys.exit(cmd_backfill_en(args))
+        elif args.command == "fetch-en":
+            sys.exit(cmd_fetch_en(args))
+        elif args.command == "check-leak":
+            sys.exit(cmd_check_leak(args))
+        elif args.command == "coverage":
+            sys.exit(cmd_coverage(args))
+    except HashOnlyPolicyError as exc:
+        sys.exit(f"❌ {exc}")
 
 
 if __name__ == "__main__":

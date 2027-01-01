@@ -339,6 +339,8 @@ def _variant_shape_problem(fk: str, e) -> str | None:
             return "每個 group 須有非空 owners 清單"
         if not all(isinstance(g.get(f), str) for f in ("en", "ch", "cn")):
             return "每個 group 須有字串 en／ch／cn"
+        if tracker.is_hash_token(g["en"]):
+            return "en 是指紋代號（只存雜湊的模組），不能當條件譯文的英文"
         if "approved" in g and (kind != "vanilla" or not isinstance(g["approved"], str)):
             return ("group 的 approved 只限 kind=vanilla，且須為字串"
                     "（逐 MOD 核准本體鍵條件譯文的紀錄）")
@@ -401,7 +403,9 @@ def check_owner_variants(entries: dict, census_v: dict[str, dict[str, str]],
         fname, _, key = fk.partition("|")
         in_vanilla = key in set(scoped.get(f"{fname}.json", ()))
         vanilla_en = e.get("vanilla_en") if in_vanilla else None
-        groups, skip_want = variant_grouping(owners, vanilla_en)
+        groups, skip_want = variant_grouping(
+            {o: vanilla_en if vanilla_en is not None and v == tracker.as_hash_token(vanilla_en) else v
+             for o, v in owners.items()}, vanilla_en)
         problems: list[str] = []
         if e["signature"] != census_signature(owners):
             message = f"{fk}：條件譯文過時（owner 或上游英文變了）"
@@ -598,6 +602,38 @@ def main() -> int:
                                        missing_ok=False)["mods"]
 
     unchecked: list[str] = []                 # 整個 wid 沒被檢查（≠ 零缺口）
+    try:
+        tracker.check_hash_only({"mods": state}, tracker.hash_only_required(ROOT / "sources/mods"))
+    except tracker.HashOnlyPolicyError as exc:
+        Path(args.out).unlink(missing_ok=True)  # 舊 artifact 不得留著被誤用
+        sys.exit(f"❌ {exc}")
+    # 只存雜湊的模組：census 一律用指紋代號（本機與 CI 的簽名才會相同），送譯的英文只取本機
+    # `tracker.py fetch-en` 抓的那份。沒有或和基準不符就不當本批處理，不拿代號去送譯。
+    private_dir = ROOT / ".omc/tmp/en_private"
+    private: dict[str, dict[str, str]] = {}
+    hidden: set[str] = set()
+    for wid in args.wids:
+        entry = state.get(wid)
+        if not isinstance(entry, dict) or not entry.get(tracker.HASH_ONLY):
+            continue
+        hidden.add(wid)
+        try:
+            texts = _jload(private_dir / wid / "en.json")
+        except (OSError, ValueError):
+            texts = None
+        if (tracker.hash_only_state_problem(entry) is None
+                and tracker.texts_match(entry["records"], texts)):
+            private[wid] = texts
+        else:
+            unchecked.append(f"{wid}：只存雜湊，而本機沒有和基準相符的英文（先跑 tracker.py fetch-en）")
+    if hidden:
+        if not Path(args.out).resolve().is_relative_to(private_dir.resolve()):
+            ap.error(f"{'、'.join(sorted(hidden))} 的英文不得散布，--out 必須放在 {private_dir} 底下")
+        try:
+            tracker._git_text("check-ignore", "-q", str(Path(args.out).resolve()))
+        except tracker.HashOnlyPolicyError:
+            ap.error(f"{args.out} 沒有被 git 忽略（或已受版控），不寫入英文")
+    args.wids = [w for w in args.wids if w not in hidden or w in private]
     undecidable: dict[str, dict] = {}         # wid → 部分鍵不可判定的成因
     idonly_total = 0
     # 「檔|鍵」→ {owner → en}。**census 掃全庫、不扣 shipped**：只比本批 wid 會讓
@@ -673,6 +709,12 @@ def main() -> int:
         eff = tracker.resolve_effective_branches(recs)
         mp = ROOT / "sources/en" / f"{wid}.json"
         has_text = any(r.partition("|")[0] in tracker.TEXT_BEARING_KINDS for r in recs)
+        if state[wid].get(tracker.HASH_ONLY):
+            if why := tracker.hash_only_state_problem(state[wid]):
+                return None, why
+            if mp.is_file():
+                return None, "只存雜湊的模組不得有 sources/en 鏡像"
+            return (recs, tracker.hash_only_mirror(state[wid]), eff), None
         if not mp.is_file():
             # 「無鏡像」是**合法狀態**：無 text-bearing record 時 backfill 會刪掉鏡像檔。
             # 一律早退會把「schema 3、只有 `script_item`」的 mod（實測 3633899582，6 筆）
@@ -747,7 +789,7 @@ def main() -> int:
             continue
         recs, mirror, eff = loaded
         for key, cands in tracker.script_key_gaps(
-                recs, mirror, eff, is_eff=lambda r, e: branch_ok(r, e)).items():
+                recs, private.get(wid, mirror), eff, is_eff=lambda r, e: branch_ok(r, e)).items():
             sk_refs[key][wid] = cands
         # 物品名走 getItemNameFromFullType()：落點固定 ItemName、鍵為完整 fullType。
         # 判定一律委給 tracker._item_dn_stats——把 schema<9／`?.`／鏡像缺值／id-only 的
@@ -857,7 +899,7 @@ def main() -> int:
                 "kinds": sorted(set(prev.get("kinds", [])) | {"schema"}),
             }
         # 本批缺口＝逐 owner 的有效 gap 收斂後扣 shipped（已出貨的鍵不用再翻）
-        local = converge_owner(recs, mirror, eff, vanilla=vanilla,
+        local = converge_owner(recs, private.get(wid, mirror), eff, vanilla=vanilla,
                                dn_gap={o: st["gap"] for o, st in stats.items()})
         # 與 `_undecidable` 其餘計數同口徑：先扣無落點檔與 vanilla（兩者只需 rid 本身即可
         # 判定，缺鏡像值不妨礙過濾），否則數字系統性偏大、kinds 可能只因 vanilla 鍵就掛上
@@ -911,6 +953,15 @@ def main() -> int:
             if fk in shipped or fk.startswith("ItemName|ItemName_"):
                 continue
             gap.setdefault(fk, (en, wid))
+
+    # 只存雜湊的 owner：和同鍵某個公開 owner 逐字相同時，改記那句已公開的英文，異同才比得出來；
+    # 其餘維持代號（和誰都算不同，偏嚴）。公開 owner 的值、分組與簽名都不動。
+    for cen_any in (census, census_v):
+        for owners in cen_any.values():
+            if any(map(tracker.is_hash_token, owners.values())):
+                public = {tracker.as_hash_token(v): v for v in owners.values()
+                          if not tracker.is_hash_token(v)}
+                owners.update({o: public.get(v, v) for o, v in owners.items()})
 
     # `ItemName` 等落點都是**全域字串表**、後載入者覆寫，同一鍵被多個 owner 定義成不同
     # 英文時，譯文必須對每個 owner 都成立（AGENTS.md 多 owner 共用鍵原則）。
@@ -1169,8 +1220,11 @@ def main() -> int:
                 or f"{tgt}.json|{key}" in unship_entries):
             continue
         refs = sk_refs[key]
-        by_norm = {norm_en(en): en for w in sorted(refs) for en in refs[w]}
-        if len(by_norm) == 1:
+        cands = [en for w in sorted(refs) for en in refs[w]]
+        # 代號和某句真英文是同一句時用真英文；只剩代號就不送譯
+        real = {tracker.as_hash_token(en): en for en in cands if not tracker.is_hash_token(en)}
+        by_norm = {norm_en(en): en for en in (real.get(c, c) for c in cands)}
+        if len(by_norm) == 1 and not tracker.is_hash_token(next(iter(by_norm.values()))):
             gap.setdefault(fk, (next(iter(by_norm.values())), min(batch & set(refs))))
         script_keys[fk] = {"wids": sorted(refs),
                            "en": sorted({en for c in refs.values() for en in c})}
@@ -1208,7 +1262,8 @@ def main() -> int:
     out = Path(args.out)
     out.parent.mkdir(parents=True, exist_ok=True)
     with open(out, "w", encoding="utf-8") as f:
-        json.dump({"strings": rows, "_gap": {k: v[0] for k, v in gap.items()},
+        json.dump({**({"_hash_only": sorted(hidden)} if hidden else {}),
+                   "strings": rows, "_gap": {k: v[0] for k, v in gap.items()},
                    "_langfor42_keys": base_keys,
                    "_unchecked": unchecked, "_undecidable": undecidable,
                    # script 引用鍵缺口（含已進 `_gap` 者，`in_gap` 標示；沒進的要人補英文或挑一個）
@@ -1239,7 +1294,7 @@ def main() -> int:
               "（要使用者裁決：原版會顯示就登記 sources/unshipped_keys.json 第三類，"
               "不會顯示就登記 sources/langfor42_shared_keys.json 後重跑）：")
         for fk, v in list(base_keys.items())[:20]:
-            print(f"    {fk}  {v['en'][:60]!r}  ({v['wid']})")
+            print(f"    {fk}  {'（英文見 artifact）' if hidden else repr(v['en'][:60])}  ({v['wid']})")
         if len(base_keys) > 20:
             print(f"    ...（還有 {len(base_keys) - 20} 個）")
     elif base_keys is None:
@@ -1258,7 +1313,8 @@ def main() -> int:
         print(f"  ⚠️ {len(sk_out)} 個 script 引用鍵全庫沒有可直接用的英文"
               "（上游沒英文或引用者英文不同；未列入缺口，見 artifact `_script_keys`）:")
         for fk in sk_out[:8]:
-            print(f"    {fk}  {script_keys[fk]['en'][:3]}  ({', '.join(script_keys[fk]['wids'][:3])})")
+            en = "（英文見 artifact）" if hidden else script_keys[fk]["en"][:3]
+            print(f"    {fk}  {en}  ({', '.join(script_keys[fk]['wids'][:3])})")
     if conflicts:
         print(f"  ⚠️ {len(conflicts)} 個鍵被多個 mod 定義成不同英文（`ItemName` 是全域表，"
               "譯文須對每個 owner 都成立）:")

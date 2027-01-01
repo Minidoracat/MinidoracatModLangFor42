@@ -57,7 +57,7 @@ from pathlib import Path
 
 import mod_registry
 from build_mod import _vanilla_basis_problem
-from tracker import is_effective, resolve_effective_branches
+from tracker import hash_only_mirror, is_effective, load_hash_only, resolve_effective_branches
 
 # ============================================================
 # 路徑配置
@@ -162,10 +162,13 @@ def _file_stem(name: str) -> str:
     return name.rsplit(".", 1)[0] if "." in name else name
 
 
-def load_en_evidence() -> tuple[
+def load_en_evidence(hash_only: frozenset[str] = frozenset()) -> tuple[
     dict[str, set[str]], dict[str, set[str]], dict[tuple[str, str], set[str]], int
 ]:
     """讀 `sources/en/<wid>.json`，回 (鍵→wids, fullType→wids, (檔名幹,鍵)→wids, 鏡像檔數)。
+
+    `hash_only`＝授權不准散布原文、沒有鏡像檔的 wid：歸屬只看鍵，改取 tracker state 的 rid。
+    它們不計入鏡像檔數（那個數字是證據規模的門檻）。
 
     三張證據表**互斥**，讓誤用在結構上不可能發生：
       * 鍵→wids       — runtime-effective `.json` 的 `translate_en`，排除泛用鍵；
@@ -184,20 +187,26 @@ def load_en_evidence() -> tuple[
     dn_owners: dict[str, set[str]] = defaultdict(set)
     pair_owners: dict[tuple[str, str], set[str]] = defaultdict(set)
     n_files = 0
-    for jf in sorted(EN_DIR.glob("*.json")):
+    for jf in sorted({*EN_DIR.glob("*.json"), *(EN_DIR / f"{w}.json" for w in hash_only)}):
         wid = jf.stem
         if not wid.isdigit():
             raise SystemExit(f"❌ sources/en/{jf.name} 檔名非純數字 wid——證據來源不明")
-        try:
-            recs = load_json(jf)
-        except (OSError, json.JSONDecodeError) as exc:
-            raise SystemExit(f"❌ sources/en/{jf.name} 無法解析：{exc}") from exc
+        if wid in hash_only:
+            state = load_hash_only(wid)
+            if state is None or jf.exists():
+                raise SystemExit(f"❌ {wid} 只存雜湊：須有雜湊基準，且不得有 sources/en/{jf.name}")
+            recs = hash_only_mirror(state)
+        else:
+            try:
+                recs = load_json(jf)
+            except (OSError, json.JSONDecodeError) as exc:
+                raise SystemExit(f"❌ sources/en/{jf.name} 無法解析：{exc}") from exc
+            n_files += 1
         if not isinstance(recs, dict) or not recs:
             raise SystemExit(
                 f"❌ sources/en/{jf.name} 頂層須為非空物件，實得 "
                 f"{type(recs).__name__}（合法空語料不應保留鏡像檔）"
             )
-        n_files += 1
         effective = resolve_effective_branches(recs)
         for rid, value in recs.items():
             if not isinstance(rid, str):
@@ -778,13 +787,15 @@ def main() -> int:
     print(f"As1 CN 來源：{cn_dir}")
     print(f"  讀入 {len(snap)} 檔")
 
-    en_key_owners, en_dn_owners, en_pair_owners, n_en_files = load_en_evidence()
-    vanilla_pairs = load_vanilla_scoped()
     try:
         registry = mod_registry.load_mod_registry()
     except ValueError as exc:
         print(f"❌ {exc}", file=sys.stderr)
         return 1
+    en_key_owners, en_dn_owners, en_pair_owners, n_en_files = load_en_evidence(
+        frozenset(w for w, e in registry.items()
+                  if e["status"] == "active" and e.get(mod_registry.HASH_ONLY)))
+    vanilla_pairs = load_vanilla_scoped()
     active_wids = {w for w, e in registry.items() if e.get("status") == "active"}
     print(
         f"  歸屬證據：sources/en {n_en_files} 檔、translate 鍵 {len(en_key_owners)}、"
