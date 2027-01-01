@@ -1583,11 +1583,13 @@
   },
   "IG_UI|IGUI_Breed_brown": {
    "kind": "conflict",
-   "signature": "76ccbb6be8fb664f",
+   "signature": "7ac854b50cc69103",
    "groups": [
     {
      "owners": [
-      "3740052292/CompanionDogs"
+      "3597673472/LongTermPreservationExtendedCDB",
+      "3740052292/CompanionDogs",
+      "3789287166/LongTermPreservationExtendedSECDB"
      ],
      "en": "Caramelo",
      "ch": "小卡犬",
@@ -25595,7 +25597,7 @@
   },
   "ItemName|Base.DoubleBarrelShotgunSawnoff": {
    "kind": "vanilla",
-   "signature": "28d9c6fc8bd80300",
+   "signature": "e27b3343cf1b1c74",
    "vanilla_en": "Sawed-off Double Barrel Shotgun",
    "skip_owners": [],
    "groups": [
@@ -25623,7 +25625,8 @@
     },
     {
      "owners": [
-      "3616176188/GaelGunStore"
+      "3616176188/GaelGunStore",
+      "3780151182/MFS_community_fix"
      ],
      "en": "Sawed-Off Double-Barrel Shotgun",
      "ch": "雙管霰彈槍 (鋸短)",
@@ -34013,7 +34016,7 @@
   },
   "ItemName|Base.ShotgunSawnoff": {
    "kind": "vanilla",
-   "signature": "54c9ef6b16b36ab2",
+   "signature": "e540951939762796",
    "vanilla_en": "Sawed-off JS-2000 Shotgun",
    "skip_owners": [],
    "groups": [
@@ -34058,8 +34061,7 @@
     },
     {
      "owners": [
-      "3633421539/Escape from Kentucky4215",
-      "3780151182/MFS_community_fix"
+      "3633421539/Escape from Kentucky4215"
      ],
      "en": "Sawed-Off Double-Barrel Shotgun",
      "ch": "雙管霰彈槍 (鋸短)",
@@ -34084,6 +34086,15 @@
      "ch": "雷明頓M870霰彈槍 (鋸短)",
      "cn": "雷明顿M870霰弹枪 (锯短)",
      "approved": "2026-10-23 雙模型審核（GPT-6 Astra max＋Claude Opus 5.5）"
+    },
+    {
+     "owners": [
+      "3780151182/MFS_community_fix"
+     ],
+     "en": "Sawed-Off JS-2000 Shotgun",
+     "ch": "JS-2000 霰彈槍 (鋸短)",
+     "cn": "JS-2000 霰弹枪 (锯短)",
+     "_note": "審核不核准（無須覆寫）：只有 Off 的大小寫不同, 型號與鋸短條件完全相同."
     }
    ]
   },
@@ -62156,30 +62167,6 @@
      "en": "Need water… feels like I’m drying out.",
      "ch": "需要水… 感覺整個人快乾掉了.",
      "cn": "需要水… 感觉整个人快干掉了."
-    }
-   ]
-  },
-  "UI|UI_TTF_Sounds_ResetFiltered": {
-   "kind": "conflict",
-   "signature": "4f4901b1f355a929",
-   "groups": [
-    {
-     "owners": [
-      "3480305875/TwisTonFire - QoL Modpack",
-      "3480305875/TwisTonFire - QoL Modpack RR Edition"
-     ],
-     "en": "Reset filtered to 100%%",
-     "ch": "將已篩選項目重設為 100%%",
-     "cn": "将已筛选项目重置为 100%%"
-    },
-    {
-     "owners": [
-      "3575778063/TwisTonFire - IMPROVED SOUNDOPIONS"
-     ],
-     "en": "Reset filtered to 100%",
-     "ch": "將已篩選項目重設為 100%%",
-     "cn": "将已筛选项目重置为 100%%",
-     "_note": "EN 是裸 %，譯文寫 formatted() 安全形式 %%"
     }
    ]
   },
@@ -120624,6 +120611,644 @@
      "en": "Feel my forehead. Yeah. It's what you think it is. I keep wanting to laugh.",
      "ch": "摸摸我的額頭. 對. 就是你想的那樣. 我一直很想笑.",
      "cn": "摸摸我的额头. 对. 就是你想的那样. 我老想笑."
+    }
+   ]
+  },
+  "ItemName|Gunpart.558holo": {
+   "kind": "conflict",
+   "signature": "90a1c50f65b2af59",
+   "groups": [
+    {
+     "owners": [
+      "3633421539/Escape from Kentucky4215"
+     ],
+     "en": "558 Holographic Sight",
+     "ch": "558 全像瞄準鏡",
+     "cn": "558 全息瞄准镜"
+    },
+    {
+     "owners": [
+      "3780151182/MFS_community_fix"
+     ],
+     "en": "EOTech 558 Holographic Sight",
+     "ch": "EOTech 558 全像瞄準鏡",
+     "cn": "EOTech 558 全息瞄准镜"
+    }
+   ]
+  },
+  "ItemName|Gunpart.COMPM4": {
+   "kind": "conflict",
+   "signature": "4f5b413cb239eab2",
+   "groups": [
+    {
+     "owners": [
+      "3633421539/Escape from Kentucky4215"
+     ],
+     "en": "COMPM4 Inside-Barrel Red Dot",
+     "ch": "COMPM4 內管式紅點瞄準鏡",
+     "cn": "COMPM4 内管式红点瞄准镜"
+    },
+    {
+     "owners": [
+      "3780151182/MFS_community_fix"
+     ],
+     "en": "SIG Sauer Bravo4 4x30 Battle Sight",
+     "ch": "西格-紹爾 Bravo4 4x30 戰鬥瞄準鏡",
+     "cn": "西格-绍尔 Bravo4 4x30 战斗瞄准镜"
+    }
+   ]
+  },
+  "ItemName|Gunpart.MZ_HCO": {
+   "kind": "conflict",
+   "signature": "fac64636d08e1823",
+   "groups": [
+    {
+     "owners": [
+      "3633421539/Escape from Kentucky4215"
+     ],
+     "en": "HCO Holographic Sight",
+     "ch": "HCO 全像瞄準鏡",
+     "cn": "HCO 全息瞄准镜"
+    },
+    {
+     "owners": [
+      "3780151182/MFS_community_fix"
+     ],
+     "en": "ELCAN HCO Holographic Sight",
+     "ch": "ELCAN HCO 全像瞄準鏡",
+     "cn": "ELCAN HCO 全息瞄准镜"
+    }
+   ]
+  },
+  "ItemName|Gunpart.MZ_M6D": {
+   "kind": "conflict",
+   "signature": "b179c9e31196fac3",
+   "groups": [
+    {
+     "owners": [
+      "3633421539/Escape from Kentucky4215"
+     ],
+     "en": "M16 Carry Handle Scope",
+     "ch": "M16 提把瞄準鏡",
+     "cn": "M16 提把瞄准镜"
+    },
+    {
+     "owners": [
+      "3780151182/MFS_community_fix"
+     ],
+     "en": "M16 Carry Handle 4X Scope",
+     "ch": "M16 提把 4 倍瞄準鏡",
+     "cn": "M16 提把 4 倍瞄准镜"
+    }
+   ]
+  },
+  "ItemName|Gunpart.MZ_paoduijing": {
+   "kind": "conflict",
+   "signature": "13837da46f98e460",
+   "groups": [
+    {
+     "owners": [
+      "3633421539/Escape from Kentucky4215"
+     ],
+     "en": "Spotting Scope",
+     "ch": "觀測鏡",
+     "cn": "观察镜"
+    },
+    {
+     "owners": [
+      "3780151182/MFS_community_fix"
+     ],
+     "en": "HPO Mk.77 Kanone MAX",
+     "ch": "HPO Mk.77 Kanone MAX 瞄準鏡",
+     "cn": "HPO Mk.77 Kanone MAX 瞄准镜"
+    }
+   ]
+  },
+  "ItemName|Gunpart.HAMR_cat": {
+   "kind": "conflict",
+   "signature": "4af3ea4cde3fc633",
+   "groups": [
+    {
+     "owners": [
+      "3633421539/Escape from Kentucky4215"
+     ],
+     "en": "HAMR Combo Sight",
+     "ch": "HAMR 組合瞄準鏡",
+     "cn": "HAMR 组合瞄准镜"
+    },
+    {
+     "owners": [
+      "3780151182/MFS_community_fix"
+     ],
+     "en": "Leupold Mark 4 HAMR 4x24 Rifle Scope",
+     "ch": "Leupold Mark 4 HAMR 4x24 步槍瞄準鏡",
+     "cn": "利奥波德 Mark 4 HAMR 4x24 步枪瞄准镜"
+    }
+   ]
+  },
+  "ItemName|Gunpart.XM157_cat": {
+   "kind": "conflict",
+   "signature": "c9c8bb6416edb1d3",
+   "groups": [
+    {
+     "owners": [
+      "3633421539/Escape from Kentucky4215"
+     ],
+     "en": "XM157 Smart Optic",
+     "ch": "XM157 智慧瞄準鏡",
+     "cn": "XM157 智能瞄准镜"
+    },
+    {
+     "owners": [
+      "3780151182/MFS_community_fix"
+     ],
+     "en": "Vortex XM157 NGSW Smart Optic",
+     "ch": "Vortex XM157 NGSW 智慧瞄準鏡",
+     "cn": "Vortex XM157 NGSW 智能瞄准镜"
+    }
+   ]
+  },
+  "ItemName|Gunpart.ATACR": {
+   "kind": "conflict",
+   "signature": "25d14f3ec1ba0e1f",
+   "groups": [
+    {
+     "owners": [
+      "3633421539/Escape from Kentucky4215"
+     ],
+     "en": "ATACR 8X Riflescope",
+     "ch": "ATACR 8 倍步槍瞄準鏡",
+     "cn": "ATACR 8 倍步枪瞄准镜"
+    },
+    {
+     "owners": [
+      "3780151182/MFS_community_fix"
+     ],
+     "en": "Nightforce ATACR 7-35x56 F1 Long Range Scope",
+     "ch": "Nightforce ATACR 7-35x56 F1 遠距離瞄準鏡",
+     "cn": "Nightforce ATACR 7-35x56 F1 远距离瞄准镜"
+    }
+   ]
+  },
+  "ItemName|Gunpart.CQBR_ACOG_RU": {
+   "kind": "conflict",
+   "signature": "31ef44c5ff18d005",
+   "groups": [
+    {
+     "owners": [
+      "3633421539/Escape from Kentucky4215"
+     ],
+     "en": "552 Holographic Combat Optic",
+     "ch": "552 全像戰鬥瞄具",
+     "cn": "552 全息战斗瞄具"
+    },
+    {
+     "owners": [
+      "3780151182/MFS_community_fix"
+     ],
+     "en": "EOTech 552 Holographic Sight",
+     "ch": "EOTech 552 全像瞄準鏡",
+     "cn": "EOTech 552 全息瞄准镜"
+    }
+   ]
+  },
+  "ItemName|Gunpart.Carryhandle": {
+   "kind": "conflict",
+   "signature": "22dc68f35f827a62",
+   "groups": [
+    {
+     "owners": [
+      "3633421539/Escape from Kentucky4215"
+     ],
+     "en": "AR Carry Handle",
+     "ch": "AR 提把",
+     "cn": "AR 提把"
+    },
+    {
+     "owners": [
+      "3780151182/MFS_community_fix"
+     ],
+     "en": "M16 Carry Handle with ACOG",
+     "ch": "M16 提把附 ACOG 瞄準鏡",
+     "cn": "M16 提把搭配 ACOG 瞄准镜"
+    }
+   ]
+  },
+  "ItemName|Gunpart.Leupold_Mk8_CQBSS": {
+   "kind": "conflict",
+   "signature": "5523c044360b0146",
+   "groups": [
+    {
+     "owners": [
+      "3633421539/Escape from Kentucky4215"
+     ],
+     "en": "Leupold Mark8 CQBSS LPVO Scope",
+     "ch": "Leupold Mark8 CQBSS LPVO 瞄準鏡",
+     "cn": "利奥波德 Mark8 CQBSS LPVO 瞄准镜"
+    },
+    {
+     "owners": [
+      "3780151182/MFS_community_fix"
+     ],
+     "en": "Leupold Mk8 CQBSS 1.1-8x24 LPVO",
+     "ch": "Leupold Mk8 CQBSS 1.1-8x24 LPVO 瞄準鏡",
+     "cn": "利奥波德 Mk8 CQBSS 1.1-8x24 LPVO 瞄准镜"
+    }
+   ]
+  },
+  "ItemName|Gunpart.Snipex24": {
+   "kind": "conflict",
+   "signature": "c2ac426718063eda",
+   "groups": [
+    {
+     "owners": [
+      "3633421539/Escape from Kentucky4215"
+     ],
+     "en": "24X High Power Scope",
+     "ch": "24 倍高倍率瞄準鏡",
+     "cn": "24 倍高倍率瞄准镜"
+    },
+    {
+     "owners": [
+      "3780151182/MFS_community_fix"
+     ],
+     "en": "Snipex24 6-24x50 Long Range Scope",
+     "ch": "Snipex24 6-24x50 遠距離瞄準鏡",
+     "cn": "Snipex24 6-24x50 远距离瞄准镜"
+    }
+   ]
+  },
+  "ItemName|Gunpart.VortexSight": {
+   "kind": "conflict",
+   "signature": "e4b57296bfce630d",
+   "groups": [
+    {
+     "owners": [
+      "3633421539/Escape from Kentucky4215"
+     ],
+     "en": "Vortex 3X Magnified Sight",
+     "ch": "Vortex 3 倍放大瞄準鏡",
+     "cn": "Vortex 3 倍放大瞄准镜"
+    },
+    {
+     "owners": [
+      "3780151182/MFS_community_fix"
+     ],
+     "en": "Vortex Spitfire 3X Prism Scope",
+     "ch": "Vortex Spitfire 3 倍稜鏡瞄準鏡",
+     "cn": "Vortex Spitfire 3 倍棱镜瞄准镜"
+    }
+   ]
+  },
+  "Recipes|MFS_Adapt_RedDot_To_558Holo": {
+   "kind": "conflict",
+   "signature": "7c6cbffa039a0143",
+   "groups": [
+    {
+     "owners": [
+      "3633421539/Escape from Kentucky4215"
+     ],
+     "en": "Adapt Red Dot to 558 Holographic Sight",
+     "ch": "將紅點瞄準鏡改裝為 558 全像瞄準鏡",
+     "cn": "将红点瞄准镜改装为 558 全息瞄准镜"
+    },
+    {
+     "owners": [
+      "3780151182/MFS_community_fix"
+     ],
+     "en": "Adapt Red Dot to EOTech 558 Holographic Sight",
+     "ch": "將紅點瞄準鏡改裝為 EOTech 558 全像瞄準鏡",
+     "cn": "将红点瞄准镜改装为 EOTech 558 全息瞄准镜"
+    }
+   ]
+  },
+  "Recipes|MFS_Adapt_RedDot_To_ACOG_RU": {
+   "kind": "conflict",
+   "signature": "a773f24bb07ea9be",
+   "groups": [
+    {
+     "owners": [
+      "3633421539/Escape from Kentucky4215"
+     ],
+     "en": "Adapt Red Dot to 552 Holographic Combat Optic",
+     "ch": "將紅點瞄準鏡改裝為 552 全像戰鬥瞄具",
+     "cn": "将红点瞄准镜改装为 552 全息战斗瞄具"
+    },
+    {
+     "owners": [
+      "3780151182/MFS_community_fix"
+     ],
+     "en": "Adapt Red Dot to EOTech 552 Holographic Sight",
+     "ch": "將紅點瞄準鏡改裝為 EOTech 552 全像瞄準鏡",
+     "cn": "将红点瞄准镜改装为 EOTech 552 全息瞄准镜"
+    }
+   ]
+  },
+  "Recipes|MFS_Adapt_RedDot_To_HCO": {
+   "kind": "conflict",
+   "signature": "9db307907f7abcc5",
+   "groups": [
+    {
+     "owners": [
+      "3633421539/Escape from Kentucky4215"
+     ],
+     "en": "Adapt Red Dot to HCO Sight",
+     "ch": "將紅點瞄準鏡改裝為 HCO 瞄準鏡",
+     "cn": "将红点瞄准镜改装为 HCO 瞄准镜"
+    },
+    {
+     "owners": [
+      "3780151182/MFS_community_fix"
+     ],
+     "en": "Adapt Red Dot to ELCAN HCO Holographic Sight",
+     "ch": "將紅點瞄準鏡改裝為 ELCAN HCO 全像瞄準鏡",
+     "cn": "将红点瞄准镜改装为 ELCAN HCO 全息瞄准镜"
+    }
+   ]
+  },
+  "Recipes|MFS_Adapt_x4Scope_To_Leupold_LPVO": {
+   "kind": "conflict",
+   "signature": "9a144e78097009ad",
+   "groups": [
+    {
+     "owners": [
+      "3633421539/Escape from Kentucky4215"
+     ],
+     "en": "Adapt 4x Scope to Leupold Mark8 CQBSS LPVO Scope",
+     "ch": "將瞄準鏡 (4 倍) 改裝為 Leupold Mark8 CQBSS LPVO 瞄準鏡",
+     "cn": "将瞄准镜 (4 倍) 改装为利奥波德 Mark8 CQBSS LPVO 瞄准镜"
+    },
+    {
+     "owners": [
+      "3780151182/MFS_community_fix"
+     ],
+     "en": "Adapt 4x Scope to Leupold Mk8 CQBSS 1.1-8x24 LPVO",
+     "ch": "將瞄準鏡 (4 倍) 改裝為 Leupold Mk8 CQBSS 1.1-8x24 LPVO 瞄準鏡",
+     "cn": "将瞄准镜 (4 倍) 改装为利奥波德 Mk8 CQBSS 1.1-8x24 LPVO 瞄准镜"
+    }
+   ]
+  },
+  "Recipes|MFS_Adapt_x4Scope_To_Vortex": {
+   "kind": "conflict",
+   "signature": "dfa0cd612021fa58",
+   "groups": [
+    {
+     "owners": [
+      "3633421539/Escape from Kentucky4215"
+     ],
+     "en": "Adapt 4x Scope to Vortex Sight",
+     "ch": "將瞄準鏡 (4 倍) 改裝為 Vortex 瞄準鏡",
+     "cn": "将瞄准镜 (4 倍) 改装为 Vortex 瞄准镜"
+    },
+    {
+     "owners": [
+      "3780151182/MFS_community_fix"
+     ],
+     "en": "Adapt 4x Scope to Vortex Spitfire 3X Prism Scope",
+     "ch": "將瞄準鏡 (4 倍) 改裝為 Vortex Spitfire 3 倍稜鏡瞄準鏡",
+     "cn": "将瞄准镜 (4 倍) 改装为 Vortex Spitfire 3 倍棱镜瞄准镜"
+    }
+   ]
+  },
+  "Recipes|MFS_Adapt_x8Scope_To_ATACR": {
+   "kind": "conflict",
+   "signature": "e0a94d0045d26009",
+   "groups": [
+    {
+     "owners": [
+      "3633421539/Escape from Kentucky4215"
+     ],
+     "en": "Adapt 8x Scope to ATACR Scope",
+     "ch": "將 8 倍瞄準鏡改裝為 ATACR 瞄準鏡",
+     "cn": "将 8 倍瞄准镜改装为 ATACR 瞄准镜"
+    },
+    {
+     "owners": [
+      "3780151182/MFS_community_fix"
+     ],
+     "en": "Adapt 8x Scope to Nightforce ATACR 7-35x56 Scope",
+     "ch": "將 8 倍瞄準鏡改裝為 Nightforce ATACR 7-35x56 瞄準鏡",
+     "cn": "将 8 倍瞄准镜改装为 Nightforce ATACR 7-35x56 瞄准镜"
+    }
+   ]
+  },
+  "Recipes|MFS_Adapt_x8Scope_To_Snipex24": {
+   "kind": "conflict",
+   "signature": "97072573c4475805",
+   "groups": [
+    {
+     "owners": [
+      "3633421539/Escape from Kentucky4215"
+     ],
+     "en": "Adapt 8x Scope to Snipex24 Scope",
+     "ch": "將 8 倍瞄準鏡改裝為 Snipex24 瞄準鏡",
+     "cn": "将 8 倍瞄准镜改装为 Snipex24 瞄准镜"
+    },
+    {
+     "owners": [
+      "3780151182/MFS_community_fix"
+     ],
+     "en": "Adapt 8x Scope to Snipex24 6-24x50 Scope",
+     "ch": "將 8 倍瞄準鏡改裝為 Snipex24 6-24x50 瞄準鏡",
+     "cn": "将 8 倍瞄准镜改装为 Snipex24 6-24x50 瞄准镜"
+    }
+   ]
+  },
+  "Recipes|MFS_Restore_558Holo_To_RedDot": {
+   "kind": "conflict",
+   "signature": "d89e6710eb2d0c6b",
+   "groups": [
+    {
+     "owners": [
+      "3633421539/Escape from Kentucky4215"
+     ],
+     "en": "Restore 558 Holographic Sight to Red Dot",
+     "ch": "將 558 全像瞄準鏡還原為紅點瞄準鏡",
+     "cn": "将 558 全息瞄准镜还原为红点瞄准镜"
+    },
+    {
+     "owners": [
+      "3780151182/MFS_community_fix"
+     ],
+     "en": "Restore EOTech 558 Holographic Sight to Red Dot",
+     "ch": "將 EOTech 558 全像瞄準鏡還原為紅點瞄準鏡",
+     "cn": "将 EOTech 558 全息瞄准镜还原为红点瞄准镜"
+    }
+   ]
+  },
+  "Recipes|MFS_Restore_ACOG_RU_To_RedDot": {
+   "kind": "conflict",
+   "signature": "d8030ccaf9324fef",
+   "groups": [
+    {
+     "owners": [
+      "3633421539/Escape from Kentucky4215"
+     ],
+     "en": "Restore 552 Holographic Combat Optic to Red Dot",
+     "ch": "將 552 全像戰鬥瞄具還原為紅點瞄準鏡",
+     "cn": "将 552 全息战斗瞄具还原为红点瞄准镜"
+    },
+    {
+     "owners": [
+      "3780151182/MFS_community_fix"
+     ],
+     "en": "Restore EOTech 552 Holographic Sight to Red Dot",
+     "ch": "將 EOTech 552 全像瞄準鏡還原為紅點瞄準鏡",
+     "cn": "将 EOTech 552 全息瞄准镜还原为红点瞄准镜"
+    }
+   ]
+  },
+  "Recipes|MFS_Restore_ATACR_To_x8Scope": {
+   "kind": "conflict",
+   "signature": "4fc55c9e96c99210",
+   "groups": [
+    {
+     "owners": [
+      "3633421539/Escape from Kentucky4215"
+     ],
+     "en": "Restore ATACR Scope to 8x Scope",
+     "ch": "將 ATACR 瞄準鏡還原為 8 倍瞄準鏡",
+     "cn": "将 ATACR 瞄准镜还原为 8 倍瞄准镜"
+    },
+    {
+     "owners": [
+      "3780151182/MFS_community_fix"
+     ],
+     "en": "Restore Nightforce ATACR 7-35x56 Scope to 8x Scope",
+     "ch": "將 Nightforce ATACR 7-35x56 瞄準鏡還原為 8 倍瞄準鏡",
+     "cn": "将 Nightforce ATACR 7-35x56 瞄准镜还原为 8 倍瞄准镜"
+    }
+   ]
+  },
+  "Recipes|MFS_Restore_HCO_To_RedDot": {
+   "kind": "conflict",
+   "signature": "c161f7abefa4942d",
+   "groups": [
+    {
+     "owners": [
+      "3633421539/Escape from Kentucky4215"
+     ],
+     "en": "Restore HCO Sight to Red Dot",
+     "ch": "將 HCO 瞄準鏡還原為紅點瞄準鏡",
+     "cn": "将 HCO 瞄准镜还原为红点瞄准镜"
+    },
+    {
+     "owners": [
+      "3780151182/MFS_community_fix"
+     ],
+     "en": "Restore ELCAN HCO Holographic Sight to Red Dot",
+     "ch": "將 ELCAN HCO 全像瞄準鏡還原為紅點瞄準鏡",
+     "cn": "将 ELCAN HCO 全息瞄准镜还原为红点瞄准镜"
+    }
+   ]
+  },
+  "Recipes|MFS_Restore_Leupold_LPVO_To_x4Scope": {
+   "kind": "conflict",
+   "signature": "d523df3684e3f7de",
+   "groups": [
+    {
+     "owners": [
+      "3633421539/Escape from Kentucky4215"
+     ],
+     "en": "Restore Leupold Mark8 CQBSS LPVO Scope to 4x Scope",
+     "ch": "將 Leupold Mark8 CQBSS LPVO 瞄準鏡還原為瞄準鏡 (4 倍)",
+     "cn": "将利奥波德 Mark8 CQBSS LPVO 瞄准镜还原为瞄准镜 (4 倍)"
+    },
+    {
+     "owners": [
+      "3780151182/MFS_community_fix"
+     ],
+     "en": "Restore Leupold Mk8 CQBSS 1.1-8x24 LPVO to 4x Scope",
+     "ch": "將 Leupold Mk8 CQBSS 1.1-8x24 LPVO 瞄準鏡還原為瞄準鏡 (4 倍)",
+     "cn": "将利奥波德 Mk8 CQBSS 1.1-8x24 LPVO 瞄准镜还原为瞄准镜 (4 倍)"
+    }
+   ]
+  },
+  "Recipes|MFS_Restore_Snipex24_To_x8Scope": {
+   "kind": "conflict",
+   "signature": "b5912dee7147b5b4",
+   "groups": [
+    {
+     "owners": [
+      "3633421539/Escape from Kentucky4215"
+     ],
+     "en": "Restore Snipex24 Scope to 8x Scope",
+     "ch": "將 Snipex24 瞄準鏡還原為 8 倍瞄準鏡",
+     "cn": "将 Snipex24 瞄准镜还原为 8 倍瞄准镜"
+    },
+    {
+     "owners": [
+      "3780151182/MFS_community_fix"
+     ],
+     "en": "Restore Snipex24 6-24x50 Scope to 8x Scope",
+     "ch": "將 Snipex24 6-24x50 瞄準鏡還原為 8 倍瞄準鏡",
+     "cn": "将 Snipex24 6-24x50 瞄准镜还原为 8 倍瞄准镜"
+    }
+   ]
+  },
+  "Recipes|MFS_Restore_Vortex_To_x4Scope": {
+   "kind": "conflict",
+   "signature": "7d06efbfee89f895",
+   "groups": [
+    {
+     "owners": [
+      "3633421539/Escape from Kentucky4215"
+     ],
+     "en": "Restore Vortex Sight to 4x Scope",
+     "ch": "將 Vortex 瞄準鏡還原為瞄準鏡 (4 倍)",
+     "cn": "将 Vortex 瞄准镜还原为瞄准镜 (4 倍)"
+    },
+    {
+     "owners": [
+      "3780151182/MFS_community_fix"
+     ],
+     "en": "Restore Vortex Spitfire 3X Prism Scope to 4x Scope",
+     "ch": "將 Vortex Spitfire 3 倍稜鏡瞄準鏡還原為瞄準鏡 (4 倍)",
+     "cn": "将 Vortex Spitfire 3 倍棱镜瞄准镜还原为瞄准镜 (4 倍)"
+    }
+   ]
+  },
+  "Sandbox|Sandbox_ModernFirearmsSystemSandboxGun_ShotgunSawnoff_Spawn": {
+   "kind": "conflict",
+   "signature": "b81f69b2fd523922",
+   "groups": [
+    {
+     "owners": [
+      "3633421539/Escape from Kentucky4215"
+     ],
+     "en": "Vanilla Sawed-Off Double Barrel Spawn Chance [12 Gauge]",
+     "ch": "原版鋸短雙管霰彈槍生成機率 [12 號]",
+     "cn": "原版锯短双管霰弹枪刷新几率 [12 号]"
+    },
+    {
+     "owners": [
+      "3780151182/MFS_community_fix"
+     ],
+     "en": "Vanilla Sawed-Off Pump Shotgun Spawn Chance [12 Gauge]",
+     "ch": "原版鋸短泵動霰彈槍生成機率 [12 號]",
+     "cn": "原版锯短泵动霰弹枪刷新几率 [12 号]"
+    }
+   ]
+  },
+  "Tooltip|Tooltip_HeartbeatSensor": {
+   "kind": "conflict",
+   "signature": "9d12972d343a2fe1",
+   "groups": [
+    {
+     "owners": [
+      "3633421539/Escape from Kentucky4215"
+     ],
+     "en": "Radar detection<br>Connection loss (W.i.P ???)",
+     "ch": "雷達偵測<br>連線中斷 (製作中 ???)",
+     "cn": "雷达侦测<br>连接丢失 (制作中 ???)"
+    },
+    {
+     "owners": [
+      "3780151182/MFS_community_fix"
+     ],
+     "en": "Shows nearby zombies on a radar window while mounted on the gun in your hands.<br>Once mounted: hold the Reload key and choose Turn off virus detector.<br>Off: lighter, but no radar and no hit chance bonus.",
+     "ch": "安裝在手中的槍上時, 會在雷達視窗顯示附近的殭屍.<br>安裝後: 按住裝填鍵, 選擇「關閉病毒偵測器」.<br>關閉時: 重量較輕, 但沒有雷達, 也沒有命中率加成.",
+     "cn": "安装在手中的枪上时, 会在雷达窗口显示附近的僵尸.<br>安装后: 按住装填键, 选择“关闭病毒探测器”.<br>关闭时: 重量更轻, 但没有雷达, 也没有命中率加成."
     }
    ]
   }

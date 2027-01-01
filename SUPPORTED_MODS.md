@@ -1680,7 +1680,7 @@
 | [Aftermath](https://steamcommunity.com/sharedfiles/filedetails/?id=3861471562) | 浩劫之後 | 各城鎮市中心隨機生成軍事檢查哨、警方封鎖線與生化隔離區，呈現暴亂後的景象。 | `RiotAftermath` | 103 | — | — |
 | [Last Hospital](https://steamcommunity.com/sharedfiles/filedetails/?id=3862656405) | 最後的醫院 | 扮演 1993 年被軍方封鎖醫院裡的醫生，疫情爆發後得在清晨焚院前設法脫身。 | `LastHospitalLH1993` | ? | — | — |
 | ['91 Chevrolet Lumina Stock Car](https://steamcommunity.com/sharedfiles/filedetails/?id=3863130695) | '91 Chevrolet Lumina 改裝賽車 | 新增 1991 年 Lumina 房車賽車，速度快但轉向笨重，沒有車頭燈，可加裝車窗護甲。 | `91chevyLumina` | 15 | — | — |
-| [Survivor PDA - 海克斯附魔〔原創翻譯〕](https://steamcommunity.com/sharedfiles/filedetails/?id=3864123227) | Survivor PDA 海克斯附魔 | 替武器附上不同品質的海克斯詞條，並一路升級到神話；目前只支援單人遊戲。 | `SurvivorPDAHextech` | 266 | — | — |
+| [Survivor PDA - 海克斯附魔〔原創翻譯〕](https://steamcommunity.com/sharedfiles/filedetails/?id=3864123227) | Survivor PDA 海克斯附魔 | 替武器附上不同品質的海克斯詞條，並一路升級到神話；目前只支援單人遊戲。 | `SurvivorPDAHextech` | 340 | — | — |
 | [Homely Bedding〔原創翻譯〕](https://steamcommunity.com/sharedfiles/filedetails/?id=3864748218) | 居家寢具 | 替幾乎所有床鋪加上毯子、床單、枕頭與枕套，睡過會變亂，可以整理、清洗；毯子能披在身上保暖，也可自行縫製，還有電熱毯與可更換的床墊。 | `HomelyBedding` | 361 | — | — |
 | [Homely Bedding-Lite](https://steamcommunity.com/sharedfiles/filedetails/?id=3865494204) | 居家寢具（精簡版） | Homely Bedding 的精簡版，有毯子、枕頭、床墊與電熱毯，沒有可以披在身上的毯子；和完整版擇一安裝。 | `HomelyBeddingLite` | ? | — | — |
 | [More Builds (B42)〔原創翻譯〕](https://steamcommunity.com/sharedfiles/filedetails/?id=515555911) | 更多建築 | 新增大量原版風格家具、家電、牆面、門窗、地板與戶外物件的建造介面. | `MoreBuilds` | 1403 | — | — |
