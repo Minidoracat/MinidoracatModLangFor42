@@ -1,9 +1,10 @@
 {
-  "corpus_hash": "b318e2e46f3b2991c501c1264369dfa6eb6ab8522671eba0c40c9d4d38958607",
+  "corpus_hash": "dd9d643ec0cdac413c80b2fd976dcadc2245cf314379a6a5c6e81eaa3286038c",
   "extractor_schema": 13,
   "mod_ids": [
     "DLZViewpointLights",
     "RadioTraders",
+    "RadioTraders_CJ",
     "RadioTraders_CVFE",
     "RadioTraders_DrugTime89",
     "RadioTraders_Drugs93",
@@ -313,6 +314,12 @@
     "translate_en|mods/RadioTraders/42/media/lua/shared/Translate/EN/Sandbox.json|Sandbox_RadioTraders_BankSafeGoldChance_tooltip": "d9ce01e96bd1",
     "translate_en|mods/RadioTraders/42/media/lua/shared/Translate/EN/Sandbox.json|Sandbox_RadioTraders_BankSafeGoldSecondChance": "91643fc100ba",
     "translate_en|mods/RadioTraders/42/media/lua/shared/Translate/EN/Sandbox.json|Sandbox_RadioTraders_BankSafeGoldSecondChance_tooltip": "d860667742fe",
+    "translate_en|mods/RadioTraders/42/media/lua/shared/Translate/EN/Sandbox.json|Sandbox_RadioTraders_BeforeTheFallStart": "a14db455eb39",
+    "translate_en|mods/RadioTraders/42/media/lua/shared/Translate/EN/Sandbox.json|Sandbox_RadioTraders_BeforeTheFallStart_option1": "a54e6d03607c",
+    "translate_en|mods/RadioTraders/42/media/lua/shared/Translate/EN/Sandbox.json|Sandbox_RadioTraders_BeforeTheFallStart_option2": "f157719d267f",
+    "translate_en|mods/RadioTraders/42/media/lua/shared/Translate/EN/Sandbox.json|Sandbox_RadioTraders_BeforeTheFallStart_option3": "ec262d5a0605",
+    "translate_en|mods/RadioTraders/42/media/lua/shared/Translate/EN/Sandbox.json|Sandbox_RadioTraders_BeforeTheFallStart_option4": "dcda34ce0e1f",
+    "translate_en|mods/RadioTraders/42/media/lua/shared/Translate/EN/Sandbox.json|Sandbox_RadioTraders_BeforeTheFallStart_tooltip": "24077f3ee9ef",
     "translate_en|mods/RadioTraders/42/media/lua/shared/Translate/EN/Sandbox.json|Sandbox_RadioTraders_BlackmarketWalkie": "8ed06d9c17bd",
     "translate_en|mods/RadioTraders/42/media/lua/shared/Translate/EN/Sandbox.json|Sandbox_RadioTraders_BlackmarketWalkieChance": "7294460ec252",
     "translate_en|mods/RadioTraders/42/media/lua/shared/Translate/EN/Sandbox.json|Sandbox_RadioTraders_BlackmarketWalkieChance_tooltip": "cb8bafd1d540",
@@ -489,7 +496,7 @@
     "translate_en|mods/RadioTraders/42/media/lua/shared/Translate/EN/Sandbox.json|Sandbox_RadioTraders_ExcludeVanillaAmmo": "e1c0045f7a35",
     "translate_en|mods/RadioTraders/42/media/lua/shared/Translate/EN/Sandbox.json|Sandbox_RadioTraders_ExcludeVanillaAmmo_tooltip": "cf469fc954d2",
     "translate_en|mods/RadioTraders/42/media/lua/shared/Translate/EN/Sandbox.json|Sandbox_RadioTraders_ExcludeVanillaFirearms": "458dd54bd479",
-    "translate_en|mods/RadioTraders/42/media/lua/shared/Translate/EN/Sandbox.json|Sandbox_RadioTraders_ExcludeVanillaFirearms_tooltip": "b07a5bd0744b",
+    "translate_en|mods/RadioTraders/42/media/lua/shared/Translate/EN/Sandbox.json|Sandbox_RadioTraders_ExcludeVanillaFirearms_tooltip": "15719a8b18e1",
     "translate_en|mods/RadioTraders/42/media/lua/shared/Translate/EN/Sandbox.json|Sandbox_RadioTraders_ExpandedTrading": "30406f4e34cc",
     "translate_en|mods/RadioTraders/42/media/lua/shared/Translate/EN/Sandbox.json|Sandbox_RadioTraders_ExpandedTradingExtra": "5b5367dde341",
     "translate_en|mods/RadioTraders/42/media/lua/shared/Translate/EN/Sandbox.json|Sandbox_RadioTraders_ExpandedTradingExtra_tooltip": "80c7485eef59",
@@ -1903,6 +1910,8 @@
     "translate_en|mods/RadioTraders/42/media/lua/shared/Translate/EN/UI.json|UI_RadioTraders_FC_Win": "d67e191e27c5",
     "translate_en|mods/RadioTraders/42/media/lua/shared/Translate/EN/UI.json|UI_RadioTraders_FC_Winner": "d7f361ba263b",
     "translate_en|mods/RadioTraders/42/media/lua/shared/Translate/EN/UI.json|UI_RadioTraders_FC_Yours": "a463d7a8cf6d",
+    "translate_en|mods/RadioTraders/42/media/lua/shared/Translate/EN/UI.json|UI_RadioTraders_FallOnAir": "fe9dd27d38c6",
+    "translate_en|mods/RadioTraders/42/media/lua/shared/Translate/EN/UI.json|UI_RadioTraders_FallQuiet": "c33e9f7fc730",
     "translate_en|mods/RadioTraders/42/media/lua/shared/Translate/EN/UI.json|UI_RadioTraders_FieldworkAccepted": "b348c3813d8b",
     "translate_en|mods/RadioTraders/42/media/lua/shared/Translate/EN/UI.json|UI_RadioTraders_FieldworkAcceptedPay": "ade4bfe985ad",
     "translate_en|mods/RadioTraders/42/media/lua/shared/Translate/EN/UI.json|UI_RadioTraders_FieldworkCancel": "a19d41983b03",
@@ -3151,6 +3160,13 @@
     "translate_en|mods/RadioTraders/42/media/lua/shared/Translate/EN/UI.json|UI_RadioTraders_SignalClear": "83b12c2216ef",
     "translate_en|mods/RadioTraders/42/media/lua/shared/Translate/EN/UI.json|UI_RadioTraders_SignalDropped": "85967de82534",
     "translate_en|mods/RadioTraders/42/media/lua/shared/Translate/EN/UI.json|UI_RadioTraders_SignalFair": "f7b19afcde96",
+    "translate_en|mods/RadioTraders/42/media/lua/shared/Translate/EN/UI.json|UI_RadioTraders_SignalHintBattery": "f03496e4ae1f",
+    "translate_en|mods/RadioTraders/42/media/lua/shared/Translate/EN/UI.json|UI_RadioTraders_SignalHintHigh": "c8e01253529d",
+    "translate_en|mods/RadioTraders/42/media/lua/shared/Translate/EN/UI.json|UI_RadioTraders_SignalHintIndoors": "94b46c73726a",
+    "translate_en|mods/RadioTraders/42/media/lua/shared/Translate/EN/UI.json|UI_RadioTraders_SignalHintOutage": "265405a97547",
+    "translate_en|mods/RadioTraders/42/media/lua/shared/Translate/EN/UI.json|UI_RadioTraders_SignalHintRange": "dde934ae5c81",
+    "translate_en|mods/RadioTraders/42/media/lua/shared/Translate/EN/UI.json|UI_RadioTraders_SignalHintWeather": "d345b0dff66c",
+    "translate_en|mods/RadioTraders/42/media/lua/shared/Translate/EN/UI.json|UI_RadioTraders_SignalIs": "ae58b5ff2859",
     "translate_en|mods/RadioTraders/42/media/lua/shared/Translate/EN/UI.json|UI_RadioTraders_SignalLost": "764a55c35afa",
     "translate_en|mods/RadioTraders/42/media/lua/shared/Translate/EN/UI.json|UI_RadioTraders_SignalWeak": "8d6cea2517ff",
     "translate_en|mods/RadioTraders/42/media/lua/shared/Translate/EN/UI.json|UI_RadioTraders_SiteAccepted_courier": "3963c2efb031",
@@ -3609,5 +3625,5 @@
     "translate_en|mods/RadioTraders_SmartWatch/42/media/lua/shared/Translate/EN/UI.json|UI_RTSW_Walkie_notwoway": "c922a79d309f",
     "translate_en|mods/RadioTraders_SmartWatch/42/media/lua/shared/Translate/EN/UI.json|UI_RTSW_Walkie_off": "7ae32f44d84c"
   },
-  "updated_at": "2027-01-01T13:00:34Z"
+  "updated_at": "2027-01-02T11:38:41Z"
 }

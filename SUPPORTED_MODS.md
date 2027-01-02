@@ -10,7 +10,7 @@
 > 「涵蓋範圍」欄若有 ⚠️，代表該 MOD 有部分文字沒有走遊戲的翻譯機制（Lua 寫死、自有文字系統等），本包（以及任何翻譯包）都無法覆蓋，該部分會維持英文。
 > 此欄為**遇到才查證**的登記，並非全庫普查；空白只代表未發現或未查證，不保證完全涵蓋。
 
-共支援 **1672 個 Workshop 模組**（2391 個 mod ID）；另 **23 個已下架**（翻譯保留，見文末）。
+共支援 **1672 個 Workshop 模組**（2392 個 mod ID）；另 **23 個已下架**（翻譯保留，見文末）。
 
 | MOD | 中文名稱 | 摘要 | Mod IDs | 鍵數 | 覆寫本體 | 涵蓋範圍 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -88,7 +88,7 @@
 | [My So-Called Bag](https://steamcommunity.com/sharedfiles/filedetails/?id=2823166698) | My So-Called Bag | 新增多種樣式的行李包，可製作與改造成不同顏色版本。 | `P4MySoCalledBag` | 14 | — | — |
 | [Video Game Consoles](https://steamcommunity.com/sharedfiles/filedetails/?id=2831786301) | — | — | `Video_Game_Consoles` | 126 | — | — |
 | [Halo M12-C Hog](https://steamcommunity.com/sharedfiles/filedetails/?id=2839713081) | Halo M12-C Hog | 加入《最後一戰》的 M12-C 與 Hunter 兩款輕型越野車，小巧靈活、沒有裝甲，可從車內開槍射擊。 | `haloM12C` | 9 | — | — |
-| [[B41/B42/B42.13+] Simple Overhaul: Traits and Occupations (SOTO)](https://steamcommunity.com/sharedfiles/filedetails/?id=2840805724) | 簡易大修：特質與職業 (SOTO) | 全面調整特質與職業系統，特質可透過遊玩動態獲得或移除。 | `SimpleOverhaulTraitsAndOccupations` | 294 | ⚠️ ≥13 | — |
+| [[B41/B42/B42.13+] Simple Overhaul: Traits and Occupations (SOTO)](https://steamcommunity.com/sharedfiles/filedetails/?id=2840805724) | 簡易大修：特質與職業 (SOTO) | 全面調整特質與職業系統，特質可透過遊玩動態獲得或移除。 | `SimpleOverhaulTraitsAndOccupations` | 294 | ⚠️ ≥15 | — |
 | ['92 NISSAN Skyline GT-R (R32)](https://steamcommunity.com/sharedfiles/filedetails/?id=2846036306) | '92 NISSAN Skyline GT-R (R32) | 新增 1992 年 Nissan Skyline GT-R (R32) 跑車，含裝甲與外觀改裝件。 | `92nissanGTR` | 26 | — | — |
 | [Proximity Inventory [B41/Broken on 42.13]](https://steamcommunity.com/sharedfiles/filedetails/?id=2847184718) | 附近物品欄（Proximity Inventory） | 將角色周圍容器與屍體物品整合為附近物品欄，方便一次搜刮。 | `ProximityInventory` | 19 | — | — |
 | [ClothesBox Redux](https://steamcommunity.com/sharedfiles/filedetails/?id=2847911733) | 衣物穿搭選項 Redux（ClothesBox Redux） | 新增衣物穿搭方式選項，如敞開外套、繫在腰間、塞入褲管等。 | `ClothesBoxRedux` | 226 | — | — |
@@ -1452,7 +1452,7 @@
 | [Hug the Plushie!](https://steamcommunity.com/sharedfiles/filedetails/?id=3807099610) | 擁抱玩偶！ | 可擁抱玩偶以緩慢降低不快樂與壓力，持有玩偶也有小幅心情加成，支援多個玩偶模組。 | `HugThePlushie` | 14 | — | — |
 | [Visible Vehicle Coupling](https://steamcommunity.com/sharedfiles/filedetails/?id=3807182783) | 看得見的拖車繩 | 拖車時車輛之間會顯示 3D 的繩索、鐵鍊或床單繩，可依需求選用，繩索受力過久會斷。 | `VisibleVehicleCouplingB42` | ? | — | — |
 | [Blackout Predators Extended](https://steamcommunity.com/sharedfiles/filedetails/?id=3807510799) | 黑暗捕食者擴充（Blackout Predators Extended） | 黑暗捕食者附加模組，為巢穴加入繁殖體、補給箱與巢穴地圖，並新增多種特殊夜魔，讓夜晚更凶險。 | `BlackoutPredatorsExtended` | 365 | — | — |
-| [Radio Trader B42](https://steamcommunity.com/sharedfiles/filedetails/?id=3807707103) | Radio Trader 電臺商人 | 用對講機或業餘無線電呼叫各類商人買賣物資，含營業時間、訊號強弱，以及可選的聲望、議價與委託任務。 | `DLZViewpointLights`, `RadioTraders`, `RadioTraders_CVFE`, `RadioTraders_DrugTime89`, `RadioTraders_Drugs93`, `RadioTraders_EFZ`, `RadioTraders_GOM`, `RadioTraders_Gael`, `RadioTraders_Guns93`, `RadioTraders_HGO`, `RadioTraders_MFS`, `RadioTraders_MarzVanillaGuns`, `RadioTraders_NCNarcotics`, `RadioTraders_SmartWatch`, `RadioTraders_VFE`, `RadioTraders_VFEP93`, `RadioTraders_VFES`, `RadioTraders_Viewpoint`, `RadioTraders_Xanny`, `RunnerHD` | 2285 | — | — |
+| [Radio Trader B42](https://steamcommunity.com/sharedfiles/filedetails/?id=3807707103) | Radio Trader 電臺商人 | 用對講機或業餘無線電呼叫各類商人買賣物資，含營業時間、訊號強弱，以及可選的聲望、議價與委託任務。 | `DLZViewpointLights`, `RadioTraders`, `RadioTraders_CJ`, `RadioTraders_CVFE`, `RadioTraders_DrugTime89`, `RadioTraders_Drugs93`, `RadioTraders_EFZ`, `RadioTraders_GOM`, `RadioTraders_Gael`, `RadioTraders_Guns93`, `RadioTraders_HGO`, `RadioTraders_MFS`, `RadioTraders_MarzVanillaGuns`, `RadioTraders_NCNarcotics`, `RadioTraders_SmartWatch`, `RadioTraders_VFE`, `RadioTraders_VFEP93`, `RadioTraders_VFES`, `RadioTraders_Viewpoint`, `RadioTraders_Xanny`, `RunnerHD` | 2285 | — | — |
 | [Project A-Life & Companion Dogs Compatibility Patch](https://steamcommunity.com/sharedfiles/filedetails/?id=3807738026) | A-Life 與同伴犬相容補丁 | 修正同伴犬攻擊 Project A-Life 非敵對 NPC 的問題。 | `CDALifePatch` | 53 | — | — |
 | [Project JoJo (MP/SP)](https://steamcommunity.com/sharedfiles/filedetails/?id=3807750510) | Project JoJo | 新增《JoJo》風格的替身系統，以箭覺醒替身並使用時停等能力對抗殭屍。 | `JoJoStandSystem0183Standalone` | 23 | — | — |
 | [HydeCo. Squirrels! 42.21.0](https://steamcommunity.com/sharedfiles/filedetails/?id=3808150913) | HydeCo. 松鼠！ | 新增棲息在樹上巢穴的活體松鼠，會覓食與逃竄，砍倒巢樹可捕捉並取得儲藏的橡實。 | `HydeCoSquirrels` | 29 | — | — |
