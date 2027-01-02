@@ -3825,6 +3825,7 @@ def cmd_check_leak(args) -> int:
     if not grams:
         print(f"❌ {en_path} 沒有可比對的句子，無法判斷有沒有外洩。", file=sys.stderr)
         return 1
+    total = len(grams)
     plain = ("--no-color", "--no-ext-diff", "--unified=0")
     places = [(f"已暫存 {path}", rows) for path, rows in _added_lines(
         _git_text("diff", "--cached", *plain)).items()]
@@ -3837,11 +3838,17 @@ def cmd_check_leak(args) -> int:
     for name in args.files:
         text = Path(name).read_text(encoding="utf-8", errors="replace")
         places.append((name, list(enumerate(text.split("\n"), 1))))
+    # 整段一起比，折行也抓得到。別的公開模組也有的片段（常見句）不算，不然每批都誤報
+    joined = [_leak_grams("\n".join(line for _, line in rows)) & grams for _, rows in places]
+    if hot := set().union(*joined):
+        for path in EN_TEXT_DIR.glob("*.json"):
+            hot.difference_update(*map(_leak_grams, load_json(path).values()))
+    grams = hot
     hits: list[str] = []
-    for where, rows in places:
-        if _leak_grams("\n".join(line for _, line in rows)) & grams:  # 整段一起比，折行也抓得到
+    for (where, rows), found in zip(places, joined):
+        if found & grams:
             hits += [f"{where}:{n}" for n, line in rows if _leak_grams(line) & grams] or [f"{where}（跨行）"]
-    print(f"{'❌' if hits else '✅'} {wid} 的英文 5 字片段 {len(grams)} 種；檢查 "
+    print(f"{'❌' if hits else '✅'} {wid} 的英文 5 字片段 {total} 種；檢查 "
           f"{sum(len(rows) for _, rows in places)} 行，命中 {len(hits)} 處")
     for where in hits[:50]:
         print(f"   {where}")

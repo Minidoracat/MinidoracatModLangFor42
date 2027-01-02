@@ -450,6 +450,13 @@ with tempfile.TemporaryDirectory() as td:
         rc, out = run(tracker.cmd_check_leak, only="1", files=[str(work_dir / "report.html")])
         check(rc == 1 and where in out and SECRET not in out.lower(), f"9. {what} 漏抓：{out}")
     check(not tracker._leak_grams("1 2 3 4 5 a b") and tracker._leak_grams("At 10 pm feed 3"), "9. 數字規則")
+    # 別的公開模組也有的常見句不算；同一行還夾著沒公開的句子就照樣要抓到。
+    put(en_dir / "3.json", {"translate_en|x|UI_Same": B})
+    for text, want in ((B, 0), (f"{B}\n{D}", 1)):
+        (work_dir / "report.html").write_text(text, encoding="utf-8")
+        rc, out = run(tracker.cmd_check_leak, only="1", files=[str(work_dir / "report.html")])
+        check(rc == want and SECRET not in out.lower(), f"9. 公開的常見句判斷錯：{out}")
+    (en_dir / "3.json").unlink()
     (root / "note.md").write_text(f"++ {A2}\n", encoding="utf-8")  # diff 裡長得像檔頭
     git(root, "add", "note.md")
     (root / "note.md").write_text("乾淨\n", encoding="utf-8")
